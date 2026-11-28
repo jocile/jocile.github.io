@@ -262,7 +262,7 @@ Paul Tournier nos diz como chegou a descobrir uma das coisas mais importantes de
 
 "Quando voltava para casa", continua Tournier, "comentava com minha esposa e juntos pedíamos a Deus que nos desse essa mesma familiaridade com o Jesus que possuía o ancião. Após o Jesus foi o centro de minha devoção e meu companheiro de viagem permanente. Ao interessa o que eu faço (cf. Eclesiastes 9:7) e se preocupa pessoalmente por mim. É um amigo com quem posso conversar sobre tudo o que me acontece. Compartilha comigo meu gozo e minha dor, minhas esperanças e meus temores. Está comigo quando um paciente me abre seu coração e ele o escuta comigo, e muito melhor do que eu posso fazê-lo. E quando o paciente se foi posso falar com o Jesus sobre isso." Nisto radica a essência mesma da vida cristã. Como diz o hino: "Leva-o a Deus em oração..." De maneira que muito em breve em seu discipulado os primeiros cristãos se acostumaram ao que seria depois o hábito de toda sua vida: levar ao Jesus todos seus problemas e lhe pedir ajuda.
 
-(3) Diz-nos algo, também, com respeito *à sogra do Pedro*. Assim que esteve lã ficou a servir aos convidados. Usou sua saúde recuperada para servir a outros. Há uma grande família tradicional escocesa cujo lema é "Salvos para servir". Jesus nos ajuda para que nós possamos ajudar a outros.
+(3) Diz-nos algo, também, com respeito *à sogra do Pedro*. Assim que esteve sã ficou a servir aos convidados. Usou sua saúde recuperada para servir a outros. Há uma grande família tradicional escocesa cujo lema é "Salvos para servir". Jesus nos ajuda para que nós possamos ajudar a outros.
 
 ---
 

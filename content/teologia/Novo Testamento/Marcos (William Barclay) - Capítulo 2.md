@@ -24,7 +24,7 @@ A piedade autêntica e a piedade falsa - Mar. 2:23-38
 
 **UMA FÉ QUE NÃO SE PODERIA NEGAR**
 
-**Marcos 2:1-5**
+**Marcos 2:1-5** [Marcos 2 Novo Testamento Judaico Bolls Bible](https://bolls.life/NTJud/41/1/02/)
 
 Depois de completar sua excursão pelas sinagogas, Jesus volta a Cafarnaum. Imediatamente circula a notícia de sua volta. A vida na Palestina era muito pública. Pela manhã se abriam as portas das casas e qualquer que quisesse podia entrar ou sair delas. Nunca se fechavam as portas, exceto quando alguém deliberadamente queria estar a sós; uma porta aberta significava um convite a todos para entrar. Nas casas mais humildes, como deve ter sido esta, não havia vestíbulo. A porta dava diretamente sobre a rua. De maneira que em um momento a casa esteve cheia de gente e até cobriam a rua, sobre o fronte. Todos escutavam avidamente o que Jesus dizia. Chegaram então, a esta multidão, quatro homens que levavam consigo a um amigo paralítico, sobre uma maca. Não puderam atravessar a massa de gente, mas eram homens de recursos. As casas palestinas tinham terraço. Esse terraço se usava como um lugar tranqüilo onde se podia dormir de noite, de modo que pelo general se tinha acesso a ela por uma escada exterior. A construção do teto, permitia fazer o que estes homens engenhosos se proposto. O teto estava apoiado sobre vigas plainas que foram de parede a parede distanciadas coisa de um metro entre si. Sobre as vigas se colocava uma capa de ramos, coberta com barro calcado. Logo se revogava a superfície. Sendo que a maior parte do teto era de terra, não era pouco freqüente que nos terraços crescesse erva.
 

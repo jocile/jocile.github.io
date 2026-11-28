@@ -3,30 +3,53 @@ tags:
   - "senac"
   - "cursos"
 unidade: "Senac Sobral"
-coletado_em: "2026-11-21 18:30"
-cssclasses:
-- cards
-- cards-cols-3
+coletado_em: "2026-11-28 16:49"
 ---
 
 # Cursos do Senac Sobral
 
 Catálogo consultado em [Senac Ceará](https://cursos.ce.senac.br/unidade/senac-sobral/).
 
-**Coletado em:** 2026-11-21 18:30
+**Coletado em:** 2026-11-28 16:49
 
 | Curso | Início | Fim | Dias | Horário | Carga horária | Preço (R$) | Idade mín. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [BÁSICO DE CORTE E COSTURA - SOBRAL - NOITE - 2027.12.8](https://cursos.ce.senac.br/produto/basico-de-corte-e-costura-sobral-noite-2027-12-8/) | 2027-01-11 | 2027-02-17 | SEG TER QUA QUI SEX | 18:30 às 21:30 | 100h | 423.50 | 17 |
 | [TÉCNICO EM SEGURANÇA DO TRABALHO - SOBRAL - MANHÃ - 2027.12.6 - MÓDULO I *](https://cursos.ce.senac.br/produto/tecnico-em-seguranca-do-trabalho-sobral-manha-2027-12-6-modulo-i/) | 2027-01-18 | 2028-03-24 | SEG TER QUA QUI SEX | 08:00 às 11:30 | 1200h \| 3 módulos | 635.04 | 17 |
-| [ALFAIATARIA FEMININA (MODELAGEM TRIDIMENSIONAL E COSTURA) - SOBRAL - 2027.12.5](https://cursos.ce.senac.br/produto/alfaiataria-feminina-modelagem-tridimensional-e-costura-sobral-2027-12-5/) | 2027-01-18 | 2027-02-16 | SEG TER QUA QUI | 18:30 às 21:30 | 60h | 420.00 | 18 |
+| [ALFAIATARIA FEMININA - SOBRAL - 2027.12.5](https://cursos.ce.senac.br/produto/alfaiataria-feminina-modelagem-tridimensional-e-costura-sobral-2027-12-5/) | 2027-01-18 | 2027-02-16 | SEG TER QUA QUI | 18:30 às 21:30 | 60h | 420.00 | 18 |
 | [INFORMÁTICA BÁSICA - SOBRAL - NOITE - 2027.12.4](https://cursos.ce.senac.br/produto/informatica-basica-sobral-noite-2027-12-4/) | 2027-01-11 | 2027-02-22 | SEG QUA SEX | 18:00 às 21:10 | 66h | 185.50 | 13 |
 | [INFORMÁTICA BÁSICA - SOBRAL - TARDE - 2027.12.3](https://cursos.ce.senac.br/produto/informatica-basica-sobral-tarde-2027-12-3/) | 2027-01-11 | 2027-02-02 | SEG TER QUA QUI SEX | 13:30 às 17:00 | 66h | 185.50 | 13 |
 | [CAKE DESIGN - SOBRAL - NOITE - 2027.12.2](https://cursos.ce.senac.br/produto/cake-design-sobral-noite-2027-12-2/) | 2027-01-18 | 2027-01-29 | SEG TER QUA QUI SEX | 18:00 às 21:00 | 40h | 266.00 | 16 |
 | [TÉCNICO EM ÓPTICA - SOBRAL - NOITE - 2027.12.1 - MÓDULO I*](https://cursos.ce.senac.br/produto/tecnico-em-optica-sobral-noite-2027-12-1-modulo-i/) | 2027-01-18 | 2028-03-24 | SEG TER QUA QUI SEX | 18:30 às 21:30 | 1200h \| 3 módulos | 995.76 | 16 |
-| [POWER BI EXPERT - 2026.12.397](https://cursos.ce.senac.br/produto/power-bi-expert-2026-12-397/) | 2026-11-30 | 2026-12-16 | SEG QUA SEX | 18:30 às 21:30 | 32h | 196.00 | 14 |
-| [ALFAIATARIA FEMININA (MODELAGEM TRIDIMENSIONAL E COSTURA) - SOBRAL - 2026.12.305](https://cursos.ce.senac.br/produto/alfaiataria-feminina-modelagem-tridimensional-e-costura-sobral-2026-12-305/) | 2026-11-30 | 2026-12-18 | SEG TER QUA QUI SEX | 18:30 às 21:30 | 60h | 402.50 | 18 |
-| [GESTÃO E LIDERANÇA DE EQUIPES - SOBRAL - NOITE - 2026.12.384](https://cursos.ce.senac.br/produto/gestao-e-lideranca-de-equipes-sobral-noite-2026-12-384/) | 2026-11-30 | 2026-12-18 | SEG TER QUA QUI SEX | 18:30 às 21:30 | 60h | 319.20 | 18 |
-| [SALGADOS COMERCIAIS - SOBRAL - NOITE - 2026.12.394](https://cursos.ce.senac.br/produto/salgados-comerciais-sobral-noite-2026-12-394/) | 2026-11-23 | 2026-11-27 | SEG TER QUA QUI SEX | 18:30 às 21:30 | 20h | 170.10 | 16 |
+
+## BÁSICO DE CORTE E COSTURA - SOBRAL - NOITE - 2027.12.8
+
+[Abrir página do curso](https://cursos.ce.senac.br/produto/basico-de-corte-e-costura-sobral-noite-2027-12-8/)
+
+> [!info] 11/01/2027 a 17/02/2027 · 100h
+> **Horário:** SEG TER QUA QUI SEX · 18:30 às 21:30
+> **Preço:** ~~R\$ 605,00~~ **R\$ 423,50** (até 10x de R\$ 42,35)
+> **Requisitos:** Idade mínima: 17 anos e Ensino Fundamental Completo.
+>
+> > [!abstract]+ Descrição
+> > Nos nossos cursos de costura, abordamos uma ampla gama de habilidades e conhecimentos essenciais para se destacar no mundo da moda e do vestuário. Matricule-se agora e vem ser Senac!
+>
+> > [!example]- Conteúdo programático
+> >
+> > - Raciocínio Espacial e Senso Estético: Enfatizamos a importância de uma abordagem cuidadosa na montagem das peças, com foco no aspecto visual e na qualidade do acabamento.
+> > - Atenção aos Detalhes e Técnicas: Nossos cursos destacam a importância da precisão e do domínio das técnicas de costura, desde a escolha dos aviamentos até a aplicação de diferentes procedimentos.
+> > - Sustentabilidade e Responsabilidade Social: Comprometemo-nos com os princípios de sustentabilidade e promovemos uma cultura de respeito às diferenças individuais e ao meio ambiente.
+> > - Habilidades Técnicas e Gerenciais: Oferecemos treinamento abrangente em manuseio de máquinas, cálculo de preços, gerenciamento de tempo e organização do trabalho.
+> > - Ética Profissional: Valorizamos a ética profissional, incentivando a cordialidade, flexibilidade e confidencialidade no atendimento aos clientes internos e externos.
+> > - Nossos cursos são projetados para capacitar os alunos com as habilidades práticas e conhecimentos teóricos necessários para ter sucesso na indústria da moda, desde a criação até a produção de peças de vestuário de alta qualidade.
+>
+> > [!tip]- Formas de pagamento
+> > Cartão de Débito em até 1x de R\$ 605,00
+> > Cartão de Crédito em até 12x de R\$ 50,42
+> > Depósito Bancário em até 1x de R\$ 605,00 (Para essa forma de pagamento entrar em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
+>
+> > [!warning]- Mais informações
+> > Informamos que este curso só ocorrerá se for atingido o número mínimo de alunos por turma. Caso precise de maiores informações, ligue para (85) 3270 5400 ou envie mensagem para o WhatsApp (85) 9 9191 3667.
 
 ## TÉCNICO EM SEGURANÇA DO TRABALHO - SOBRAL - MANHÃ - 2027.12.6 - MÓDULO I *
 
@@ -197,117 +220,3 @@ Catálogo consultado em [Senac Ceará](https://cursos.ce.senac.br/unidade/senac-
 >
 > > [!warning]- Mais informações
 > > Informamos que este curso só ocorrerá se for atingido o número mínimo de alunos por turma. Caso precise de maiores informações, ligue para (85) 3270 5400 ou envie mensagem para o WhatsApp (85) 9 9191 3667.
-
-## POWER BI EXPERT - 2026.12.397
-
-[Abrir página do curso](https://cursos.ce.senac.br/produto/power-bi-expert-2026-12-397/)
-
-> [!info] 30/11/2026 a 16/12/2026 · 32h
-> **Horário:** SEG QUA SEX · 18:30 às 21:30
-> **Preço:** ~~R\$ 280,00~~ **R\$ 196,00** (até 4x de R\$ 49,00)
-> **Requisitos:** Idade mínima: 14 anos, Ensino Fundamental II (6º ao 9º Ano) Incompleto e Requisito/Conhecimento Específico: Básico em Power BI.
->
-> > [!abstract]+ Descrição
-> > Este curso tem como objetivo desenvolver no aluno técnicas para análises complexas e relatórios, compreendendo os conceitos de modelagem de dados, funções DAX avançadas, otimização e uso do Serviço Power BI para o compartilhamento e automação avançados de relatórios em um ambiente corporativo. Matricule-se agora e vem ser Senac!
->
-> > [!example]- Conteúdo programático
-> >
-> > - Avanços na Modelagem de Dados e Business Intelligence
-> > - Classificação e Filtros Avançados
-> > - DAX Avançado e Cálculos Complexos
-> > - Desenvolvimento de Relatórios Detalhados
-> > - Interação Avançada entre Visuais
-> > - Otimização de Modelos
-> > - Páginas Dinâmicas e Segmentações de Dados Avançadas
-> > - Personalização de Relatórios
-> > - Power Query Avançado e Manipulação de Dados
-> > - Automatização de Consultas
-> > - Relatórios Avançados e Visualizações Personalizadas
-> > - Revisão dos Conceitos de Modelagem
->
-> > [!tip]- Formas de pagamento
-> > Cartão de Débito em até 1x de R\$ 280,00
-> > Cartão de Crédito em até 7x de R\$ 40,00
-> > Depósito Bancário em até 1x de R\$ 280,00 (Para essa forma de pagamento entrar em contato pelo número (85) 3270- 5400 ou WhatsApp (85) 991913667.)
->
-> > [!warning]- Mais informações
-> > Informamos que este curso só ocorrerá se for atingido o número mínimo de alunos por turma. Caso precise de maiores informações, ligue para (85) 3270 5400 ou envie mensagem para o WhatsApp (85) 99191 3667.
-
-## ALFAIATARIA FEMININA (MODELAGEM TRIDIMENSIONAL E COSTURA) - SOBRAL - 2026.12.305
-
-[Abrir página do curso](https://cursos.ce.senac.br/produto/alfaiataria-feminina-modelagem-tridimensional-e-costura-sobral-2026-12-305/)
-
-> [!info] 30/11/2026 a 18/12/2026 · 60h
-> **Horário:** SEG TER QUA QUI SEX · 18:30 às 21:30
-> **Preço:** ~~R\$ 575,00~~ **R\$ 402,50** (até 10x de R\$ 40,25)
-> **Requisitos:** Idade mínima: 18 anos, Ensino Fundamental II (6º ao 9º Ano) Incompleto e Requisito/Conhecimento Específico: Curso de Modelagem e Costura ou conhecimentos práticos.
->
-> > [!abstract]+ Descrição
-> > Este curso tem como objetivo desenvolver técnicas de modelagem, corte e costura para confeccionar roupas sob medida, como blazers, calças e camisas, respeitando normas técnicas, de qualidade e princípios estéticos, buscando estimular os alunos a criar peças personalizadas que atendam às preferências e medidas individuais dos clientes, combinando conforto e requinte. É destinado a profissionais da moda e afins. Matricule-se agora e vem ser Senac!
->
-> > [!example]- Conteúdo programático
-> > Conteúdos abordam fundamentos da alfaiataria feminina, incluindo história, materiais, ferramentas, geometria, medidas e operações matemáticas aplicadas à modelagem.Incluem técnicas de modelagem tridimensional e plana, tomada de medidas, desenvolvimento de moldes, costura, montagem e acabamentos de peças do vestuário.Também desenvolvem competências profissionais como comunicação, trabalho em equipe, organização, proatividade, responsabilidade, postura profissional e respeito à diversidade.
->
-> > [!tip]- Formas de pagamento
-> > Cartão de Débito em até 1x de R\$ 575,00
-> > Cartão de Crédito em até 12x de R\$ 47,92
-> > Depósito Bancário em até 1x de R\$ 575,00 (Para essa forma de pagamento entrar em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
->
-> > [!warning]- Mais informações
-> > Informamos que este curso só ocorrerá se for atingido o número mínimo de alunos por turma. Caso precise de maiores informações, ligue para (85) 3270 5400 ou envie mensagem para o WhatsApp (85) 9 9191 3667.
-
-## GESTÃO E LIDERANÇA DE EQUIPES - SOBRAL - NOITE - 2026.12.384
-
-[Abrir página do curso](https://cursos.ce.senac.br/produto/gestao-e-lideranca-de-equipes-sobral-noite-2026-12-384/)
-
-> [!info] 30/11/2026 a 18/12/2026 · 60h
-> **Horário:** SEG TER QUA QUI SEX · 18:30 às 21:30
-> **Preço:** ~~R\$ 456,00~~ **R\$ 319,20** (até 7x de R\$ 45,60)
-> **Requisitos:** Idade mínima: 18 anos e Ensino Médio Completo.
->
-> > [!abstract]+ Descrição
-> > Este curso tem como objetivo aperfeiçoar os profissionais a desenvolver a percepção estratégica para inovar nos processos de gestão de pessoas nas organizações, considerando as competências exigidas ao novo tipo de gestor. É destinado a profissionais que atuam na área de gestão de pessoas. Matricule-se agora e vem ser Senac!
->
-> > [!example]- Conteúdo programático
-> >
-> > - Motivação e Liderança: Princípios da motivação e recursos motivacionais; Clima organizacional e como a liderança influencia a motivação; Cultura organizacional e seu impacto no ambiente de trabalho
-> > - Estilos e Competências de Liderança: Desenvolvimento do tempo e liderança situacional; Gestão participativa e delegação de competências; Criatividade na resolução de problemas e tomada de decisão
-> > - Comunicação Eficiente para Líderes: A importância da comunicação escrita e oral; Diferença entre informar e comunicar; A habilidade de ouvir e se fazer entendido
-> > - Competência Interpessoal e Gestão de Conflitos: A importância das relações interpessoais na liderança; Administração de conflitos e a prática do feedback; Fatores que impactam o clima organizacional
-> > - Gestão de Pessoas e Equipes: Conceito e evolução da gestão de pessoas; O papel do novo gestor no contexto atual
-> > - Treinamento e Desenvolvimento de Equipes: Levantamento de necessidades de treinamento (LNT); Diagnóstico, plano de ação, execução e avaliação
->
-> > [!tip]- Formas de pagamento
-> > Cartão de Débito em até 1x de R\$ 456,00
-> > Cartão de Crédito em até 10x de R\$ 45,60
-> > Depósito Bancário em até 1x de R\$ 456,00 (Para essa forma de pagamento entrar em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
->
-> > [!warning]- Mais informações
-> > Informamos que este curso só ocorrerá se for atingido o número mínimo de alunos por turma. Caso precise de maiores informações, ligue para (85) 3270 5400 ou envie mensagem para o WhatsApp (85) 9 9191 3667.
-
-## SALGADOS COMERCIAIS - SOBRAL - NOITE - 2026.12.394
-
-[Abrir página do curso](https://cursos.ce.senac.br/produto/salgados-comerciais-sobral-noite-2026-12-394/)
-
-> [!info] 23/11/2026 a 27/11/2026 · 20h
-> **Horário:** SEG TER QUA QUI SEX · 18:30 às 21:30
-> **Preço:** ~~R\$ 243,00~~ **R\$ 170,10** (até 4x de R\$ 42,53)
-> **Requisitos:** Idade mínima: 16 anos e Ensino Fundamental II (6º ao 9º Ano) Incompleto.
->
-> > [!abstract]+ Descrição
-> > Na hora do lanche, salgados são os mais pedidos. Aprenda a preparar massas, recheios e coberturas de salgados comerciais e aproveite a grande demanda que esse mercado oferece. Matricule-se agora e vem ser Senac!
->
-> > [!example]- Conteúdo programático
-> >
-> > - Higiene e Segurança: Tipos de perigos (químicos, físicos e biológicos). Boas práticas na manipulação e armazenamento de alimentos.
-> > - Equipamentos e Insumos: Uso correto de utensílios e interpretação de fichas técnicas.
-> > - Preparo de Salgados: Técnicas de fritura, forno e massas. Recheios, cocção e armazenamento.
-> > - Gestão e Qualidade: Formação de preço e controle de custos. Qualidade e segurança alimentar.
->
-> > [!tip]- Formas de pagamento
-> > Cartão de Débito em até 1x de R\$ 243,00
-> > Cartão de Crédito em até 6x de R\$ 40,50
-> > Depósito Bancário em até 1x de R\$ 243,00 (Para essa forma de pagamento entrar em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
->
-> > [!warning]- Mais informações
-> > Informamos que este curso só ocorrerá se for atingido o número mínimo de alunos por turma. Caso precise de maiores informações, ligue para (85) 3270 5400 ou envie mensagem para o WhatsApp 85 9 9191 3667.

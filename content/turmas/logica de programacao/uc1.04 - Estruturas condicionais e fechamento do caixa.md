@@ -337,7 +337,7 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 ## Exercícios para treinar
 
 1. Leia um número inteiro e mostre se ele é **par** ou **ímpar**.
-2. Leia a idade e mostre a categoria: criança (até 11 anos), adolescente (12 a 17), adulto (18 a 59) ou idoso (60 ou mais).
+2. Leia o nome e a idade de uma pessoa. Se a idade não estiver entre 0 e 120, mostre `Idade inválida`. Caso contrário, mostre o nome, a idade e a faixa: `INFANTIL` (de 0 a 10 anos), `JOVEM` (de 11 a 17) ou `ADULTO` (acima de 17).
 3. Leia três notas, calcule a média e mostre `Aprovado` (7 ou mais), `Recuperação` (de 5 até menos de 7) ou `Reprovado`.
 4. Leia dois números e mostre o **maior**. Se forem iguais, avise.
 5. Leia um ano e diga se ele é **bissexto**. Um ano é bissexto quando é divisível por 4 e não por 100, ou quando é divisível por 400.
@@ -348,7 +348,12 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 10. Leia dois números, `a` e `b`, e diga se `a` é **divisível** por `b`. Cuidado: o que acontece quando `b` é zero?
 11. Leia uma nota de 0 a 10. Se estiver fora do intervalo, mostre `Nota inválida`. Caso contrário, mostre `Aprovado` (7 ou mais), `Recuperação` (de 5 até menos de 7) ou `Reprovado`.
 
-### Desafios
+12. Leia um número inteiro e diga se ele está entre 500 e 1000, entre 1001 e 2000, entre 3000 e 4000 ou **fora** dessas faixas. Teste os limites: `500`, `1000`, `1001`, `2000`, `2001`, `3000` e `4000`.
+
+### Desafios (opcionais, para fazer em casa)
+
+> [!tip] Sem pressa
+> Os desafios não fazem parte da prática da aula. Faça-os em casa, no seu ritmo, depois de concluir o caixa e os exercícios de 1 a 12. As soluções ficam recolhidas na seção de respostas.
 
 1. Leia três números e diga se eles podem ser os lados de um **triângulo**. Cada lado precisa ser **menor que a soma dos outros dois**.
 2. Se os três números formarem um triângulo, diga se ele é **equilátero** (três lados iguais), **isósceles** (dois lados iguais) ou **escaleno** (todos diferentes).
@@ -363,7 +368,19 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 > else:
 >     print("Ímpar")
 > ```
-> **2.** Use `if`, `elif` e `else` em ordem crescente de idade (`idade < 12`, `idade < 18`, `idade < 60`, `else`).
+> **2. Faixa etária** (a validação vem primeiro e as faixas seguem em ordem crescente):
+> ```python
+> nome = input("Nome: ")
+> idade = int(input("Idade: "))
+> if idade < 0 or idade > 120:
+>     print("Idade inválida")
+> elif idade <= 10:
+>     print(nome, "-", idade, "anos: INFANTIL")
+> elif idade <= 17:
+>     print(nome, "-", idade, "anos: JOVEM")
+> else:
+>     print(nome, "-", idade, "anos: ADULTO")
+> ```
 >
 > **3. Média e situação:**
 > ```python
@@ -453,6 +470,18 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 >     print("Recuperação")
 > else:
 >     print("Reprovado")
+> ```
+> **12. Faixas de números** (as faixas têm lacunas, como 2001 a 2999, que caem no `else`; por isso o enunciado pede números inteiros):
+> ```python
+> numero = int(input("Número: "))
+> if 500 <= numero <= 1000:
+>     print("Entre 500 e 1000")
+> elif 1001 <= numero <= 2000:
+>     print("Entre 1001 e 2000")
+> elif 3000 <= numero <= 4000:
+>     print("Entre 3000 e 4000")
+> else:
+>     print("Fora das faixas")
 > ```
 > **Desafio 1. Triângulo** (os valores 3, 4 e 5 formam um triângulo; 1, 2 e 5 não):
 > ```python
