@@ -204,4 +204,4 @@ Depois, troque de programa com um colega: **preveja a saída** do programa dele 
 
 ## Próxima aula
 
-Na próxima aula, vamos **calcular** com o que foi guardado: expressões aritméticas e lógicas, para descobrir o total e o troco do pedido e se o cliente pagou o suficiente.
+Na [[uc1.03 - Expressoes aritmeticas e logicas|próxima aula]], vamos **calcular** com o que foi guardado: expressões aritméticas e lógicas, para descobrir o total e o troco do pedido e se o cliente pagou o suficiente.

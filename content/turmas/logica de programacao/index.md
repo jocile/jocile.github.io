@@ -30,6 +30,7 @@ SORT aula ASC-->
 | ---- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1    | November 26, 2026 | [[uc1.01 - Introducao a logica e algoritmos]]                     |
 | 2    | November 27, 2026 | [[uc1.02 - Variaveis constantes e primeiros programas]] |
+| 3    | November 30, 2026 | [[uc1.03 - Expressoes aritmeticas e logicas]]                     |
 
 <!-- SerializedQuery END -->
 

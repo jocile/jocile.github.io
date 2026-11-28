@@ -4,6 +4,9 @@ tags:
   - "cursos"
 unidade: "Senac Sobral"
 coletado_em: "2026-11-21 18:30"
+cssclasses:
+- cards
+- cards-cols-3
 ---
 
 # Cursos do Senac Sobral
