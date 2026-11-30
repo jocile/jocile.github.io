@@ -26,11 +26,12 @@ WHERE !draft
 SORT aula ASC-->
 <!-- SerializedQuery: TABLE WITHOUT ID aula, date AS "Data", file.link AS "Tema" FROM #logica/aulas/uc1 WHERE !draft SORT aula ASC -->
 
-| aula | Data              | Tema                                                                                                                                         |
-| ---- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1    | November 26, 2026 | [[uc1.01 - Introducao a logica e algoritmos]]                     |
-| 2    | November 27, 2026 | [[uc1.02 - Variaveis constantes e primeiros programas]] |
-| 3    | November 30, 2026 | [[uc1.03 - Expressoes aritmeticas e logicas]]                     |
+| aula | Data              | Tema                                                                                                                                               |
+| ---- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1    | November 26, 2026 | [[uc1.01 - Introducao a logica e algoritmos]]                           |
+| 2    | November 27, 2026 | [[uc1.02 - Variaveis constantes e primeiros programas]]       |
+| 3    | November 30, 2026 | [[uc1.03 - Expressoes aritmeticas e logicas]]                           |
+| 4    | December 01, 2026 | [[uc1.04 - Estruturas condicionais e fechamento do caixa]] |
 
 <!-- SerializedQuery END -->
 

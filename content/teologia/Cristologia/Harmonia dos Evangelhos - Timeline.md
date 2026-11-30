@@ -6,19 +6,24 @@ tags:
   - timeline
 ---
 
-O documento apresentado é uma tabela cronológica e temática que mapeia a vida de Jesus através da comparação dos quatro Evangelhos canônicos: Mateus, Marcos, Lucas e João. Sua principal finalidade é destacar os pontos de contato e complementaridade entre os textos sagrados, organizando eventos desde a sua ancestralidade e nascimento até o seu ministério, morte e ressurreição. Por meio dessa visão harmônica e sinótica, o leitor consegue visualizar facilmente quais passagens são relatadas por cada autor bíblico e quais episódios são exclusivos de determinado Evangelho.
+O documento apresentado é uma tabela cronológica e temática que mapeia a vida de Jesus através da [[Harmonia entre os evangelhos|comparação dos quatro Evangelhos canônicos: Mateus, Marcos, Lucas e João]]. Sua principal finalidade é destacar os pontos de contato e complementaridade entre os textos sagrados, organizando eventos desde a sua ancestralidade e nascimento até o seu ministério, morte e ressurreição. Por meio dessa visão harmônica e sinótica, o leitor consegue visualizar facilmente quais passagens são relatadas por cada autor bíblico e quais episódios são exclusivos de determinado Evangelho.
 
 ## A preexistência de Cristo
 
+### A. O Cristo no Princípio
+
 | Nº  | Descrição                                                                                              | Referência       |
-| :-- | :----------------------------------------------------------------------------------------------------- | :--------------- |
-|     | **A. O Cristo no Princípio**                                                                           |                  |
+|:--- |:------------------------------------------------------------------------------------------------------ |:---------------- |
 | 1   | Eternamente o mesmo                                                                                    | Hb 13:8          |
 | 2   | Sem princípio                                                                                          | Hb 7:3           |
 | 3   | Suas atividades são eternas                                                                            | Mq 5:2           |
 | 4   | Era antes da criação do mundo                                                                          | Jo 1:1; 17:5     |
 | 5   | Era antes de Abraão                                                                                    | Jo 8:58          |
-| -   | **B. O Cristo da profecia**                                                                            | -                |
+
+### B. O Cristo da profecia
+
+| Nº  | Descrição                                                                                              | Referência       |
+| :-- | :----------------------------------------------------------------------------------------------------- | :--------------- |
 | 6   | O descendente de Eva                                                                                   | Gn 3:15          |
 | 7   | Na sua descendência serão benditas todas as nações da terra                                            | Gn 22:18         |
 | 8   | O descendente de Judá, a ele obedecerão os povos                                                       | Gn 49:10         |
@@ -55,9 +60,11 @@ O documento apresentado é uma tabela cronológica e temática que mapeia a vida
 
 ## Harmonia entre os Evangelhos
 
+### C. O Cristo antes do seu ministério
+
 | Nº  | Evento                                                        | Mateus             | Marcos             | Lucas              | João               |
 | :-- | :------------------------------------------------------------ | :----------------- | :----------------- | :----------------- | :----------------- |
-| -   | C. **O Cristo antes do seu ministério**                       | -                  | -                  | -                  | -                  |
+| 38  | A anunciação a Maria                                          | -                  | -                  | Lc 1:26-28         | -                  |
 | 38  | A anunciação a Maria                                          | -                  | -                  | Lc 1:26-28         | -                  |
 | 39  | O nascimento de Jesus                                         | -                  | -                  | Lc 2:1-7           | -                  |
 | 40  | A visita dos pastores                                         | -                  | -                  | Lc 2:8-17          | -                  |
@@ -67,8 +74,13 @@ O documento apresentado é uma tabela cronológica e temática que mapeia a vida
 | 44  | A volta a Nazaré                                              | Mt 2:19-23         | -                  | Lc 2:39            | -                  |
 | 45  | Visita ao Templo aos doze anos de idade                       | -                  | -                  | Lc 2:41-50         | -                  |
 | 46  | Anos de silêncio                                              | -                  | -                  | Lc 2:51,52         | -                  |
-| -   | **D. O cristo que ministra**                                  | -                  | -                  | -                  | -                  |
-| -   | **1. O ano da inauguração**                                   | -                  | -                  | -                  | -                  |
+
+### D. O cristo que ministra
+
+#### 1. O ano da inauguração
+
+| Nº  | Evento                                                        | Mateus             | Marcos             | Lucas              | João               |
+|:--- |:------------------------------------------------------------- |:------------------ |:------------------ |:------------------ |:------------------ |
 | -   | O ministério de João Batista                                  | Mt 3:1-12          | Mc 1:1-8           | Lc 3:1-18          | -                  |
 | 47  | O batismo de Jesus                                            | Mt 3:13-17         | Mc 1:9-11          | Lc 3:21,22         | -                  |
 | 48  | A tentação de Jesus                                           | Mt 4:1-11          | Mc 1:12,13         | Lc 4:1-13          | -                  |
@@ -84,7 +96,11 @@ O documento apresentado é uma tabela cronológica e temática que mapeia a vida
 | 58  | O encarceramento de João                                      | Mt 4:12; 14:3-5    | Mc 1:14; 6:17-20   | Lc 3:19,20         | -                  |
 | 59  | Volta à Galiléia                                              | Mt 4:12            | Mc 1:14            | Lc 4:14,15         | Jo 4:1-3, 43-45    |
 | 60  | Seu ensino em Nazaré                                          | -                  | -                  | Lc 4:16-27         | -                  |
-| -   | **2. O ano da popularidade**                                  | -                  | -                  | -                  | -                  |
+
+#### 2. O ano da popularidade
+
+| Nº  | Evento                                                        | Mateus             | Marcos             | Lucas              | João               |
+|:--- |:------------------------------------------------------------- |:------------------ |:------------------ |:------------------ |:------------------ |
 | 61  | Expulso de Nazaré                                             | -                  | -                  | Lc 4:28-30         | -                  |
 | 62  | Sua viagem a Cafarnaum                                        | Mt 4:13-16         | -                  | Lc 4:31,32         | -                  |
 | 63  | Jesus chama quatro discípulos                                 | Mt 4:18-22         | Mc 1:16-20         | Lc 5:8-11          | -                  |
@@ -140,7 +156,11 @@ O documento apresentado é uma tabela cronológica e temática que mapeia a vida
 | 113 | A cura da mulher enferma                                      | Mt 9:20-22         | Mc 5:25-34         | Lc 8:43-48         | -                  |
 | 114 | A ressurreição da filha de Jairo                              | Mt 9:18,19, 23-26  | Mc 5:22-24, 35-43  | Lc 8:41,42, 49-56  | -                  |
 | 115 | A cura de dois cegos e um mudo                                | Mt 9:27-34         | -                  | -                  | -                  |
-| -   | **3. O ano da oposição**                                      | -                  | -                  | -                  | -                  |
+
+#### 3. O ano da oposição
+
+| Nº  | Evento                                                        | Mateus             | Marcos             | Lucas              | João               |
+|:--- |:------------------------------------------------------------- |:------------------ |:------------------ |:------------------ |:------------------ |
 | 116 | Jesus novamente desprezado em Nazaré                          | Mt 13:54-58        | Mc 6:1-6           | -                  | -                  |
 | 117 | Jesus instrui aos discípulos                                  | Mt 10:5-42         | Mc 6:7-13          | Lc 9:1-6           | -                  |
 | 118 | A terceira viagem à Galiléia                                  | Mt 9:35-38         | Mc 6:6             | -                  | -                  |
@@ -181,7 +201,11 @@ O documento apresentado é uma tabela cronológica e temática que mapeia a vida
 | 153 | A parábola do bom pastor                                      | -                  | -                  | -                  | Jo 10:1-17         |
 | 154 | A Festa da Dedicação                                          | -                  | -                  | -                  | Jo 10:22-40        |
 | 155 | A viagem para além do Jordão                                  | -                  | -                  | -                  | Jo 10:39-42        |
-| -   | **4. Os últimos meses**                                       | -                  | -                  | -                  | -                  |
+
+#### 4. Os últimos meses
+
+| Nº  | Evento                                                        | Mateus             | Marcos             | Lucas              | João               |
+|:--- |:------------------------------------------------------------- |:------------------ |:------------------ |:------------------ |:------------------ |
 | 156 | A ressurreição de Lázaro                                      | -                  | -                  | -                  | Jo 11:1-46         |
 | 157 | O retiro à aldeia de Efraim                                   | -                  | -                  | -                  | Jo 11:54           |
 | 158 | O ministério na Peréia                                        | Mt 19:1,2          | Mc 10:1            | -                  | -                  |
@@ -209,7 +233,11 @@ O documento apresentado é uma tabela cronológica e temática que mapeia a vida
 | 180 | A visita a Zaqueu                                             | -                  | -                  | Lc 19:2-10         | -                  |
 | 181 | A parábolas das dez minas                                     | -                  | -                  | Lc 19:11-27        | -                  |
 | 182 | A unção em Betânia                                            | Mt 26:6-13         | Mc 14:3-9          | -                  | Jo 12:2-8          |
-| -   | **E. O Cristo sofrido**                                       | -                  | -                  | -                  | -                  |
+
+### E. O Cristo sofrido
+
+| Nº  | Evento                                                        | Mateus             | Marcos             | Lucas              | João               |
+|:--- |:------------------------------------------------------------- |:------------------ |:------------------ |:------------------ |:------------------ |
 | -   | **DOMINGO**                                                   | -                  | -                  | -                  | -                  |
 | 183 | A entrada triunfal em Jerusalém                               | Mt 21:1-11         | Mc 11:1-11         | Lc 19:29-44        | Jo 12:12-19        |
 | -   | **SEGUNDA**                                                   | -                  | -                  | -                  | -                  |

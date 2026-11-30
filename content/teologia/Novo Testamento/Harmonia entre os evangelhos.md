@@ -1,10 +1,11 @@
 ---
 title: Harmonia entre os evangelhos
 description: referências que se complementamn nos Evangelhos
-date: '2026-08-16'
+date: 2026-08-16
 draft: false
 tags:
-- Bíblia/novo-testamento
+  - Bíblia/novo-testamento
+  - Teologia/Cristologia
 ---
 
 | **Assunto**                                                 | **Mt.**  | **Mc.** | **Lc.**  | **Jo.**     |
@@ -145,3 +146,4 @@ tags:
 
 - JÚNIOR, Pr. Carvalho. Ebook Coletânea de Curiosidades Bíblicas e Históricas.
 - Corrigido e atualizado pelo GPT Doutor em Teologia.
+- [[Harmonia dos Evangelhos - Timeline]]

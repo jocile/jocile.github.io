@@ -1,7 +1,7 @@
 ---
-title: "uc1.04 - Estruturas condicionais e fechamento do caixa"
+title: uc1.04 - Estruturas condicionais e fechamento do caixa
 date: 2026-12-01
-draft: true
+draft: false
 tags:
   - logica/aulas/uc1
   - python/condicionais
