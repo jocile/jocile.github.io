@@ -1,7 +1,7 @@
 ---
-title: "uc1.05 - Estruturas de repetição"
+title: uc1.05 - Estruturas de repetição
 date: 2026-12-02
-draft: true
+draft: false
 tags:
   - logica/aulas/uc1
   - python/repeticao

@@ -11,7 +11,7 @@ tags:
 ---
 
 > [!abstract] Professional summary
-> IT instructor and systems developer with a Bachelor's degree in Computer Science and a postgraduate specialization in Computer Networks and Systems Security. Has taught computing, logic and programming since 2018, including 27 classes at SENAC Ceará between 2022 and 2026, and supervised professional internship classes in state vocational schools. Builds with React, Next.js, TypeScript, Java (Spring Boot), PHP (Laravel) and Python, and is studying data analysis and AI agents.
+> IT instructor and systems developer with a Bachelor's degree in Computer Science and a postgraduate specialization in Computer Networks and Systems Security. Has taught computing, logic and programming since 2018, including 28 classes at SENAC Ceará between 2022 and 2026, and supervised professional internship classes in state vocational schools. Builds with React, Next.js, TypeScript, Java (Spring Boot), PHP (Laravel) and Python, and is studying data analysis and AI agents.
 
 > [!info] Contact and links
 > [profjocile@gmail.com](mailto:profjocile@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jocileserra/) · [GitHub](https://github.com/jocile) · [Website](https://jocile.com)
@@ -24,7 +24,7 @@ tags:
 
 *11/2022 – present · part-time*
 
-- Taught [[turmas/index|27 classes]] of about 20 students each across 10 courses: Systems Programmer, Web Programmer, IT Assistant, Python Programming, Programming Logic, Excel, Digital Security, Web Designer, Visual Graphic Project Editor and Basic Computing.
+- Taught [[turmas/index|28 classes]] of about 20 students each across 10 courses: Systems Programmer, Web Programmer, IT Assistant, Python Programming, Programming Logic, Excel, Digital Security, Web Designer, Visual Graphic Project Editor and Basic Computing.
 - Led hands-on classes in a computer lab, using active learning methodologies and technologies such as Django, Flask, Node.js with Express, SQL, MySQL and Figma.
 - Taught three Excel classes at basic and advanced levels.
 - Integrated artificial intelligence tools into teaching.
@@ -108,4 +108,4 @@ tags:
 - [[BootCamp Spring|Spring Bootcamp 3.0]], DevSuperior (01/2024)
 - AWS Academy Cloud Foundations, Amazon Web Services (04/2022)
 
-Full list in [[Formacao/|My training tracks]].
+Full list in [[Formacao/index|My training tracks]].

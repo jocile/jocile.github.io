@@ -11,7 +11,7 @@ tags:
 ---
 
 > [!abstract] Resumo profissional
-> Instrutor de TI e desenvolvedor de sistemas, bacharel em Ciência da Computação e com especialização em Redes e Segurança de Sistemas. Leciona informática, lógica e programação desde 2018, com 27 turmas no SENAC Ceará entre 2022 e 2026, e supervisionou turmas de estágio profissional em escolas estaduais. Desenvolve com React, Next.js, TypeScript, Java (Spring Boot), PHP (Laravel) e Python, e estuda análise de dados e agentes de IA.
+> Instrutor de TI e desenvolvedor de sistemas, bacharel em Ciência da Computação e com especialização em Redes e Segurança de Sistemas. Leciona informática, lógica e programação desde 2018, com 28 turmas no SENAC Ceará entre 2022 e 2026, e supervisionou turmas de estágio profissional em escolas estaduais. Desenvolve com React, Next.js, TypeScript, Java (Spring Boot), PHP (Laravel) e Python, e estuda análise de dados e agentes de IA.
 
 > [!info] Contato e links
 > [profjocile@gmail.com](mailto:profjocile@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jocileserra/) · [GitHub](https://github.com/jocile) · [Site](https://jocile.com)
@@ -24,7 +24,7 @@ tags:
 
 *11/2022 – presente · meio período*
 
-- Ministrou [[turmas/index|27 turmas]], de cerca de 20 alunos cada, em 10 cursos: Programador de Sistemas, Programador Web, Assistente de TI, Programação em Python, Lógica de Programação, Excel, Segurança Digital, Web Designer, Editor de Projeto Visual Gráfico e Informática Básica.
+- Ministrou [[turmas/index|28 turmas]], de cerca de 20 alunos cada, em 10 cursos: Programador de Sistemas, Programador Web, Assistente de TI, Programação em Python, Lógica de Programação, Excel, Segurança Digital, Web Designer, Editor de Projeto Visual Gráfico e Informática Básica.
 - Conduziu as aulas práticas em laboratório de informática, com metodologias ativas e tecnologias como Django, Flask, Node.js com Express, SQL, MySQL e Figma.
 - Ministrou três turmas de Excel, nos níveis básico e avançado.
 - Integrou ferramentas de inteligência artificial ao ensino.
@@ -108,4 +108,4 @@ tags:
 - [[BootCamp Spring|Bootcamp Spring edição 3.0]], DevSuperior (01/2024)
 - AWS Academy Cloud Foundations, Amazon Web Services (04/2022)
 
-Lista completa em [[Formacao/|Minhas formações]].
+Lista completa em [[Formacao/index|Minhas formações]].

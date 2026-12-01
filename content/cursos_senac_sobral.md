@@ -1,9 +1,13 @@
 ---
 tags:
-  - "senac"
-  - "cursos"
-unidade: "Senac Sobral"
-coletado_em: "2026-11-28 16:49"
+  - senac
+  - cursos
+unidade: Senac Sobral
+coletado_em: 2026-11-28 16:49
+cssclasses:
+  - cards
+  - cards-cols-3
+description: Cursos presenciais no Senac Sobral
 ---
 
 # Cursos do Senac Sobral
@@ -12,15 +16,15 @@ Catálogo consultado em [Senac Ceará](https://cursos.ce.senac.br/unidade/senac-
 
 **Coletado em:** 2026-11-28 16:49
 
-| Curso | Início | Fim | Dias | Horário | Carga horária | Preço (R$) | Idade mín. |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| [BÁSICO DE CORTE E COSTURA - SOBRAL - NOITE - 2027.12.8](https://cursos.ce.senac.br/produto/basico-de-corte-e-costura-sobral-noite-2027-12-8/) | 2027-01-11 | 2027-02-17 | SEG TER QUA QUI SEX | 18:30 às 21:30 | 100h | 423.50 | 17 |
-| [TÉCNICO EM SEGURANÇA DO TRABALHO - SOBRAL - MANHÃ - 2027.12.6 - MÓDULO I *](https://cursos.ce.senac.br/produto/tecnico-em-seguranca-do-trabalho-sobral-manha-2027-12-6-modulo-i/) | 2027-01-18 | 2028-03-24 | SEG TER QUA QUI SEX | 08:00 às 11:30 | 1200h \| 3 módulos | 635.04 | 17 |
-| [ALFAIATARIA FEMININA - SOBRAL - 2027.12.5](https://cursos.ce.senac.br/produto/alfaiataria-feminina-modelagem-tridimensional-e-costura-sobral-2027-12-5/) | 2027-01-18 | 2027-02-16 | SEG TER QUA QUI | 18:30 às 21:30 | 60h | 420.00 | 18 |
-| [INFORMÁTICA BÁSICA - SOBRAL - NOITE - 2027.12.4](https://cursos.ce.senac.br/produto/informatica-basica-sobral-noite-2027-12-4/) | 2027-01-11 | 2027-02-22 | SEG QUA SEX | 18:00 às 21:10 | 66h | 185.50 | 13 |
-| [INFORMÁTICA BÁSICA - SOBRAL - TARDE - 2027.12.3](https://cursos.ce.senac.br/produto/informatica-basica-sobral-tarde-2027-12-3/) | 2027-01-11 | 2027-02-02 | SEG TER QUA QUI SEX | 13:30 às 17:00 | 66h | 185.50 | 13 |
-| [CAKE DESIGN - SOBRAL - NOITE - 2027.12.2](https://cursos.ce.senac.br/produto/cake-design-sobral-noite-2027-12-2/) | 2027-01-18 | 2027-01-29 | SEG TER QUA QUI SEX | 18:00 às 21:00 | 40h | 266.00 | 16 |
-| [TÉCNICO EM ÓPTICA - SOBRAL - NOITE - 2027.12.1 - MÓDULO I*](https://cursos.ce.senac.br/produto/tecnico-em-optica-sobral-noite-2027-12-1-modulo-i/) | 2027-01-18 | 2028-03-24 | SEG TER QUA QUI SEX | 18:30 às 21:30 | 1200h \| 3 módulos | 995.76 | 16 |
+| Curso                                                                                                                                               | Início             | Fim             | Dias              | Horário        | Carga horária      | Preço (R\$) | Idade mín.     |
+| --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ | --------------- | ----------------- | -------------- | ------------------ | ----------- | -------------- |
+| [BÁSICO DE CORTE E COSTURA - NOITE](https://cursos.ce.senac.br/produto/basico-de-corte-e-costura-sobral-noite-2027-12-8/)                           | Início: 2027-01-11 | Fim: 2027-02-17 | Dias: SEG a SEX   | 18:30 às 21:30 | 100h               | R\$ 423.50  | Idade mín.: 17 |
+| [TÉC. EM SEG. DO TRABALHO - MANHÃ - Módulo I](https://cursos.ce.senac.br/produto/tecnico-em-seguranca-do-trabalho-sobral-manha-2027-12-6-modulo-i/) | Início: 2027-01-18 | Fim: 2028-03-24 | Dias: SEG a SEX   | 08:00 às 11:30 | 1200h \| 3 módulos | R\$ 635.04  | Idade mín.: 17 |
+| [ALFAIATARIA FEMININA](https://cursos.ce.senac.br/produto/alfaiataria-feminina-modelagem-tridimensional-e-costura-sobral-2027-12-5/)                | Início: 2027-01-18 | Fim: 2027-02-16 | Dias: SEG a QUI   | 18:30 às 21:30 | 60h                | R\$ 420.00  | Idade mín.: 18 |
+| [INFORMÁTICA BÁSICA - NOITE](https://cursos.ce.senac.br/produto/informatica-basica-sobral-noite-2027-12-4/)                                         | Início: 2027-01-11 | Fim: 2027-02-22 | Dias: SEG QUA SEX | 18:00 às 21:10 | 66h                | R\$ 185.50  | Idade mín.: 13 |
+| [INFORMÁTICA BÁSICA - TARDE](https://cursos.ce.senac.br/produto/informatica-basica-sobral-tarde-2027-12-3/)                                         | Início: 2027-01-11 | Fim: 2027-02-02 | Dias: SEG a SEX   | 13:30 às 17:00 | 66h                | R\$ 185.50  | Idade mín.: 13 |
+| [CAKE DESIGN - NOITE ](https://cursos.ce.senac.br/produto/cake-design-sobral-noite-2027-12-2/)                                                      | Início: 2027-01-18 | Fim: 2027-01-29 | Dias: SEG a SEX   | 18:00 às 21:00 | 40h                | R\$ 266.00  | Idade mín.: 16 |
+| [TÉCNICO EM ÓPTICA - NOITE - Módulo I](https://cursos.ce.senac.br/produto/tecnico-em-optica-sobral-noite-2027-12-1-modulo-i/)                       | Início: 2027-01-18 | Fim: 2028-03-24 | Dias: SEG a SEX   | 18:30 às 21:30 | 1200h \| 3 módulos | R\$ 995.76  | Idade mín.: 16 |
 
 ## BÁSICO DE CORTE E COSTURA - SOBRAL - NOITE - 2027.12.8
 

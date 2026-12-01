@@ -32,6 +32,7 @@ SORT aula ASC-->
 | 2    | November 27, 2026 | [[uc1.02 - Variaveis constantes e primeiros programas]]       |
 | 3    | November 30, 2026 | [[uc1.03 - Expressoes aritmeticas e logicas]]                           |
 | 4    | December 01, 2026 | [[uc1.04 - Estruturas condicionais e fechamento do caixa]] |
+| 5    | December 02, 2026 | [[uc1.05 - Estruturas de repeticao]]                                             |
 
 <!-- SerializedQuery END -->
 
