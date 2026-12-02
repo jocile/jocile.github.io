@@ -1,7 +1,7 @@
 ---
-title: "uc1.06 - Listas (vetores) com repetição"
+title: uc1.06 - Listas (vetores) com repetição
 date: 2026-12-03
-draft: true
+draft: false
 tags:
   - logica/aulas/uc1
   - python/listas

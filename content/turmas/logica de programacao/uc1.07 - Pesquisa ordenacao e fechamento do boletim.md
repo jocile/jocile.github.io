@@ -1,7 +1,7 @@
 ---
-title: "uc1.07 - Pesquisa, ordenação e fechamento do boletim"
+title: uc1.07 - Pesquisa, ordenação e fechamento do boletim
 date: 2026-12-04
-draft: true
+draft: false
 tags:
   - logica/aulas/uc1
   - python/pesquisa

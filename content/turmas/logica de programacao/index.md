@@ -33,6 +33,7 @@ SORT aula ASC-->
 | 3    | November 30, 2026 | [[uc1.03 - Expressoes aritmeticas e logicas]]                           |
 | 4    | December 01, 2026 | [[uc1.04 - Estruturas condicionais e fechamento do caixa]] |
 | 5    | December 02, 2026 | [[uc1.05 - Estruturas de repeticao]]                                             |
+| 6    | December 03, 2026 | [[uc1.06 - Listas com repeticao]]                                                   |
 
 <!-- SerializedQuery END -->
 
