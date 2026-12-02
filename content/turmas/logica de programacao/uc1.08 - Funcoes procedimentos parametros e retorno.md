@@ -133,6 +133,7 @@ A chamada `calcular_media(7.0, 8.0)` é **substituída pelo valor devolvido** (`
 
 > [!warning] `print` não é `return`
 > O `print` **mostra** o valor na tela, e o programa não consegue mais usá-lo. O `return` **devolve** o valor para quem chamou a função. Compare:
+>
 > ```python
 > def dobro_com_return(n):
 >     return n * 2
@@ -144,12 +145,14 @@ A chamada `calcular_media(7.0, 8.0)` é **substituída pelo valor devolvido** (`
 > resultado = dobro_com_print(5)
 > print(resultado)
 > ```
+>
 > Saída: `11`, depois `10` (do `print` dentro da função) e depois `None`. Uma função sem `return` devolve `None`, que significa "nada". Por isso, `resultado + 1` daria erro.
 
 O `return` também **encerra** a função: o que vem depois dele no mesmo caminho não executa.
 
 > [!warning] Variáveis de dentro ficam dentro
 > Uma variável criada dentro da função **só existe lá dentro**:
+>
 > ```python
 > def somar(a, b):
 >     resultado_interno = a + b
@@ -157,6 +160,7 @@ O `return` também **encerra** a função: o que vem depois dele no mesmo caminh
 > somar(2, 3)
 > print(resultado_interno)
 > ```
+>
 > O `print` mostra `NameError: name 'resultado_interno' is not defined`. Para levar o valor para fora, use `return`.
 
 ## O boletim com funções
@@ -226,6 +230,7 @@ Com a primeira versão da média (simples), a saída é `7.5`, `5.0` e `10.0`. C
 Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo nível que preferir.
 
 > [!todo] Nível 1: completar as funções
+>
 > ```python
 > def calcular_media(nota1, nota2):
 >     ______ (nota1 + nota2) / 2
@@ -249,6 +254,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo níve
 > Reescreva o caixa da aula 4 com três funções: `calcular_total(preco, quantidade)`, `aplicar_desconto(total)` (10% quando o total passa de R\$ 50,00) e `calcular_troco(pago, total)`. No programa principal, use as três para o pedido D (4 almoços a R\$ 18,90, pagos com R\$ 100,00). Teste cada função com 3 casos.
 
 > [!success]- Possível solução do nível 2
+>
 > ```python
 > TAXA_DESCONTO = 0.10
 > LIMITE_DESCONTO = 50
@@ -268,12 +274,14 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo níve
 > print("Total:", round(total, 2))
 > print("Troco:", round(calcular_troco(100, total), 2))
 > ```
+>
 > A saída é `Total: 68.04` e `Troco: 31.96`. Em `aplicar_desconto`, quando a condição é verdadeira, o `return` de dentro do `if` encerra a função, e o segundo `return` só executa nos outros casos.
 
 > [!todo] Nível 3: funções com listas
 > Crie `media_da_lista(notas)`, `maior_nota(notas)` (sem usar `max`) e `contar_aprovados(notas)` (nota 7 ou mais). Teste cada uma com 3 listas, incluindo uma lista de **um só elemento**.
 
 > [!success]- Possível solução do nível 3
+>
 > ```python
 > def media_da_lista(notas):
 >     return sum(notas) / len(notas)
@@ -296,6 +304,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo níve
 > print(maior_nota([7.0, 8.0, 6.0]))
 > print(contar_aprovados([7.0, 8.0, 6.0]))
 > ```
+>
 > A saída é `7.0`, `8.0` e `2`.
 
 ## Exercícios para treinar
@@ -311,11 +320,14 @@ Transforme em **funções com retorno** programas que você já escreveu. Em cad
 
 > [!success]- Soluções e conferências
 > **1. `eh_par`** (`eh_par(4)` dá `True` e `eh_par(7)` dá `False`):
+>
 > ```python
 > def eh_par(n):
 >     return n % 2 == 0
 > ```
+>
 > **2. `fatorial`** (`fatorial(5)` dá `120`; `fatorial(0)` e `fatorial(1)` dão `1`):
+>
 > ```python
 > def fatorial(n):
 >     resultado = 1
@@ -323,17 +335,23 @@ Transforme em **funções com retorno** programas que você já escreveu. Em cad
 >         resultado = resultado * i
 >     return resultado
 > ```
+>
 > **3. `bissexto`** (2024 e 2000 dão `True`; 1900 e 2023 dão `False`):
+>
 > ```python
 > def bissexto(ano):
 >     return (ano % 4 == 0 and ano % 100 != 0) or ano % 400 == 0
 > ```
+>
 > **4. `hipotenusa`** (`hipotenusa(3, 4)` dá `5.0`):
+>
 > ```python
 > def hipotenusa(a, b):
 >     return (a ** 2 + b ** 2) ** 0.5
 > ```
+>
 > **5. `volume_esfera`** (`volume_esfera(3)` dá `113.1`; `volume_esfera(-2)` dá `None`):
+>
 > ```python
 > PI = 3.14159
 >
@@ -342,7 +360,9 @@ Transforme em **funções com retorno** programas que você já escreveu. Em cad
 >         return None
 >     return round(4 / 3 * PI * raio ** 3, 2)
 > ```
+>
 > **6. `faixa_etaria`** (a validação vem primeiro):
+>
 > ```python
 > def faixa_etaria(idade):
 >     if idade < 0 or idade > 120:
@@ -357,11 +377,12 @@ Transforme em **funções com retorno** programas que você já escreveu. Em cad
 
 ### Para fazer em casa
 
-7. Transforme a **pesquisa sequencial** da aula 7 na função `buscar(lista, procurado)`, que devolve o índice da primeira ocorrência, ou `-1`.
-8. Transforme a **pesquisa binária** na função `buscar_binaria(lista_ordenada, procurado)`, com o mesmo tipo de retorno.
+1. Transforme a **pesquisa sequencial** da aula 7 na função `buscar(lista, procurado)`, que devolve o índice da primeira ocorrência, ou `-1`.
+2. Transforme a **pesquisa binária** na função `buscar_binaria(lista_ordenada, procurado)`, com o mesmo tipo de retorno.
 
 > [!success]- Soluções
 > **7. `buscar`:**
+>
 > ```python
 > def buscar(lista, procurado):
 >     for i in range(len(lista)):
@@ -372,9 +393,11 @@ Transforme em **funções com retorno** programas que você já escreveu. Em cad
 > print(buscar(["Ana", "Bia", "Caio"], "Bia"))
 > print(buscar(["Ana", "Bia", "Caio"], "Zeca"))
 > ```
+>
 > A saída é `1` e `-1`. O `return` dentro do laço **encerra** a função assim que o valor é achado, sem precisar de `break`.
 >
 > **8. `buscar_binaria`:**
+>
 > ```python
 > def buscar_binaria(lista_ordenada, procurado):
 >     inicio = 0
@@ -393,6 +416,7 @@ Transforme em **funções com retorno** programas que você já escreveu. Em cad
 > print(buscar_binaria(numeros, 27))
 > print(buscar_binaria(numeros, 10))
 > ```
+>
 > A saída é `5` e `-1`.
 
 ## Erros comuns
@@ -409,6 +433,7 @@ Transforme em **funções com retorno** programas que você já escreveu. Em cad
 ## Para revisar
 
 > [!question] Perguntas
+>
 > 1. Para que servem as funções?
 > 2. Qual a diferença entre parâmetro e argumento?
 > 3. Qual a diferença entre `print` e `return`?
@@ -417,6 +442,7 @@ Transforme em **funções com retorno** programas que você já escreveu. Em cad
 > 6. O que acontece se chamar uma função antes de defini-la?
 >
 > > [!success]- Respostas
+> >
 > > 1. Para dar um nome a um trecho de código, escrevê-lo uma vez e usá-lo quantas vezes for preciso, deixando o programa dividido em tarefas e mais fácil de testar e de alterar.
 > > 2. O parâmetro é a variável da **definição** (`def somar(a, b)`). O argumento é o valor da **chamada** (`somar(2, 3)`).
 > > 3. `print` mostra um valor na tela. `return` devolve o valor ao programa, que pode guardá-lo ou usá-lo em outra conta.

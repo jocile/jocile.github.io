@@ -86,8 +86,9 @@ print(notas)
 ```
 
 > [!success]- Resposta
+>
 > | Comando | `notas` |
-> |---|---|
+> | --- | --- |
 > | `notas = [7.5, 6.0, 8.0]` | `[7.5, 6.0, 8.0]` |
 > | `notas.append(9.0)` | `[7.5, 6.0, 8.0, 9.0]` |
 > | `notas.insert(1, 5.0)` | `[7.5, 5.0, 6.0, 8.0, 9.0]` |
@@ -149,7 +150,7 @@ print(notas)
 O Python tem funções prontas que trabalham com a lista inteira:
 
 | Função | O que faz | Exemplo com `[7.5, 6.0, 8.0, 5.5, 9.0]` |
-|---|---|---|
+| --- | --- | --- |
 | `len(lista)` | quantidade de elementos | `5` |
 | `sum(lista)` | soma dos elementos | `36.0` |
 | `max(lista)` | maior elemento | `9.0` |
@@ -202,6 +203,7 @@ Acima da média: 3
 Use o notebook da aula no Google Colab ([[Python com Colab]]). Para mais exemplos, veja [[Exemplos de listas em python]]. Em pares (piloto e navegador), comece pelo nível que preferir.
 
 > [!todo] Nível 1: completar o código
+>
 > ```python
 > quantidade = int(input("Quantos alunos? "))
 > notas = ______
@@ -222,6 +224,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Para mais exemplo
 > Guarde também o **nome** de cada aluno, em uma segunda lista (`nomes`), na mesma ordem das notas. Ao final, mostre o **nome** de cada aluno que ficou acima da média. Dica: use `for i in range(len(nomes))` e acesse `nomes[i]` e `notas[i]`.
 
 > [!success]- Possível solução do nível 3
+>
 > ```python
 > quantidade = int(input("Quantos alunos? "))
 > nomes = []
@@ -237,6 +240,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Para mais exemplo
 >     if notas[i] > media:
 >         print(nomes[i], "-", notas[i])
 > ```
+>
 > As duas listas são **paralelas**: o aluno de `nomes[2]` é o dono da nota `notas[2]`.
 
 ## Exercícios para treinar
@@ -252,6 +256,7 @@ Para não gastar a aula digitando, use listas pequenas.
 
 > [!success]- Soluções e dicas
 > **1. Ler e mostrar:**
+>
 > ```python
 > numeros = []
 > for i in range(6):
@@ -259,7 +264,9 @@ Para não gastar a aula digitando, use listas pequenas.
 > for numero in numeros:
 >     print(numero)
 > ```
+>
 > **2. Lista inversa:**
+>
 > ```python
 > original = []
 > for i in range(5):
@@ -272,11 +279,13 @@ Para não gastar a aula digitando, use listas pequenas.
 > for i in range(len(original)):
 >     print(original[i], invertida[i])
 > ```
+>
 > Existe o método `reverse()`, mas fazer à mão treina índices e laços.
 >
 > **3.** Use o laço decrescente `for i in range(len(nomes) - 1, -1, -1)` e mostre `nomes[i]`.
 >
 > **4. Índices pares e ímpares** (o resto da divisão por 2 decide):
+>
 > ```python
 > nomes = []
 > for i in range(6):
@@ -290,7 +299,9 @@ Para não gastar a aula digitando, use listas pequenas.
 >     if i % 2 == 1:
 >         print(nomes[i])
 > ```
+>
 > **5. Contar um nome:**
+>
 > ```python
 > nomes = []
 > for i in range(8):
@@ -302,9 +313,11 @@ Para não gastar a aula digitando, use listas pequenas.
 >         contador = contador + 1
 > print(procurado, "aparece", contador, "vez(es)")
 > ```
+>
 > Depois confira o resultado com `nomes.count(procurado)`.
 >
 > **6. Repetições de cada elemento:**
+>
 > ```python
 > numeros = []
 > for i in range(8):
@@ -312,13 +325,15 @@ Para não gastar a aula digitando, use listas pequenas.
 > for numero in numeros:
 >     print(numero, "aparece", numeros.count(numero), "vez(es)")
 > ```
+>
 > Um número repetido é mostrado uma vez para cada ocorrência. Como melhorar para mostrar cada valor só uma vez?
 
 ### Para fazer em casa
 
-7. Leia letras, uma por vez, até o usuário digitar `#`. Guarde as letras em uma lista e mostre quantas vezes **cada vogal** foi digitada.
+1. Leia letras, uma por vez, até o usuário digitar `#`. Guarde as letras em uma lista e mostre quantas vezes **cada vogal** foi digitada.
 
 > [!success]- Solução
+>
 > ```python
 > letras = []
 > letra = input("Letra (# para encerrar): ").lower()
@@ -328,6 +343,7 @@ Para não gastar a aula digitando, use listas pequenas.
 > for vogal in ["a", "e", "i", "o", "u"]:
 >     print(vogal, ":", letras.count(vogal))
 > ```
+>
 > O `for` pode percorrer uma lista escrita direto no código.
 
 ### Desafio (opcional)
@@ -337,6 +353,7 @@ Para não gastar a aula digitando, use listas pequenas.
 
 > [!success]- Solução
 > O índice `-1 - i` conta a partir do fim.
+>
 > ```python
 > v1 = [1, 3, -5, 4, 2, 6, 3, 4]
 >
@@ -368,6 +385,7 @@ Para não gastar a aula digitando, use listas pequenas.
 ## Para revisar
 
 > [!question] Perguntas
+>
 > 1. O que é uma lista e para que serve?
 > 2. Qual é o índice do primeiro elemento? E do último, em uma lista com 5 elementos?
 > 3. Qual a diferença entre `for nota in notas` e `for i in range(len(notas))`?
@@ -376,6 +394,7 @@ Para não gastar a aula digitando, use listas pequenas.
 > 6. Quais índices produz `range(len(lista) - 1, -1, -1)` para uma lista de 4 elementos?
 >
 > > [!success]- Respostas
+> >
 > > 1. Uma lista guarda vários valores em ordem, em uma única variável, e cada valor é acessado pelo índice.
 > > 2. O primeiro é `0`. O último, em uma lista de 5, é `4` (ou `-1`).
 > > 3. O primeiro entrega cada **valor**. O segundo entrega cada **índice**, e permite acessar também outras listas na mesma posição.

@@ -21,12 +21,14 @@ Na [[uc1.06 - Listas com repeticao|Aula 6]], o boletim passou a guardar os nomes
 
 > [!todo] Atividade em grupo (4 pessoas)
 > Cada grupo recebe **12 cartas numeradas**, embaralhadas e viradas para cima. Sem nenhuma instrução prévia:
+>
 > 1. **Encontrem uma carta específica** (o professor diz o número) e anotem como fizeram.
 > 2. **Coloquem todas as cartas em ordem** e anotem o método usado.
 >
 > Depois respondam: quantas cartas vocês olharam até achar a procurada? E se as cartas já estivessem em ordem? Qual método daria menos trabalho com 1.000 cartas?
 
 > [!success]- Conversa de fechamento
+>
 > - Com as cartas embaralhadas, não há atalho: é preciso olhar uma por uma até achar. No pior caso, todas.
 > - Com as cartas **em ordem**, dá para abrir no meio, ver se a procurada está antes ou depois e descartar **metade** das cartas de uma vez. É assim que se procura uma palavra no dicionário.
 > - Para ordenar, os grupos costumam escolher uma de duas ideias: ir pegando a menor carta e colocando no início, ou comparar cartas vizinhas e trocar as que estão fora de ordem. As duas viram algoritmos que o Python pode executar.
@@ -78,7 +80,7 @@ O algoritmo, em passos:
 Procurando o `27` na lista ordenada `[3, 8, 12, 15, 21, 27, 30, 41, 56]` (índices de 0 a 8):
 
 | Volta | inicio | fim | meio | `numeros[meio]` | O que acontece |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | 1 | 0 | 8 | 4 | 21 | 27 é maior: `inicio = 5` |
 | 2 | 5 | 8 | 6 | 30 | 27 é menor: `fim = 5` |
 | 3 | 5 | 5 | 5 | 27 | **achou** no índice 5 |
@@ -91,7 +93,7 @@ Foram **3 comparações**. A pesquisa sequencial faria **6** (índices de 0 a 5)
 ### Quanto se economiza?
 
 | Elementos na lista | Pesquisa sequencial (pior caso) | Pesquisa binária (pior caso) |
-|---|---|---|
+| --- | --- | --- |
 | 10 | 10 | 4 |
 | 1.000 | 1.000 | 10 |
 | 1.000.000 | 1.000.000 | 20 |
@@ -140,7 +142,7 @@ print(numeros)
 Há **um laço dentro de outro**: a cada volta do laço de fora, o de dentro executa por completo. A troca com `aux` é a mesma da aula 4, agora dentro de um `if`. A saída é `[1, 2, 5, 7, 9]`. A lista ao final de cada volta do laço de fora:
 
 | Fim da volta | `numeros` |
-|---|---|
+| --- | --- |
 | 0 | `[2, 5, 1, 7, 9]` |
 | 1 | `[2, 1, 5, 7, 9]` |
 | 2 | `[1, 2, 5, 7, 9]` |
@@ -180,6 +182,7 @@ else:
 Use o notebook da aula no Google Colab ([[Python com Colab]]). Em duplas (piloto e navegador), comece pelo nível que preferir.
 
 > [!todo] Nível 1: completar a pesquisa binária
+>
 > ```python
 > numeros = [3, 8, 12, 15, 21, 27, 30, 41, 56]
 > procurado = int(input("Número procurado: "))
@@ -208,6 +211,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Em duplas (piloto
 > Adapte a pesquisa **sequencial** e a **binária** para contar quantas comparações cada uma faz (um contador que aumenta a cada elemento examinado). Use uma lista ordenada de 15 números e procure o primeiro, o último, um do meio e um que não existe. Monte uma tabela com os resultados.
 
 > [!success]- Possível solução do nível 3
+>
 > ```python
 > numeros = [2, 5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44]
 > procurado = int(input("Número procurado: "))
@@ -238,6 +242,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Em duplas (piloto
 > print("Sequencial:", pos_seq, "com", comp_seq, "comparações")
 > print("Binária:", pos_bin, "com", comp_bin, "comparações")
 > ```
+>
 > Com esta lista, o `2` (primeiro) e o `44` (último) são achados na sequencial com 1 e 15 comparações. O `23` (meio) é achado na binária em 1 comparação.
 
 ### Apresentação do boletim
@@ -260,6 +265,7 @@ A dupla da coordenação dá um retorno: o programa está claro? O que faltou te
 
 > [!success]- Soluções e dicas
 > **1. Existe na lista?**
+>
 > ```python
 > lista = [12, 7, 30, 5, 18, 41]
 > for k in range(4):
@@ -274,9 +280,11 @@ A dupla da coordenação dá um retorno: o programa está claro? O que faltou te
 >     else:
 >         print(numero, "não existe na lista")
 > ```
+>
 > Com o operador `in`, a condição vira `if numero in lista:`.
 >
 > **2. Posição da primeira ocorrência** (o resultado esperado é `[3, 5, 1, -1]`):
+>
 > ```python
 > a = [4, 9, 2, 8]
 > b = [7, 2, 5, 4, 2, 9]
@@ -290,7 +298,9 @@ A dupla da coordenação dá um retorno: o programa está claro? O que faltou te
 >     c.append(posicao)
 > print(c)
 > ```
+>
 > **3. As três maiores:**
+>
 > ```python
 > notas = []
 > for i in range(6):
@@ -299,17 +309,19 @@ A dupla da coordenação dá um retorno: o programa está claro? O que faltou te
 > for i in range(3):
 >     print(ordenadas[i])
 > ```
+>
 > **4.** Troque o `>` por `<` na comparação `numeros[i] > numeros[i + 1]`. Assim o menor valor flutua para o fim e a lista fica do maior para o menor.
 >
 > **5.** Use o código do nível 3, só com a parte da pesquisa binária e o contador `comp_bin`.
 
 ### Para fazer em casa (opcionais)
 
-6. **Achou e posições.** Dadas `v = [14, 3, 27, 8, 19, 5, 31, 12, 6, 22]` e `dados = [27, 4, 12, 40]`, crie a lista `achou` (`True` ou `False` para cada elemento de `dados`) e a lista `posicoes` (o índice da primeira ocorrência em `v`, ou `-1`).
-7. **Nomes e notas juntos.** Dadas as listas `nomes = ["Ana", "Bia", "Caio", "Dani"]` e `notas = [7.5, 9.0, 6.0, 8.0]`, ordene as notas do maior para o menor **mantendo cada nome com a sua nota**.
+1. **Achou e posições.** Dadas `v = [14, 3, 27, 8, 19, 5, 31, 12, 6, 22]` e `dados = [27, 4, 12, 40]`, crie a lista `achou` (`True` ou `False` para cada elemento de `dados`) e a lista `posicoes` (o índice da primeira ocorrência em `v`, ou `-1`).
+2. **Nomes e notas juntos.** Dadas as listas `nomes = ["Ana", "Bia", "Caio", "Dani"]` e `notas = [7.5, 9.0, 6.0, 8.0]`, ordene as notas do maior para o menor **mantendo cada nome com a sua nota**.
 
 > [!success]- Soluções
 > **6. Achou e posições** (o resultado é `[True, False, True, False]` e `[2, -1, 7, -1]`):
+>
 > ```python
 > v = [14, 3, 27, 8, 19, 5, 31, 12, 6, 22]
 > dados = [27, 4, 12, 40]
@@ -325,7 +337,9 @@ A dupla da coordenação dá um retorno: o programa está claro? O que faltou te
 >     posicoes.append(posicao)
 > print(achou, posicoes)
 > ```
+>
 > **7. Ordenar as duas listas juntas** (quando troca uma nota de lugar, troca também o nome):
+>
 > ```python
 > nomes = ["Ana", "Bia", "Caio", "Dani"]
 > notas = [7.5, 9.0, 6.0, 8.0]
@@ -341,6 +355,7 @@ A dupla da coordenação dá um retorno: o programa está claro? O que faltou te
 > for i in range(len(nomes)):
 >     print(nomes[i], notas[i])
 > ```
+>
 > A saída é `Bia 9.0`, `Dani 8.0`, `Ana 7.5` e `Caio 6.0`.
 
 ## Erros comuns
@@ -357,6 +372,7 @@ A dupla da coordenação dá um retorno: o programa está claro? O que faltou te
 ## Para revisar
 
 > [!question] Perguntas
+>
 > 1. Como funciona a pesquisa sequencial? Qual o número máximo de comparações em uma lista de 1.000 elementos?
 > 2. Que condição a pesquisa binária exige da lista?
 > 3. Qual o número máximo de comparações da pesquisa binária em uma lista de 1.000 elementos?
@@ -365,6 +381,7 @@ A dupla da coordenação dá um retorno: o programa está claro? O que faltou te
 > 6. Por que ordenar só a lista `notas` desalinha o boletim?
 >
 > > [!success]- Respostas
+> >
 > > 1. Examina os elementos um por um, do primeiro ao último, até achar ou acabar a lista. Em 1.000 elementos, até 1.000 comparações.
 > > 2. A lista precisa estar **ordenada**.
 > > 3. No máximo 10.

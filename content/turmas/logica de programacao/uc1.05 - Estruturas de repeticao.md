@@ -24,6 +24,7 @@ Ao final de cada módulo, a coordenação recebe a nota de cada aluno e precisa 
 > Escreva um programa que leia as notas de **5 alunos** e mostre a média da turma, usando **apenas variáveis** (`nota1`, `nota2` e assim por diante). Depois responda: quantas linhas seriam necessárias para uma turma de **30 alunos**? E se a turma de amanhã tiver um número diferente de alunos?
 
 > [!success]- Resposta
+>
 > ```python
 > nota1 = float(input("Nota do aluno 1: "))
 > nota2 = float(input("Nota do aluno 2: "))
@@ -33,6 +34,7 @@ Ao final de cada módulo, a coordenação recebe a nota de cada aluno e precisa 
 > media = (nota1 + nota2 + nota3 + nota4 + nota5) / 5
 > print("Média da turma:", media)
 > ```
+>
 > Para 30 alunos, seriam 30 variáveis, 30 leituras e uma soma com 30 termos, mais de 60 linhas. Para uma turma de tamanho diferente, seria preciso **reescrever** o programa. O trecho que lê uma nota é sempre o mesmo, e o que muda é só a quantidade de vezes.
 
 ## Estrutura de repetição
@@ -57,6 +59,7 @@ print("Fim")
 ```
 
 > [!success]- Resposta
+>
 > ```text
 > Repetição número 1
 > Repetição número 2
@@ -65,6 +68,7 @@ print("Fim")
 > Repetição número 5
 > Fim
 > ```
+>
 > Quando `contador` chega a 6, a condição `contador <= 5` fica falsa e o laço termina. O `print("Fim")` não tem recuo, então executa uma só vez, depois do laço.
 
 ### Contador
@@ -82,12 +86,14 @@ Em Python, `contador += 1` é uma forma abreviada de escrever `contador = contad
 
 > [!warning] Laço infinito
 > Se o bloco **não** altera o que a condição testa, ela nunca fica falsa e o programa não termina. É o que acontece quando esquecemos o incremento:
+>
 > ```python
 > # NÃO EXECUTE: laço infinito
 > contador = 1
 > while contador <= 5:
 >     print("Repetição número", contador)
 > ```
+>
 > No Colab, se isso acontecer, clique no botão de **parar** (quadrado) ao lado da célula para interromper a execução. O mesmo problema acontece se o incremento ficar **fora** do bloco, sem o recuo.
 
 ### Teste de mesa de um laço
@@ -108,7 +114,7 @@ print("Média:", media)
 Com as notas `6`, `8` e `7`:
 
 | Momento | contador | nota | soma |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Antes do laço | 1 | | 0 |
 | Fim da volta 1 | 2 | 6 | 6 |
 | Fim da volta 2 | 3 | 8 | 14 |
@@ -272,6 +278,7 @@ O `for` dispensa o `contador = 1` e o `contador = contador + 1`, e por isso há 
 Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo nível que preferir e avance quando concluir.
 
 > [!todo] Nível 1: completar o código
+>
 > ```python
 > quantidade = int(input("Quantos alunos? "))
 > contador = 1
@@ -290,6 +297,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo níve
 > Escreva um programa que leia a **quantidade de alunos** (peça de novo se for zero ou negativa) e depois as **notas**, e mostre a média da turma.
 
 > [!success]- Possível solução do nível 2
+>
 > ```python
 > while True:
 >     quantidade = int(input("Quantos alunos? "))
@@ -320,13 +328,16 @@ Depois, **troque de código com um colega** e faça o teste de mesa do programa 
 
 > [!success]- Soluções e dicas
 > **1. Tabuada do 7:**
+>
 > ```python
 > for i in range(1, 11):
 >     print("7 x", i, "=", 7 * i)
 > ```
+>
 > **2.** Troque o `7` por uma variável lida com `input`.
 >
 > **3. Ímpares múltiplos de 3** (o resultado é `20667`):
+>
 > ```python
 > soma = 0
 > for numero in range(1, 501):
@@ -334,7 +345,9 @@ Depois, **troque de código com um colega** e faça o teste de mesa do programa 
 >         soma = soma + numero
 > print("Soma:", soma)
 > ```
+>
 > **4. Fatorial** (para 5, o resultado é `120`; o acumulador do produto começa em **1**, e não em 0):
+>
 > ```python
 > while True:
 >     n = int(input("Número maior que 1: "))
@@ -347,7 +360,9 @@ Depois, **troque de código com um colega** e faça o teste de mesa do programa 
 >     fatorial = fatorial * i
 > print("Fatorial:", fatorial)
 > ```
+>
 > **5. Senha com 3 tentativas:**
+>
 > ```python
 > SENHA = "CORRETO"
 > tentativas = 0
@@ -364,7 +379,9 @@ Depois, **troque de código com um colega** e faça o teste de mesa do programa 
 > else:
 >     print("SENHA DIGITADA ERRADAMENTE, TENTATIVAS ESGOTADAS.")
 > ```
+>
 > **6. Positivos e negativos:**
+>
 > ```python
 > quantidade = int(input("Quantos números? "))
 > soma_pos = 0
@@ -385,11 +402,12 @@ Depois, **troque de código com um colega** e faça o teste de mesa do programa 
 
 ### Para fazer em casa
 
-7. Leia N números e mostre o **maior** e o **menor** deles. Dica: comece com o primeiro número lido como maior **e** como menor.
-8. Leia a **idade** e a **altura** de N alunos. Mostre a **idade média** dos alunos com menos de 1.70 m e a **altura média** dos alunos com mais de 20 anos. Cuidado: se nenhum aluno atender à condição, não divida por zero.
+1. Leia N números e mostre o **maior** e o **menor** deles. Dica: comece com o primeiro número lido como maior **e** como menor.
+2. Leia a **idade** e a **altura** de N alunos. Mostre a **idade média** dos alunos com menos de 1.70 m e a **altura média** dos alunos com mais de 20 anos. Cuidado: se nenhum aluno atender à condição, não divida por zero.
 
 > [!success]- Soluções
 > **7. Maior e menor:**
+>
 > ```python
 > quantidade = int(input("Quantos números? "))
 > primeiro = float(input("Número: "))
@@ -403,7 +421,9 @@ Depois, **troque de código com um colega** e faça o teste de mesa do programa 
 >         menor = numero
 > print("Maior:", maior, "| Menor:", menor)
 > ```
+>
 > **8. Médias condicionais:**
+>
 > ```python
 > quantidade = int(input("Quantos alunos? "))
 > soma_idade_baixos = 0
@@ -433,12 +453,14 @@ Depois, **troque de código com um colega** e faça o teste de mesa do programa 
 
 > [!tip] O dado
 > Simule o lançamento de um dado até **sair o número 6**. Some todos os números sorteados, **inclusive o 6**, e mostre a soma. Para sortear, use as duas linhas abaixo:
+>
 > ```python
 > import random
 > numero = random.randint(1, 6)
 > ```
 
 > [!success]- Solução
+>
 > ```python
 > import random
 >
@@ -464,6 +486,7 @@ Depois, **troque de código com um colega** e faça o teste de mesa do programa 
 ## Para revisar
 
 > [!question] Perguntas
+>
 > 1. Para que serve uma estrutura de repetição?
 > 2. Qual a diferença entre um **contador** e um **acumulador**?
 > 3. Quantas vezes executa um `for i in range(3, 8)`? Quais valores `i` assume?
@@ -472,6 +495,7 @@ Depois, **troque de código com um colega** e faça o teste de mesa do programa 
 > 6. Para que serve o `break` em um `while True`?
 >
 > > [!success]- Respostas
+> >
 > > 1. Para executar um trecho várias vezes sem escrevê-lo várias vezes.
 > > 2. O contador **conta** as voltas, aumentando sempre de um valor fixo. O acumulador **junta** valores diferentes (uma soma ou um produto).
 > > 3. Executa 5 vezes, e `i` assume `3, 4, 5, 6, 7`.

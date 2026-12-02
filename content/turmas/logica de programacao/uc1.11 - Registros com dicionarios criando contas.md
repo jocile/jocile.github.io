@@ -24,12 +24,15 @@ Na [[uc1.10 - Desafio do sistema bancario saldo de transacoes|Aula 10]], a conta
 
 > [!success]- Conversa de fechamento
 > Os dados básicos são o **número** da conta, o **titular** e o **saldo**. Com o que sabemos, a saída é usar **listas paralelas**, uma para cada dado:
+>
 > ```python
 > numeros = [1001, 1002]
 > titulares = ["Ana", "Bia"]
 > saldos = [150.0, 80.5]
 > ```
+>
 > Funciona, mas dá trabalho e tem riscos:
+>
 > - **Um dado novo** (como a agência) exige **mais uma lista** em todo o programa.
 > - As listas precisam ficar **sempre alinhadas**: se uma for ordenada ou tiver um elemento removido sem as outras, os dados de contas diferentes se misturam, como vimos na aula 7.
 > - Para passar uma conta a uma função, é preciso enviar **três listas** e o índice.
@@ -104,12 +107,14 @@ for conta in contas:
 
 > [!warning] Dicionário não é copiado com `=`
 > Na aula 2, vimos que `y = x` guarda uma **cópia** do número. Com listas e dicionários é diferente: as duas variáveis passam a apontar para o **mesmo** dicionário.
+>
 > ```python
 > a = {"saldo": 100}
 > b = a
 > b["saldo"] = 0
 > print(a["saldo"])
 > ```
+>
 > O `print` mostra `0`, porque `a` e `b` são a **mesma** conta. Para fazer uma cópia independente, use `b = a.copy()`.
 
 ## As funções do cadastro
@@ -261,6 +266,7 @@ def carregar_contas(nome_arquivo):
 Use o notebook da aula no Google Colab ([[Python com Colab]]). Os desafios estão na nota [[Desafio bancario criando contas]], e há mais sobre dicionários em [[Dicionarios - editar]]. Em grupos, comece pelo nível que preferir.
 
 > [!todo] Nível 1: completar a busca
+>
 > ```python
 > def buscar_conta(contas, numero):
 >     for conta ______ contas:
@@ -285,6 +291,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Os desafios estã
 
 > [!todo] Teste do outro grupo
 > Troque de protótipo com outro grupo e tente **quebrar** o programa deles. Tente, por exemplo:
+>
 > - cadastrar um **número repetido**, o número `0` ou um número negativo;
 > - cadastrar um titular **vazio** ou só com **espaços**;
 > - cadastrar um saldo inicial **negativo**;
@@ -303,6 +310,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Os desafios estã
 
 > [!success]- Soluções
 > **1. Contagem de animais:**
+>
 > ```python
 > contagem = {}
 > animal = input("Animal (ou fim): ").lower()
@@ -312,9 +320,11 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Os desafios estã
 > for animal in contagem:
 >     print(animal, ":", contagem[animal])
 > ```
+>
 > O `get(animal, 0)` devolve a contagem atual, ou `0` se o animal ainda não apareceu.
 >
 > **2. Estoque da loja:**
+>
 > ```python
 > estoque = {"cimento": 40, "cal": 50, "tijolo": 15000, "areia": 200, "telha": 25650}
 >
@@ -338,9 +348,11 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Os desafios estã
 > for material in estoque:
 >     print(material, ":", estoque[material])
 > ```
+>
 > Repare que a estrutura é a mesma do saldo da aula 10: a saída maior que o estoque é a "saldo insuficiente" do estoque.
 >
 > **3. Funções sobre as contas:**
+>
 > ```python
 > def total_de_saldos(contas):
 >     total = 0
@@ -357,7 +369,9 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Os desafios estã
 >             maior = conta
 >     return maior
 > ```
+>
 > **4. Ordenar por saldo, do maior para o menor:**
+>
 > ```python
 > for volta in range(len(contas) - 1):
 >     for i in range(len(contas) - 1 - volta):
@@ -366,6 +380,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Os desafios estã
 >             contas[i] = contas[i + 1]
 >             contas[i + 1] = aux
 > ```
+>
 > Com o dicionário, o número, o titular e o saldo de cada conta **andam juntos**, sem risco de desalinhar.
 
 ## Erros comuns
@@ -383,6 +398,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Os desafios estã
 ## Para revisar
 
 > [!question] Perguntas
+>
 > 1. O que é um registro? Dê um exemplo.
 > 2. Qual a vantagem de um dicionário sobre listas paralelas para guardar os dados de uma conta?
 > 3. Como se lê e como se altera o saldo de `conta`?
@@ -391,6 +407,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Os desafios estã
 > 6. O que faz `open("contas.txt", "w")`? E o `with`?
 >
 > > [!success]- Respostas
+> >
 > > 1. É um conjunto de campos que descrevem um item. Por exemplo, uma conta com número, titular e saldo.
 > > 2. Os dados de uma conta ficam juntos em um só objeto, sem risco de desalinhar. Acrescentar um campo novo não exige criar outra lista.
 > > 3. Lê-se com `conta["saldo"]` e altera-se com `conta["saldo"] = novo_valor`.

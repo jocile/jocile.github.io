@@ -21,12 +21,13 @@ Na [[uc1.01 - Introducao a logica e algoritmos|Aula 1]], vimos que um algoritmo 
 A cantina da escola quer informatizar o caixa. Antes de programar, calculamos em papel o **total** e o **troco** de três pedidos e listamos que informações o caixa precisa guardar para fazer a conta.
 
 | Pedido | Itens | Valor pago |
-|---|---|---|
+| --- | --- | --- |
 | A | 2 salgados a R\$ 6,50 e 1 suco a R\$ 5,00 | R\$ 20,00 |
 | B | 3 pães de queijo a R\$ 4,00 e 1 café a R\$ 3,50 | R\$ 15,00 |
 | C | 2 almoços a R\$ 18,90 | R\$ 40,00 |
 
 > [!success]- Respostas
+>
 > - **A**: total R\$ 18,00 e troco R$ 2,00.
 > - **B**: total R\$ 15,50, e o valor pago não é suficiente (faltam R\$ 0,50).
 > - **C**: total R\$ 37,80 e troco R\$ 2,20.
@@ -80,7 +81,7 @@ TAXA_SERVICO = 0.10
 Todo valor tem um **tipo**, que diz o que ele representa e o que se pode fazer com ele. Na aula 1, a extensão (`.txt`, `.bat`) dizia o tipo de um arquivo. Com os valores é parecido.
 
 | Tipo | Nome em Python | Exemplo | Uso |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Inteiro | `int` | `17` | Quantidades, idades |
 | Real | `float` | `6.50` | Preços, médias |
 | Texto | `str` | `"Ana"` | Nomes, mensagens |
@@ -142,7 +143,7 @@ print(idade + 1)
 O **teste de mesa** é acompanhar, no papel, o valor de cada variável depois de cada linha, como se você fosse o computador. Veja o exemplo de `x` e `y`:
 
 | Linha executada | x | y |
-|---|---|---|
+| --- | --- | --- |
 | `x = 3` | 3 | |
 | `y = x` | 3 | 3 |
 | `x = 10` | 10 | 3 |
@@ -154,6 +155,7 @@ Com o teste de mesa, descobrimos o valor das variáveis sem precisar executar o 
 Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo nível que preferir e avance quando concluir.
 
 > [!todo] Nível 1: completar o código
+>
 > ```python
 > nome = input("Nome: ")
 > idade = ______(input("Idade: "))
@@ -165,6 +167,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo níve
 > Escreva um programa que receba o **preço** e a **quantidade** de um item e mostre o **total** do pedido.
 
 > [!success]- Possível solução do nível 2
+>
 > ```python
 > preco = float(input("Preço do item: "))
 > quantidade = int(input("Quantidade: "))
@@ -191,12 +194,14 @@ Depois, troque de programa com um colega: **preveja a saída** do programa dele 
 ## Para revisar
 
 > [!question] Perguntas
+>
 > 1. Qual a diferença entre variável e constante?
 > 2. Quais são os quatro tipos básicos vistos na aula? Dê um exemplo de cada.
 > 3. Que tipo de valor o `input()` devolve? Como transformá-lo em número inteiro?
 > 4. Depois de `x = 3`, `y = x` e `x = 10`, qual é o valor de `y`?
 >
 > > [!success]- Respostas
+> >
 > > 1. A variável pode mudar de valor. A constante não deve mudar (em Python, é uma convenção com nome em maiúsculas).
 > > 2. `int` (17), `float` (6.50), `str` ("Ana") e `bool` (`True`).
 > > 3. Texto (`str`). Para inteiro, usa-se `int(input(...))`.

@@ -27,13 +27,14 @@ A cantina definiu as regras do caixa:
 Escreva essas regras em português, com suas palavras, e simule em papel os pedidos abaixo. Anote o total final e o que o caixa deve mostrar para cada um.
 
 | Pedido | Itens | Valor pago |
-|---|---|---|
+| --- | --- | --- |
 | A | 2 salgados a R\$ 6,50 e 1 suco a R\$ 5,00 | R\$ 20,00 |
 | B | 3 pães de queijo a R\$ 4,00 e 1 café a R\$ 3,50 | R\$ 15,00 |
 | C | 2 almoços a R\$ 18,90 | R\$ 40,00 |
 | D | 4 almoços a R\$ 18,90 | R\$ 100,00 |
 
 > [!success]- Respostas
+>
 > - **A**: total R\$ 18,00, sem desconto. Troco de R\$ 2,00.
 > - **B**: total R\$ 15,50. Pagamento insuficiente: faltam R\$ 0,50.
 > - **C**: total R\$ 37,80, sem desconto. Troco de R\$ 2,20.
@@ -244,7 +245,7 @@ else:
 Veja as saídas para os pedidos de papel (informando o total e o valor pago):
 
 | Pedido | Total | Pago | Saída |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | A | 18.0 | 20 | `Total a pagar: 18.0` e `Troco: 2.0` |
 | B | 15.5 | 15 | `Pagamento insuficiente. Faltam R$ 0.5` |
 | C | 37.8 | 40 | `Total a pagar: 37.8` e `Troco: 2.2` |
@@ -286,6 +287,7 @@ O `else` final cuida de uma resposta que não está prevista. Isso se chama **va
 
 > [!warning] Texto também se compara com `==`, mas maiúsculas contam
 > `"Aluno" == "aluno"` resulta em `False`. Para ignorar a diferença, converta o texto digitado para minúsculas com `.lower()`:
+>
 > ```python
 > tipo = input("Tipo de cliente (aluno ou visitante): ").lower()
 > ```
@@ -295,6 +297,7 @@ O `else` final cuida de uma resposta que não está prevista. Isso se chama **va
 Use o notebook da aula no Google Colab ([[Python com Colab]]). Em pares (piloto e navegador), trocando de função a cada 20 minutos. Comece pelo nível que preferir.
 
 > [!todo] Nível 1: completar o código
+>
 > ```python
 > TAXA_DESCONTO = 0.10
 > total = float(input("Total da compra: "))
@@ -314,6 +317,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Em pares (piloto 
 > Escreva um programa que leia o **preço** e a **quantidade** de um item e o **valor pago**. Calcule o total, aplique o desconto de 10% quando o total passar de R\$ 50,00 e mostre o troco ou quanto falta.
 
 > [!success]- Possível solução do nível 2
+>
 > ```python
 > TAXA_DESCONTO = 0.10
 > preco = float(input("Preço do item: "))
@@ -361,6 +365,7 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 
 > [!success]- Soluções e dicas
 > **1. Par ou ímpar** (o resto da divisão por 2 decide):
+>
 > ```python
 > numero = int(input("Número: "))
 > if numero % 2 == 0:
@@ -368,7 +373,9 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 > else:
 >     print("Ímpar")
 > ```
+>
 > **2. Faixa etária** (a validação vem primeiro e as faixas seguem em ordem crescente):
+>
 > ```python
 > nome = input("Nome: ")
 > idade = int(input("Idade: "))
@@ -383,6 +390,7 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 > ```
 >
 > **3. Média e situação:**
+>
 > ```python
 > n1 = float(input("Nota 1: "))
 > n2 = float(input("Nota 2: "))
@@ -395,9 +403,11 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 > else:
 >     print("Reprovado")
 > ```
+>
 > **4.** Compare com `>` e `<` e trate o caso de números iguais no `else`.
 >
 > **5. Ano bissexto** (os anos 2024 e 2000 são bissextos; 1900 e 2023 não são):
+>
 > ```python
 > ano = int(input("Ano: "))
 > if (ano % 4 == 0 and ano % 100 != 0) or ano % 400 == 0:
@@ -407,6 +417,7 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 > ```
 >
 > **6. Raio válido** (com raio 3, o volume é `113.1`):
+>
 > ```python
 > PI = 3.14159
 > raio = float(input("Raio: "))
@@ -415,7 +426,9 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 > else:
 >     print("Volume:", round(4 / 3 * PI * raio ** 3, 2))
 > ```
+>
 > **7. Troca condicional** (é a troca com variável auxiliar da aula 3, agora dentro de um `if`; esse é o passo básico para **ordenar** valores, o que veremos mais adiante):
+>
 > ```python
 > a = int(input("a: "))
 > b = int(input("b: "))
@@ -425,7 +438,9 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 >     b = aux
 > print("a =", a, "e b =", b)
 > ```
+>
 > **8. Maior de três** (a condição usa `and` e `>=` para tratar empates):
+>
 > ```python
 > x = int(input("Primeiro número: "))
 > y = int(input("Segundo número: "))
@@ -438,7 +453,9 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 >     maior = z
 > print("O maior é", maior)
 > ```
+>
 > **9. Palavras iguais ou juntas:**
+>
 > ```python
 > a = input("Primeira palavra: ")
 > b = input("Segunda palavra: ")
@@ -449,6 +466,7 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 > ```
 >
 > **10. Divisível por** (confira o zero **antes** de usar `%`, senão o Python interrompe o programa com `ZeroDivisionError`):
+>
 > ```python
 > a = int(input("a: "))
 > b = int(input("b: "))
@@ -459,7 +477,9 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 > else:
 >     print("a não é divisível por b")
 > ```
+>
 > **11. Nota com validação** (a validação vem primeiro, e as faixas vêm da mais alta para a mais baixa):
+>
 > ```python
 > nota = float(input("Nota (de 0 a 10): "))
 > if nota < 0 or nota > 10:
@@ -471,7 +491,9 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 > else:
 >     print("Reprovado")
 > ```
+>
 > **12. Faixas de números** (as faixas têm lacunas, como 2001 a 2999, que caem no `else`; por isso o enunciado pede números inteiros):
+>
 > ```python
 > numero = int(input("Número: "))
 > if 500 <= numero <= 1000:
@@ -483,7 +505,9 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 > else:
 >     print("Fora das faixas")
 > ```
+>
 > **Desafio 1. Triângulo** (os valores 3, 4 e 5 formam um triângulo; 1, 2 e 5 não):
+>
 > ```python
 > a = float(input("Lado 1: "))
 > b = float(input("Lado 2: "))
@@ -493,7 +517,9 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 > else:
 >     print("Não formam um triângulo")
 > ```
+>
 > **Desafio 2. Tipo do triângulo** (condições encadeadas: o `if` de dentro só roda se os lados formam um triângulo):
+>
 > ```python
 > a = float(input("Lado 1: "))
 > b = float(input("Lado 2: "))
@@ -508,7 +534,9 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 > else:
 >     print("Não formam um triângulo")
 > ```
+>
 > **Desafio 3. Situação do aluno:**
+>
 > ```python
 > MEDIA_MINIMA = 5.0
 > LIMITE_FALTAS = 17
@@ -544,6 +572,7 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 ## Para revisar
 
 > [!question] Perguntas
+>
 > 1. Para que serve uma estrutura condicional?
 > 2. Qual a diferença entre `if`, `elif` e `else`?
 > 3. Por que a ordem das condições no `elif` importa? Dê um exemplo.
@@ -552,6 +581,7 @@ Depois, teste o caixa com os pedidos A, B, C e D e com um **pedido de borda cria
 > 6. Por que é melhor usar `else` do que escrever a condição contrária em outro `if`?
 >
 > > [!success]- Respostas
+> >
 > > 1. Para o programa escolher um caminho a partir de uma condição que resulta em `True` ou `False`.
 > > 2. `if` executa o bloco se a condição for verdadeira, `elif` testa outra condição quando as anteriores foram falsas, e `else` executa quando nenhuma condição foi verdadeira.
 > > 3. O Python executa só o primeiro bloco verdadeiro. Se `media >= 5` vier antes de `media >= 7`, a média 8 cai no primeiro bloco e é classificada como recuperação.

@@ -21,6 +21,7 @@ Na [[uc1.08 - Funcoes procedimentos parametros e retorno|Aula 8]], aprendemos a 
 
 > [!info] Grupos de 3 pessoas
 > Cada grupo tem três papéis, que **trocam a cada problema**:
+>
 > - **Piloto**: digita o código.
 > - **Navegador**: orienta o que escrever e lê o enunciado.
 > - **Testador**: escreve os casos de teste e confere os resultados.
@@ -63,13 +64,14 @@ Escolham a ordem. Os níveis indicam a dificuldade: 1 é o mais simples e 3 é o
 
 > [!todo] Problema 1 (nível 2): preço do ingresso
 > Escreva `preco_ingresso(idade, estudante)`, que devolve o preço do ingresso de um cinema. O preço base é **R\$ 20,00**. As regras são:
+>
 > - **Gratuito** para quem tem **60 anos ou mais**.
 > - **Metade do preço** para quem tem **até 12 anos** ou é **estudante** (`estudante` é `True` ou `False`).
 > - Se a pessoa se encaixa em mais de uma regra, vale a **mais vantajosa**.
 > - Idade menor que 0 ou maior que 120 é inválida: a função devolve `None`.
 >
 > | Idade | Estudante | Esperado |
-> |---|---|---|
+> | --- | --- | --- |
 > | 10 | `False` | `10.0` |
 > | 30 | `True` | `10.0` |
 > | 30 | `False` | `20.0` |
@@ -83,7 +85,7 @@ Escolham a ordem. Os níveis indicam a dificuldade: 1 é o mais simples e 3 é o
 > Escreva `somar_multiplos(limite, divisor)`, que devolve a soma dos números de **1 até `limite`** (inclusive) que são **múltiplos** de `divisor`. Se `divisor` for zero ou negativo, devolve `None`.
 >
 > | `limite` | `divisor` | Esperado |
-> |---|---|---|
+> | --- | --- | --- |
 > | 10 | 3 | `18` |
 > | 10 | 5 | `15` |
 > | 9 | 3 | `18` |
@@ -95,7 +97,7 @@ Escolham a ordem. Os níveis indicam a dificuldade: 1 é o mais simples e 3 é o
 > Escreva `remover_repetidos(lista)`, que devolve uma **nova lista** com os mesmos elementos, na mesma ordem, mas **sem repetições** (fica a primeira ocorrência). A lista recebida **não pode ser alterada**.
 >
 > | Lista | Esperado |
-> |---|---|
+> | --- | --- |
 > | `[3, 1, 3, 2, 1]` | `[3, 1, 2]` |
 > | `[5]` | `[5]` |
 > | `[2, 2, 2]` | `[2]` |
@@ -106,7 +108,7 @@ Escolham a ordem. Os níveis indicam a dificuldade: 1 é o mais simples e 3 é o
 > Uma pousada guarda em uma lista a **nacionalidade** de cada hóspede. Escreva `percentual_de(lista, valor)`, que devolve o **percentual** de hóspedes com a nacionalidade `valor`, arredondado em 1 casa decimal. Se a lista estiver vazia, devolve `0.0`.
 >
 > | Lista | Valor | Esperado |
-> |---|---|---|
+> | --- | --- | --- |
 > | `["italiana", "francesa", "italiana", "brasileira"]` | `"italiana"` | `50.0` |
 > | `["italiana", "francesa", "italiana", "brasileira"]` | `"francesa"` | `25.0` |
 > | `["italiana", "francesa", "italiana", "brasileira"]` | `"alemã"` | `0.0` |
@@ -118,7 +120,7 @@ Escolham a ordem. Os níveis indicam a dificuldade: 1 é o mais simples e 3 é o
 Nos problemas aparecem dados de vários tipos. Para decidir como guardá-los, ajuda perguntar **quantos valores** são e **como se relacionam**:
 
 | Situação | Estrutura | Exemplo |
-|---|---|---|
+| --- | --- | --- |
 | Um valor só | variável | `preco = 6.50` |
 | Vários valores do mesmo tipo e papel | lista | `notas = [7.5, 6.0, 8.0]` |
 | Vários valores ligados por posição | listas paralelas | `nomes[i]` e `notas[i]` |
@@ -175,6 +177,7 @@ Use esta lista para avaliar uma função, a sua ou a de outro grupo:
 ## Revisão entre grupos
 
 > [!todo] Trocar e melhorar
+>
 > 1. Cada grupo escolhe **uma função** que considera sua melhor solução.
 > 2. Os grupos **trocam** as funções.
 > 3. Cada grupo usa a **lista de verificação** para avaliar a função recebida e a **melhora** (nome, parâmetros, retorno, comentários, casos que faltam testar).
@@ -186,6 +189,7 @@ Use esta lista para avaliar uma função, a sua ou a de outro grupo:
 
 > [!success]- Problema 1: preço do ingresso
 > A **ordem** dos testes importa: a regra "gratuito" vem antes da regra "metade", para que uma pessoa idosa e estudante pague zero.
+>
 > ```python
 > PRECO_INGRESSO = 20.00
 >
@@ -199,7 +203,9 @@ Use esta lista para avaliar uma função, a sua ou a de outro grupo:
 >     else:
 >         return PRECO_INGRESSO
 > ```
+>
 > Esta mesma regra também pode ser escrita com condições **encadeadas** (um `if` dentro de outro):
+>
 > ```python
 > def preco_ingresso(idade, estudante):
 >     if idade >= 0 and idade <= 120:
@@ -211,9 +217,11 @@ Use esta lista para avaliar uma função, a sua ou a de outro grupo:
 >             return PRECO_INGRESSO
 >     return None
 > ```
+>
 > As duas dão o mesmo resultado. A primeira é mais curta e fácil de ler.
 
 > [!success]- Problema 2: soma dos múltiplos
+>
 > ```python
 > def somar_multiplos(limite, divisor):
 >     if divisor <= 0:
@@ -224,9 +232,11 @@ Use esta lista para avaliar uma função, a sua ou a de outro grupo:
 >             soma = soma + numero
 >     return soma
 > ```
+>
 > O `limite + 1` no `range` faz o `limite` entrar na soma, e a verificação do divisor evita a divisão por zero do `%`.
 
 > [!success]- Problema 3: remover repetidos
+>
 > ```python
 > def remover_repetidos(lista):
 >     resultado = []
@@ -235,9 +245,11 @@ Use esta lista para avaliar uma função, a sua ou a de outro grupo:
 >             resultado.append(elemento)
 >     return resultado
 > ```
+>
 > A função cria uma lista **nova** (`resultado`) e deixa a original como estava. O operador `not in` verifica se o elemento ainda não está na lista nova.
 
 > [!success]- Problema 4: hóspedes da pousada
+>
 > ```python
 > def percentual_de(lista, valor):
 >     if len(lista) == 0:
@@ -248,9 +260,11 @@ Use esta lista para avaliar uma função, a sua ou a de outro grupo:
 >             contador = contador + 1
 >     return round(contador * 100 / len(lista), 1)
 > ```
+>
 > A verificação da lista vazia evita a divisão por zero.
 
 > [!success]- Os testes com `conferir`
+>
 > ```python
 > conferir(preco_ingresso(10, False), 10.0)
 > conferir(preco_ingresso(30, True), 10.0)
@@ -281,6 +295,7 @@ Use esta lista para avaliar uma função, a sua ou a de outro grupo:
 > conferir(percentual_de(["italiana"], "italiana"), 100.0)
 > conferir(percentual_de([], "italiana"), 0.0)
 > ```
+>
 > Se as funções estiverem certas, todas as linhas mostram `OK`.
 
 ## Desafio do grupo (opcional): perfil da turma
@@ -294,6 +309,7 @@ Uma coordenação quer conhecer o perfil de quem participa de uma oficina. Leia,
 Cada dado deve ser **validado**: se a resposta for inválida, o programa pede de novo. Organize o código em funções (por exemplo, `ler_idade` e `ler_opcao`).
 
 > [!success]- Possível solução
+>
 > ```python
 > def ler_idade():
 >     while True:
@@ -340,6 +356,7 @@ Cada dado deve ser **validado**: se a resposta for inválida, o programa pede de
 >     print("Idade média de quem tem experiência:", round(soma / quantidade, 1))
 >     print("Mais novo com experiência:", nomes[mais_novo])
 > ```
+>
 > A função `ler_opcao` devolve só quando a resposta é válida, e o `in` confere se ela está na lista de opções. A variável `mais_novo` guarda o **índice** do participante, e `-1` significa que ainda não há ninguém.
 
 ## Erros comuns
@@ -356,6 +373,7 @@ Cada dado deve ser **validado**: se a resposta for inválida, o programa pede de
 ## Para revisar
 
 > [!question] Perguntas
+>
 > 1. Por que é útil escrever os casos de teste **antes** do código?
 > 2. O que é um caso de borda? Dê um exemplo do problema do ingresso.
 > 3. Por que, no `preco_ingresso`, a regra "gratuito" vem antes da regra "metade"?
@@ -364,6 +382,7 @@ Cada dado deve ser **validado**: se a resposta for inválida, o programa pede de
 > 6. Para que serve a função `conferir`?
 >
 > > [!success]- Respostas
+> >
 > > 1. Porque obriga a pensar nas regras e nos limites antes de programar, e porque dá uma forma objetiva de saber se a função está certa.
 > > 2. É um caso no limite de uma regra. Por exemplo, a idade `12` (ainda paga metade) e a idade `13` (já paga o preço inteiro), ou a idade `60` (já é gratuito).
 > > 3. Porque uma pessoa com 60 anos ou mais que também é estudante deve pagar o menor valor. Se a regra da metade viesse antes, ela pagaria metade.

@@ -36,7 +36,7 @@ As regras do banco:
 Exemplo com saldo inicial `50` e as transações `[-80, 40, -80]`:
 
 | Transação | Saldo antes | O que acontece | Saldo depois |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `-80` | 50 | saque maior que o saldo: **recusada** | 50 |
 | `40` | 50 | depósito: aceito | 90 |
 | `-80` | 90 | saque coberto pelo saldo: aceito | 10 |
@@ -46,6 +46,7 @@ O saldo final é `10`, com **1** transação recusada. Repare como a **ordem** i
 ## Antes de programar: o esboço
 
 > [!todo] Em duplas, no papel
+>
 > 1. Liste as **funções** que o programa vai precisar. Para cada uma, escreva o **nome**, **o que recebe** e **o que devolve**.
 > 2. Liste pelo menos **cinco casos de borda**, aqueles que ficam no limite das regras.
 
@@ -53,13 +54,14 @@ O saldo final é `10`, com **1** transação recusada. Repare como a **ordem** i
 > **Funções:**
 >
 > | Função | Recebe | Devolve |
-> |---|---|---|
+> | --- | --- | --- |
 > | `pode_aplicar` | `saldo`, `valor` | `True` se a transação é aceita, `False` se é recusada |
 > | `calcular_saldo` | `saldo_inicial`, `transacoes` | o saldo final, ou `None` se o saldo inicial for inválido |
 > | `contar_recusadas` | `saldo_inicial`, `transacoes` | quantas transações foram recusadas |
 > | `mostrar_resumo` | `saldo_inicial`, `transacoes` | nada (só mostra o resumo na tela) |
 >
 > **Casos de borda:**
+>
 > - lista de transações **vazia**;
 > - saque **igual** ao saldo (aceito, e a conta zera);
 > - saque **maior** que o saldo (recusado);
@@ -85,6 +87,7 @@ Cada regra do banco vira uma **decisão** no código. Três cuidados:
 Lembrando a aula 8: a **regra** de aceitar ou recusar uma transação fica em **um só lugar**, a função `pode_aplicar`, e as demais a usam.
 
 > [!success]- Possível solução
+>
 > ```python
 > def pode_aplicar(saldo, valor):
 >     if valor == 0:
@@ -125,12 +128,15 @@ Lembrando a aula 8: a **regra** de aceitar ou recusar uma transação fica em **
 >
 > mostrar_resumo(50, [-80, 40, -80])
 > ```
+>
 > A saída do exemplo é:
+>
 > ```text
 > Saldo inicial: 50
 > Recusadas: 1
 > Saldo final: 10.0
 > ```
+>
 > As funções `calcular_saldo` e `contar_recusadas` percorrem a lista do mesmo jeito, mas a regra está só em `pode_aplicar`. Para mudar a regra, mexemos em **uma** função.
 
 ## A tabela de testes
@@ -138,7 +144,7 @@ Lembrando a aula 8: a **regra** de aceitar ou recusar uma transação fica em **
 Registre cada caso em uma tabela com **o caso**, **o esperado** e **o obtido**. Os casos abaixo cobrem os limites das regras. Preencha a coluna "Obtido" com o resultado do seu programa.
 
 | Caso | Saldo inicial | Transações | Saldo esperado | Recusadas esperadas | Obtido |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | Sem transações | 100 | `[]` | `100.0` | 0 | |
 | Depósitos e saques normais | 100 | `[50, -30, 20]` | `140.0` | 0 | |
 | Saque igual ao saldo | 100 | `[-100]` | `0.0` | 0 | |
@@ -151,6 +157,7 @@ Registre cada caso em uma tabela com **o caso**, **o esperado** e **o obtido**. 
 
 > [!tip] Automatize a conferência
 > Use a função `conferir` da aula 9 para comparar cada resultado com o esperado:
+>
 > ```python
 > conferir(calcular_saldo(100, []), 100.0)
 > conferir(calcular_saldo(100, [50, -30, 20]), 140.0)
@@ -174,6 +181,7 @@ Registre cada caso em uma tabela com **o caso**, **o esperado** e **o obtido**. 
 Use o notebook da aula no Google Colab ([[Python com Colab]]). O desafio também está na nota [[Saldo de Transacoes Bancarias]]. Em duplas, comece pelo nível que preferir.
 
 > [!todo] Nível 1: completar a regra
+>
 > ```python
 > def pode_aplicar(saldo, valor):
 >     if valor ______ 0:
@@ -193,6 +201,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). O desafio também
 > Escreva `gerar_extrato(saldo_inicial, transacoes)`, que devolve uma **lista de textos**, uma linha para cada transação: `"Depósito de ... | saldo ..."`, `"Saque de ... | saldo ..."` ou `"Recusada: ..."`. Use `str(valor)` para transformar um número em texto. Na aula 12, o extrato vai virar uma **tabela**.
 
 > [!success]- Possível solução do nível 3
+>
 > ```python
 > def gerar_extrato(saldo_inicial, transacoes):
 >     saldo = float(saldo_inicial)
@@ -211,7 +220,9 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). O desafio também
 > for linha in gerar_extrato(50, [-80, 40, -80, 0]):
 >     print(linha)
 > ```
+>
 > A saída é:
+>
 > ```text
 > Recusada: -80
 > Depósito de 40 | saldo 90.0
@@ -226,6 +237,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). O desafio também
 
 > [!success]- Soluções
 > **1. Cheque especial.** Basta alterar **uma** função, a `pode_aplicar`, pois a regra mora só nela. As demais não mudam:
+>
 > ```python
 > LIMITE_CHEQUE = 100
 >
@@ -236,9 +248,11 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). O desafio também
 >         return False
 >     return True
 > ```
+>
 > Com saldo `50` e `[-80]`, o saque agora é aceito e o saldo final é `-30.0`. Se a regra estivesse repetida em três lugares, o risco de esquecer um deles seria grande, como vimos na aula 8.
 >
 > **2. Maior depósito:**
+>
 > ```python
 > def maior_deposito(transacoes):
 >     maior = None
@@ -262,6 +276,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). O desafio também
 ## Para revisar
 
 > [!question] Perguntas
+>
 > 1. Para que serve esboçar as funções no papel antes de programar?
 > 2. Por que a comparação do saque usa `abs(valor) > saldo`?
 > 3. Um saque exatamente igual ao saldo é aceito ou recusado? Por quê?
@@ -270,6 +285,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). O desafio também
 > 6. Cite três casos de borda deste desafio.
 >
 > > [!success]- Respostas
+> >
 > > 1. Porque obriga a pensar no que cada parte recebe e devolve, evita repetir código e deixa o programa mais fácil de testar.
 > > 2. Porque o saque é um número negativo. O valor absoluto tira o sinal e permite comparar com o saldo, que é positivo.
 > > 3. É aceito, porque a regra só recusa o saque **maior** que o saldo. A conta fica com saldo zero.

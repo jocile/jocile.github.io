@@ -22,14 +22,15 @@ Na [[uc1.02 - Variaveis constantes e primeiros programas|Aula 2]], aprendemos a 
 Na aula 2, você calculou em papel o total e o troco de três pedidos. Agora, reescreva cada cálculo como uma **expressão** que o Python consiga resolver, por exemplo `2 * 6.50 + 5.00`. Escreva também a pergunta "o cliente pagou o suficiente?" como uma expressão de verdadeiro ou falso.
 
 | Pedido | Itens | Valor pago |
-|---|---|---|
+| --- | --- | --- |
 | A | 2 salgados a R\$ 6,50 e 1 suco a R\$ 5,00 | R\$ 20,00 |
 | B | 3 pães de queijo a R\$ 4,00 e 1 café a R\$ 3,50 | R\$ 15,00 |
 | C | 2 almoços a R\$ 18,90 | R\$ 40,00 |
 
 > [!success]- Respostas
+>
 > | Pedido | Total | Troco | Pagou o suficiente? |
-> |---|---|---|---|
+> | --- | --- | --- | --- |
 > | A | `2 * 6.50 + 1 * 5.00` (18.0) | `20 - 18.0` (2.0) | `20 >= 18.0` (True) |
 > | B | `3 * 4.00 + 1 * 3.50` (15.5) | não há troco | `15 >= 15.5` (False) |
 > | C | `2 * 18.90` (37.8) | `40 - 37.8` | `40 >= 37.8` (True) |
@@ -41,7 +42,7 @@ Na aula 2, você calculou em papel o total e o troco de três pedidos. Agora, re
 Os **operadores aritméticos** representam as operações da matemática.
 
 | Operador | Operação | Exemplo | Resultado |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `+` | adição | `2 + 3` | `5` |
 | `-` | subtração | `5 - 3` | `2` |
 | `*` | multiplicação | `2 * 4` | `8` |
@@ -85,7 +86,7 @@ print(10 - 4 - 3)      # 3
 Uma função recebe um valor entre parênteses e devolve um resultado, que entra na expressão.
 
 | Função | O que faz | Exemplo | Resultado |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `abs(x)` | valor absoluto (sem sinal) | `abs(-34)` | `34` |
 | `int(x)` | parte inteira, descartando a parte decimal | `int(34.567)` | `34` |
 | `round(x, n)` | arredonda para `n` casas decimais | `round(2.5678, 2)` | `2.57` |
@@ -94,11 +95,14 @@ Uma função recebe um valor entre parênteses e devolve um resultado, que entra
 
 > [!warning] Cuidado com os centavos
 > O computador guarda números reais de forma aproximada, então algumas contas mostram uma pequena diferença:
+>
 > ```python
 > print(0.1 + 0.2)           # 0.30000000000000004
 > print(40 - 2 * 18.90)      # 2.200000000000003
 > ```
+>
 > Para valores em dinheiro, **arredonde** o resultado:
+>
 > ```python
 > print(round(40 - 2 * 18.90, 2))    # 2.2
 > ```
@@ -110,7 +114,7 @@ Uma **expressão lógica** compara valores e resulta em `True` (verdadeiro) ou `
 ### Operadores de comparação
 
 | Operador | Significa | Exemplo | Resultado |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `==` | igual a | `5 == 5` | `True` |
 | `!=` | diferente de | `5 != 3` | `True` |
 | `>` | maior que | `10 > 5` | `True` |
@@ -128,13 +132,13 @@ Primeiro as contas, depois a comparação: em `2 * 4 == 24 / 3`, o Python resolv
 Os **operadores lógicos** combinam resultados de verdadeiro ou falso.
 
 | Operador | Significa | Resulta em `True` quando... |
-|---|---|---|
+| --- | --- | --- |
 | `and` | e (conjunção) | as **duas** condições são verdadeiras |
 | `or` | ou (disjunção) | **pelo menos uma** condição é verdadeira |
 | `not` | não (negação) | a condição é falsa (inverte o valor) |
 
 | A | B | `A and B` | `A or B` | `not A` |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | `True` | `True` | `True` | `True` | `False` |
 | `True` | `False` | `False` | `True` | `False` |
 | `False` | `True` | `False` | `True` | `True` |
@@ -195,7 +199,7 @@ suficiente = pago >= total
 ```
 
 | Linha executada | preco | qtd | total | pago | troco | suficiente |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | `preco = 6.50` | 6.5 | | | | | |
 | `qtd = 2` | 6.5 | 2 | | | | |
 | `total = preco * qtd` | 6.5 | 2 | 13.0 | | | |
@@ -209,6 +213,7 @@ suficiente = pago >= total
 Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo nível que preferir e avance quando concluir.
 
 > [!todo] Nível 1: completar o código
+>
 > ```python
 > preco_salgado = 6.50
 > qtd_salgado = 2
@@ -226,6 +231,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo níve
 > Escreva um programa que leia o **preço**, a **quantidade** e o **valor pago**, e mostre o total, o troco e se o cliente pagou o suficiente (`True` ou `False`).
 
 > [!success]- Possível solução do nível 2
+>
 > ```python
 > preco = float(input("Preço do item: "))
 > quantidade = int(input("Quantidade: "))
@@ -237,6 +243,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo níve
 > print("Troco:", troco)
 > print("Pagou o suficiente?", suficiente)
 > ```
+>
 > Quando o cliente paga menos que o total, o troco fica negativo. Na próxima aula, o programa vai aprender a tomar uma decisão nesse caso.
 
 > [!todo] Nível 3: três itens e taxa de serviço
@@ -258,6 +265,7 @@ Resolva cada expressão no papel, seguindo a ordem de prioridade, e depois confi
 6. `not L or True and abs(C) >= A // A`, com `L = False`, `C = -3.5` e `A = 4`
 
 > [!success]- Respostas
+>
 > 1. `12.0`
 > 2. `91.125`
 > 3. `12.0`
@@ -277,6 +285,7 @@ Escreva um programa para cada problema, com entrada de dados e uma saída com me
 6. Ler uma temperatura em graus Celsius e mostrar em Fahrenheit (`C * 9 / 5 + 32`) e em Kelvin (`C + 273.15`).
 
 > [!success]- Dicas e conferência
+>
 > - **3**: `hipotenusa = (a ** 2 + b ** 2) ** 0.5`. Com catetos 3 e 4, o resultado é `5.0`.
 > - **4**: com raio 3, os resultados são aproximadamente 18,85 (comprimento), 28,27 (área) e 113,10 (volume).
 > - **5**: `venda = compra * 1.30`. Com compra de 10, a venda é `13.0`.
@@ -329,6 +338,7 @@ print("A média aritmética do aluno nas quatro notas é", media)
 
 > [!success]- Soluções
 > **1. Média das médias** (com os números de 1 a 9, as médias são `2.0`, `5.0` e `8.0`, e a média das médias é `5.0`):
+>
 > ```python
 > n1 = int(input("Número 1: "))
 > n2 = int(input("Número 2: "))
@@ -348,14 +358,18 @@ print("A média aritmética do aluno nas quatro notas é", media)
 > print("Média dos três últimos:", media3)
 > print("Média das médias:", mmedia)
 > ```
+>
 > **2. Concatenar:**
+>
 > ```python
 > a = input("Primeiro texto: ")
 > b = input("Segundo texto: ")
 > c = a + b
 > print(c)
 > ```
+>
 > **3. Trocar valores** (use uma variável auxiliar para não perder um dos valores; lembre-se de que `y = x` guarda uma cópia):
+>
 > ```python
 > a = int(input("Valor de a: "))
 > b = int(input("Valor de b: "))
@@ -378,6 +392,7 @@ print("A média aritmética do aluno nas quatro notas é", media)
 ## Para revisar
 
 > [!question] Perguntas
+>
 > 1. Qual o resultado de `2 + 3 * 4`? E de `(2 + 3) * 4`?
 > 2. Qual a diferença entre `/`, `//` e `%`? Dê um exemplo de cada.
 > 3. Qual a diferença entre `=` e `==`?
@@ -385,6 +400,7 @@ print("A média aritmética do aluno nas quatro notas é", media)
 > 5. Escreva uma expressão que diga se o cliente pagou o suficiente, usando as variáveis `pago` e `total`.
 >
 > > [!success]- Respostas
+> >
 > > 1. `14` e `20`.
 > > 2. `/` é a divisão normal (`7 / 2` dá `3.5`), `//` é a divisão inteira (`7 // 2` dá `3`) e `%` é o resto (`7 % 2` dá `1`).
 > > 3. `=` guarda um valor em uma variável. `==` compara dois valores e resulta em `True` ou `False`.

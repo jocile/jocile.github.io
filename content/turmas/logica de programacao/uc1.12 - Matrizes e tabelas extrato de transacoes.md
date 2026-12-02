@@ -24,12 +24,14 @@ Na [[uc1.11 - Registros com dicionarios criando contas|Aula 11]], as contas pass
 
 > [!success]- Conversa de fechamento
 > Uma tabela tem **linhas** (cada movimentação) e **colunas** (cada dado). Uma ideia é uma lista em que cada elemento é **uma linha**, e cada linha é uma **lista** com os valores das colunas:
+>
 > ```python
 > extrato = [
 >     ["01/12", "Depósito", 100.0, 150.0],
 >     ["02/12", "Saque", 30.0, 120.0],
 > ]
 > ```
+>
 > Isso é uma **matriz**. Outra ideia, que também funciona, é uma lista de dicionários, um por linha, como na aula 11. Vamos aprender a matriz e depois comparar.
 
 ## Matriz
@@ -50,7 +52,7 @@ notas = [
 Para acessar um valor, usamos **dois índices**: `notas[linha][coluna]`. Os dois começam em 0.
 
 | | coluna 0 | coluna 1 | coluna 2 | coluna 3 |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | **linha 0** | 7.0 | 8.0 | 6.5 | 9.0 |
 | **linha 1** | 5.5 | 6.0 | 7.0 | 4.0 |
 | **linha 2** | 9.0 | 9.5 | 8.0 | 10.0 |
@@ -158,11 +160,13 @@ print(notas)
 
 > [!warning] As linhas não podem ser a mesma lista
 > Criar uma matriz com `[[0, 0, 0]] * 2` parece prático, mas repete a **mesma** lista duas vezes (lembre do `b = a` da aula 11):
+>
 > ```python
 > errada = [[0, 0, 0]] * 2
 > errada[0][0] = 5
 > print(errada)
 > ```
+>
 > A saída é `[[5, 0, 0], [5, 0, 0]]`: mudar a primeira linha mudou as duas. Para criar linhas **independentes**, use um laço que acrescenta uma lista nova a cada volta, como no código acima.
 
 ## O extrato como matriz
@@ -170,7 +174,7 @@ print(notas)
 Cada **linha** do extrato é um movimento, e as **colunas** são a data, o tipo, o valor e o saldo depois do movimento. Veja o resultado esperado para a conta com saldo inicial `50` e as transações abaixo (a regra de aceitar ou recusar é a `pode_aplicar` da aula 10):
 
 | Data | Valor da transação |
-|---|---|
+| --- | --- |
 | 01/12 | `100.0` |
 | 02/12 | `-30.0` |
 | 03/12 | `-500.0` |
@@ -215,7 +219,7 @@ saldo_com_dicionario = movimento["saldo"]
 ```
 
 | | Matriz | Lista de dicionários |
-|---|---|---|
+| --- | --- | --- |
 | Acesso | por **posição** (`linha[3]`): é preciso lembrar a ordem das colunas | por **nome** (`movimento["saldo"]`): o código se explica |
 | Bom para | tabelas numéricas e grades, onde todas as células têm o mesmo sentido | registros com campos de tipos e papéis diferentes |
 
@@ -226,6 +230,7 @@ Aqui usamos a matriz para treinar. Em um sistema maior, um dicionário por movim
 Use o notebook da aula no Google Colab ([[Python com Colab]]). Para mais sobre matrizes, veja [[Matriz]]. Em grupos, comece pelo nível que preferir.
 
 > [!todo] Nível 1: completar a média por linha
+>
 > ```python
 > notas = [[7.0, 8.0], [5.0, 6.0], [9.0, 10.0]]
 > for i in range(len(notas)):
@@ -240,6 +245,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Para mais sobre m
 
 > [!todo] Nível 2: o extrato
 > Escreva as funções:
+>
 > - `gerar_extrato(saldo_inicial, transacoes)`: recebe o saldo inicial e uma lista de transações no formato `[data, valor]` e devolve a **matriz** do extrato, como no exemplo acima;
 > - `mostrar_extrato(extrato)`: imprime a matriz como tabela, com cabeçalho;
 > - `total_por_tipo(extrato, tipo)`: soma os valores das linhas de um tipo;
@@ -248,6 +254,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Para mais sobre m
 > Teste com as transações do exemplo, e confira os totais.
 
 > [!success]- Possível solução do nível 2
+>
 > ```python
 > def pode_aplicar(saldo, valor):
 >     # regra da aula 10
@@ -300,6 +307,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Para mais sobre m
 > print("Saques:", total_por_tipo(extrato, "Saque"))
 > print("Recusadas:", contar_tipo(extrato, "Recusada"))
 > ```
+>
 > A saída mostra a tabela do exemplo, seguida de `Depósitos: 150.0`, `Saques: 30.0` e `Recusadas: 2`.
 
 > [!todo] Nível 3: integrar ao mini-banco
@@ -307,6 +315,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Para mais sobre m
 
 > [!success]- Dica para o nível 3
 > Em `criar_conta`, acrescente `"extrato": []` ao dicionário. Troque `aplicar_transacao` por esta versão, que também recebe a data:
+>
 > ```python
 > def aplicar_transacao(conta, valor, data):
 >     if valor > 0:
@@ -321,7 +330,9 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Para mais sobre m
 >     conta["extrato"].append([data, tipo, abs(valor), conta["saldo"]])
 >     return aceita
 > ```
+>
 > Na opção 4 do menu, peça a data com `input` e a passe à função. A nova opção 5 do menu:
+>
 > ```python
 >     elif opcao == "5":
 >         numero = int(input("Número da conta: "))
@@ -333,6 +344,7 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Para mais sobre m
 >             print("Depósitos:", total_por_tipo(conta["extrato"], "Depósito"))
 >             print("Saques:", total_por_tipo(conta["extrato"], "Saque"))
 > ```
+>
 > Atenção: o arquivo de texto da aula 11 guarda só número, titular e saldo. O extrato não é gravado nele, e guardá-lo exigiria outro formato, o que fica como desafio.
 
 ### O que o mini-banco precisa ter ao final
@@ -355,6 +367,7 @@ Guarde o código do seu grupo: ele será **testado e revisado por outro grupo** 
 
 > [!success]- Soluções
 > **1. Notas da turma:**
+>
 > ```python
 > alunos = int(input("Quantos alunos? "))
 > provas = int(input("Quantas provas? "))
@@ -374,7 +387,9 @@ Guarde o código do seu grupo: ele será **testado e revisado por outro grupo** 
 >     print("Aluno", i + 1, "média", round(soma / provas, 1))
 > print("Média geral:", round(total / (alunos * provas), 1))
 > ```
+>
 > **2. Maior nota e posição:**
+>
 > ```python
 > notas = [[7.0, 8.0, 6.5, 9.0], [5.5, 6.0, 7.0, 4.0], [9.0, 9.5, 8.0, 10.0]]
 > maior = notas[0][0]
@@ -388,9 +403,11 @@ Guarde o código do seu grupo: ele será **testado e revisado por outro grupo** 
 >             coluna_maior = j
 > print("Maior nota:", maior, "| aluno", linha_maior + 1, "| prova", coluna_maior + 1)
 > ```
+>
 > A saída é `Maior nota: 10.0 | aluno 3 | prova 4`.
 >
 > **3. Diagonal principal** (o resultado é `15`):
+>
 > ```python
 > matriz = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
 > soma = 0
@@ -398,9 +415,11 @@ Guarde o código do seu grupo: ele será **testado e revisado por outro grupo** 
 >     soma = soma + matriz[i][i]
 > print(soma)
 > ```
+>
 > Só precisa de **um** laço, porque na diagonal a linha e a coluna são o mesmo índice.
 >
 > **4. Tabuada em tabela:**
+>
 > ```python
 > tabuada = []
 > for i in range(5):
@@ -414,7 +433,9 @@ Guarde o código do seu grupo: ele será **testado e revisado por outro grupo** 
 >         print(str(valor).ljust(4), end="")
 >     print()
 > ```
+>
 > **5. Filtrar o extrato:**
+>
 > ```python
 > def filtrar_por_tipo(extrato, tipo):
 >     resultado = []
@@ -423,6 +444,7 @@ Guarde o código do seu grupo: ele será **testado e revisado por outro grupo** 
 >             resultado.append(linha)
 >     return resultado
 > ```
+>
 > Com o extrato do exemplo, `filtrar_por_tipo(extrato, "Recusada")` devolve as duas linhas recusadas.
 
 ## Erros comuns
@@ -439,6 +461,7 @@ Guarde o código do seu grupo: ele será **testado e revisado por outro grupo** 
 ## Para revisar
 
 > [!question] Perguntas
+>
 > 1. O que é uma matriz? Como ela é representada em Python?
 > 2. Como acessar o valor da 2ª linha e 3ª coluna?
 > 3. Por que precisamos de dois laços para percorrer uma matriz?
@@ -447,6 +470,7 @@ Guarde o código do seu grupo: ele será **testado e revisado por outro grupo** 
 > 6. Quando é melhor usar uma matriz e quando é melhor usar uma lista de dicionários?
 >
 > > [!success]- Respostas
+> >
 > > 1. Uma tabela de linhas e colunas. Em Python, é uma lista de listas.
 > > 2. `matriz[1][2]`, porque os dois índices começam em 0.
 > > 3. Um laço percorre as linhas, e outro, dentro dele, percorre as colunas de cada linha.
