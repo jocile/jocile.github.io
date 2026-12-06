@@ -26,14 +26,17 @@ WHERE !draft
 SORT aula ASC-->
 <!-- SerializedQuery: TABLE WITHOUT ID aula, date AS "Data", file.link AS "Tema" FROM #logica/aulas/uc1 WHERE !draft SORT aula ASC -->
 
-| aula | Data              | Tema                                                                                                                                               |
-| ---- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1    | November 26, 2026 | [[uc1.01 - Introducao a logica e algoritmos]]                           |
-| 2    | November 27, 2026 | [[uc1.02 - Variaveis constantes e primeiros programas]]       |
-| 3    | November 30, 2026 | [[uc1.03 - Expressoes aritmeticas e logicas]]                           |
-| 4    | December 01, 2026 | [[uc1.04 - Estruturas condicionais e fechamento do caixa]] |
-| 5    | December 02, 2026 | [[uc1.05 - Estruturas de repeticao]]                                             |
-| 6    | December 03, 2026 | [[uc1.06 - Listas com repeticao]]                                                   |
+| aula | Data              | Tema                                                                                                                                                                     |
+| ---- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1    | November 26, 2026 | [[uc1.01 - Introducao a logica e algoritmos]]                                                 |
+| 2    | November 27, 2026 | [[uc1.02 - Variaveis constantes e primeiros programas]]                             |
+| 3    | November 30, 2026 | [[uc1.03 - Expressoes aritmeticas e logicas]]                                                 |
+| 4    | December 01, 2026 | [[uc1.04 - Estruturas condicionais e fechamento do caixa]]                       |
+| 5    | December 02, 2026 | [[uc1.05 - Estruturas de repeticao]]                                                                   |
+| 6    | December 03, 2026 | [[uc1.06 - Listas com repeticao]]                                                                         |
+| 7    | December 04, 2026 | [[uc1.07 - Pesquisa ordenacao e fechamento do boletim]]                             |
+| 8    | December 07, 2026 | [[uc1.08 - Funcoes procedimentos parametros e retorno]]                             |
+| 9    | December 09, 2026 | [[uc1.09 - Praticando funcoes selecao repeticao e listas combinadas]] |
 
 <!-- SerializedQuery END -->
 

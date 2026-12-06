@@ -1,30 +1,30 @@
 ---
 tags:
-  - senac
-  - cursos
-unidade: Senac Sobral
-coletado_em: 2026-11-28 16:49
+  - "senac"
+  - "cursos"
+unidade: "Senac Sobral"
+coletado_em: "2026-12-06 13:08"
 cssclasses:
-  - cards
-  - cards-cols-3
-description: Cursos presenciais no Senac Sobral
+  - "cards"
+  - "cards-cols-3"
+description: "Cursos presenciais no Senac Sobral"
 ---
 
 # Cursos do Senac Sobral
 
 Catálogo consultado em [Senac Ceará](https://cursos.ce.senac.br/unidade/senac-sobral/).
 
-**Coletado em:** 2026-11-28 16:49
+**Coletado em:** 2026-12-06 13:08
 
-| Curso                                                                                                                                               | Início             | Fim             | Dias              | Horário        | Carga horária      | Preço (R\$) | Idade mín.     |
-| --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ | --------------- | ----------------- | -------------- | ------------------ | ----------- | -------------- |
-| [BÁSICO DE CORTE E COSTURA - NOITE](https://cursos.ce.senac.br/produto/basico-de-corte-e-costura-sobral-noite-2027-12-8/)                           | Início: 2027-01-11 | Fim: 2027-02-17 | Dias: SEG a SEX   | 18:30 às 21:30 | 100h               | R\$ 423.50  | Idade mín.: 17 |
-| [TÉC. EM SEG. DO TRABALHO - MANHÃ - Módulo I](https://cursos.ce.senac.br/produto/tecnico-em-seguranca-do-trabalho-sobral-manha-2027-12-6-modulo-i/) | Início: 2027-01-18 | Fim: 2028-03-24 | Dias: SEG a SEX   | 08:00 às 11:30 | 1200h \| 3 módulos | R\$ 635.04  | Idade mín.: 17 |
-| [ALFAIATARIA FEMININA](https://cursos.ce.senac.br/produto/alfaiataria-feminina-modelagem-tridimensional-e-costura-sobral-2027-12-5/)                | Início: 2027-01-18 | Fim: 2027-02-16 | Dias: SEG a QUI   | 18:30 às 21:30 | 60h                | R\$ 420.00  | Idade mín.: 18 |
-| [INFORMÁTICA BÁSICA - NOITE](https://cursos.ce.senac.br/produto/informatica-basica-sobral-noite-2027-12-4/)                                         | Início: 2027-01-11 | Fim: 2027-02-22 | Dias: SEG QUA SEX | 18:00 às 21:10 | 66h                | R\$ 185.50  | Idade mín.: 13 |
-| [INFORMÁTICA BÁSICA - TARDE](https://cursos.ce.senac.br/produto/informatica-basica-sobral-tarde-2027-12-3/)                                         | Início: 2027-01-11 | Fim: 2027-02-02 | Dias: SEG a SEX   | 13:30 às 17:00 | 66h                | R\$ 185.50  | Idade mín.: 13 |
-| [CAKE DESIGN - NOITE ](https://cursos.ce.senac.br/produto/cake-design-sobral-noite-2027-12-2/)                                                      | Início: 2027-01-18 | Fim: 2027-01-29 | Dias: SEG a SEX   | 18:00 às 21:00 | 40h                | R\$ 266.00  | Idade mín.: 16 |
-| [TÉCNICO EM ÓPTICA - NOITE - Módulo I](https://cursos.ce.senac.br/produto/tecnico-em-optica-sobral-noite-2027-12-1-modulo-i/)                       | Início: 2027-01-18 | Fim: 2028-03-24 | Dias: SEG a SEX   | 18:30 às 21:30 | 1200h \| 3 módulos | R\$ 995.76  | Idade mín.: 16 |
+| Curso | Início | Fim | Dias | Horário | Carga horária | Preço | Idade mín. |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [BÁSICO DE CORTE E COSTURA - SOBRAL - NOITE - 2027.12.8](https://cursos.ce.senac.br/produto/basico-de-corte-e-costura-sobral-noite-2027-12-8/) | Início: 11/01/2027 | Fim: 17/02/2027 | Dias: SEG TER QUA QUI SEX | 18:30 às 21:30 | 100h | R\$ 423,50 | Idade mín.: 17 |
+| [TÉCNICO EM SEGURANÇA DO TRABALHO - SOBRAL - NOITE - 2027.12.6 - MÓDULO I *](https://cursos.ce.senac.br/produto/tecnico-em-seguranca-do-trabalho-sobral-manha-2027-12-6-modulo-i/) | Início: 08/03/2027 | Fim: 22/08/2028 | Dias: SEG TER QUI SEX | 18:30 às 21:30 | 1200h \| 3 módulos | R\$ 1.270,08 | Idade mín.: 17 |
+| [ALFAIATARIA FEMININA (MODELAGEM TRIDIMENSIONAL E COSTURA) - SOBRAL - 2027.12.5](https://cursos.ce.senac.br/produto/alfaiataria-feminina-modelagem-tridimensional-e-costura-sobral-2027-12-5/) | Início: 18/01/2027 | Fim: 16/02/2027 | Dias: SEG TER QUA QUI | 18:30 às 21:30 | 60h | R\$ 420,00 | Idade mín.: 18 |
+| [INFORMÁTICA BÁSICA - SOBRAL - NOITE - 2027.12.4](https://cursos.ce.senac.br/produto/informatica-basica-sobral-noite-2027-12-4/) | Início: 11/01/2027 | Fim: 22/02/2027 | Dias: SEG QUA SEX | 18:00 às 21:10 | 66h | R\$ 185,50 | Idade mín.: 13 |
+| [INFORMÁTICA BÁSICA - SOBRAL - TARDE - 2027.12.3](https://cursos.ce.senac.br/produto/informatica-basica-sobral-tarde-2027-12-3/) | Início: 11/01/2027 | Fim: 02/02/2027 | Dias: SEG TER QUA QUI SEX | 13:30 às 17:00 | 66h | R\$ 185,50 | Idade mín.: 13 |
+| [CAKE DESIGN - SOBRAL - NOITE - 2027.12.2](https://cursos.ce.senac.br/produto/cake-design-sobral-noite-2027-12-2/) | Início: 18/01/2027 | Fim: 29/01/2027 | Dias: SEG TER QUA QUI SEX | 18:00 às 21:00 | 40h | R\$ 266,00 | Idade mín.: 16 |
+| [TÉCNICO EM ÓPTICA - SOBRAL - NOITE - 2027.12.1 - MÓDULO I*](https://cursos.ce.senac.br/produto/tecnico-em-optica-sobral-noite-2027-12-1-modulo-i/) | Início: 18/01/2027 | Fim: 24/03/2028 | Dias: SEG TER QUA QUI SEX | 18:30 às 21:30 | 1200h \| 3 módulos | R\$ 995,76 | Idade mín.: 16 |
 
 ## BÁSICO DE CORTE E COSTURA - SOBRAL - NOITE - 2027.12.8
 
@@ -55,13 +55,13 @@ Catálogo consultado em [Senac Ceará](https://cursos.ce.senac.br/unidade/senac-
 > > [!warning]- Mais informações
 > > Informamos que este curso só ocorrerá se for atingido o número mínimo de alunos por turma. Caso precise de maiores informações, ligue para (85) 3270 5400 ou envie mensagem para o WhatsApp (85) 9 9191 3667.
 
-## TÉCNICO EM SEGURANÇA DO TRABALHO - SOBRAL - MANHÃ - 2027.12.6 - MÓDULO I *
+## TÉCNICO EM SEGURANÇA DO TRABALHO - SOBRAL - NOITE - 2027.12.6 - MÓDULO I *
 
 [Abrir página do curso](https://cursos.ce.senac.br/produto/tecnico-em-seguranca-do-trabalho-sobral-manha-2027-12-6-modulo-i/)
 
-> [!info] 18/01/2027 a 24/03/2028 · 1200h | 3 módulos
-> **Horário:** SEG TER QUA QUI SEX · 08:00 às 11:30
-> **Preço:** ~~R\$ 1.270,08~~ **R\$ 635,04** (até 12x de R\$ 52,92)
+> [!info] 08/03/2027 a 22/08/2028 · 1200h | 3 módulos
+> **Horário:** SEG TER QUI SEX · 18:30 às 21:30
+> **Preço:** **R\$ 1.270,08** (até 12x de R\$ 105,84)
 > **Requisitos:** Idade mínima: 17 anos e cursando o 2º ano do Ensino Médio.
 >
 > > [!abstract]+ Descrição
@@ -89,7 +89,7 @@ Catálogo consultado em [Senac Ceará](https://cursos.ce.senac.br/unidade/senac-
 > > Cartão de Débito em até 1x de R\$ 1.270,08
 > > Cartão de Crédito em até 12x de R\$ 105,84
 > > Recorrência de Cartão em até 12x de R\$ 105,84 (Para esta forma de pagamento, entre em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
-> > Boleto em até 10x de R\$ 127,01 (Para esta forma de pagamento, entre em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
+> > Boleto em até 1x de R\$ 1.270,08 (Para esta forma de pagamento, entre em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
 > > Depósito Bancário em até 1x de R\$ 1.270,08 (Para esta forma de pagamento, entre em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
 > > Módulo 2 – R\$ 999,60 – Pagamento no ato da rematrícula (Para mais informações sobre as formas de pagamento, entre em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
 > > Módulo 3 – R\$ 1.265,32 – Pagamento no ato da rematrícula (Para mais informações sobre as formas de pagamento, entre em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)

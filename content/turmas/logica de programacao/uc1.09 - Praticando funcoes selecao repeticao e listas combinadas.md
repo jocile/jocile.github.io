@@ -1,7 +1,7 @@
 ---
 title: "uc1.09 - Praticando funções: seleção, repetição e listas combinadas"
-date: 2026-12-08
-draft: true
+date: 2026-12-09
+draft: false
 tags:
   - logica/aulas/uc1
   - python/funcoes

@@ -1,7 +1,7 @@
 ---
 title: "uc1.08 - Funções: procedimentos, parâmetros e retorno"
 date: 2026-12-07
-draft: true
+draft: false
 tags:
   - logica/aulas/uc1
   - python/funcoes
