@@ -1,7 +1,7 @@
 ---
 title: "uc1.10 - Desafio do sistema bancário: saldo de transações"
-date: 2026-12-10
-draft: true
+date: 2026-12-11
+draft: false
 tags:
   - logica/aulas/uc1
   - python/funcoes

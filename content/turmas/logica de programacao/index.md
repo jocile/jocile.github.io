@@ -35,8 +35,9 @@ SORT aula ASC-->
 | 5    | December 02, 2026 | [[uc1.05 - Estruturas de repeticao]]                                                                   |
 | 6    | December 03, 2026 | [[uc1.06 - Listas com repeticao]]                                                                         |
 | 7    | December 04, 2026 | [[uc1.07 - Pesquisa ordenacao e fechamento do boletim]]                             |
-| 8    | December 07, 2026 | [[uc1.08 - Funcoes procedimentos parametros e retorno]]                             |
-| 9    | December 09, 2026 | [[uc1.09 - Praticando funcoes selecao repeticao e listas combinadas]] |
+| 8    | December 09, 2026 | [[uc1.08 - Funcoes procedimentos parametros e retorno]]                             |
+| 9    | December 10, 2026 | [[uc1.09 - Praticando funcoes selecao repeticao e listas combinadas]] |
+| 10   | December 11, 2026 | [[uc1.10 - Desafio do sistema bancario saldo de transacoes]]                   |
 
 <!-- SerializedQuery END -->
 

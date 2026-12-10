@@ -242,6 +242,8 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Para mais exemplo
 > ```
 >
 > As duas listas são **paralelas**: o aluno de `nomes[2]` é o dono da nota `notas[2]`.
+>
+> > [!success] Solução no [Google Colab](https://colab.research.google.com/drive/1ILE7llk1jMgZUJfJdYTcmn2dXcYdABdX?usp=sharing)
 
 ## Exercícios para treinar
 

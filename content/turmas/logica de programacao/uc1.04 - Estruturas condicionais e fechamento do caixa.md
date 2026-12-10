@@ -332,6 +332,8 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Em pares (piloto 
 >     print("Total a pagar:", round(total, 2))
 >     print("Troco:", round(pago - total, 2))
 > ```
+>
+> > [!success] Solução no [Google Colab](https://colab.research.google.com/drive/1n69SE2CgNSEFPdo-6SqVEpNinpi2r6qV?usp=sharing)
 
 > [!todo] Nível 3: forma de pagamento
 > Peça também a **forma de pagamento** (`dinheiro` ou `cartao`). No cartão, o programa só confirma o valor cobrado, sem troco. Em dinheiro, calcula o troco ou mostra quanto falta. Use `elif` ou condições encadeadas.

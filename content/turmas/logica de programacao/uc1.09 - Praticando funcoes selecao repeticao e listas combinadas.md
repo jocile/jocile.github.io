@@ -1,6 +1,6 @@
 ---
 title: "uc1.09 - Praticando funções: seleção, repetição e listas combinadas"
-date: 2026-12-09
+date: 2026-12-10
 draft: false
 tags:
   - logica/aulas/uc1
@@ -297,6 +297,8 @@ Use esta lista para avaliar uma função, a sua ou a de outro grupo:
 > ```
 >
 > Se as funções estiverem certas, todas as linhas mostram `OK`.
+>
+> > [!success] Solução no [Google Colab](https://colab.research.google.com/drive/1a7zHmTwsPuPRRd4W7bp2bsnIVsffLEuS?usp=sharing)
 
 ## Desafio do grupo (opcional): perfil da turma
 

@@ -1,7 +1,7 @@
 ---
 title: "uc1.11 - Registros com dicionários: criando contas"
-date: 2026-12-11
-draft: true
+date: 2026-12-14
+draft: false
 tags:
   - logica/aulas/uc1
   - python/dicionarios

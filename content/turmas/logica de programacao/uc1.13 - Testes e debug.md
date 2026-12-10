@@ -1,6 +1,6 @@
 ---
 title: uc1.13 - Testes e debug
-date: 2026-12-15
+date: 2026-12-16
 draft: true
 tags:
   - logica/aulas/uc1

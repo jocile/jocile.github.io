@@ -314,6 +314,8 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo níve
 
 > [!todo] Nível 3: aprovados e notas válidas
 > Acrescente ao programa: a quantidade de **aprovados** (nota 7 ou mais) e a **validação de cada nota** (só vale de 0 a 10; se for inválida, peça de novo a mesma nota).
+>
+> > [!success] Solução no [Google Colab](https://colab.research.google.com/drive/1TUHE6j7yAAdoyY67ycKJoiKDpEl6y8cJ?usp=sharing)
 
 Depois, **troque de código com um colega** e faça o teste de mesa do programa dele com 3 notas. Procure também algum risco de **laço infinito**.
 

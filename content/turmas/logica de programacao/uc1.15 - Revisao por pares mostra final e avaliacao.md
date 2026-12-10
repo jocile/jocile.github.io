@@ -1,6 +1,6 @@
 ---
 title: uc1.15 - Revisão por pares, mostra final e avaliação
-date: 2026-12-17
+date: 2026-12-18
 draft: true
 tags:
   - logica/aulas/uc1

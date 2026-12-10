@@ -177,6 +177,8 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo níve
 
 > [!todo] Nível 3: pedido com dois itens
 > Peça o **nome do cliente** e o preço e a quantidade de **dois itens**. Mostre uma linha com o nome do cliente e o total. Use nomes claros e uma constante para um valor que não muda.
+>
+> > [!success] Solução no [Google Colab](https://colab.research.google.com/drive/1piPXObq7G0uDQSJztDsnxQl4S8sPodqP?usp=sharing)
 
 Depois, troque de programa com um colega: **preveja a saída** do programa dele para o pedido A (preço 6.50 e quantidade 2), execute e compare com o cálculo que você fez em papel.
 

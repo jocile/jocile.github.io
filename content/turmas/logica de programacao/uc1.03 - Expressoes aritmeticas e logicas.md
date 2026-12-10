@@ -248,6 +248,8 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo níve
 
 > [!todo] Nível 3: três itens e taxa de serviço
 > Acrescente um terceiro item e uma **taxa de serviço de 10%**, guardada em uma constante (`TAXA_SERVICO = 0.10`). Mostre o total arredondado com `round(total, 2)`.
+>
+> > [!success] Solução no Colab [aula3.ipynb - Colab](https://colab.research.google.com/drive/1LzEVWxX_v41uaFRv2DW5bagCEOttmHlp?usp=sharing)
 
 Depois, compare o resultado do programa com os cálculos que você fez em papel na aula 2 e anote o que mudou.
 

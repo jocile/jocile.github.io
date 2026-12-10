@@ -244,6 +244,8 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Em duplas (piloto
 > ```
 >
 > Com esta lista, o `2` (primeiro) e o `44` (último) são achados na sequencial com 1 e 15 comparações. O `23` (meio) é achado na binária em 1 comparação.
+>
+> > [!success] Solução no [Google Colab](https://colab.research.google.com/drive/1tj0BmDrnNwgxDZRoIANGouq68m_6W_uz?usp=sharing)
 
 ### Apresentação do boletim
 

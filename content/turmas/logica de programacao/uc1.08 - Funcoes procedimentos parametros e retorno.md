@@ -1,6 +1,6 @@
 ---
 title: "uc1.08 - Funções: procedimentos, parâmetros e retorno"
-date: 2026-12-07
+date: 2026-12-09
 draft: false
 tags:
   - logica/aulas/uc1
@@ -306,6 +306,8 @@ Use o notebook da aula no Google Colab ([[Python com Colab]]). Comece pelo níve
 > ```
 >
 > A saída é `7.0`, `8.0` e `2`.
+>
+> > [!success] Solução no [Google Colab](https://colab.research.google.com/drive/1kLz3B1id_z6niaGvmzbPStRNIg5RSBlo?usp=sharing)
 
 ## Exercícios para treinar
 
