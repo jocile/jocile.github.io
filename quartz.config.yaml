@@ -182,6 +182,9 @@ plugins:
     layout:
       position: right
       priority: 50
+  # Vem do GitHub de propósito: o pacote npm @quartz-community/article-title 0.1.0
+  # foi publicado sem o componente ArticleTitle e o build pula o plugin.
+  # A versão fica fixada no quartz.lock.json.
   - source: github:quartz-community/article-title
     enabled: true
     layout:

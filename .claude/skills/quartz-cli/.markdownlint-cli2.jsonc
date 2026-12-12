@@ -1,0 +1,12 @@
+{
+  // Regras do markdownlint para os arquivos desta skill.
+  // Rodar da raiz do repo: npx markdownlint-cli2 ".claude/skills/quartz-cli/**/*.md"
+  "config": {
+    "default": true,
+    // A description do frontmatter precisa ficar numa linha só, e quebrar
+    // parágrafos em 80 colunas não muda nada para quem lê a skill.
+    "MD013": false,
+    // Tabelas no estilo "|---|" sem alinhamento de colunas são intencionais.
+    "MD060": false
+  }
+}
