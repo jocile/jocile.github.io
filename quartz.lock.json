@@ -7,17 +7,11 @@
       "commit": "87499a64e8b9af69bfce23dd5985a33176b14b5e",
       "installedAt": "2026-12-12T20:56:00.147Z"
     },
-    "fonts": {
-      "source": "github:quartz-community/fonts",
-      "resolved": "https://github.com/quartz-community/fonts.git",
-      "commit": "d8b9a648af8fe07576f04e5c5671f21b97243237",
-      "installedAt": "2026-07-24T14:19:19.033Z"
-    },
     "obsidian-plugin-excalidraw": {
       "source": "github:quartz-community/obsidian-plugin-excalidraw",
       "resolved": "https://github.com/quartz-community/obsidian-plugin-excalidraw.git",
-      "commit": "2ec57cdad9555dc0b04b51615fa36c01430dbd89",
-      "installedAt": "2026-07-24T14:19:19.184Z"
+      "commit": "02d4839a04020032f75cb6aa64a1eb8d7726cc90",
+      "installedAt": "2026-12-12T21:59:49.276Z"
     }
   }
 }
