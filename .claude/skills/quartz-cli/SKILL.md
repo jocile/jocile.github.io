@@ -60,8 +60,9 @@ Avisos conhecidos e aceitos neste projeto (não são problemas):
 
 - `@quartz-community/footer: unknown option "links.GitHub Community"` — falso positivo:
   `links` aceita qualquer rótulo, e o link aparece no rodapé.
-- `@quartz-themes/core: no enabled field` — o tema `tech001` está desligado de propósito;
-  ligá-lo muda a aparência do site, então só com pedido do usuário.
+- O tema `@quartz-themes/core` (`tech001`) está com `enabled: false` de propósito: testado em
+  2026-12-12, ele troca a paleta creme/vinho e tira as cores dos callouts. Só ligue com
+  pedido do usuário.
 
 ### Deploy quebrado
 

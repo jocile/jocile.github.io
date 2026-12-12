@@ -276,7 +276,10 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
+  # Desligado de propósito: o tema sobrescreve a paleta creme/vinho do
+  # configuration.theme e tira as cores dos callouts. Testado em 2026-12-12.
   - source: "@quartz-themes/core"
+    enabled: false
     options:
       theme: "tech001"
       mode: "both"
