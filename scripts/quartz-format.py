@@ -3,22 +3,22 @@
 quartz-format.py — Formata notas Obsidian para publicação com Quartz v5
 
 Uso:
-    python quartz-format.py <diretório> [opções]
+    python scripts/quartz-format.py <diretório> [opções]
 
     # Ver o que seria feito (sem alterar nada)
-    python quartz-format.py content/ --dry-run
+    python scripts/quartz-format.py content/ --dry-run
 
     # Formatar todas as notas (com backup)
-    python quartz-format.py content/ --backup
+    python scripts/quartz-format.py content/ --backup
 
     # Formatar recursivamente e gerar relatório
-    python quartz-format.py content/ --recursive --report relatorio.md
+    python scripts/quartz-format.py content/ --recursive --report relatorio.md
 
     # Gravar saída em outra pasta (não sobrescreve os originais)
-    python quartz-format.py content/ --output content-formatado/
+    python scripts/quartz-format.py content/ --output content-formatado/
 
     # Marcar rascunhos suspeitos automaticamente
-    python quartz-format.py content/ --auto-drafts --dry-run
+    python scripts/quartz-format.py content/ --auto-drafts --dry-run
 
     Opções disponíveis:
 
@@ -335,7 +335,7 @@ class NoteFormatter:
             if self.backup and out_path == path:
                 shutil.copy2(path, path.with_suffix(".md.bak"))
 
-            out_path.write_text(new_content, encoding="utf-8")
+            out_path.write_text(new_content, encoding="utf-8", newline="\n")
 
         if not result["changes"]:
             result["skipped"] = True
@@ -395,10 +395,10 @@ def main() -> None:
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Exemplos:
-  python quartz-format.py content/ --dry-run
-  python quartz-format.py content/ --backup --recursive --report relatorio.md
-  python quartz-format.py content/ --output content-formatado/
-  python quartz-format.py content/ --auto-drafts
+  python scripts/quartz-format.py content/ --dry-run
+  python scripts/quartz-format.py content/ --backup --recursive --report relatorio.md
+  python scripts/quartz-format.py content/ --output content-formatado/
+  python scripts/quartz-format.py content/ --auto-drafts
         """,
     )
     parser.add_argument("directory",     help="Diretório com as notas .md")
@@ -457,7 +457,7 @@ Exemplos:
 
     if args.report:
         report_path = Path(args.report)
-        report_path.write_text(format_report(all_results, args.dry_run), encoding="utf-8")
+        report_path.write_text(format_report(all_results, args.dry_run), encoding="utf-8", newline="\n")
         print(f"📄 Relatório salvo em: {report_path}")
 
 

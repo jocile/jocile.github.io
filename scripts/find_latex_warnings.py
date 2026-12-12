@@ -9,7 +9,7 @@ from pathlib import Path
 from collections import defaultdict
 
 CONTENT_DIR = Path("content")
-OUTPUT_FILE = Path("latex_warnings.md")
+OUTPUT_FILE = Path("scripts/latex_warnings.md")
 
 # Caracteres acentuados e especiais que geram warnings no KaTeX
 ACCENTED_CHARS = {
@@ -162,11 +162,13 @@ def main():
             lines.append("")
 
     # Salva o arquivo
-    OUTPUT_FILE.write_text("\n".join(lines), encoding="utf-8")
+    OUTPUT_FILE.write_text("\n".join(lines), encoding="utf-8", newline="\n")
     print(f"\nRelatório salvo em: {OUTPUT_FILE}")
     print(f"  → {len(results)} arquivo(s) com {total_warnings} aviso(s) encontrado(s).")
 
 
 if __name__ == "__main__":
+    # Executa a partir da raiz do repositório, de onde quer que o script seja chamado
+    os.chdir(Path(__file__).resolve().parent.parent)
     main()
 

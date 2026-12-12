@@ -3,6 +3,7 @@ Script para corrigir avisos de LaTeX no Quartz.
 Escapa o símbolo $ usado como moeda (R$ e $) fora de blocos de código.
 """
 
+import os
 import re
 from pathlib import Path
 
@@ -175,7 +176,7 @@ def main():
             continue
 
         # Salvar arquivo corrigido
-        filepath.write_text(fixed_text, encoding='utf-8')
+        filepath.write_text(fixed_text, encoding='utf-8', newline="\n")
         total_files_fixed += 1
         total_changes += changes
         fixed.append((str(filepath), changes))
@@ -205,8 +206,10 @@ def main():
     print(f"  Resumo: {total_files_fixed} arquivos corrigidos, {total_changes} alterações")
     print("=" * 60)
     print()
-    print("Execute 'python find_latex_warnings.py' para verificar os avisos restantes.")
+    print("Execute 'python scripts/find_latex_warnings.py' para verificar os avisos restantes.")
 
 
 if __name__ == "__main__":
+    # Executa a partir da raiz do repositório, de onde quer que o script seja chamado
+    os.chdir(Path(__file__).resolve().parent.parent)
     main()
