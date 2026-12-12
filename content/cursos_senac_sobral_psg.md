@@ -48,7 +48,7 @@ coletado_em: "2026-12-10 14:49"
 
 ![[curso-manicure.jpg]]
 
-> [!info] 11/01/2027 a 22/01/2027 · 07:30 - 11:00 · 40h
+> [!info] 11/01/2027 a 22/01/2027 · 08:30 - 11:30 · 40h
 > **Categoria:** Serviços
 > **Prazos:** Inscrições abertas · inscrição e documentos até 10/01/2027
 > **Oferta:** 20 vagas · Segunda a sexta

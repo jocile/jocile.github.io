@@ -20,8 +20,10 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          # fetch-depth: 0  # Descomente apenas se usar datas de modificação via git log (Quartz GitDate plugin)
-          fetch-depth: 1    # Apenas o commit mais recente — muito mais rápido em repos com histórico longo
+          # Histórico completo: o plugin created-modified-date usa o git como fonte de data
+          # (prioridade frontmatter → git → filesystem). Com fetch-depth: 1 todas as notas
+          # sem data no frontmatter receberiam a data do último commit.
+          fetch-depth: 0
 
       - uses: actions/setup-node@v7
         with:
