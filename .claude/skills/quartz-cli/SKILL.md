@@ -66,12 +66,34 @@ Investigue antes de mexer em qualquer coisa — reenviar tudo raramente resolve.
    gh run view <id> -R jocile/jocile.github.io --log-failed
    ```
 
-2. **Compare config e lockfile.** O CI usa o hash do `quartz.lock.json` como chave do cache de
+2. **Leia o log de instalação de plugins, mesmo com o job verde.** Na CLI 5.0, um plugin que
+   falha ao instalar vira só aviso: o passo termina com código 0, o `--log-failed` não mostra
+   nada e o site sai com a versão antiga do plugin (ou sem ele). Procure a falha no log completo:
+
+   ```powershell
+   gh run view <id> -R jocile/jocile.github.io --log | Select-String "Cache (restored|not found)|cloning|updating to|failed|Installed \d+ plugin"
+   ```
+
+   - O esperado é `✓ Installed N plugin(s)`; `Installed N plugin(s), M failed` é problema.
+   - `updating to <commit>` seguido de `failed to update` indica uma pasta vinda de cache
+     antigo: o Quartz 5.0 faz `git fetch --depth 1` + `reset --hard <pin>`, e o pin não é
+     baixado. Por isso o `deploy.yml` usa só cache exato (`plugins-v2-<hash do lockfile>`, sem
+     `restore-keys`) — não reintroduza o `restore-keys`. Se o cache salvo estiver estragado,
+     troque o prefixo da chave (`v3`) para descartá-lo.
+   - Se o passo "Install Quartz plugins" aparecer como pulado, houve cache exato: confira o
+     log do deploy anterior que salvou essa chave.
+
+   Rode essa checagem também depois de qualquer push que altere o `quartz.lock.json`.
+
+3. **Compare config e lockfile.** O CI usa o hash do `quartz.lock.json` como chave do cache de
    plugins e pula a instalação quando acha cache. Um plugin ativo no `quartz.config.yaml` que
    não está no lockfile pode nunca ser instalado no CI. Para cada `source: github:...` ativo no
    config, procure o nome no lockfile; se faltar, a correção é
    `npx quartz plugin install --from-config` (altera o lockfile — siga o roteiro de plugins abaixo).
-3. **Reproduza localmente** com a checagem de build acima.
+   Não troque a fonte do `article-title` para o pacote npm: a versão 0.1.0 publicada não tem
+   o componente `ArticleTitle` (há um comentário no config explicando).
+4. **Reproduza localmente** com a checagem de build acima, usando `$env:CI = "1"` antes do build
+   para que falhas de plugin se comportem como no CI.
 
 ### Plugins
 
