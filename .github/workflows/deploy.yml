@@ -35,9 +35,12 @@ jobs:
         uses: actions/cache@v6
         with:
           path: .quartz/plugins
-          key: ${{ runner.os }}-plugins-${{ hashFiles('quartz.lock.json') }}
-          restore-keys: |
-            ${{ runner.os }}-plugins-
+          # Só cache exato, sem restore-keys: uma pasta de plugin vinda de um cache antigo
+          # faz o Quartz 5.0 tentar "atualizar" com `git fetch --depth 1` + `reset --hard <pin>`,
+          # que falha (o pin não é baixado) e mantém a versão antiga sem erro.
+          # Sem cache, o plugin é clonado direto no commit fixado.
+          # "v2" descarta o cache salvo com o article-title desatualizado (dez/2026).
+          key: ${{ runner.os }}-plugins-v2-${{ hashFiles('quartz.lock.json') }}
 
       - name: Install Dependencies
         run: npm ci
