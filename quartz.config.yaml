@@ -47,6 +47,9 @@ configuration:
   contentIndex:
     enableSiteMap: true
     enableRSS: true
+  # Só publica anexos que páginas publicadas usam: arquivos usados apenas por
+  # notas de private/ ou rascunhos não vão para o site.
+  publishAssets: "referenced"
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
