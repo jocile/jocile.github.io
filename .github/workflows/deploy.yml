@@ -27,7 +27,7 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: 24  # Active LTS em 2026
+          node-version-file: .node-version  # mesma versão do Node local (nvm)
           cache: "npm"      # Cache integrado do setup-node — substitui o passo separado de cache ~/.npm
 
       - name: Cache Quartz plugins
