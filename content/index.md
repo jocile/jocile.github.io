@@ -16,23 +16,23 @@ cssclasses:
 
 >[!info] 🔭 Sou o [[professor Jocile - antigo|professor 🎓 Jocilé]] e atualmente estou em treinamento como [[Analista de Dados]] e [[Engenheiro de Agentes de IA]] e sou instrutor de programação no [Senac Ceará](https://www.fecomercio-ce.com.br/senacce/)
 
-- [📖 Teologia - Páginas de estudos bíblicos](teologia/index)
-- [[Formacao/index|🎓 Minha Formação]]
-- [🗃 projetos - com exercícios e materiais de aulas](projetos/index)
-- [[notas/index|📄 notas - Minhas anotações sobre tecnologia]]
+## Para alunos
+
+<a class="internal-link" href="/turmas/logica-de-programacao/"><button style="font-size: 14px; padding: 12px 20px; border-radius: 8px; border: none; cursor: pointer; background: var(--secondary); font-weight: 600; color: var(--light);">👨‍💻 Turma atual: Lógica de programação</button></a>
+
 - [[turmas/index|🧑‍💼 Minhas turmas]] nos cursos do 🏫 [SENAC CE](https://psg.ce.senac.br/oportunidades/)
-- [📚Blog de aulas passadas](https://jocile.github.io/site/blog/)
-- [🌐 Navegue pelos Tópicos](/tags/).
-- [💼 Oportunidades de trabalho](vagas/index)
+- 🗓 Próximas turmas: [[cursos_senac_sobral#INFORMÁTICA BÁSICA - SOBRAL - NOITE - 2027.12.4|💻 Informática básica]] e [[cursos_senac_sobral_psg#Assistente de Tecnologias da Informação|👨‍💻 Assistente de Tecnologias da Informação]]
 - [🎓 Cursos presenciais no Senac em Sobral](cursos_senac_sobral) e [[cursos_senac_sobral_psg|gratuitos PSG]]
+- [📚 Blog de aulas passadas](https://jocile.github.io/site/blog/)
 
-## Turma atual
+## Sobre mim
 
-<a class="internal-link" href="/turmas/logica-de-programacao/"><button style="font-size: 14px; padding: 12px 20px; border-radius: 8px; border: none; cursor: pointer; background: var(--text-accent); font-weight: 600; color: var(--text-on-accent);">👨‍💻 Lógica de programação</button></a>
-
-## Próximas turmas
-
-[[cursos_senac_sobral#INFORMÁTICA BÁSICA - SOBRAL - NOITE - 2027.12.4|💻 INFORMÁTICA BÁSICA]] | [[cursos_senac_sobral_psg#Assistente de Tecnologias da Informação|👨‍💻 Assistente de Tecnologias da Informação]] 
+- [[Formacao/index|🎓 Minha formação]]
+- [🗃 Projetos, com exercícios e materiais de aulas](projetos/index)
+- [[notas/index|📄 Notas sobre tecnologia]]
+- [💼 Oportunidades de trabalho](vagas/index)
+- [📖 Teologia: páginas de estudos bíblicos](teologia/index)
+- [🌐 Navegue pelos tópicos](/tags/)
 
 ## Atualizações
 

@@ -21,7 +21,7 @@ conteúdo. Nada no código do Quartz, para sobreviver aos upgrades.
 | 3 | Links sem "pílula" no texto | custom.scss | 10 min | feito |
 | 4 | Callouts nas cores da paleta | custom.scss | 15 min | feito |
 | 5 | Cards de "Atualizações" | conteúdo e custom.scss | 20 min | feito |
-| 6 | Hierarquia da página inicial | conteúdo | 20 min | pendente |
+| 6 | Hierarquia da página inicial | conteúdo e custom.scss | 20 min | feito |
 | 7 | Conferir e publicar | git | 10 min | pendente |
 
 Os passos 0 a 4 estão no branch `design` (commit de 2026-12-14), conferidos no preview nos
@@ -273,6 +273,13 @@ igual nos dois modos do site, troque por `var(--secondary)` e `var(--light)`:
 ```
 
 **Conferir:** um aluno chegando pelo celular acha a turma atual sem rolar a página.
+
+**Feito (2026-12-14).** O botão abre a seção "Para alunos" com o texto "Turma atual: Lógica de
+programação". "Próximas turmas" virou item dessa lista, e Teologia e Tópicos foram para "Sobre
+mim". Na primeira conferência a 375 px, o botão ficou cortado no pé da tela: o avatar
+flutuando à esquerda espremia o callout numa coluna estreita e alta. Uma regra
+`@media (max-width: 600px)` em `custom.scss` centraliza o avatar (110 px) acima do callout.
+Com isso, o botão aparece na primeira tela.
 
 ## Passo 7: conferir e publicar
 

@@ -18,6 +18,18 @@
   justify-content: center;
 }
 
+/* No celular o avatar flutuando espremia o callout ao lado numa coluna estreita e alta,
+   empurrando "Para alunos" para fora da primeira tela: lá ele fica centralizado e menor. */
+@media (max-width: 600px) {
+  .avatar-container {
+    float: none;
+    display: flex;
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 0.5rem;
+  }
+}
+
 /* Zera margens/paddings de tags extras geradas pelo Markdown (<p>, <picture>, <img>) */
 .avatar-container p,
 .avatar-container picture,
