@@ -269,3 +269,67 @@
 		--cards-columns: repeat(8, minmax(0, 1fr));
 	}
 }
+
+/* =========== Links no texto: sublinhado em vez de fundo =========== */
+article a.internal:not(.tag-link),
+article a.external {
+  background-color: transparent;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in srgb, var(--secondary) 40%, transparent);
+  transition: text-decoration-color 0.2s ease, background-color 0.2s ease;
+
+  &:hover {
+    color: var(--secondary); /* não troca para o tertiary, que tem pouco contraste */
+    text-decoration-color: var(--secondary);
+    background-color: var(--highlight);
+  }
+}
+
+/* =========== Callouts na paleta do site =========== */
+.callout {
+  &[data-callout="info"],
+  &[data-callout="abstract"],
+  &[data-callout="note"],
+  &[data-callout="todo"] {
+    --color: #2f5d7c; /* azul-petróleo */
+    --border: #2f5d7c44;
+    --bg: #2f5d7c0d;
+  }
+  &[data-callout="tip"],
+  &[data-callout="success"] {
+    --color: #5e6b2e; /* verde-oliva */
+    --border: #5e6b2e44;
+    --bg: #5e6b2e10;
+  }
+  &[data-callout="warning"],
+  &[data-callout="question"] {
+    --color: #9a5b13; /* âmbar */
+    --border: #9a5b1344;
+    --bg: #9a5b1310;
+  }
+}
+
+:root[saved-theme="dark"] .callout {
+  &[data-callout="info"],
+  &[data-callout="abstract"],
+  &[data-callout="note"],
+  &[data-callout="todo"] {
+    --color: #8fb3cc;
+    --border: #8fb3cc44;
+    --bg: #8fb3cc12;
+  }
+  &[data-callout="tip"],
+  &[data-callout="success"] {
+    --color: #a7b56a;
+    --border: #a7b56a44;
+    --bg: #a7b56a12;
+  }
+  &[data-callout="warning"],
+  &[data-callout="question"] {
+    --color: #c9a24a;
+    --border: #c9a24a44;
+    --bg: #c9a24a12;
+  }
+}

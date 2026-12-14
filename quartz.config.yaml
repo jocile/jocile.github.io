@@ -25,23 +25,23 @@ configuration:
       lightMode:
         light: "#f9f6f0" # Fundo da página principal
         lightgray: "#e5e0d8" # Bordas e divisores
-        gray: "#8c827a" # Subtítulos e datas
+        gray: "#6f655d" # Subtítulos e datas (5,3:1 sobre o creme)
         darkgray: "#2c2a29" # Texto principal
         dark: "#1a1817" # Títulos (H1, H2)
-        secondary: "#8b263e" # Links e nós do gráfico
+        secondary: "#2f5d7c" # Links e nós do gráfico: azul-petróleo (6,5:1)
         tertiary: "#d4a373" # Hover em links
-        highlight: "rgba(212, 163, 115, 0.15)" # Fundo de destaques/tags
+        highlight: "rgba(47, 93, 124, 0.10)" # Fundo de destaques/tags
         textHighlight: "#d4d4d4"
       darkMode:
-        light: "#161618"
-        lightgray: "#555555"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: "#393639"
-        textHighlight: "#4e4e4e"
+        light: "#1c1715" # Fundo: marrom quase preto
+        lightgray: "#3a312d" # Bordas e divisores
+        gray: "#9c9189" # Datas (5,8:1)
+        darkgray: "#e3dad2" # Texto principal (12,9:1)
+        dark: "#f4eee8" # Títulos
+        secondary: "#8fb3cc" # Links: azul-aço clareado (8,0:1)
+        tertiary: "#d4a373" # Detalhes, o mesmo do claro (7,9:1)
+        highlight: "rgba(143, 179, 204, 0.12)" # Fundo de destaques/tags
+        textHighlight: "#34495a"
   links:
     markdownLinkResolution: shortest
   contentIndex:
