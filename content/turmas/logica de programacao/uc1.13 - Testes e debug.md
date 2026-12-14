@@ -1,7 +1,7 @@
 ---
 title: uc1.13 - Testes e debug
 date: 2026-12-16
-draft: true
+draft: false
 tags:
   - logica/aulas/uc1
   - python/testes

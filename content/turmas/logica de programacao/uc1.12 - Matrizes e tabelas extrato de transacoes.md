@@ -1,7 +1,7 @@
 ---
 title: "uc1.12 - Matrizes e tabelas: extrato de transações"
 date: 2026-12-15
-draft: true
+draft: false
 tags:
   - logica/aulas/uc1
   - python/matrizes

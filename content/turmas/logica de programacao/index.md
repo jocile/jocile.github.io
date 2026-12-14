@@ -38,6 +38,9 @@ SORT aula ASC-->
 | 8    | December 09, 2026 | [[uc1.08 - Funcoes procedimentos parametros e retorno]]                             |
 | 9    | December 10, 2026 | [[uc1.09 - Praticando funcoes selecao repeticao e listas combinadas]] |
 | 10   | December 11, 2026 | [[uc1.10 - Desafio do sistema bancario saldo de transacoes]]                   |
+| 11   | December 14, 2026 | [[uc1.11 - Registros com dicionarios criando contas]]                                 |
+| 12   | December 15, 2026 | [[uc1.12 - Matrizes e tabelas extrato de transacoes]]                                 |
+| 13   | December 16, 2026 | [[uc1.13 - Testes e debug]]                                                                                     |
 
 <!-- SerializedQuery END -->
 
