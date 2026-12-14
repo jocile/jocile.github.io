@@ -326,7 +326,8 @@ article a.external {
   &[data-callout="info"],
   &[data-callout="abstract"],
   &[data-callout="note"],
-  &[data-callout="todo"] {
+  &[data-callout="todo"],
+  &[data-callout="nota"] {
     --color: #2f5d7c; /* azul-petróleo */
     --border: #2f5d7c44;
     --bg: #2f5d7c0d;
@@ -349,7 +350,8 @@ article a.external {
   &[data-callout="info"],
   &[data-callout="abstract"],
   &[data-callout="note"],
-  &[data-callout="todo"] {
+  &[data-callout="todo"],
+  &[data-callout="nota"] {
     --color: #8fb3cc;
     --border: #8fb3cc44;
     --bg: #8fb3cc12;

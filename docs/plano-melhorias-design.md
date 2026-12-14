@@ -187,6 +187,10 @@ erro é uma convenção que ajuda os alunos.
 O `todo` entrou depois: "Em grupos de 3", na uc1.11, é um callout `todo`, e no Quartz ele
 divide a regra com `info`. Sem ele, o bloco ficava azul-ciano.
 
+Depois entrou também o `nota` (10 callouts `[!nota]`, em português, que o Quartz não conhece e
+pintava com o azul padrão `#448aff`). Os apelidos oficiais (`summary`, `check`, `done`,
+`important`, `cite` etc.) não precisam: o Quartz já os converte no tipo principal.
+
 **Conferir na aula uc1.11:** "Resumo da aula", "Em grupos de 3" e "Registro" em azul; dicas em
 verde-oliva; os tipos continuam distinguíveis entre si, nos dois modos.
 
