@@ -14,7 +14,7 @@ cssclasses:
 
 <span class="avatar-container">![[avatar.jpeg|150x150]]</span>
 
->[!info] 🔭 Sou o [[professor Jocile - antigo|professor 🎓 Jocilé]] e atualmente estou em treinamento como [[Analista de Dados]] e [[Engenheiro de Agentes de IA]] e sou instrutor de programação no [Senac Ceará](https://www.fecomercio-ce.com.br/senacce/)
+>[!info] 🔭 Sou o [[professor_Jocile|professor 🎓 Jocilé]] e atualmente estou em treinamento como [[Analista de Dados]] e [[Engenheiro de Agentes de IA]] e sou instrutor de programação no [Senac Ceará](https://www.fecomercio-ce.com.br/senacce/)
 
 ## Para alunos
 
