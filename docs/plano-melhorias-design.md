@@ -20,7 +20,7 @@ conteúdo. Nada no código do Quartz, para sobreviver aos upgrades.
 | 2 | Modo escuro com a identidade do site | config | 10 min | feito |
 | 3 | Links sem "pílula" no texto | custom.scss | 10 min | feito |
 | 4 | Callouts nas cores da paleta | custom.scss | 15 min | feito |
-| 5 | Cards de "Atualizações" | conteúdo e custom.scss | 20 min | pendente |
+| 5 | Cards de "Atualizações" | conteúdo e custom.scss | 20 min | feito |
 | 6 | Hierarquia da página inicial | conteúdo | 20 min | pendente |
 | 7 | Conferir e publicar | git | 10 min | pendente |
 
@@ -217,21 +217,30 @@ A seção vem de uma consulta Dataview serializada em `content/index.md`. Três 
 3. **Descrição vazia.** `cursos_senac_sobral_psg` mostra `-` no card. Um `description` no
    frontmatter resolve.
 
-4. **Variáveis do Obsidian.** O CSS de cards em `custom.scss` veio do Obsidian e usa
-   `--cards-padding`, `--cards-background`, `--background-modifier-border` e `--text-muted`,
-   que não existem no Quartz: os cards saem sem borda nem espaçamento. Defina-as com as
-   variáveis do Quartz, que já acompanham o modo:
+4. **Variáveis do Obsidian (feito).** O CSS de cards em `custom.scss` veio do Obsidian e usa
+   `--cards-padding`, `--cards-background`, `--background-modifier-border`, `--text-muted` e
+   outras que não existem no Quartz: os cards saíam sem borda, fundo nem espaçamento. Agora um
+   bloco `.cards, .list-cards { ... }` as define com as variáveis do Quartz (`--light`,
+   `--lightgray`, `--gray`), que já acompanham o modo. Detalhes:
 
-   ```scss
-   .cards {
-     --cards-padding: 1rem;
-     --cards-background: var(--light);
-     --cards-border-width: 1px;
-     --background-modifier-border: var(--lightgray);
-     --background-modifier-border-hover: var(--gray);
-     --text-muted: var(--gray);
-   }
+   - o bloco fica **antes** das classes `.cards-cols-N`: elas têm a mesma especificidade e
+     redefinem `--cards-columns`, então precisam vir depois para vencer;
+   - o padrão `--cards-columns` é de 2 colunas, usado no celular (abaixo de 400pt);
+   - os títulos dos cards ficam sem o sublinhado do passo 3 (`.cards td a.internal`).
+
+   Conferido nos dois modos e a 375 px. No preview, depois de mudar o `custom.scss`, recarregue
+   sem cache (Ctrl+Shift+R): o navegador pode manter o `index.css` antigo.
+
+5. **Título do card (feito).** O `title` no frontmatter não chega aos cards: `file.link`
+   serializa `[[arquivo]]` sem apelido, e o Quartz mostra o texto do link como está. A
+   primeira coluna da consulta passou a ser:
+
+   ```text
+   link(file.path, default(title, file.name)) AS "✨ Atualizações",
    ```
+
+   que serializa `[[arquivo\|Título]]` (o `\|` escapa a barra dentro da tabela; o Quartz lê
+   bem). O horário ficou em `"dd.MMMM - HH:mm"`.
 
 **Conferir:** cards com borda, títulos legíveis, horário de 24 h e nenhum `-` solto.
 

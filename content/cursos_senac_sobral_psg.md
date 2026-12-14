@@ -1,9 +1,11 @@
 ---
+title: Cursos presenciais gratuitos no Senac Sobral
+description: Oportunidade de cursos presenciais gratuitos no Senac Sobral
 tags:
-  - "senac"
-  - "psg"
-unidade: "Senac Sobral"
-coletado_em: "2026-12-10 14:49"
+  - senac
+  - psg
+unidade: Senac Sobral
+coletado_em: 2026-12-10 14:49
 ---
 
 # Cursos PSG do Senac Sobral

@@ -1,13 +1,14 @@
 ---
+title: Cursos presenciais no Senac Sobral
+description: Oportunidade de cursos presenciais no Senac Sobral
 tags:
-  - "senac"
-  - "cursos"
-unidade: "Senac Sobral"
-coletado_em: "2026-12-06 13:08"
+  - senac
+  - cursos
+unidade: Senac Sobral
+coletado_em: 2026-12-06 13:08
 cssclasses:
-  - "cards"
-  - "cards-cols-3"
-description: "Cursos presenciais no Senac Sobral"
+  - cards
+  - cards-cols-3
 ---
 
 # Cursos do Senac Sobral

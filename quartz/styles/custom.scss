@@ -32,7 +32,24 @@
 
 /* =========== Exibição de tabela em formato de cards =========== */
 
-.cards {  
+/* Variáveis que o CSS de cards (vindo do Obsidian) espera e o Quartz não define.
+   Mapeadas para as cores do Quartz, para acompanhar o modo claro/escuro.
+   Fica antes das classes .cards-cols-N, que redefinem --cards-columns. */
+.cards,
+.list-cards {
+	--cards-padding: 1rem;
+	--cards-background: color-mix(in srgb, var(--lightgray) 25%, var(--light));
+	--cards-border-width: 1px;
+	--cards-columns: repeat(2, minmax(0, 1fr)); /* celular; >= 400pt usa .cards-cols-N */
+	--cards-max-width: none;
+	--background-modifier-border: var(--lightgray);
+	--background-modifier-border-hover: var(--gray);
+	--text-muted: var(--gray);
+	--table-text-size: 1rem;
+	--bold-weight: 600;
+}
+
+.cards {
 	table {
 		--table-width: 100%;
 		--table-edge-cell-padding-first: calc(var(--cards-padding)/2);
@@ -285,6 +302,11 @@ article a.external {
     text-decoration-color: var(--secondary);
     background-color: var(--highlight);
   }
+}
+
+/* Nos cards o próprio card já indica o link: título sem sublinhado */
+.cards td a.internal {
+  text-decoration: none;
 }
 
 /* =========== Callouts na paleta do site =========== */
