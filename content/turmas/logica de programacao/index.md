@@ -41,6 +41,8 @@ SORT aula ASC-->
 | 11   | December 14, 2026 | [[uc1.11 - Registros com dicionarios criando contas]]                                 |
 | 12   | December 15, 2026 | [[uc1.12 - Matrizes e tabelas extrato de transacoes]]                                 |
 | 13   | December 16, 2026 | [[uc1.13 - Testes e debug]]                                                                                     |
+| 14   | December 17, 2026 | [[uc1.14 - Logica da programacao orientada a objetos]]                               |
+| 15   | December 18, 2026 | [[uc1.15 - Revisao por pares mostra final e avaliacao]]                             |
 
 <!-- SerializedQuery END -->
 

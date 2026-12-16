@@ -1,7 +1,7 @@
 ---
 title: uc1.14 - Lógica da programação orientada a objetos
 date: 2026-12-17
-draft: true
+draft: false
 tags:
   - logica/aulas/uc1
   - python/poo
