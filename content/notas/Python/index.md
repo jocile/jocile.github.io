@@ -1,6 +1,9 @@
 ---
-title: Mapeamento de Notas - Python Completo
-tags: [python, mocs, indexador]
+title: Python
+tags:
+  - python
+  - mocs
+  - indexador
 description: Mapa de Conteúdo (MOC) centralizador para todas as notas sobre Python
 ---
 

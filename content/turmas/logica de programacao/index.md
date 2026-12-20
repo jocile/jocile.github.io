@@ -10,7 +10,7 @@ Período: 26/11/2026 a 16/12/2026
 Horário: Segunda a Sexta das 08:00 às 11:30
 Unidades-curriculares: 1
 link: "[Senac PSG - Programador Web](https://psg.ce.senac.br/oportunidade/programador-web-2/)"
-status: ▶️ Em andamento
+status: ✅ Concluído
 horas-aula:
   - 60
 ---
