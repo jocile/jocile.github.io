@@ -71,6 +71,7 @@ flowchart TD
 - Formas: `[retângulo]`, `(arredondado)`, `{losango}`, `[(cilindro)]`, `((círculo))`
 - Setas: `-->`, `-.->` (pontilhada), `==>` (grossa), `---` (sem ponta)
 - Rótulo na seta: `-->|texto|` ou `-- texto -->`
+- Seta pontilhada com rótulo: `A -. texto .-> B`, **com espaços**. Em `-.cifrado.->` o `o` final vira ponta de círculo e some do rótulo, sem erro
 - Agrupar: `subgraph UC1[UC1 - Lógica] ... end`
 
 ### Sequência
@@ -213,16 +214,17 @@ flowchart LR
 
 ## Erros comuns
 
-| Sintoma                            | Causa                           | Correção                                        |
-| ---------------------------------- | ------------------------------- | ----------------------------------------------- |
-| `Parse error ... got 'PS'`         | Parênteses sem aspas: `A[f(x)]` | `A["f(x)"]`                                     |
-| `Parse error` em `classDef`        | `var(--cor)` no estilo          | Cor hexadecimal                                 |
-| Texto do nó some no modo escuro    | `fill:` sem `color:`            | Sempre `fill` + `stroke` + `color`              |
-| Mudei o `theme` e nada aconteceu   | Pele ignora `init`/temas        | Use `classDef`                                  |
-| Aparece `\oi\` no rótulo           | `\"` não é escape               | `#quot;oi#quot;`                                |
-| `Linha 1\nLinha 2` literal         | `\n` não quebra linha           | `<br>`                                          |
-| Wikilink no nó não clica           | Rótulo é texto                  | Link no texto da nota, ou `click A "/caminho/"` |
-| Nó com ID numérico se comporta mal | ID começando com número         | IDs com letras: `n1`, `a1`                      |
+| Sintoma                             | Causa                                                        | Correção                                        |
+| ----------------------------------- | ------------------------------------------------------------ | ----------------------------------------------- |
+| `Parse error ... got 'PS'`          | Parênteses sem aspas: `A[f(x)]`                              | `A["f(x)"]`                                     |
+| `Parse error` em `classDef`         | `var(--cor)` no estilo                                       | Cor hexadecimal                                 |
+| Texto do nó some no modo escuro     | `fill:` sem `color:`                                         | Sempre `fill` + `stroke` + `color`              |
+| Mudei o `theme` e nada aconteceu    | Pele ignora `init`/temas                                     | Use `classDef`                                  |
+| Aparece `\oi\` no rótulo            | `\"` não é escape                                            | `#quot;oi#quot;`                                |
+| `Linha 1\nLinha 2` literal          | `\n` não quebra linha                                        | `<br>`                                          |
+| Wikilink no nó não clica            | Rótulo é texto                                               | Link no texto da nota, ou `click A "/caminho/"` |
+| Nó com ID numérico se comporta mal  | ID começando com número                                      | IDs com letras: `n1`, `a1`                      |
+| Rótulo de seta perde a última letra | `-.texto terminado em o.->`: o `o` é lido como ponta de seta | Espaços: `-. texto .->`                         |
 
 ## Quando o motor mudar
 

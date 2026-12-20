@@ -58,7 +58,7 @@ flowchart LR
     Caddy --> F[API Flask]
     F --> S[Serviços e domínio<br/>regras de negócio]
     S --> DB[(PostgreSQL)]
-    DB -.backup diário cifrado.-> B2[(Backblaze B2)]
+    DB -. backup diário cifrado .-> B2[(Backblaze B2)]
 ```
 
 ### Back-end
