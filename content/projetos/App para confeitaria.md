@@ -18,10 +18,10 @@ quantidade: 1
 
 Uma confeitaria artesanal de biscoitos, suspiros e docinhos recebe quase todas as encomendas pelo WhatsApp. O controle fica espalhado entre conversas, caderno e memória: quem já pagou o sinal, quanto falta receber, se dá tempo de produzir até a data pedida e quantas entregas já estão marcadas para o mesmo dia.
 
-O objetivo do projeto é um aplicativo simples, usado no celular, que organize esse fluxo sem exigir que a confeiteira aprenda jargão de tecnologia.
+O objetivo do projeto é um aplicativo profissional e fácil de usar no celular, que organize esse fluxo sem exigir que a confeiteira aprenda jargão de tecnologia.
 
 > [!INFO] Situação atual
-> A Fase 1 é um piloto de uso interno com uma confeiteira real. O código está em desenvolvimento, em repositório privado. Depois do piloto, a ideia é generalizar o app para outras confeitarias.
+> A Fase 1 (gestão de encomendas) é um piloto de uso interno com uma confeiteira real. O código está em desenvolvimento, em repositório privado. As próximas fases são um **catálogo online**, em que os clientes fazem o pedido pelo link, e a **generalização do app para outras confeitarias**.
 
 ## O que o app faz
 
@@ -49,6 +49,10 @@ Cada critério de aceite tem pelo menos um teste marcado com o seu ID. Um script
 
 > [!TIP] Por que SDD?
 > Num projeto com uma usuária real e pouco tempo, mudar de ideia no papel custa muito menos que mudar no código. As regras ficaram escritas e numeradas, então cada teste e cada pull request diz exatamente qual regra está cumprindo.
+
+### Desenvolvimento assistido por IA
+
+O código é escrito com o **Claude Code**, o assistente de programação da Anthropic, trabalhando a partir da especificação: as regras numeradas, os critérios de aceite e o contrato OpenAPI. A IA acelera a escrita, a revisão e os testes, e a especificação mais o CI garantem que nada chega ao app sem cumprir uma regra aprovada e passar nos testes.
 
 ## Arquitetura
 
@@ -116,4 +120,5 @@ As ações do GitHub Actions ficam fixadas pelo hash do commit, e o Dependabot a
 
 - Concluir o "esqueleto andante": cadastro de clientes e encomendas, do banco à tela.
 - Mostrar cada tela à confeiteira antes de considerar uma entrega pronta.
-- Depois do piloto, preparar o app para outras confeitarias.
+- Fase 2: catálogo online, com os produtos, os preços e o pedido feito pelo próprio cliente.
+- Fase 3: preparar o app para outras confeitarias.

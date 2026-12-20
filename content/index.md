@@ -27,8 +27,8 @@ cssclasses:
 
 ## Para negócios
 
-> [!tip] 📱 Apps sob medida para pequenos negócios
-> Desenvolvo aplicativos simples, feitos para o celular, para quem ainda controla encomendas, clientes e pagamentos pelo WhatsApp e pelo caderno.
+> [!tip] 📱 Apps profissionais sob medida para pequenos negócios
+> Desenvolvo aplicativos profissionais para o celular, para quem ainda controla encomendas, clientes e pagamentos pelo WhatsApp e pelo caderno. Do controle de encomendas ao catálogo online, com testes automatizados, segurança, backup diário e desenvolvimento acelerado por IA com Claude Code.
 
 <a class="internal-link" href="/servicos/apps-sob-medida"><button style="font-size: 14px; padding: 12px 20px; border-radius: 8px; border: none; cursor: pointer; background: var(--secondary); font-weight: 600; color: var(--light);">🧁 Veja o app que estou fazendo para uma confeitaria</button></a>
 
@@ -58,7 +58,7 @@ SORT file.mtime DESC LIMIT 24 -->
 
 | ✨ Atualizações                                                                                                                                                                | Data                | 📄 Descrição                                                                                                                                                      |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[apps-sob-medida\|📱 Apps sob medida para pequenos negócios]]                                                                                                    | 20.dezembro - 10:47 | Desenvolvo aplicativos simples, feitos para o celular, para pequenos negócios que ainda controlam encomendas, clientes e pagamentos pelo WhatsApp e pelo caderno. |
+| [[apps-sob-medida\|📱 Apps profissionais sob medida para pequenos negócios]]                                                                                                    | 20.dezembro - 10:47 | Desenvolvo aplicativos profissionais para o celular, com testes automatizados, segurança e backup, para pequenos negócios que ainda controlam encomendas, clientes e pagamentos pelo WhatsApp e pelo caderno. |
 | [[App para confeitaria\|🧁 App para Confeitaria]]                                                                                                                 | 20.dezembro - 09:15 | PWA para uma confeitaria artesanal gerenciar encomendas, sinal e prazos, feito com Spec-Driven Development, Flask, React e PostgreSQL.                            |
 | [[uc1.15 - Revisao por pares mostra final e avaliacao\|uc1.15 - Revisão por pares, mostra final e avaliação]]                                 | 16.dezembro - 17:10 | Revisão por pares, mostra final e avaliação do mini-banco: testar o código de outro grupo, apresentar o sistema e resolver um problema individual com testes.     |
 | [[uc1.14 - Logica da programacao orientada a objetos\|uc1.14 - Lógica da programação orientada a objetos]]                                    | 16.dezembro - 17:10 | Programação orientada a objetos em Python: classes, objetos, atributos e métodos, aplicados à conta do mini-banco e testados com os casos da aula 13.             |

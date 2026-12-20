@@ -1,18 +1,18 @@
 ---
-title: 📱 Apps sob medida para pequenos negócios
+title: 📱 Apps profissionais sob medida para pequenos negócios
 date: 2026-12-20
 draft: false
-description: "Desenvolvo aplicativos simples, feitos para o celular, para pequenos negócios que ainda controlam encomendas, clientes e pagamentos pelo WhatsApp e pelo caderno."
+description: "Desenvolvo aplicativos profissionais para o celular, com testes automatizados, segurança e backup, para pequenos negócios que ainda controlam encomendas, clientes e pagamentos pelo WhatsApp e pelo caderno."
 tags:
   - servicos
   - projetos
 ---
 
-## Seu negócio cabe num app simples
+## Seu negócio merece um app profissional
 
 Muitos pequenos negócios funcionam assim: o pedido chega pelo WhatsApp, o valor fica anotado no caderno e o resto fica na memória. Funciona até o dia em que uma encomenda se perde na conversa, um sinal fica sem cobrar ou duas entregas são marcadas para o mesmo horário.
 
-Eu desenvolvo **aplicativos sob medida** para esse tipo de rotina: simples, usados no celular e feitos em torno de como **você** já trabalha.
+Eu desenvolvo **aplicativos profissionais sob medida** para essa rotina: fáceis de usar no celular, construídos com as mesmas práticas de engenharia de software das grandes empresas e feitos em torno de como **você** já trabalha.
 
 > [!tip] Para quem é
 > Confeitarias, salões, oficinas, ateliês, pequenas lojas e prestadores de serviço que atendem por encomenda ou agendamento.
@@ -21,46 +21,88 @@ Eu desenvolvo **aplicativos sob medida** para esse tipo de rotina: simples, usad
 
 Uma confeitaria artesanal de biscoitos, suspiros e docinhos recebia quase todos os pedidos pelo WhatsApp. Junto com a confeiteira, estou transformando esse controle num app para o celular. É isto que ele foi planejado para resolver:
 
-| Antes                                         | Com o app                                                           |
-| --------------------------------------------- | ------------------------------------------------------------------- |
+| Antes                                         | Com o app                                                             |
+| --------------------------------------------- | --------------------------------------------------------------------- |
 | Pedidos espalhados nas conversas              | Cada encomenda tem um status: orçamento, confirmada, pronta, entregue |
-| Conta de cabeça para saber quem pagou o sinal | O app calcula o sinal e mostra quanto falta receber                 |
-| Pedido aceito sem tempo de produzir           | Avisa quando o prazo é curto, mas quem decide é a dona              |
-| Entregas demais no mesmo dia                  | Mostra quantas entregas já estão marcadas para cada data            |
-| Funcionária e dona com o mesmo acesso         | Cada uma vê e faz só o que lhe cabe                                 |
-| Medo de perder tudo se o celular quebrar      | Cópia de segurança diária e protegida                               |
+| Conta de cabeça para saber quem pagou o sinal | O app calcula o sinal e mostra quanto falta receber                   |
+| Pedido aceito sem tempo de produzir           | Avisa quando o prazo é curto, mas quem decide é a dona                |
+| Entregas demais no mesmo dia                  | Mostra quantas entregas já estão marcadas para cada data              |
+| Funcionária e dona com o mesmo acesso         | Cada uma vê e faz só o que lhe cabe                                   |
+| Medo de perder tudo se o celular quebrar      | Backup diário, cifrado e guardado fora do servidor                    |
 
-> [!info] Situação do projeto
-> O app está **em desenvolvimento**, num piloto com uma confeitaria real. As regras já foram combinadas e aprovadas com a confeiteira, e cada tela é mostrada a ela antes de ser considerada pronta.
+### As fases do projeto
+
+O app cresce por fases. Cada uma só começa quando a anterior está em uso e aprovada pela confeiteira:
+
+| Fase | O que entrega                                                                                 | Situação                    |
+| ---- | --------------------------------------------------------------------------------------------- | --------------------------- |
+| 1    | **Gestão de encomendas**: clientes, pedidos, sinal, prazos e entregas do dia                  | 🚧 Em desenvolvimento, em piloto |
+| 2    | **Catálogo online**: os clientes veem os produtos e os preços e fazem o pedido pelo link     | 📋 Planejada                |
+| 3    | **Para outras confeitarias**: o mesmo app, com as regras de cada negócio configuráveis        | 📋 Planejada                |
+
+A fase 3 já está prevista na arquitetura: cada negócio tem os próprios dados isolados dos demais, e as regras (percentual do sinal, prazos, limite de entregas por dia) ficam em configuração, não no código.
 
 Quer ver os detalhes técnicos? Estão em [[App para confeitaria|🧁 App para Confeitaria]].
 
 ## Como trabalho
 
-Antes de escrever qualquer código, combinamos **por escrito** como o app deve funcionar. Cada regra do seu negócio vira uma frase numerada, que você aprova. Assim, mudar de ideia acontece no papel, quando ainda é barato.
+Antes de escrever qualquer código, combinamos **por escrito** como o app deve funcionar. Cada regra do seu negócio vira uma frase numerada, que você aprova. Assim, mudar de ideia acontece no papel, quando ainda é barato. Esse método se chama **Spec-Driven Development** (desenvolvimento guiado por especificação).
 
 O diagrama mostra as etapas, da primeira conversa ao app em uso:
 
 ```mermaid
 flowchart LR
     accTitle: Etapas do desenvolvimento do app
-    accDescr: Conversa sobre o negócio, regras escritas e aprovadas, primeiras telas, piloto no dia a dia e ajustes, voltando ao piloto até o app ficar pronto.
+    accDescr: Conversa sobre o negócio, regras escritas e aprovadas, desenvolvimento com testes automatizados, piloto no dia a dia e ajustes, voltando ao piloto até a fase ficar pronta.
     A["Conversa<br>sobre o negócio"] --> B["Regras escritas<br>e aprovadas por você"]
-    B --> C["Primeiras telas<br>no seu celular"]
+    B --> C["Desenvolvimento<br>com testes automatizados"]
     C --> D["Piloto<br>no dia a dia"]
     D --> E["Ajustes"]
     E --> D
     classDef destaque fill:#dbe7f3,stroke:#2b5d8a,color:#0f2a40,stroke-width:2px
-    class B destaque
+    class B,C destaque
 ```
 
 - **Você fala a língua do seu negócio**, não a da tecnologia. As perguntas são do tipo "o sinal é sempre metade do valor?".
 - **O app avisa, mas não manda.** Quem conhece o negócio é você: o app mostra o risco e a decisão continua sua.
 - **Funciona no navegador do celular** e pode ser instalado na tela inicial, sem baixar nada da loja de aplicativos.
-- **Seus dados ficam protegidos**, com senha, acesso separado por pessoa e cópia de segurança.
+
+## Testes automatizados: cada regra é conferida a cada mudança
+
+Cada regra que você aprovou vira **critérios de aceite**, e cada critério tem pelo menos um **teste automatizado** marcado com o seu número. A cada alteração no código, os testes rodam sozinhos, e uma verificação automática **impede a publicação** se alguma regra ficar sem teste ou se algum teste falhar.
+
+Na prática: uma correção feita hoje não pode quebrar, sem ninguém perceber, a regra do sinal que funcionava ontem.
+
+| O que é testado           | Como                                                                  |
+| ------------------------- | --------------------------------------------------------------------- |
+| Regras do negócio         | Testes de unidade e de integração no servidor (`pytest`)              |
+| Telas                     | Testes dos componentes da interface (Vitest e Testing Library)        |
+| Contrato entre app e servidor | Testes gerados a partir da especificação da API (Schemathesis)    |
+| Qualidade do código       | Verificação de tipos e de estilo em cada mudança (`mypy`, `ruff`, ESLint, `tsc`) |
+
+## Segurança e backup
+
+| Proteção                    | O que significa para você                                                              |
+| --------------------------- | -------------------------------------------------------------------------------------- |
+| Senhas com Argon2id         | Mesmo que alguém copie o banco de dados, não consegue ler as senhas                    |
+| Sessão protegida            | Cookie seguro e proteção contra envio de formulário falsificado (CSRF)                 |
+| Limite de tentativas de login | Dificulta quem tenta adivinhar senhas                                                |
+| Acesso por papel            | A funcionária não faz o que é só da dona, como confirmar pedido sem sinal              |
+| Dados isolados por negócio  | Testes automatizados tentam ler dados de outro negócio, e precisam falhar              |
+| Nenhum dado real em testes  | Os testes usam dados fictícios, e os registros do sistema passam por filtro de dados pessoais |
+| Verificação de segurança    | Ferramentas automáticas procuram senhas esquecidas no código e bibliotecas vulneráveis |
+| **Backup diário cifrado**   | Uma cópia do banco por dia, criptografada e guardada em outro provedor                 |
+| **Restauração testada todo mês** | O backup é restaurado de verdade todo mês, porque um backup que nunca foi testado não garante nada |
+
+## Tecnologias de ponta
+
+- **Claude Code**, da Anthropic: assistente de programação com inteligência artificial que uso para escrever, revisar e testar o código com mais rapidez. Ele trabalha **a partir das regras que você aprovou**, e todo o código passa pelos testes automatizados e pela minha revisão antes de ir para o ar.
+- **Python e Flask** no servidor, **React e TypeScript** nas telas, **PostgreSQL** como banco de dados.
+- **PWA** (aplicativo web progressivo): instala no celular direto do navegador.
+- **Docker** e **HTTPS automático** na hospedagem, com atualizações de segurança acompanhadas semanalmente.
 
 ## Vamos conversar?
 
-Conte como é o seu dia a dia e o que mais dá trabalho hoje. Eu respondo dizendo se um app faz sentido para o seu caso.
+Conte como é o seu dia a dia e o que mais dá trabalho hoje. Eu respondo dizendo como um app pode ajudar no seu caso e por qual fase começar.
 
 📧 **[contato@jocile.com](mailto:contato@jocile.com)**
