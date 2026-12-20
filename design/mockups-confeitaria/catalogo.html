@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>Catálogo: Ateliê Flor de Açúcar</title>
+    <link rel="stylesheet" href="base.css" />
+    <style>
+      body {
+        background: var(--branco);
+      }
+      .loja {
+        background: var(--pistache);
+        padding: 0 20px 18px;
+        border-radius: 0 0 28px 28px;
+      }
+      .loja .status {
+        padding: 0 4px;
+      }
+      .marca {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding-top: 6px;
+      }
+      .logo {
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle at 35% 35%,
+          #fff 0 18%,
+          #f2b8c6 19% 52%,
+          var(--framboesa) 53%
+        );
+        flex: none;
+      }
+      .marca h1 {
+        font-size: 26px;
+      }
+      .aviso {
+        margin-top: 14px;
+        background: var(--manteiga-clara);
+        border-radius: 14px;
+        padding: 10px 12px;
+        font-size: 13.5px;
+      }
+      .aviso strong {
+        font-weight: 700;
+      }
+      .filtros {
+        display: flex;
+        gap: 8px;
+        padding: 16px 20px 6px;
+      }
+      .filtros span {
+        border-radius: 99px;
+        padding: 7px 14px;
+        font-weight: 600;
+        font-size: 14px;
+        background: var(--pistache);
+      }
+      .filtros .ativo {
+        background: var(--cacau);
+        color: var(--branco);
+      }
+      .lista {
+        padding: 4px 20px 0;
+      }
+      .produto {
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        padding: 13px 0;
+        border-bottom: 1px solid var(--linha);
+      }
+      .forminha {
+        width: 74px;
+        height: 74px;
+        border-radius: 50%;
+        flex: none;
+        position: relative;
+        background: repeating-conic-gradient(from 0deg, var(--c1) 0 15deg, var(--c2) 15deg 30deg);
+      }
+      .forminha::after {
+        content: "";
+        position: absolute;
+        inset: 9px;
+        border-radius: 50%;
+        background: var(--recheio);
+        box-shadow: inset 0 -6px 0 rgba(0, 0, 0, 0.08);
+      }
+      .info {
+        flex: 1;
+        min-width: 0;
+      }
+      .info .nome {
+        font-weight: 700;
+        font-size: 16px;
+      }
+      .info .detalhe {
+        color: var(--cacau-suave);
+        font-size: 13px;
+      }
+      .info .preco {
+        font-weight: 800;
+        font-size: 17px;
+        margin-top: 2px;
+      }
+      .add {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        border: 1.5px solid var(--framboesa);
+        color: var(--framboesa);
+        display: grid;
+        place-items: center;
+        font-size: 22px;
+        font-weight: 600;
+        flex: none;
+      }
+      .add.qtd {
+        background: var(--framboesa);
+        color: var(--branco);
+        font-size: 16px;
+        font-weight: 700;
+      }
+      .sacola {
+        margin: auto 16px 26px;
+        background: var(--framboesa);
+        color: var(--branco);
+        border-radius: 20px;
+        padding: 14px 18px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 700;
+      }
+      .sacola small {
+        display: block;
+        font-weight: 500;
+        opacity: 0.85;
+        font-size: 12.5px;
+      }
+      .sacola .total {
+        font-size: 18px;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="loja">
+      <div class="status">
+        <span class="num">9:41</span><span class="icones">5G <span class="bateria"></span></span>
+      </div>
+      <div class="marca">
+        <div class="logo"></div>
+        <div>
+          <h1>Ateliê Flor de Açúcar</h1>
+          <span class="ajuda">Doces artesanais por encomenda</span>
+        </div>
+      </div>
+      <div class="aviso">
+        <strong>Encomende com antecedência:</strong> suspiros pedem 3 dias; biscoitos e docinhos, 2
+        dias.
+      </div>
+    </div>
+
+    <div class="filtros">
+      <span class="ativo">Todos</span><span>Suspiros</span><span>Biscoitos</span
+      ><span>Docinhos</span>
+    </div>
+
+    <div class="lista">
+      <div class="produto">
+        <span class="forminha" style="--c1: #f7c9d4; --c2: #fbe3ea; --recheio: #f2b8c6"></span>
+        <div class="info">
+          <div class="nome">Suspiro de morango</div>
+          <div class="detalhe">Pote com 150 g</div>
+          <div class="preco num">R$ 18,00</div>
+        </div>
+        <span class="add qtd num">1</span>
+      </div>
+      <div class="produto">
+        <span class="forminha" style="--c1: #ecd2a8; --c2: #f6e6c9; --recheio: #e0b77e"></span>
+        <div class="info">
+          <div class="nome">Biscoito amanteigado</div>
+          <div class="detalhe">Caixa com 20 unidades</div>
+          <div class="preco num">R$ 32,00</div>
+        </div>
+        <span class="add qtd num">1</span>
+      </div>
+      <div class="produto">
+        <span class="forminha" style="--c1: #8a5a44; --c2: #a8765d; --recheio: #5a3326"></span>
+        <div class="info">
+          <div class="nome">Brigadeiro gourmet</div>
+          <div class="detalhe">Cento, em forminhas</div>
+          <div class="preco num">R$ 120,00</div>
+        </div>
+        <span class="add">+</span>
+      </div>
+      <div class="produto">
+        <span class="forminha" style="--c1: #f3f0e8; --c2: #ffffff; --recheio: #efe6d2"></span>
+        <div class="info">
+          <div class="nome">Beijinho de coco</div>
+          <div class="detalhe">Cento, em forminhas</div>
+          <div class="preco num">R$ 110,00</div>
+        </div>
+        <span class="add">+</span>
+      </div>
+    </div>
+
+    <div class="sacola">
+      <div>
+        2 itens
+        <small>Escolha a data de entrega no próximo passo</small>
+      </div>
+      <span class="total num">R$ 50,00</span>
+    </div>
+  </body>
+</html>

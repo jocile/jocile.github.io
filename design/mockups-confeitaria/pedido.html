@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>Pedido: sinal por Pix</title>
+    <link rel="stylesheet" href="base.css" />
+    <style>
+      .voltar {
+        font-weight: 600;
+        color: var(--framboesa);
+        margin-bottom: 8px;
+        display: block;
+      }
+      .datas {
+        display: flex;
+        gap: 8px;
+      }
+      .dia {
+        flex: 1;
+        background: var(--branco);
+        border-radius: 14px;
+        padding: 8px 0;
+        text-align: center;
+        font-weight: 600;
+        color: var(--cacau-suave);
+      }
+      .dia strong {
+        display: block;
+        font-size: 22px;
+        color: var(--cacau);
+        font-weight: 800;
+      }
+      .dia.bloqueado {
+        opacity: 0.45;
+      }
+      .dia.escolhido {
+        background: var(--cacau);
+        color: var(--branco);
+      }
+      .dia.escolhido strong {
+        color: var(--branco);
+      }
+      .confirma {
+        margin-top: 10px;
+        font-size: 13.5px;
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+      .confirma::before {
+        content: "✓";
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background: #2f7d4f;
+        color: var(--branco);
+        display: grid;
+        place-items: center;
+        font-size: 12px;
+        font-weight: 800;
+        flex: none;
+      }
+      .valores .linha span:last-child {
+        font-weight: 700;
+      }
+      .valores .destaque {
+        font-size: 17px;
+      }
+      .valores .destaque span:last-child {
+        color: var(--framboesa);
+        font-weight: 800;
+        font-size: 20px;
+      }
+      .pix {
+        display: flex;
+        gap: 16px;
+        align-items: center;
+        margin-top: 12px;
+      }
+      .qr {
+        width: 128px;
+        height: 128px;
+        flex: none;
+        background: var(--branco);
+        border-radius: 14px;
+        padding: 10px;
+      }
+      .qr canvas {
+        width: 108px;
+        height: 108px;
+        image-rendering: pixelated;
+        display: block;
+      }
+      .pix p {
+        font-size: 13.5px;
+      }
+      .pix p + p {
+        margin-top: 6px;
+      }
+      .rodape {
+        padding: 12px 20px 30px;
+        display: grid;
+        gap: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="status">
+      <span class="num">9:41</span><span class="icones">5G <span class="bateria"></span></span>
+    </div>
+    <div class="conteudo">
+      <span class="voltar">‹ Catálogo</span>
+      <h1>Seu pedido</h1>
+
+      <h2>Data de entrega</h2>
+      <div class="datas">
+        <div class="dia bloqueado">seg<strong class="num">21</strong></div>
+        <div class="dia bloqueado">ter<strong class="num">22</strong></div>
+        <div class="dia escolhido">qua<strong class="num">23</strong></div>
+        <div class="dia">qui<strong class="num">24</strong></div>
+        <div class="dia">sex<strong class="num">25</strong></div>
+      </div>
+      <p class="confirma">Dá tempo: os suspiros pedem 3 dias de antecedência.</p>
+
+      <h2>Resumo</h2>
+      <div class="painel valores">
+        <div class="linha">
+          <span>Suspiro de morango, 1 pote</span><span class="num">R$ 18,00</span>
+        </div>
+        <div class="linha">
+          <span>Biscoito amanteigado, 1 caixa</span><span class="num">R$ 32,00</span>
+        </div>
+        <div class="linha"><span>Total</span><span class="num">R$ 50,00</span></div>
+        <div class="linha destaque">
+          <span>Sinal agora (50%)</span><span class="num">R$ 25,00</span>
+        </div>
+        <div class="linha">
+          <span class="ajuda">Restante na entrega</span><span class="num">R$ 25,00</span>
+        </div>
+      </div>
+
+      <div class="pix">
+        <div class="qr"><canvas id="qr" width="29" height="29"></canvas></div>
+        <div>
+          <p><strong>Pague o sinal por Pix</strong></p>
+          <p class="ajuda">
+            A encomenda é confirmada assim que o pagamento cair. O restante você paga na entrega.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="rodape">
+      <button class="botao">Copiar código Pix</button>
+    </div>
+    <script>
+      // QR ilustrativo: padrão pseudoaleatório fixo, não é um código Pix válido.
+      const c = document.getElementById("qr").getContext("2d")
+      const n = 29
+      let s = 7
+      const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280
+      c.fillStyle = "#3a241b"
+      const olho = (x, y) => {
+        c.fillRect(x, y, 7, 7)
+        c.clearRect(x + 1, y + 1, 5, 5)
+        c.fillRect(x + 2, y + 2, 3, 3)
+      }
+      for (let y = 0; y < n; y++)
+        for (let x = 0; x < n; x++) {
+          const canto = (x < 8 && y < 8) || (x > n - 9 && y < 8) || (x < 8 && y > n - 9)
+          if (!canto && rnd() > 0.52) c.fillRect(x, y, 1, 1)
+        }
+      olho(0, 0)
+      olho(n - 7, 0)
+      olho(0, n - 7)
+    </script>
+  </body>
+</html>

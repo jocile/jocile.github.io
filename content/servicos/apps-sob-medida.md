@@ -42,6 +42,15 @@ O app cresce por fases. Cada uma só começa quando a anterior está em uso e ap
 
 A fase 3 já está prevista na arquitetura: cada negócio tem os próprios dados isolados dos demais, e as regras (percentual do sinal, prazos, limite de entregas por dia) ficam em configuração, não no código.
 
+### Como fica no celular
+
+![[app-confeitaria-configuracoes.png|200]] ![[app-confeitaria-catalogo.png|200]] ![[app-confeitaria-pedido.png|200]]
+
+Da esquerda para a direita: as **regras do negócio**, que a dona ajusta sem depender de programador (sinal, antecedência por categoria, limite de entregas e a assinatura); o **catálogo online** que o cliente abre pelo link; e o **pedido**, que confere o prazo de produção e cobra o sinal por Pix.
+
+> [!note] Telas ilustrativas
+> Os prints são amostras de design, com uma confeitaria e dados fictícios. O catálogo e o pagamento do sinal por Pix fazem parte da Fase 2, ainda planejada.
+
 Quer ver os detalhes técnicos? Estão em [[App para confeitaria|🧁 App para Confeitaria]].
 
 ## Como trabalho

@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>Ajustes: regras do negócio</title>
+    <link rel="stylesheet" href="base.css" />
+    <style>
+      .topo {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        margin-bottom: 6px;
+      }
+      h2 {
+        margin: 14px 0 8px;
+      }
+      .linha {
+        padding: 10px 0;
+      }
+      .percentual {
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+        padding: 12px 0 8px;
+      }
+      .percentual strong {
+        font-size: 44px;
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        line-height: 1;
+      }
+      .trilho {
+        height: 8px;
+        border-radius: 99px;
+        background: var(--pistache-forte);
+        position: relative;
+        margin: 4px 0 14px;
+      }
+      .trilho span {
+        position: absolute;
+        inset: 0 50% 0 0;
+        border-radius: 99px;
+        background: var(--framboesa);
+      }
+      .trilho i {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: 22px;
+        height: 22px;
+        margin: -11px 0 0 -11px;
+        border-radius: 50%;
+        background: var(--branco);
+        box-shadow: 0 0 0 2px var(--framboesa);
+      }
+      .chave {
+        width: 46px;
+        height: 28px;
+        border-radius: 99px;
+        background: var(--framboesa);
+        position: relative;
+        flex: none;
+      }
+      .chave::after {
+        content: "";
+        position: absolute;
+        right: 3px;
+        top: 3px;
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        background: var(--branco);
+      }
+      .passo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 700;
+      }
+      .passo b {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        background: var(--pistache);
+        font-size: 18px;
+        font-weight: 600;
+      }
+      .passo .valor {
+        min-width: 58px;
+        text-align: center;
+      }
+      .categoria {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .forma {
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        flex: none;
+      }
+      .assinatura {
+        background: var(--cacau);
+        color: var(--branco);
+        border-radius: 18px;
+        padding: 14px 16px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 14px;
+      }
+      .assinatura small {
+        display: block;
+        opacity: 0.75;
+        font-size: 12.5px;
+      }
+      .assinatura .plano {
+        font-weight: 700;
+        font-size: 16px;
+      }
+      .selo {
+        background: var(--manteiga);
+        color: var(--cacau);
+        font-weight: 700;
+        font-size: 12px;
+        border-radius: 99px;
+        padding: 4px 10px;
+      }
+      .rodape {
+        padding: 12px 20px 10px;
+      }
+      .abas {
+        display: flex;
+        justify-content: space-around;
+        background: var(--branco);
+        padding: 10px 0 22px;
+        font-size: 11.5px;
+        font-weight: 600;
+        color: var(--cacau-suave);
+      }
+      .abas div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3px;
+      }
+      .abas .ativa {
+        color: var(--framboesa);
+      }
+      .abas em {
+        font-style: normal;
+        font-size: 20px;
+        line-height: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="status">
+      <span class="num">9:41</span><span class="icones">5G <span class="bateria"></span></span>
+    </div>
+    <div class="conteudo">
+      <div class="topo">
+        <h1>Regras do negócio</h1>
+      </div>
+      <p class="ajuda">Usadas para calcular o sinal e avisar sobre prazos.</p>
+
+      <h2>Sinal da encomenda</h2>
+      <div class="painel">
+        <div class="percentual">
+          <strong class="num">50%</strong
+          ><span class="ajuda">do valor, cobrado para confirmar o pedido</span>
+        </div>
+        <div class="trilho"><span></span><i></i></div>
+        <div class="linha">
+          <span
+            ><span class="rotulo">Arredondar para cima</span><br /><span class="ajuda"
+              >R$ 25,10 vira R$ 26,00</span
+            ></span
+          >
+          <span class="chave"></span>
+        </div>
+      </div>
+
+      <h2>Antecedência mínima</h2>
+      <div class="painel">
+        <div class="linha">
+          <span class="categoria"
+            ><span class="forma" style="background: #f2b8c6"></span
+            ><span class="rotulo">Suspiros</span></span
+          >
+          <span class="passo"><b>−</b><span class="valor num">3 dias</span><b>+</b></span>
+        </div>
+        <div class="linha">
+          <span class="categoria"
+            ><span class="forma" style="background: #e0b77e"></span
+            ><span class="rotulo">Biscoitos</span></span
+          >
+          <span class="passo"><b>−</b><span class="valor num">2 dias</span><b>+</b></span>
+        </div>
+        <div class="linha">
+          <span class="categoria"
+            ><span class="forma" style="background: #7a4a35"></span
+            ><span class="rotulo">Docinhos</span></span
+          >
+          <span class="passo"><b>−</b><span class="valor num">2 dias</span><b>+</b></span>
+        </div>
+        <div class="linha">
+          <span
+            ><span class="rotulo">Entregas por dia</span><br /><span class="ajuda"
+              >Acima disso, o app avisa</span
+            ></span
+          >
+          <span class="passo"><b>−</b><span class="valor num">8</span><b>+</b></span>
+        </div>
+      </div>
+
+      <div class="assinatura">
+        <div>
+          <span class="plano">Plano Profissional</span>
+          <small class="num">R$ 99/mês, renova em 5 jan por Pix</small>
+        </div>
+        <span class="selo">Ativo</span>
+      </div>
+    </div>
+    <div class="rodape"><button class="botao">Salvar regras</button></div>
+    <nav class="abas">
+      <div><em>📋</em>Encomendas</div>
+      <div><em>👥</em>Clientes</div>
+      <div><em>🧁</em>Catálogo</div>
+      <div class="ativa"><em>⚙️</em>Ajustes</div>
+    </nav>
+  </body>
+</html>

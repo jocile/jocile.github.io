@@ -1,0 +1,143 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&display=block");
+
+:root {
+  --pistache: #e8f1ea;
+  --pistache-forte: #cfe2d4;
+  --cacau: #3a241b;
+  --cacau-suave: #7a6158;
+  --framboesa: #b5174b;
+  --framboesa-clara: #fbe3ea;
+  --manteiga: #f4d36b;
+  --manteiga-clara: #fdf3cf;
+  --branco: #ffffff;
+  --linha: #dfe8e1;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 390px;
+  height: 844px;
+  overflow: hidden;
+}
+
+body {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-optical-sizing: auto;
+  background: var(--pistache);
+  color: var(--cacau);
+  font-size: 15px;
+  line-height: 1.4;
+  display: flex;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+}
+
+.status {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.status .icones {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.status .bateria {
+  width: 24px;
+  height: 11px;
+  border: 1.5px solid var(--cacau);
+  border-radius: 3px;
+  position: relative;
+}
+
+.status .bateria::after {
+  content: "";
+  position: absolute;
+  inset: 1.5px;
+  right: 6px;
+  background: var(--cacau);
+  border-radius: 1px;
+}
+
+.conteudo {
+  flex: 1;
+  overflow: hidden;
+  padding: 4px 20px 0;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+h1 {
+  font-size: 30px;
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 20px 0 8px;
+}
+
+.ajuda {
+  color: var(--cacau-suave);
+  font-size: 13px;
+}
+
+.painel {
+  background: var(--branco);
+  border-radius: 18px;
+  padding: 4px 16px;
+}
+
+.linha {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--linha);
+}
+
+.linha:last-child {
+  border-bottom: none;
+}
+
+.linha .rotulo {
+  font-weight: 600;
+}
+
+.botao {
+  display: block;
+  width: 100%;
+  border: none;
+  border-radius: 999px;
+  background: var(--framboesa);
+  color: var(--branco);
+  font: inherit;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 15px 20px;
+  text-align: center;
+}
+
+.botao.secundario {
+  background: var(--branco);
+  color: var(--framboesa);
+  box-shadow: inset 0 0 0 1.5px var(--framboesa);
+}
