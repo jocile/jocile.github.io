@@ -4,9 +4,9 @@ Faz só o que é regra fixa; o julgamento (texto, descrição, estrutura, wikili
   - remove propriedades dg-*; mantém as demais
   - gera title (H1 ou nome do arquivo), date (último commit no vault antigo) e draft: true
   - move tags soltas no corpo (#Tag/Sub) para o frontmatter, normalizadas
-  - copia imagens de ![[img.png]] para content/assets/images/ (sem sobrescrever)
+  - copia imagens de ![[img.png]] para --imagens (padrão content/assets/images/), sem sobrescrever
   - marca blocos ```dataview com um callout para o agente substituir por tabela estática
-  - lista os wikilinks e diz se o destino existe no site
+  - lista os wikilinks e diz se o destino existe no site ou entre os rascunhos da curadoria
 
 Uso:
   python scripts/curadoria/dg_para_quartz.py --antigo C:/Users/jocil/github/obsidian-estudos \
@@ -58,6 +58,8 @@ def main() -> int:
     ap.add_argument("--origem", required=True, help="caminho relativo ao vault antigo")
     ap.add_argument("--destino", type=Path, required=True, help="pasta de destino")
     ap.add_argument("--conteudo", type=Path, default=Path("content"))
+    ap.add_argument("--imagens", type=Path, default=None,
+                    help="pasta para as imagens (padrão: <conteudo>/assets/images)")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
@@ -95,7 +97,7 @@ def main() -> int:
 
     # Imagens: procura o arquivo em qualquer lugar do vault antigo.
     imagens, faltando = [], []
-    destino_img = a.conteudo / "assets" / "images"
+    destino_img = a.imagens or (a.conteudo / "assets" / "images")
     for nome in sorted(set(IMG.findall(corpo))):
         achados = [p for p in a.antigo.rglob(Path(nome).name) if ".trash" not in p.parts]
         if not achados:
@@ -108,6 +110,7 @@ def main() -> int:
             shutil.copy2(achados[0], alvo)
 
     existentes = {p.stem.lower() for p in a.conteudo.rglob("*.md") if "private" not in p.parts}
+    existentes |= {p.stem.lower() for p in (a.conteudo / "private" / "curadoria" / "rascunhos").rglob("*.md")}
     links = sorted(set(l.strip() for l in WIKI.findall(corpo)))
     links_rel = [{"link": l, "existe_no_site": Path(l).stem.lower() in existentes} for l in links]
 
