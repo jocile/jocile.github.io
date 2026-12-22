@@ -145,7 +145,7 @@ Aprender a usar o Insomnia abre portas para diversas disciplinas e fluxos de tra
 
 *   **Desenvolvimento Frontend:** Antes de construir telas no React ou HTML/CSS, valide se a API que você vai consumir está ativa e quais dados ela realmente retorna.
 *   **Desenvolvimento Backend:** Se você estiver criando um servidor em Python com [[Django]], Flask ou Node.js, você usará o Insomnia para testar suas rotas e regras de negócio antes mesmo de ter um frontend pronto.
-*   **Segurança de Aplicações:** O Insomnia facilita o teste de cabeçalhos (`Headers`) de autenticação, como tokens JWT, permitindo inspecionar se as suas rotas estão devidamente protegidas (como discutido em [[Seguranca-de-api]]).
+*   **Segurança de Aplicações:** O Insomnia facilita o teste de cabeçalhos (`Headers`) de autenticação, como tokens JWT, permitindo inspecionar se as suas rotas estão devidamente protegidas (como discutido em [[Autenticacao e autorizacao com Flask]]).
 *   **Engenharia de Agentes de IA:** No desenvolvimento de agentes e integrações com LLMs, o Insomnia ajuda a testar os payloads de chamadas de APIs de inteligência artificial e ferramentas externas.
 
 ## Conclusão
@@ -158,4 +158,4 @@ Que tal abrir o seu Insomnia agora e tentar fazer um `GET` em uma nova API? O ap
 **Notas Relacionadas:**
 *   [[Exemplo api ibge]] — Veja como consumir essa API na prática usando JavaScript nativo.
 *   [[Fetch API]] — Entenda o funcionamento por trás das requisições assíncronas modernas.
-*   [[Seguranca-de-api]] — Aprenda a proteger seus endpoints contra acessos não autorizados.
+*   [[Autenticacao e autorizacao com Flask]] — Aprenda a proteger seus endpoints contra acessos não autorizados.
