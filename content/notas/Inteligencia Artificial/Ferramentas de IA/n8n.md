@@ -2,7 +2,7 @@
 title: N8N
 tags:
   - Inteligencia-artificial/Ferramentas
-description: "é uma plataforma de automação de fluxo de trabalho de código aberto e baseada em nós."
+description: "O n8n é uma plataforma de automação de fluxos de trabalho baseada em nós, com código-fonte público (fair-code)."
 aliases:
   - notas/inteligencia-artificial/ferramentas-de-ia/n8n-local
 ---
@@ -13,9 +13,12 @@ Aprenda o que é o n8n, como funcionam seus fluxos de trabalho visuais, como ins
 
 ## Visão Geral
 
- Com mais de [1300 integrações disponíveis](https://n8n.io/integrations/) , o ** [n8n](https://n8n.io/)** é uma plataforma de automação de fluxo de trabalho ([[Workflows|Workflow]] automation) de código aberto e baseada em nós (nodes). Ele permite que você conecte diferentes aplicativos, APIs e bancos de dados para que eles conversem entre si, automatizando tarefas repetitivas. 
+Com [mais de 2.000 integrações](https://n8n.io/integrations/), o **[n8n](https://n8n.io/)** é uma plataforma de automação de fluxo de trabalho ([[Workflows|Workflow]] automation) baseada em nós (nodes), com código-fonte público. Ele permite que você conecte diferentes aplicativos, APIs e bancos de dados para que eles conversem entre si, automatizando tarefas repetitivas. 
 
 Para estudantes, desenvolvedores e profissionais de TI, o n8n atua como uma ponte integradora. Você pode transformar processos manuais (como salvar leads em planilhas ou responder e-mails de suporte) em rotinas automáticas e inteligentes, sem precisar codificar tudo do zero.
+
+> [!info] Código aberto ou *fair-code*?
+> O código do n8n é público, mas o projeto se define como *fair-code*, e não *open source*. A [licença](https://github.com/n8n-io/n8n/blob/master/LICENSE.md) permite usar e modificar de graça para uso pessoal, não comercial ou interno da empresa. Alguns recursos do código exigem a licença Enterprise.
 
 ## Por que escolher o n8n?
 
@@ -23,7 +26,7 @@ Ao contrário de outras ferramentas populares, o n8n oferece uma combinação ú
 
 ![[O que é o n8n e como ele pode automatizar suas tarefas-1778362901340.png]]
 
-### Integrações com mais de 400 serviços
+### Integrações com milhares de serviços
 
 O n8n conta com uma biblioteca de integrações que conecta rapidamente diferentes serviços e aplicativos. O n8n pode automatizar tarefas e economizar tempo com integrações como:
 
@@ -38,7 +41,7 @@ O n8n conta com uma biblioteca de integrações que conecta rapidamente diferent
 - [Trello](https://www.atlassian.com/br/software/trello)
 - [WhatsApp](https://www.whatsapp.com/?lang=pt_BR) (via Twilio)
 
-A plataforma open-source permite que qualquer pessoa construa integrações entre ferramentas de comunicação, armazenamento em nuvem e outras soluções amplamente utilizadas no dia a dia. Por exemplo, o n8n é capaz de automatizar respostas a e-mails, organizar arquivos no [Google Drive](https://workspace.google.com/intl/pt-BR/products/drive/) ou até mesmo interagir com redes sociais como o YouTube por meio de configurações visuais, sem precisar codificar.
+A plataforma permite que qualquer pessoa construa integrações entre ferramentas de comunicação, armazenamento em nuvem e outras soluções amplamente utilizadas no dia a dia. Por exemplo, o n8n é capaz de automatizar respostas a e-mails, organizar arquivos no [Google Drive](https://workspace.google.com/intl/pt-BR/products/drive/) ou até mesmo interagir com redes sociais como o YouTube por meio de configurações visuais, sem precisar codificar.
 
 ### Templates
 
@@ -67,7 +70,7 @@ Ideal se você quer começar rápido e não quer gerenciar servidores.
 
 ### Auto-hospedado (Self-hosted)
 
-A versão de código aberto é **gratuita** e permite execuções praticamente ilimitadas (limitadas apenas pela capacidade do seu servidor). É a escolha ideal se você tem conhecimentos técnicos, precisa manter dados sensíveis internamente (LGPD/compliance) ou quer escalar sem pagar por execução.
+A versão comunitária (Community) é **gratuita** e permite execuções praticamente ilimitadas (limitadas apenas pela capacidade do seu servidor). É a escolha ideal se você tem conhecimentos técnicos, precisa manter dados sensíveis internamente (LGPD/compliance) ou quer escalar sem pagar por execução.
 
 ## Como Instalar o n8n
 
