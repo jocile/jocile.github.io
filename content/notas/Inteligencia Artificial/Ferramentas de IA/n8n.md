@@ -3,6 +3,8 @@ title: N8N
 tags:
   - Inteligencia-artificial/Ferramentas
 description: "é uma plataforma de automação de fluxo de trabalho de código aberto e baseada em nós."
+aliases:
+  - notas/inteligencia-artificial/ferramentas-de-ia/n8n-local
 ---
 
 # Entendendo o n8n: Automação Inteligente e Agentes de IA
@@ -101,7 +103,6 @@ docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n
 Se você possui um servidor (como DigitalOcean ou AWS) com Docker instalado, crie um arquivo `docker-compose.yml`:
 
 ```yaml
-version: '3'
 services:
   n8n:
     image: n8nio/n8n
@@ -110,7 +111,84 @@ services:
     volumes:
       - ~/.n8n:/home/node/.n8n
 ```
-Em seguida, rode `docker-compose up -d` e acesse via IP do servidor na porta `5678`.
+Em seguida, rode `docker compose up -d`.
+
+> [!warning] Em produção, use HTTPS
+> Por padrão, o n8n só aceita login por conexão segura (`N8N_SECURE_COOKIE`). Aponte um domínio para o servidor e coloque um proxy reverso com HTTPS na frente da porta `5678`, em vez de acessar direto pelo IP.
+
+## Usar um modelo local com Ollama
+
+Com o [[Ollama local|Ollama]], o agente do n8n usa um modelo que roda no seu próprio computador, sem chave de API e sem custo por uso. O ponto de atenção é a rede: dentro do contêiner do n8n, `localhost` é o próprio contêiner, e não o seu computador.
+
+| Onde o n8n está rodando | Base URL do Ollama |
+| --- | --- |
+| Instalado com `npm` | `http://127.0.0.1:11434` |
+| No Docker | `http://host.docker.internal:11434` |
+
+Se você instalou com `npm`, pule para o passo 3.
+
+### 1. Liberar o Ollama para o contêiner
+
+Por padrão, o Ollama só responde ao próprio computador (`127.0.0.1`). Para o contêiner alcançá-lo, mude a variável `OLLAMA_HOST`.
+
+**Linux:** execute `sudo systemctl edit ollama.service` e adicione:
+
+```ini
+[Service]
+Environment="OLLAMA_HOST=0.0.0.0:11434"
+```
+
+Salve e reinicie o serviço:
+
+```shell
+sudo systemctl daemon-reload
+sudo systemctl restart ollama
+```
+
+**Windows:** feche o Ollama na barra de tarefas, execute o comando no PowerShell e abra o Ollama de novo:
+
+```powershell
+setx OLLAMA_HOST "0.0.0.0:11434"
+```
+
+**Mac:** feche o Ollama, execute o comando no Terminal e abra o aplicativo de novo:
+
+```shell
+launchctl setenv OLLAMA_HOST "0.0.0.0:11434"
+```
+
+> [!warning] Cuidado com a rede
+> Com `0.0.0.0`, qualquer computador da mesma rede pode usar o seu Ollama, que não pede senha. Em redes compartilhadas, como a da escola, bloqueie a porta `11434` no firewall ou desfaça a mudança depois da prática.
+
+### 2. Rodar o n8n no Docker
+
+O volume `n8n_data` guarda seus fluxos e credenciais. Sem ele, tudo se perde quando o contêiner é removido.
+
+**Linux:** a opção `--add-host` cria o endereço `host.docker.internal`:
+
+```shell
+docker volume create n8n_data
+docker run -d --name n8n -p 5678:5678 --add-host=host.docker.internal:host-gateway -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n
+```
+
+**Windows e Mac:** o Docker Desktop já cria esse endereço:
+
+```shell
+docker volume create n8n_data
+docker run -d --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n
+```
+
+### 3. Conectar o Ollama no n8n
+
+1. Acesse `http://localhost:5678` e crie um fluxo de trabalho (*workflow*).
+2. Adicione o nó **Ollama Chat Model** (ou **Embeddings Ollama**, para buscas em documentos).
+3. Clique em **Create New Credential**.
+4. Em **Base URL**, use o endereço da tabela acima.
+5. Salve a credencial.
+6. Em **Model**, escolha um modelo que você já baixou. O comando `ollama list` mostra quais são.
+
+> [!tip] Modelo para agentes
+> O nó *AI Agent* precisa de um modelo que saiba chamar ferramentas (*tools*). Veja a [lista de modelos com suporte a tools](https://ollama.com/search?c=tools) no site do Ollama.
 
 ---
 
@@ -124,7 +202,7 @@ Neste tutorial, vamos criar um assistente que recebe uma pergunta no chat, pesqu
 
 #### Antes de Começar
 - Você precisa ter o n8n rodando (local ou nuvem).
-- Ter uma chave de API de um modelo de linguagem (ex: OpenAI GPT-4o-mini).
+- Ter uma chave de API de um modelo de linguagem (ex: OpenAI GPT-4o-mini) ou um [[#Usar um modelo local com Ollama|modelo local com Ollama]].
 
 #### Passos
 
@@ -138,13 +216,13 @@ Neste tutorial, vamos criar um assistente que recebe uma pergunta no chat, pesqu
 
 **Passo 3: Conecte o Modelo de Linguagem**
 1. Na parte inferior do nó *AI Agent*, clique no `+` abaixo de **Chat Model**.
-2. Selecione **OpenAI Chat Model** (ou outro de sua preferência).
+2. Selecione **OpenAI Chat Model** (ou outro de sua preferência, como o **Ollama Chat Model**).
 3. Abra este nó, insira sua chave de API (Credentials) e escolha o modelo (ex: `gpt-4o-mini`).
 
-**Passo 4: Adicione Memória (Window Buffer Memory)**
+**Passo 4: Adicione Memória (Simple Memory)**
 Para que a IA lembre do contexto da conversa e não apenas da última mensagem:
 1. Volte ao nó *AI Agent* e clique no `+` abaixo de **Memory**.
-2. Selecione **Window Buffer Memory**.
+2. Selecione **Simple Memory** (em versões antigas, *Window Buffer Memory*).
 3. Defina o "Window Size" (ex: 5). Isso fará a IA lembrar das últimas 5 interações, economizando tokens da sua API.
 
 **Passo 5: Equipe a IA com Ferramentas (Wikipedia)**
@@ -172,6 +250,9 @@ Você saberá que teve sucesso quando a janela de chat do n8n responder à sua p
 
 - [GitHub - n8n-io/n8n: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · GitHub](https://github.com/n8n-io/n8n)
 - [Tutorial: Build an AI workflow in n8n \| n8n Docs](https://docs.n8n.io/advanced-ai/intro-tutorial/)
+- [Ollama Chat Model: problemas comuns \| n8n Docs](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues/)
+- [Perguntas frequentes \| Ollama Docs](https://docs.ollama.com/faq)
+- [Como integrar n8n com Ollama \| Hostinger](https://www.hostinger.com/br/tutoriais/como-integrar-n8n-com-ollama)
 - [Building AI Agents: Chat Trigger, Memory, and System/User Messages Explained \[Part 1\] - YouTube](https://www.youtube.com/watch?v=yzvLfHb0nqE)
 - [Do zero a seu primeiro agente de IA em 20 minutos (sem codar, com n8n) - YouTube](https://www.youtube.com/watch?v=DgxHP1LG5dM)
 - [Curso N8N Gratuito Para Iniciantes 2026 \| Crie Automações com IA - YouTube](https://www.youtube.com/watch?v=-Ka4YKW7RwM)
