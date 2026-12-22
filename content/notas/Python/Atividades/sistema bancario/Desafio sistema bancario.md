@@ -7,6 +7,8 @@ tags:
   - strings
   - exercicios
 description: "Desafio de exercícios com Sistemas em Python."
+aliases:
+  - notas/python/atividades/sistema-bancario/_desafio-sistema-bancário
 ---
 
 ## Objetivo

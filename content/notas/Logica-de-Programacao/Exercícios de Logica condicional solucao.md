@@ -6,27 +6,29 @@ draft: false
 tags:
 - exercícios
 - Lógica 
+aliases:
+  - notas/logica-de-programacao/2023-03-24-estruturas-de-controle
 ---
 
 Permite a escolha de um grupo de ações e estruturas a ser executado quando determinadas condições, representadas por expressões lógicas, são ou não satisfeitas.
 
 ```code
-SIMPLES ( SE / ENTÃO / INICIO / FIM )
+SIMPLES ( SE /  ENTÃO  /  INICIO  /  FIM )
 		| nome do programa
 		|
 		| declaração de variáveis
 		|
- 		inicio
+   		inicio
 		| 
-		| se < condição > entao;
- | inicio
- | comando a;
-		|	.
-		| comando n;
-		| fim;
-		|.
-		|.
-		| comando x;
+		|     se < condição > entao;
+        |     inicio
+        |             comando a;
+		|	           .
+		|             comando n;
+		|     fim;
+		|          .
+		|          .
+		|     comando x;
 		fim.
 
 ```
@@ -65,16 +67,16 @@ programa seleção_simples;
 variáveis
 valor: real;
 inicio
- escreva(´digite um valor negativo´);
- leia ( valor );
- se valor > 0 entao; 
- inicio
- escreva(´foi digitado um valor positivo´);
- fim;
- se valor < 0 entao; 
- inicio
- escreva(´foi digitado um valor negativo´);
- fim; 
+    escreva(´digite um valor negativo´);
+    leia ( valor );
+    se valor > 0 entao; 
+         inicio
+             escreva(´foi digitado um valor positivo´);
+         fim ;
+    se valor < 0 entao; 
+         inicio
+             escreva(´foi digitado um valor negativo´);
+         fim; 
 fim.
 
 ```
@@ -86,20 +88,20 @@ programa seleção_simples;
 variáveis
 valor: real;
 inicio
- escreva(´digite um valor negativo´);
- leia ( valor );
- se valor > 0 entao; 
- inicio
- escreva(´foi digitado um valor positivo que vale´, valor);
- fim;
- se valor = 0 entao; 
- inicio
- escreva(´foi digitado o valor zero´);
- fim;
- se valor < 0 entao; 
- inicio
- escreva(´foi digitado um valor negativo que vale´, valor);
- fim; 
+    escreva(´digite um valor negativo´);
+    leia ( valor );
+    se valor > 0 entao; 
+         inicio
+             escreva(´foi digitado um valor positivo que vale´, valor);
+         fim ;
+     se valor = 0 entao; 
+         inicio
+             escreva(´foi digitado o valor zero´);
+         fim ;
+    se valor < 0 entao; 
+         inicio
+             escreva(´foi digitado um valor negativo que vale´, valor);
+         fim; 
 fim.
 
 ```
@@ -114,19 +116,19 @@ programa pesoideal;
 variáveis
 ALT, PESOIDH, PESOIDM: real;
 inicio
- escreva( ´digite uma altura´);
- leia ( ALT );
- se ALT <= 2.50 e ALT >= 0.60 entao;
- inicio
- PESOIDH = ( 72.7 * ALT ) - 58;
- PESOIDM = ( 62.1 * ALT ) - 44.7;
- escreva(´Se a altura for de um homem seu peso ideal e ´, PESOIDH, "Kg");
- escreva(´Se a altura for de uma mulher seu peso ideal e ´, PESOIDM, "Kg");
- fim; 
- se ALT > 2.50 ou ALT < 0.60 entao;
- inicio
- escreva( ´Altura invalida´);
- fim;
+    escreva( ´digite uma altura´);
+    leia ( ALT );
+    se ALT <= 2.50 e ALT >= 0.60 entao;
+         inicio
+              PESOIDH = ( 72.7 * ALT ) - 58;
+              PESOIDM = ( 62.1 * ALT ) - 44.7;
+              escreva(´Se a altura for de um homem seu peso ideal e ´, PESOIDH, "Kg");
+              escreva(´Se a altura for de uma mulher seu peso ideal e ´, PESOIDM, "Kg");
+         fim; 
+    se ALT > 2.50 ou ALT < 0.60 entao;
+         inicio
+              escreva( ´Altura invalida´);
+         fim;
 fim.
 
 ```
@@ -136,46 +138,46 @@ fim.
 ```pascal
 Program situacao_aluno;
 var
- nt1, nt2, nt3, media: real;
- faltas: integer;
- nome: string;
+      nt1, nt2, nt3, media : real;
+      faltas : integer;
+      nome : string ;
 begin
- writel'DIGITE O NOME DO ALUNO: ');
- readIn(nome); 
- writel'DIGITE AGORA SUA 1ª NOTA: ');
- readIn(nt1); 
- writel'DIGITE AGORA SUA 2ª NOTA: ');
- readIn(nt2); 
- writel'DIGITE AGORA SUA 3ª NOTA: ');
- readIn(nt3); 
- writel'DIGITE AGORA SUAS FALTAS: ');
- readIn(faltas); 
- if (nt1 >= 0) and (nt1<=10 ) and (nt2 >= 0) and (nt2<=10) and (nt3 >= 0) and (nt3<=10 ) then
- begin
- if faltas >= 0 then
- begin
- media:= ( nt1 + nt2 + nt3 ) / 3;
- if ( media >= 5 ) and ( faltas <= 17 ) then 
- begin
- writeln('O aluno ´, nome, ´está aprovado com média de ´, media );
- end
- else
- if media < 5 then 
- begin
- writeln('O aluno ´, nome, ´está reprovado por média com média de ´, media );
- end
- else
- begin
- writeln('O aluno ´, nome, ´está reprovado por falta com ´, faltas, ´ faltas. );
- end
- else
- begin
- writeln('NÃO EXISTE NÚMERO DE FALTAS NEGATIVO');
- end
- else
- begin
- writeln('AS NOTAS TEM QUE ESTAR ENTRE ZERO E DEZ');
- end;
+      writel'DIGITE O NOME DO ALUNO: ');
+      readIn(nome); 
+      writel'DIGITE AGORA SUA 1ª NOTA: ');
+      readIn(nt1); 
+      writel'DIGITE AGORA SUA 2ª NOTA: ');
+      readIn(nt2); 
+      writel'DIGITE AGORA SUA 3ª NOTA: ');
+      readIn(nt3); 
+      writel'DIGITE AGORA SUAS FALTAS: ');
+      readIn(faltas); 
+      if (nt1 >= 0) and (nt1<=10 ) and (nt2 >= 0) and (nt2<=10) and  (nt3 >= 0) and (nt3<=10 ) then
+         begin
+              if  faltas >= 0 then
+                  begin
+                      media := ( nt1 + nt2 + nt3 ) / 3;
+                      if ( media >= 5 ) and ( faltas <= 17 ) then 
+                          begin
+                              writeln('O aluno ´, nome, ´está aprovado com média de ´, media );
+                          end
+                      else
+                          if media < 5 then 
+                             begin
+                                 writeln('O aluno ´, nome, ´está reprovado por média com média de ´, media );
+                             end
+                          else
+                             begin
+                                 writeln('O aluno ´, nome, ´está reprovado por falta com ´, faltas, ´ faltas. );
+                             end
+              else
+                  begin
+                       writeln('NÃO EXISTE NÚMERO DE FALTAS NEGATIVO');
+                  end
+      else
+         begin
+             writeln('AS NOTAS TEM QUE ESTAR ENTRE ZERO E DEZ');
+         end;
 end.
 
 ```

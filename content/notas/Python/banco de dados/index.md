@@ -20,7 +20,7 @@ tags:
 ## SQLite: o banco em um arquivo
 
 1. [[SQLite o banco de dados de bolso|O banco de dados de bolso]]
-2. [[Pratica inicial Python com Sqlite|Prática inicial]]
+2. [[Pratica CRUD Python Sqlite|Prática inicial]]
 3. [[Python com SQLite|Funções para manipular tabelas]]
 
 ## MySQL, ORM e análise

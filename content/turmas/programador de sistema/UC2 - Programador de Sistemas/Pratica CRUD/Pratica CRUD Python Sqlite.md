@@ -9,6 +9,8 @@ tags:
   - programacao
 date: 2026-10-15
 draft: false
+aliases:
+  - notas/python/banco-de-dados/pratica-inicial-python-com-sqlite
 ---
 Esta é uma **prática passo a passo** para quem está iniciando a integração de **Python com o banco de dados SQLite**. O SQLite é um banco de dados SQL leve, portátil e *serverless* (sem servidor). Além disso, o módulo `sqlite3` já vem pré-instalado na biblioteca padrão do Python.
 
