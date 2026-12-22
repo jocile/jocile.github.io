@@ -6,6 +6,8 @@ date: '2026-08-09'
 draft: false
 tags:
 - diagrama
+aliases:
+- turmas/programador-de-sistema/uc1---programador-de-sistemas/04-fluxogramas
 ---
 
 Fluxograma é uma maneira de representar um processo por meio de um desenho, ou seja, é uma forma simples e fácil de identificar o fluxo com que as atividades acontecem.

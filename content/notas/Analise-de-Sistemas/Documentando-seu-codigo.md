@@ -6,13 +6,15 @@ date: '2026-08-09'
 draft: false
 tags:
 - Markdown
+aliases:
+- turmas/programador-de-sistema/uc1---programador-de-sistemas/criando-documentacao
 ---
 
 A documentação é essencial para organização e projetos de sistemas, nela podem ser descritos os detalhes e registar as funcionalidades.
 
 ## Usando Markdown para Gist e GitHub
 
-O [Markdown](Documentação%20com%20Markdown.md) é uma linguagem de marcação leve e popular para criar documentação. É fácil de aprender e usar, tornando-o ideal para compartilhar informações em projetos Gist e GitHub. Além disso, o [editor de Diagramas mermaid](Editor%20de%20Diagramas%20mermaid.md) é uma ferramenta poderosa para criar diagramas dentro da sua documentação, tornando-a ainda mais visual e informativa.
+O [Markdown](documentacao-com-Markdown.md) é uma linguagem de marcação leve e popular para criar documentação. É fácil de aprender e usar, tornando-o ideal para compartilhar informações em projetos Gist e GitHub. Além disso, o [editor de Diagramas mermaid](Editor%20de%20Diagramas%20mermaid.md) é uma ferramenta poderosa para criar diagramas dentro da sua documentação, tornando-a ainda mais visual e informativa.
 
 **Criando Documentação Markdown:**
 

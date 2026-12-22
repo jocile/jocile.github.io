@@ -5,6 +5,8 @@ date: '2026-08-09'
 draft: false
 tags:
 - diagrama
+aliases:
+- turmas/programador-de-sistema/uc1---programador-de-sistemas/editores-de-diagramas
 ---
 
 Principais editores online para criação de diagramas:

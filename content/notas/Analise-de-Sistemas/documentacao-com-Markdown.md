@@ -132,7 +132,7 @@ O GitHub não incorpora vídeos do YouTube. O jeito é usar a miniatura como ima
 
 - [[markdown|Markdown]]: referência rápida com mais exemplos de sintaxe.
 - [[Documentando-seu-codigo]]: o que documentar além do README.
-- [[05-editor-de-Diagramas-mermaid|Editor de diagramas Mermaid]]: diagramas escritos como texto.
+- [[Editor de Diagramas mermaid|Editor de diagramas Mermaid]]: diagramas escritos como texto.
 - [[Comandos git e GitHub]]: como enviar o README para o repositório.
 
 ## Referências

@@ -13,7 +13,7 @@ aula: 2
 > 
 > -  **Objetivo**: Introduzir os conceitos fundamentais de sistemas de informação.
 > -  **Conteúdo**: Definição de sistemas de informação; Importância dos sistemas de informação nas organizações; Tipos de sistemas de informação: Sistemas de Processamento de Transações (SPT); Sistemas de Informação Gerencial (SIG); Sistemas de Suporte à Decisão (SSD); Sistemas de Informação Executiva (EIS).
-> - [[criando-documentacao|Criando documentação com Markdown]]
+> - [[Documentando-seu-codigo|Criando documentação com Markdown]]
 >
 >>[!check] **Atividade**: 
 >> - Fazer uma pesquisa sobre diferentes tipos de sistemas de informação usados em empresas reais, 

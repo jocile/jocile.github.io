@@ -8,7 +8,7 @@ tags:
 ---
 O Programador de Sistemas é o profissional que especifica, desenvolve, testa e implanta sistema de informação, contemplando requisitos de segurança e disponibilidade. Além disso, modela dados, documenta e faz a manutenção em sistemas.
 
-[➡️02-logica-com-blocos](02-logica-com-blocos.md)
+➡️ [[Aprendendo Lógica com blocos|Aprendendo lógica com blocos]]
 
 ## Objetivo profissional
 

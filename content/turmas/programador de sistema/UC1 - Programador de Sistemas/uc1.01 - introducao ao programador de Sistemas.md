@@ -11,7 +11,7 @@ aula: 1
 
 >[!note] Apresentação do Curso
 > - [[cronograma-programador-de-sistemas]]
-> - [[criando-documentacao]]
+> - [[Documentando-seu-codigo|Criando documentação]]
 
 
 >[!note] Introdução ao controle de versões com GitHub

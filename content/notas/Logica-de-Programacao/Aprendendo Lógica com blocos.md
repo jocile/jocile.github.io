@@ -7,11 +7,13 @@ draft: false
 tags:
 - exercícios
 - Lógica 
+aliases:
+- turmas/programador-de-sistema/uc1---programador-de-sistemas/02-logica-com-blocos
 ---
 
 A programação em blocos, também conhecida como programação visual, é uma maneira intuitiva e divertida de aprender e criar programas de computador. 
 
-[01-cronograma-programador-de-sistemas ⬅️](Cronograma%20programador%20de%20sistemas.md) | [➡️ 03-introdução-aos-algoritmos](Introducao%20aos%20algoritmos.md)
+[➡️ Introdução aos algoritmos](Introducao%20aos%20algoritmos.md)
 
 Imagine um quebra-cabeça, onde cada peça representa um comando ou ação. Ao encaixar as peças corretamente, você constrói a lógica do seu programa.
 
@@ -101,7 +103,7 @@ O [code.org](https://studio.code.org/) é um excelente recurso para quem deseja 
 - Fórum da comunidade Godot: [https://forum.godotengine.org/](https://forum.godotengine.org/)
 - Godot na DEV Community: [https://dev.to/t/godot](https://dev.to/t/godot)
 
-> [!nota]\
+> [!nota]
 > Embora o Godot não seja uma plataforma de programação em blocos pura, seus recursos de script visual e linguagem amigável para iniciantes o tornam uma boa opção para quem se interessa pelo desenvolvimento de jogos sem ter muita experiência em codificação.
 
 #programador/algoritmos 

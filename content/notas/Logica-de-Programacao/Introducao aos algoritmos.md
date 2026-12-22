@@ -5,13 +5,14 @@ description: são conjuntos de instruções precisas e ordenadas que definem com
 date: '2026-09-14'
 draft: false
 aliases:
+- turmas/programador-de-sistema/uc1---programador-de-sistemas/03-introdução-aos-algoritmos
 - Algoritmos
 - Lógica
 ---
 
 Algoritmos são conjuntos de instruções precisas e ordenadas que definem como realizar uma tarefa ou resolver um problema. 
 
-[02-logica-com-blocos ⬅️](Aprendendo%20Lógica%20com%20blocos.md) | [➡️ 04-fluxogramas](Fluxogramas.md)
+[Lógica com blocos ⬅️](Aprendendo%20Lógica%20com%20blocos.md) | [➡️ Fluxogramas](Fluxogramas.md)
 
 Algoritmos são a base da programação e estão presentes em diversos aspectos da nossa vida, desde o funcionamento de computadores e Smartfones até a forma como realizamos tarefas cotidianas.
 
@@ -134,6 +135,11 @@ Ambos os exemplos de raciocínio lógico são válidos. O primeiro exemplo usa u
 Em geral, o raciocínio lógico é uma ferramenta poderosa que pode ser usada para resolver problemas e tomar decisões. Ao compreender os princípios da lógica, podemos melhorar nossas habilidades de pensamento crítico e nos tornar comunicadores mais eficazes.
 
 Podemos representar os algoritmos de forma gráfica com [fluxogramas](Fluxogramas.md).
+
+## 📚 Livros de introdução à programação
+
+- [Desenvolvimento de sistemas Allen Oberleitner](https://jocile.notion.site/Desenvolvimento-de-sistemas-Allen-Oberleitner-7f43c99c571d43ecafd026cda967461e)
+- [Lógica de programação Gley Fabiano Cardoso Xavier](https://jocile.notion.site/L-gica-de-programa-o-Gley-Fabiano-Cardoso-Xavier-1dbcc1c64e45402d9f130d07fd2914dd)
 
 ## Referências
 
