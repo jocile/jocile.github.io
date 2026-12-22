@@ -420,6 +420,7 @@ class Aluno:
 
     def to_string(self):
         # ... (Exibir informações do aluno e suas notas)
+        pass
 
 class Curso:
     def __init__(self, nome, disciplinas):

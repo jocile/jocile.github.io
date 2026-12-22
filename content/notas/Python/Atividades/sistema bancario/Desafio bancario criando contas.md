@@ -36,46 +36,46 @@ Para garantir que o programa seja interativo, deve-se utilizar uma estrutura de 
 ```python
 # Funções para processar cada tipo de conta (Sub-rotinas)
 def criar_corrente(titular, saldo):
- return f"Conta Corrente criada para {titular} com R$ {saldo:f}."
+    return f"Conta Corrente criada para {titular} com R$ {saldo:.2f}."
 
 def criar_poupanca(titular, saldo):
- return f"Conta Poupança criada para {titular}. Saldo inicial: R$ {saldo:f}."
+    return f"Conta Poupança criada para {titular}. Saldo inicial: R$ {saldo:.2f}."
 
 def criar_pj(empresa, cnpj, saldo):
- return f"Conta PJ criada: {empresa} (CNPJ: {cnpj}). Saldo inicial: R$ {saldo:f}."
+    return f"Conta PJ criada: {empresa} (CNPJ: {cnpj}). Saldo inicial: R$ {saldo:.2f}."
 
 # Programa Principal com Menu Interativo
 opcao = -1
 while opcao!= 0:
- print("\n--- BANCO DIGITAL - ABERTURA DE CONTA ---")
- print("1. Abrir Conta Corrente")
- print("2. Abrir Conta Poupança")
- print("3. Abrir Conta Pessoa Jurídica (PJ)")
- print("0. Sair")
+    print("\n--- BANCO DIGITAL - ABERTURA DE CONTA ---")
+    print("1. Abrir Conta Corrente")
+    print("2. Abrir Conta Poupança")
+    print("3. Abrir Conta Pessoa Jurídica (PJ)")
+    print("0. Sair")
 
- # Capturando a entrada do usuário e convertendo para inteiro
- opcao = int(input("Escolha o tipo de conta: "))
+    # Capturando a entrada do usuário e convertendo para inteiro
+    opcao = int(input("Escolha o tipo de conta: "))
 
- if opcao == 1:
- nome = input("Digite o nome do titular: ")
- valor = float(input("Valor do primeiro depósito: "))
- print(criar_corrente(nome, valor)) # Chamada da função específica
+    if opcao == 1:
+        nome = input("Digite o nome do titular: ")
+        valor = float(input("Valor do primeiro depósito: "))
+        print(criar_corrente(nome, valor)) # Chamada da função específica
 
- elif opcao == 2:
- nome = input("Digite o nome do titular: ")
- valor = float(input("Valor do primeiro depósito: "))
- print(criar_poupanca(nome, valor))
+    elif opcao == 2:
+        nome = input("Digite o nome do titular: ")
+        valor = float(input("Valor do primeiro depósito: "))
+        print(criar_poupanca(nome, valor))
 
- elif opcao == 3:
- nome_empresa = input("Digite o Nome Fantasia: ")
- cnpj = input("Digite o CNPJ: ")
- valor = float(input("Valor do aporte inicial: "))
- print(criar_pj(nome_empresa, cnpj, valor))
+    elif opcao == 3:
+        nome_empresa = input("Digite o Nome Fantasia: ")
+        cnpj = input("Digite o CNPJ: ")
+        valor = float(input("Valor do aporte inicial: "))
+        print(criar_pj(nome_empresa, cnpj, valor))
 
- elif opcao == 0:
- print("Finalizando atendimento...")
- else:
- print("Opção inválida! Tente novamente.")
+    elif opcao == 0:
+        print("Finalizando atendimento...")
+    else:
+        print("Opção inválida! Tente novamente.")
 ```
 
 ### Por que esta prática é importante?
@@ -102,7 +102,7 @@ Abaixo, um exemplo de como essa lógica seria implementada em Python para gerenc
 ```python
 # Função para criar o dicionário da conta
 def abrir_conta(titular, tipo, saldo_inicial):
- return {"titular": titular, "tipo": tipo, "saldo": saldo_inicial} #
+    return {"titular": titular, "tipo": tipo, "saldo": saldo_inicial} #
 
 # Lista para armazenar todas as contas (Estrutura Composta)
 banco_dados_contas = [] #
@@ -113,10 +113,10 @@ banco_dados_contas.append(nova_conta) #
 
 # Função para processar os dados dos dicionários na lista
 def calcular_patrimonio_total(contas):
- total = 0
- for conta in contas: #
- total += conta["saldo"] # Acessando valor pela chave
- return total
+    total = 0
+    for conta in contas: #
+        total += conta["saldo"] # Acessando valor pela chave
+    return total
 ```
 
 Essa abordagem transforma dados desestruturados em um sistema organizado, permitindo que você manipule milhares de registros bancários com poucas linhas de código e alta produtividade.
@@ -138,8 +138,8 @@ Considerando que você está utilizando uma **estrutura de dados composta** (uma
 print("--- LISTAGEM DE CONTAS CADASTRADAS ---")
 
 for conta in banco_dados_contas: # Percorre cada conta na lista
- # Exibe os dados formatados acessando as chaves do dicionário
- print(f"Titular: {conta['titular']} | Tipo: {conta['tipo']} | Saldo: R$ {conta['saldo']:f}")
+    # Exibe os dados formatados acessando as chaves do dicionário
+    print(f"Titular: {conta['titular']} | Tipo: {conta['tipo']} | Saldo: R$ {conta['saldo']:.2f}")
 ```
 
 Essa abordagem é preferível a simplesmente imprimir o dicionário inteiro (`print(dicionario)`), pois o Python, ao imprimir a estrutura bruta, inclui chaves, aspas e colchetes que dificultam a leitura humana. Ao iterar e formatar, você isola o **valor** da **chave**, gerando um relatório limpo e profissional.
@@ -170,23 +170,23 @@ Considerando que as contas estão organizadas em uma **lista de dicionários** (
 ```python
 # Definindo a função com parâmetros de entrada (lista e identificador)
 def remover_conta(banco_dados, titular_para_remover):
- # Utilizamos compreensão de listas para criar uma nova lista
- # que contém apenas as contas que NÃO possuem o nome digitado
- nova_lista = [conta for conta in banco_dados if conta['titular']!= titular_para_remover]
+    # Utilizamos compreensão de listas para criar uma nova lista
+    # que contém apenas as contas que NÃO possuem o nome digitado
+    nova_lista = [conta for conta in banco_dados if conta['titular']!= titular_para_remover]
 
- # Verificamos se houve mudança no tamanho da lista para confirmar a remoção
- if len(nova_lista) < len(banco_dados):
- print(f"Conta de {titular_para_remover} removida com sucesso!")
- return nova_lista
- else:
- print("Erro: Titular não encontrado na base de dados.")
- return banco_dados
+    # Verificamos se houve mudança no tamanho da lista para confirmar a remoção
+    if len(nova_lista) < len(banco_dados):
+        print(f"Conta de {titular_para_remover} removida com sucesso!")
+        return nova_lista
+    else:
+        print("Erro: Titular não encontrado na base de dados.")
+        return banco_dados
 
 # --- PROGRAMA PRINCIPAL ---
 # Base de dados inicial (Lista de Dicionários)
 meu_banco = [
- {"titular": "Marcos", "tipo": "Corrente", "saldo": 500.0},
- {"titular": "Julia", "tipo": "Poupança", "saldo": 1200.0}
+    {"titular": "Marcos", "tipo": "Corrente", "saldo": 500.0},
+    {"titular": "Julia", "tipo": "Poupança", "saldo": 1200.0}
 ]
 
 # Chamada da função e atualização da variável global

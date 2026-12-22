@@ -32,16 +32,16 @@ saudacao = "Olá, mundo!"
 
 # Definindo uma função
 def soma(a, b):
- return a + b
+    return a + b
 
 # Definindo uma classe
 class Pessoa:
- def __init__(self, nome, idade):
- self.nome = nome
- self.idade = idade
+    def __init__(self, nome, idade):
+        self.nome = nome
+        self.idade = idade
 
- def apresentar(self):
- return f"Meu nome é {self.nome} e eu tenho {self.idade} anos."
+    def apresentar(self):
+        return f"Meu nome é {self.nome} e eu tenho {self.idade} anos."
 ```
 
 ## Importando e Utilizando um Módulo
@@ -136,7 +136,7 @@ Estrutura simples:
 project_name/
  README.md
  setup.py
- requeriments.txt
+ requirements.txt
  package_name/
 	 __init__.py
 	 file1_name.py
@@ -150,7 +150,7 @@ Estrutura com vários módulos:
 project_name/
  README.md
  setup.py
- requeriments.txt
+ requirements.txt
  package_name/
 	 __init__.py
 	 module1_name/
@@ -168,7 +168,7 @@ project_name/
 Exemplos de chamada de um módulo simples:
 
 ```python
-import package_name.flie1_name.py
+import package_name.file1_name
 # ou pode-se utiliza from
 from package_name import file1_name
 ```

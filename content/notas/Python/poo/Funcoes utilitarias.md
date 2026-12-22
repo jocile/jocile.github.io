@@ -27,15 +27,15 @@ Vamos criar um módulo chamado `util.py` que contém algumas funções utilitár
 ```python
 
 def calcular_media(numeros):
- if len(numeros) == 0:
- return 0
- return sum(numeros) / len(numeros)
+    if len(numeros) == 0:
+        return 0
+    return sum(numeros) / len(numeros)
 
 def formatar_data(dia, mes, ano):
- return f"{dia:02d}/{mes:02d}/{ano}"
+    return f"{dia:02d}/{mes:02d}/{ano}"
 
 def verificar_palindromo(palavra):
- return palavra == palavra[::-1]
+    return palavra == palavra[::-1]
 ```
 
 Agora, podemos usar essas funções utilitárias em nosso código principal:
@@ -62,19 +62,19 @@ Funções utilitárias também podem ser incluídas em uma classe como métodos 
 
 ```python
 class Matematica:
- @staticmethod
- def calcular_media(numeros):
- if len(numeros) == 0:
- return 0
- return sum(numeros) / len(numeros)
+    @staticmethod
+    def calcular_media(numeros):
+        if len(numeros) == 0:
+            return 0
+        return sum(numeros) / len(numeros)
 
- @staticmethod
- def formatar_data(dia, mes, ano):
- return f"{dia:02d}/{mes:02d}/{ano}"
+    @staticmethod
+    def formatar_data(dia, mes, ano):
+        return f"{dia:02d}/{mes:02d}/{ano}"
 
- @staticmethod
- def verificar_palindromo(palavra):
- return palavra == palavra[::-1]
+    @staticmethod
+    def verificar_palindromo(palavra):
+        return palavra == palavra[::-1]
 
 # Usando funções utilitárias de classe
 notas = [8.5, 9.0, 7.5, 10.0]
@@ -109,12 +109,12 @@ Vamos criar funções utilitárias para ler e escrever arquivos de texto.
 # arquivo_util.py
 
 def ler_arquivo(caminho):
- with open(caminho, 'r') as file:
- return file.read()
+    with open(caminho, 'r') as file:
+        return file.read()
 
 def escrever_arquivo(caminho, conteudo):
- with open(caminho, 'w') as file:
- file.write(conteudo)
+    with open(caminho, 'w') as file:
+        file.write(conteudo)
 ```
 
 Usando as funções utilitárias de manipulação de arquivos:

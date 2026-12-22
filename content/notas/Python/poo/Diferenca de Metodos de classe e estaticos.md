@@ -40,15 +40,15 @@ Para definir um método de classe, você deve passar `cls` (que representa a pr�
 
 ```python
 class Pessoa:
- populacao = 0 # Variável de classe
- 
- def __init__(self, nome):
- self.nome = nome
- Pessoa.populacao += 1
- 
- @classmethod
- def obter_populacao(cls):
- return cls.populacao
+    populacao = 0 # Variável de classe
+
+    def __init__(self, nome):
+        self.nome = nome
+        Pessoa.populacao += 1
+
+    @classmethod
+    def obter_populacao(cls):
+        return cls.populacao
 
 p1 = Pessoa("Alice")
 p2 = Pessoa("Bob")
@@ -76,13 +76,13 @@ Métodos estáticos são definidos como funções normais dentro da classe, mas 
 
 ```python
 class Matematica:
- @staticmethod
- def adicionar(a, b):
- return a + b
- 
- @staticmethod
- def subtrair(a, b):
- return a - b
+    @staticmethod
+    def adicionar(a, b):
+        return a + b
+
+    @staticmethod
+    def subtrair(a, b):
+        return a - b
 
 # Usando métodos estáticos
 print(Matematica.adicionar(5, 3)) # Saída: 8

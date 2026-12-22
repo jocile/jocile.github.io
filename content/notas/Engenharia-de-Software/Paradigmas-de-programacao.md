@@ -54,14 +54,13 @@ Baseada no conceito de "objetos" que combinam dados e métodos, este paradigma v
 
 ```python
 class Veiculo:
-def __init__(self, marca, modelo, ano):
-    self.marca = marca
-    self.modelo = modelo
-    self.ano = ano
+    def __init__(self, marca, modelo, ano):
+        self.marca = marca
+        self.modelo = modelo
+        self.ano = ano
 
-
-def acelerar(self):
-    print("O veículo está acelerando.")
+    def acelerar(self):
+        print("O veículo está acelerando.")
 
 carro = Veiculo("Ford", "Fiesta", 2020)
 carro.acelerar()

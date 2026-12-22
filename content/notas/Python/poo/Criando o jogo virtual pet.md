@@ -158,65 +158,65 @@ Aqui está a versão do programa em Python, mantendo a estrutura e os métodos f
 
 ```python
 class Animal:
- def __init__(self, nome="", classe="", familia="", idade=0, caloria=0, forca=0, estado=False):
- self.nome = nome
- self.classe = classe
- self.familia = familia
- self.idade = idade
- self.caloria = caloria
- self.forca = forca
- self.estado = estado
+    def __init__(self, nome="", classe="", familia="", idade=0, caloria=0, forca=0, estado=False):
+        self.nome = nome
+        self.classe = classe
+        self.familia = familia
+        self.idade = idade
+        self.caloria = caloria
+        self.forca = forca
+        self.estado = estado
 
- def nascer(self, nome, classe, familia, idade, estado, caloria, forca):
- self.nome = nome
- self.classe = classe
- self.familia = familia
- self.idade = idade
- self.estado = estado
- self.caloria = caloria
- self.forca = forca
- print(f"O {nome} nasceu")
+    def nascer(self, nome, classe, familia, idade, estado, caloria, forca):
+        self.nome = nome
+        self.classe = classe
+        self.familia = familia
+        self.idade = idade
+        self.estado = estado
+        self.caloria = caloria
+        self.forca = forca
+        print(f"O {nome} nasceu")
 
- def morrer(self):
- print(f"O {self.nome} morreu")
+    def morrer(self):
+        print(f"O {self.nome} morreu")
 
- def comer(self):
- print(f"O {self.nome} comeu")
+    def comer(self):
+        print(f"O {self.nome} comeu")
 
- def correr(self):
- print(f"O {self.nome} corre")
+    def correr(self):
+        print(f"O {self.nome} corre")
 
- def dormir(self):
- print(f"O {self.nome} dorme")
+    def dormir(self):
+        print(f"O {self.nome} dorme")
 
 def main():
- animal1 = Animal(nome="Totó", classe="mamífero", familia="Canídeo", idade=5)
- animal2 = Animal(nome="Chiquinho", classe="mamífero", familia="Felídio", idade=3)
- animal3 = Animal(nome="Amarelo", classe="ave", familia="Fringilidae", idade=1)
+    animal1 = Animal(nome="Totó", classe="mamífero", familia="Canídeo", idade=5)
+    animal2 = Animal(nome="Chiquinho", classe="mamífero", familia="Felídio", idade=3)
+    animal3 = Animal(nome="Amarelo", classe="ave", familia="Fringilidae", idade=1)
 
- print(f"Nome do animal 1: {animal1.nome}")
- print(f"Classe: {animal1.classe}")
- print(f"Familia: {animal1.familia}")
- print(f"Idade: {animal1.idade}")
- 
- print(f"Nome do animal 2: {animal2.nome}")
- print(f"Classe: {animal2.classe}")
- print(f"Familia: {animal2.familia}")
- print(f"Idade: {animal2.idade}")
- 
- print(f"Nome do animal 3: {animal3.nome}")
- print(f"Classe: {animal3.classe}")
- print(f"Familia: {animal3.familia}")
- print(f"Idade: {animal3.idade}")
+    print(f"Nome do animal 1: {animal1.nome}")
+    print(f"Classe: {animal1.classe}")
+    print(f"Familia: {animal1.familia}")
+    print(f"Idade: {animal1.idade}")
 
- print("Métodos do animal: ")
- animal1.nascer(animal1.nome, animal1.classe, animal1.familia, animal1.idade, animal1.estado, animal1.caloria, animal1.forca)
- animal3.morrer()
- animal2.correr()
- animal1.comer()
+    print(f"Nome do animal 2: {animal2.nome}")
+    print(f"Classe: {animal2.classe}")
+    print(f"Familia: {animal2.familia}")
+    print(f"Idade: {animal2.idade}")
+
+    print(f"Nome do animal 3: {animal3.nome}")
+    print(f"Classe: {animal3.classe}")
+    print(f"Familia: {animal3.familia}")
+    print(f"Idade: {animal3.idade}")
+
+    print("Métodos do animal: ")
+    animal1.nascer(animal1.nome, animal1.classe, animal1.familia, animal1.idade, animal1.estado, animal1.caloria, animal1.forca)
+    animal3.morrer()
+    animal2.correr()
+    animal1.comer()
 
 if __name__ == "__main__":
- main()
+    main()
 ```
 
 #### Explicação do Código

@@ -28,21 +28,21 @@ Imagine uma classe `Data` que representa uma data. Podemos querer criar instânc
 
 ```python
 class Data:
- def __init__(self, dia, mes, ano):
- self.dia = dia
- self.mes = mes
- self.ano = ano
+    def __init__(self, dia, mes, ano):
+        self.dia = dia
+        self.mes = mes
+        self.ano = ano
 
- @classmethod
- def from_string(cls, data_str):
- dia, mes, ano = map(int, data_str.split('-'))
- return cls(dia, mes, ano)
+    @classmethod
+    def from_string(cls, data_str):
+        dia, mes, ano = map(int, data_str.split('-'))
+        return cls(dia, mes, ano)
 
- @classmethod
- def from_timestamp(cls, timestamp):
- from datetime import datetime
- dt = datetime.fromtimestamp(timestamp)
- return cls(dt.day, dt.month, dt.year)
+    @classmethod
+    def from_timestamp(cls, timestamp):
+        from datetime import datetime
+        dt = datetime.fromtimestamp(timestamp)
+        return cls(dt.day, dt.month, dt.year)
 
 data1 = Data.from_string('01-06-2024')
 data2 = Data.from_timestamp(1719907200)
@@ -57,17 +57,17 @@ Métodos de fábrica também podem ser usados para validar e preprocessar dados 
 
 ```python
 class Produto:
- def __init__(self, nome, preco):
- self.nome = nome
- self.preco = preco
+    def __init__(self, nome, preco):
+        self.nome = nome
+        self.preco = preco
 
- @classmethod
- def from_dict(cls, dados):
- nome = dados.get('nome')
- preco = dados.get('preco')
- if preco < 0:
- raise ValueError("O preço não pode ser negativo")
- return cls(nome, preco)
+    @classmethod
+    def from_dict(cls, dados):
+        nome = dados.get('nome')
+        preco = dados.get('preco')
+        if preco < 0:
+            raise ValueError("O preço não pode ser negativo")
+        return cls(nome, preco)
 
 # Usando método de fábrica para criar objeto com validação
 dados_produto = {'nome': 'Cadeira', 'preco': 150}
@@ -92,15 +92,15 @@ print(f"Produto: {produto.nome}, Preço: {produto.preco}")
 
 ```python
 class Pessoa:
- def __init__(self, nome, idade):
- self.nome = nome
- self.idade = idade
+    def __init__(self, nome, idade):
+        self.nome = nome
+        self.idade = idade
 
- @classmethod
- def from_birth_year(cls, nome, ano_nascimento):
- from datetime import datetime
- idade = datetime.now().year - ano_nascimento
- return cls(nome, idade)
+    @classmethod
+    def from_birth_year(cls, nome, ano_nascimento):
+        from datetime import datetime
+        idade = datetime.now().year - ano_nascimento
+        return cls(nome, idade)
 
 # Usando construtor
 p1 = Pessoa("Alice", 30)

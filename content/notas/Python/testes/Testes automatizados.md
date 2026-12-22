@@ -93,11 +93,11 @@ Neste caso, o código já está bem simples, então não há muito a refatorar. 
 
  ```python
  def soma(a, b):
- return a + b
+     return a + b
 
  def test_soma():
- assert soma(1, 2) == 3
- assert soma(-1, 1) == 0
+     assert soma(1, 2) == 3
+     assert soma(-1, 1) == 0
  ```
 
 ---
@@ -110,13 +110,16 @@ Neste caso, o código já está bem simples, então não há muito a refatorar. 
  ```python
  import unittest
 
+ def soma(a, b):
+     return a + b
+
  class TestSoma(unittest.TestCase):
- def test_soma(self):
- self.assertEqual(soma(1, 2), 3)
- self.assertEqual(soma(-1, 1), 0)
+     def test_soma(self):
+         self.assertEqual(soma(1, 2), 3)
+         self.assertEqual(soma(-1, 1), 0)
 
  if __name__ == '__main__':
- unittest.main()
+     unittest.main()
  ```
 
 - **[Pytest](pytest.md):** Framework externo de testes em Python com recursos mais avançados.

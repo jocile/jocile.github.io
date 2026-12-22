@@ -37,18 +37,18 @@ Imagine que queremos transformar a lógica de calcular médias em uma estrutura 
 ```python
 # Definindo a Classe (O Molde)
 class Estudante:
- # O Construtor inicializa os atributos (características)
- def __init__(self, nome, notas):
- self.nome = nome # Atributo Nome
- self.notas = notas # Atributo Notas (uma lista)
+    # O Construtor inicializa os atributos (características)
+    def __init__(self, nome, notas):
+        self.nome = nome # Atributo Nome
+        self.notas = notas # Atributo Notas (uma lista)
 
- # Método para calcular a média (comportamento)
- def calcular_media(self):
- return sum(self.notas) / len(self.notas)
+    # Método para calcular a média (comportamento)
+    def calcular_media(self):
+        return sum(self.notas) / len(self.notas)
 
 # Criando Objetos (Instâncias reais)
-aluno1 = Estudante("Maria",)
-aluno2 = Estudante("João",)
+aluno1 = Estudante("Maria", [8.0, 7.5, 9.0])
+aluno2 = Estudante("João", [6.0, 7.0, 8.5])
 
 # Acessando dados e comportamentos
 print(f"Aluno: {aluno1.nome} | Média: {aluno1.calcular_media():.2f}")
@@ -64,27 +64,27 @@ Primeiro, definimos a estrutura básica. Cada classe agrupa seus dados (**atribu
 ```python
 # Definindo a classe Aluno
 class Aluno:
- def __init__(self, nome, matricula):
- # O self referencia a instância específica que está sendo criada
- self.nome = nome
- self.matricula = matricula
+    def __init__(self, nome, matricula):
+        # O self referencia a instância específica que está sendo criada
+        self.nome = nome
+        self.matricula = matricula
 
 # Definindo a classe Curso
 class Curso:
- def __init__(self, nome_curso):
- self.nome_curso = nome_curso
- # Usamos uma lista para armazenar os objetos de alunos matriculados
- self.alunos_matriculados = []
+    def __init__(self, nome_curso):
+        self.nome_curso = nome_curso
+        # Usamos uma lista para armazenar os objetos de alunos matriculados
+        self.alunos_matriculados = []
 
- def matricular_aluno(self, aluno):
- # Método que define a ação de adicionar um objeto Aluno à lista
- self.alunos_matriculados.append(aluno)
- print(f"Aluno {aluno.nome} matriculado com sucesso no curso {self.nome_curso}!")
+    def matricular_aluno(self, aluno):
+        # Método que define a ação de adicionar um objeto Aluno à lista
+        self.alunos_matriculados.append(aluno)
+        print(f"Aluno {aluno.nome} matriculado com sucesso no curso {self.nome_curso}!")
 
- def listar_alunos(self):
- print(f"\n--- Lista de Alunos em {self.nome_curso} ---")
- for aluno in self.alunos_matriculados:
- print(f"Nome: {aluno.nome} | Matrícula: {aluno.matricula}")
+    def listar_alunos(self):
+        print(f"\n--- Lista de Alunos em {self.nome_curso} ---")
+        for aluno in self.alunos_matriculados:
+            print(f"Nome: {aluno.nome} | Matrícula: {aluno.matricula}")
 ```
 
 #### Instanciação e Execução (O uso Real)

@@ -27,10 +27,10 @@ Variáveis de classe são compartilhadas entre todas as instâncias de uma class
 
 ```python
 class Animal:
- especie = "Mamífero" # Variável de classe
+    especie = "Mamífero" # Variável de classe
 
- def __init__(self, nome):
- self.nome = nome # Variável de instância
+    def __init__(self, nome):
+        self.nome = nome # Variável de instância
 
 print(Animal.especie) # Saída: Mamífero
 
@@ -63,9 +63,9 @@ Variáveis de instância são específicas para cada instância de uma classe. E
 
 ```python
 class Carro:
- def __init__(self, marca, modelo):
- self.marca = marca # Variável de instância
- self.modelo = modelo # Variável de instância
+    def __init__(self, marca, modelo):
+        self.marca = marca # Variável de instância
+        self.modelo = modelo # Variável de instância
 
 # Criando instâncias da classe Carro
 carro1 = Carro("Toyota", "Corolla")
@@ -95,12 +95,12 @@ Vamos criar uma classe `Pessoa` para ilustrar a diferença entre variáveis de c
 
 ```python
 class Pessoa:
- populacao = 0 # Variável de classe
+    populacao = 0 # Variável de classe
 
- def __init__(self, nome, idade):
- self.nome = nome # Variável de instância
- self.idade = idade # Variável de instância
- Pessoa.populacao += 1 # Incrementa a variável de classe
+    def __init__(self, nome, idade):
+        self.nome = nome # Variável de instância
+        self.idade = idade # Variável de instância
+        Pessoa.populacao += 1 # Incrementa a variável de classe
 
 # Criando instâncias da classe Pessoa
 p1 = Pessoa("Alice", 30)

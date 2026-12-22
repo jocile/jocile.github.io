@@ -140,46 +140,47 @@ Program situacao_aluno;
 var
       nt1, nt2, nt3, media : real;
       faltas : integer;
-      nome : string ;
+      nome : string;
 begin
-      writel'DIGITE O NOME DO ALUNO: ');
-      readIn(nome); 
-      writel'DIGITE AGORA SUA 1ª NOTA: ');
-      readIn(nt1); 
-      writel'DIGITE AGORA SUA 2ª NOTA: ');
-      readIn(nt2); 
-      writel'DIGITE AGORA SUA 3ª NOTA: ');
-      readIn(nt3); 
-      writel'DIGITE AGORA SUAS FALTAS: ');
-      readIn(faltas); 
-      if (nt1 >= 0) and (nt1<=10 ) and (nt2 >= 0) and (nt2<=10) and  (nt3 >= 0) and (nt3<=10 ) then
+      write('DIGITE O NOME DO ALUNO: ');
+      readln(nome);
+      write('DIGITE AGORA SUA 1ª NOTA: ');
+      readln(nt1);
+      write('DIGITE AGORA SUA 2ª NOTA: ');
+      readln(nt2);
+      write('DIGITE AGORA SUA 3ª NOTA: ');
+      readln(nt3);
+      write('DIGITE AGORA SUAS FALTAS: ');
+      readln(faltas);
+      if (nt1 >= 0) and (nt1 <= 10) and (nt2 >= 0) and (nt2 <= 10) and (nt3 >= 0) and (nt3 <= 10) then
          begin
-              if  faltas >= 0 then
+              if faltas >= 0 then
                   begin
-                      media := ( nt1 + nt2 + nt3 ) / 3;
-                      if ( media >= 5 ) and ( faltas <= 17 ) then 
+                      media := (nt1 + nt2 + nt3) / 3;
+                      if (media >= 5) and (faltas <= 17) then
                           begin
-                              writeln('O aluno ´, nome, ´está aprovado com média de ´, media );
+                              writeln('O aluno ', nome, ' está aprovado com média de ', media:0:2);
                           end
                       else
-                          if media < 5 then 
+                          if media < 5 then
                              begin
-                                 writeln('O aluno ´, nome, ´está reprovado por média com média de ´, media );
+                                 writeln('O aluno ', nome, ' está reprovado por média com média de ', media:0:2);
                              end
                           else
                              begin
-                                 writeln('O aluno ´, nome, ´está reprovado por falta com ´, faltas, ´ faltas. );
-                             end
+                                 writeln('O aluno ', nome, ' está reprovado por falta com ', faltas, ' faltas.');
+                             end;
+                  end
               else
                   begin
                        writeln('NÃO EXISTE NÚMERO DE FALTAS NEGATIVO');
-                  end
+                  end;
+         end
       else
          begin
              writeln('AS NOTAS TEM QUE ESTAR ENTRE ZERO E DEZ');
          end;
 end.
-
 ```
 
 ## Referências

@@ -42,15 +42,15 @@ Vamos considerar o problema de beber água para ilustrar diferentes paradigmas:
 
 ```python
 class Copo:
- def __init__(self, volume):
- self.volume = volume
- 
- def encher(self):
- print("O copo está cheio.")
- 
- def beber(self):
- print("Você bebeu a água.")
- 
+    def __init__(self, volume):
+        self.volume = volume
+
+    def encher(self):
+        print("O copo está cheio.")
+
+    def beber(self):
+        print("Você bebeu a água.")
+
 meu_copo = Copo(300)
 meu_copo.encher()
 meu_copo.beber()
@@ -68,12 +68,12 @@ O método `__del__` é o destrutor, chamado quando um objeto é destruído.
 
 ```python
 class Copo:
- def __init__(self, volume):
- self.volume = volume
- print("Copo criado com volume:", volume)
- 
- def __del__(self):
- print("Copo destruído.")
+    def __init__(self, volume):
+        self.volume = volume
+        print("Copo criado com volume:", volume)
+
+    def __del__(self):
+        print("Copo destruído.")
 
 meu_copo = Copo(300)
 del meu_copo
@@ -89,20 +89,20 @@ del meu_copo
 
 ```python
 class Animal:
- def som(self):
- pass
+    def som(self):
+        pass
 
 class Cachorro(Animal):
- def som(self):
- return "Latido"
+    def som(self):
+        return "Latido"
 
 class Gato(Animal):
- def som(self):
- return "Miau"
+    def som(self):
+        return "Miau"
 
 # Herança Múltipla
 class Chimera(Cachorro, Gato):
- pass
+    pass
 
 chimera = Chimera()
 print(chimera.som()) # Latido
@@ -123,14 +123,14 @@ Encapsulamento envolve restringir o acesso direto a alguns componentes do objeto
 
 ```python
 class ContaBancaria:
- def __init__(self, saldo):
- self.__saldo = saldo # Variável privada
- 
- def depositar(self, valor):
- self.__saldo += valor
- 
- def obter_saldo(self):
- return self.__saldo
+    def __init__(self, saldo):
+        self.__saldo = saldo # Variável privada
+
+    def depositar(self, valor):
+        self.__saldo += valor
+
+    def obter_saldo(self):
+        return self.__saldo
 
 conta = ContaBancaria(1000)
 conta.depositar(500)
@@ -147,19 +147,19 @@ Polimorfismo permite que o mesmo nome de função opere de maneiras diferentes, 
 
 ```python
 class Animal:
- def som(self):
- pass
+    def som(self):
+        pass
 
 class Cachorro(Animal):
- def som(self):
- return "Latido"
+    def som(self):
+        return "Latido"
 
 class Gato(Animal):
- def som(self):
- return "Miau"
+    def som(self):
+        return "Miau"
 
 def fazer_som(animal):
- print(animal.som())
+    print(animal.som())
 
 fazer_som(Cachorro()) # Latido
 fazer_som(Gato()) # Miau
@@ -176,11 +176,11 @@ fazer_som(Gato()) # Miau
 
 ```python
 class Pessoa:
- populacao = 0 # Variável de classe
- 
- def __init__(self, nome):
- self.nome = nome # Variável de instância
- Pessoa.populacao += 1
+    populacao = 0 # Variável de classe
+
+    def __init__(self, nome):
+        self.nome = nome # Variável de instância
+        Pessoa.populacao += 1
 
 p1 = Pessoa("Alice")
 p2 = Pessoa("Bob")
@@ -201,13 +201,13 @@ Não podem modificar o estado da classe ou da instância.
 
 ```python
 class Matematica:
- @staticmethod
- def adicionar(a, b):
- return a + b
- 
- @classmethod
- def multiplicar(cls, a, b):
- return a * b
+    @staticmethod
+    def adicionar(a, b):
+        return a + b
+
+    @classmethod
+    def multiplicar(cls, a, b):
+        return a * b
 
 print(Matematica.adicionar(3, 5)) # 8
 print(Matematica.multiplicar(3, 5)) # 15
@@ -225,16 +225,16 @@ Definem contratos para subclasses, garantindo a implementação de métodos espe
 from abc import ABC, abstractmethod
 
 class Forma(ABC):
- @abstractmethod
- def area(self):
- pass
+    @abstractmethod
+    def area(self):
+        pass
 
 class Quadrado(Forma):
- def __init__(self, lado):
- self.lado = lado
- 
- def area(self):
- return self.lado ** 2
+    def __init__(self, lado):
+        self.lado = lado
+
+    def area(self):
+        return self.lado ** 2
 
 quadrado = Quadrado(4)
 print(quadrado.area()) # 16

@@ -16,26 +16,26 @@ publish: false
 import tkinter as tk
 
 def add_student():
- name = name_entry.get()
- address = address_entry.get()
- student_class = class_entry.get()
+    name = name_entry.get()
+    address = address_entry.get()
+    student_class = class_entry.get()
 
- if name and address and student_class:
- student_data = f"Nome: {name}, Endereço: {address}, Turma: {student_class}"
- students.append(student_data)
+    if name and address and student_class:
+        student_data = f"Nome: {name}, Endereço: {address}, Turma: {student_class}"
+        students.append(student_data)
 
- # Limpar os campos de entrada
- name_entry.delete(0, tk.END)
- address_entry.delete(0, tk.END)
- class_entry.delete(0, tk.END)
- else:
- print("Por favor, preencha todos os campos!")
+        # Limpar os campos de entrada
+        name_entry.delete(0, tk.END)
+        address_entry.delete(0, tk.END)
+        class_entry.delete(0, tk.END)
+    else:
+        print("Por favor, preencha todos os campos!")
 
 # Função para exibir lista de alunos
 def show_students():
- text_area.delete(1.0, tk.END)
- for student in students:
- text_area.insert(tk.END, student + "\n")
+    text_area.delete(1.0, tk.END)
+    for student in students:
+        text_area.insert(tk.END, student + "\n")
 
 # Configuração da janela principal
 janela = tk.Tk()
@@ -104,50 +104,50 @@ import os
 
 # Função para adicionar aluno à lista
 def add_student():
- name = name_entry.get()
- address = address_entry.get()
- student_class = class_entry.get()
+    name = name_entry.get()
+    address = address_entry.get()
+    student_class = class_entry.get()
 
- if name and address and student_class:
- student_data = f"Nome: {name}, Endereço: {address}, Turma: {student_class}"
- students.append(student_data)
+    if name and address and student_class:
+        student_data = f"Nome: {name}, Endereço: {address}, Turma: {student_class}"
+        students.append(student_data)
 
- # Limpar os campos de entrada
- name_entry.delete(0, tk.END)
- address_entry.delete(0, tk.END)
- class_entry.delete(0, tk.END)
+        # Limpar os campos de entrada
+        name_entry.delete(0, tk.END)
+        address_entry.delete(0, tk.END)
+        class_entry.delete(0, tk.END)
 
- # Atualizar a área de texto
- show_students()
- else:
- messagebox.showwarning("Entrada Inválida", "Por favor, preencha todos os campos!")
+        # Atualizar a área de texto
+        show_students()
+    else:
+        messagebox.showwarning("Entrada Inválida", "Por favor, preencha todos os campos!")
 
 # Função para exibir lista de alunos
 def show_students():
- text_area.delete(1.0, tk.END)
- for student in students:
- text_area.insert(tk.END, student + "\n")
+    text_area.delete(1.0, tk.END)
+    for student in students:
+        text_area.insert(tk.END, student + "\n")
 
 # Função para salvar lista de alunos em um arquivo
 def save_students():
- if students:
- with open("students.txt", "w") as file:
- for student in students:
- file.write(student + "\n")
- messagebox.showinfo("Sucesso", "Dados dos alunos salvos com sucesso!")
- else:
- messagebox.showwarning("Sem Dados", "Nenhum dado de aluno para salvar!")
+    if students:
+        with open("students.txt", "w") as file:
+            for student in students:
+                file.write(student + "\n")
+        messagebox.showinfo("Sucesso", "Dados dos alunos salvos com sucesso!")
+    else:
+        messagebox.showwarning("Sem Dados", "Nenhum dado de aluno para salvar!")
 
 # Função para carregar lista de alunos de um arquivo
 def load_students():
- if os.path.exists("students.txt"):
- with open("students.txt", "r") as file:
- loaded_students = file.readlines()
- for student in loaded_students:
- students.append(student.strip())
- show_students()
- else:
- messagebox.showwarning("Arquivo Não Encontrado", "Nenhum arquivo de dados encontrado!")
+    if os.path.exists("students.txt"):
+        with open("students.txt", "r") as file:
+            loaded_students = file.readlines()
+        for student in loaded_students:
+            students.append(student.strip())
+        show_students()
+    else:
+        messagebox.showwarning("Arquivo Não Encontrado", "Nenhum arquivo de dados encontrado!")
 
 # Configuração da janela principal
 janela = tk.Tk()

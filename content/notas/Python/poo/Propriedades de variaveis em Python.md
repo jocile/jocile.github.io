@@ -30,9 +30,9 @@ Vamos criar uma classe `ContaBancaria` que usa propriedades para controlar o ace
 
 ```python
 class ContaBancaria:
- def __init__(self, titular, saldo_inicial):
- self.titular = titular
- self.saldo = saldo_inicial
+    def __init__(self, titular, saldo_inicial):
+        self.titular = titular
+        self.saldo = saldo_inicial
 
 conta = ContaBancaria("João", 1000)
 
@@ -46,23 +46,23 @@ print(conta.saldo) # Saída: 2000
 
 ```python
 class ContaBancaria:
- def __init__(self, titular, saldo_inicial):
- self.titular = titular
- self._saldo = saldo_inicial # Usando underscore para indicar variável privada
+    def __init__(self, titular, saldo_inicial):
+        self.titular = titular
+        self._saldo = saldo_inicial # Usando underscore para indicar variável privada
 
- @property
- def saldo(self):
- return self._saldo
+    @property
+    def saldo(self):
+        return self._saldo
 
- @saldo.setter
- def saldo(self, valor):
- if valor < 0:
- raise ValueError("O saldo não pode ser negativo")
- self._saldo = valor
+    @saldo.setter
+    def saldo(self, valor):
+        if valor < 0:
+            raise ValueError("O saldo não pode ser negativo")
+        self._saldo = valor
 
- @saldo.deleter
- def saldo(self):
- del self._saldo
+    @saldo.deleter
+    def saldo(self):
+        del self._saldo
 
 # Criando uma instância da classe
 conta = ContaBancaria("João", 1000)
@@ -74,9 +74,9 @@ print(conta.saldo) # Saída: 2000
 
 # Tentando definir um saldo negativo (lançará uma exceção)
 try:
- conta.saldo = -500
+    conta.saldo = -500
 except ValueError as e:
- print(e) # Saída: O saldo não pode ser negativo
+    print(e) # Saída: O saldo não pode ser negativo
 ```
 
 ## Aplicações Comuns de Propriedades
@@ -92,37 +92,37 @@ Vamos criar uma classe `Retangulo` que calcula a área e o perímetro dinamicame
 
 ```python
 class Retangulo:
- def __init__(self, largura, altura):
- self._largura = largura
- self._altura = altura
+    def __init__(self, largura, altura):
+        self._largura = largura
+        self._altura = altura
 
- @property
- def largura(self):
- return self._largura
+    @property
+    def largura(self):
+        return self._largura
 
- @largura.setter
- def largura(self, valor):
- if valor <= 0:
- raise ValueError("A largura deve ser maior que zero")
- self._largura = valor
+    @largura.setter
+    def largura(self, valor):
+        if valor <= 0:
+            raise ValueError("A largura deve ser maior que zero")
+        self._largura = valor
 
- @property
- def altura(self):
- return self._altura
+    @property
+    def altura(self):
+        return self._altura
 
- @altura.setter
- def altura(self, valor):
- if valor <= 0:
- raise ValueError("A altura deve ser maior que zero")
- self._altura = valor
+    @altura.setter
+    def altura(self, valor):
+        if valor <= 0:
+            raise ValueError("A altura deve ser maior que zero")
+        self._altura = valor
 
- @property
- def area(self):
- return self._largura * self._altura
+    @property
+    def area(self):
+        return self._largura * self._altura
 
- @property
- def perimetro(self):
- return 2 * (self._largura + self._altura)
+    @property
+    def perimetro(self):
+        return 2 * (self._largura + self._altura)
 
 # Criando uma instância da classe
 retangulo = Retangulo(5, 10)
