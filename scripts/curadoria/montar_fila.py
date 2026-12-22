@@ -3,22 +3,30 @@
 Fases, em ordem de prioridade:
   1. migrar-publicada   – nota com dg-publish: true no vault antigo que ainda não existe no site
   2. migrar-nao-publicada – nota do vault antigo nunca publicada (vai primeiro para proposta privada)
-  3. revisar-existente  – nota já no site, ordenada pelos anti-padrões encontrados
-  (a fase 4, sugerir notas novas, é decidida pelo agente quando a fila esvazia)
+  3. migrar-jekyll      – post das versões antigas do site (Jekyll) que não está no site nem no vault antigo
+  4. revisar-existente  – nota já no site (só em PASTAS_REVISAO), ordenada pelos anti-padrões encontrados
+  (a fase 5, sugerir notas novas, é decidida pelo agente quando a fila esvazia)
 
 O status de cada item é preservado entre execuções: rodar de novo só acrescenta o que é novo.
 
 Uso:
   python scripts/curadoria/montar_fila.py --antigo C:/Users/jocil/github/obsidian-estudos \
-      --novo content --saida content/private/curadoria/fila.json [--dry-run]
+      --novo content --saida content/private/curadoria/fila.json \
+      [--jekyll C:/Users/jocil/github/aulas --jekyll ...] [--dry-run]
+  python scripts/curadoria/montar_fila.py --sortear --novo content --saida content/private/curadoria/fila.json
+
+--sortear não altera a fila: mostra uma nota publicada do site, ainda não revisada, escolhida ao acaso.
+A data é a semente, então o resultado é o mesmo em qualquer computador no mesmo dia.
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import random
 import re
 import sys
+import unicodedata
 from datetime import date
 from pathlib import Path
 
@@ -27,6 +35,8 @@ IGNORAR_ANTIGO = {".git", ".obsidian", ".trash", ".smart-env", "02-Modelos", "04
                   "05-Gemini-scribe", "01-Controles"}
 # Pastas do site que não entram na revisão.
 IGNORAR_NOVO = {"private", "gemini-scribe", ".obsidian", "assets"}
+# Só estas pastas do site passam por revisão (decisão do autor em 22/12/2026).
+PASTAS_REVISAO = {"notas", "teologia"}
 
 # Pasta antiga -> (destino sugerido no site, prioridade: menor = antes)
 MAPA_PASTAS = {
@@ -75,6 +85,36 @@ def destino(rel: Path) -> tuple[str, int]:
     return alvo, prio
 
 
+def chave(nome: str) -> str:
+    """Nome comparável: sem data do Jekyll, acentos, hífens, espaços ou maiúsculas."""
+    nome = re.sub(r"^\d{4}-\d{1,2}-\d{1,2}-", "", nome)
+    nome = "".join(c for c in unicodedata.normalize("NFD", nome) if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-z0-9]+", "", nome.lower())
+
+
+def posts_jekyll(raiz: Path):
+    """Posts com conteúdo; os que têm external_url são só cartões de link."""
+    for p in sorted((raiz / "_posts").rglob("*.md")):
+        fm = frontmatter(ler(p))
+        if re.search(r"^external_url:", fm, re.M):
+            continue
+        t = re.search(r"^title:\s*['\"]?(.+?)['\"]?\s*$", fm, re.M)
+        yield p, t.group(1) if t else p.stem
+
+
+def sortear(itens: list[dict], novo: Path, dia: str) -> dict | None:
+    # Nota recém-aprovada pelo curador volta à fila como nota do site; não faz sentido sorteá-la.
+    ja_vistas = {i["destino"].removeprefix("content/") for i in itens if i.get("destino")}
+    candidatas = []
+    for i in sorted(itens, key=lambda i: i["id"]):
+        if i["fase"] != "revisar-existente" or i["status"] != "pendente" or i["origem"] in ja_vistas:
+            continue
+        p = novo / i["origem"]
+        if p.exists() and not re.search(r"^draft:\s*['\"]?true", frontmatter(ler(p)), re.M):
+            candidatas.append(i)
+    return random.Random(dia).choice(candidatas) if candidatas else None
+
+
 def anti_padroes(texto: str) -> list[str]:
     """Heurísticas baratas; o julgamento fino é do agente, guiado por perfil-autor.md."""
     fm, achados = frontmatter(texto), []
@@ -101,15 +141,28 @@ def anti_padroes(texto: str) -> list[str]:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--antigo", type=Path, required=True)
+    ap.add_argument("--antigo", type=Path)
     ap.add_argument("--novo", type=Path, required=True)
     ap.add_argument("--saida", type=Path, required=True)
+    ap.add_argument("--jekyll", type=Path, action="append", default=[], help="raiz de um site Jekyll antigo; repetível")
+    ap.add_argument("--sortear", action="store_true", help="só mostra uma nota atual ao acaso")
+    ap.add_argument("--dia", default=date.today().isoformat(), help="semente do sorteio (padrão: hoje)")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
+    if a.sortear:
+        item = sortear(json.loads(ler(a.saida))["itens"], a.novo, a.dia)
+        print(json.dumps(item, ensure_ascii=False, indent=1))
+        return 0 if item else 1
+    if not a.antigo:
+        ap.error("--antigo é obrigatório (exceto com --sortear)")
+
     existentes = {p.stem.lower() for _, p in notas(a.novo, IGNORAR_NOVO)}
     anterior = json.loads(ler(a.saida)) if a.saida.exists() else {"itens": []}
-    por_id = {i["id"]: i for i in anterior["itens"]}
+    # Revisões fora de PASTAS_REVISAO que ninguém começou saem da fila; as já trabalhadas ficam.
+    por_id = {i["id"]: i for i in anterior["itens"]
+              if not (i["fase"] == "revisar-existente" and i["status"] == "pendente" and not i.get("lote")
+                      and i["origem"].split("/")[0] not in PASTAS_REVISAO)}
     novos = 0
 
     def acrescentar(item: dict):
@@ -136,8 +189,29 @@ def main() -> int:
             "prioridade": (1 if publicada else 2) * 100 + prio,
         })
 
+    # Versões antigas do site: a primeira raiz com o post vence; o que já está no site ou no vault fica de fora.
+    vistos = {chave(p.stem) for _, p in notas(a.novo, IGNORAR_NOVO)} | {chave(p.stem) for _, p in notas(a.antigo, IGNORAR_ANTIGO)}
+    for raiz in a.jekyll:
+        if not (raiz / "_posts").is_dir():
+            print(f"aviso: {raiz} não tem _posts nesta máquina; pulado", file=sys.stderr)
+            continue
+        for p, titulo in posts_jekyll(raiz):
+            chaves = {chave(p.stem), chave(titulo)}
+            if chaves & vistos:
+                continue
+            vistos |= chaves
+            origem = f"{raiz.name}/{p.relative_to(raiz).as_posix()}"
+            acrescentar({
+                "id": f"jekyll:{origem}",
+                "fase": "migrar-jekyll",
+                "origem": origem,
+                "titulo": titulo,
+                "destino_sugerido": "a-definir",
+                "prioridade": 250,
+            })
+
     for rel, p in notas(a.novo, IGNORAR_NOVO):
-        if p.name == "index.md":
+        if p.name == "index.md" or rel.parts[0] not in PASTAS_REVISAO:
             continue
         achados = anti_padroes(ler(p))
         acrescentar({
