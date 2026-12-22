@@ -208,6 +208,30 @@ contatos.values()  # dict_values(...)
 del contatos["guilherme@gmail.com"]["telefone"]
 ```
 
+## Exemplo: cadastro de clientes
+
+Um uso comum é juntar as duas estruturas: cada cliente é um **dicionário**, e o cadastro é uma **lista** de dicionários.
+
+```python
+clientes = []
+
+
+def cadastrar_cliente(nome, idade, profissao):
+    cliente = {"nome": nome, "idade": idade, "profissao": profissao}
+    clientes.append(cliente)
+    return cliente
+
+
+cadastrar_cliente("Ana Silva", 30, "Engenheira")
+cadastrar_cliente("Bruno Lima", 22, "Confeiteiro")
+
+for cliente in clientes:
+    print(f"{cliente['nome']} trabalha como {cliente['profissao']}.")
+
+# Ana Silva trabalha como Engenheira.
+# Bruno Lima trabalha como Confeiteiro.
+```
+
 ## Atividade Prática
 
 Com base nos conhecimentos adquiridos, realize as seguintes tarefas:

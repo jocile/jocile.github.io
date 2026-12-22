@@ -29,17 +29,17 @@ Para escrever testes com o `unittest`, você precisa criar classes de teste que 
 import unittest
 
 def add(a, b):
- return a + b
+    return a + b
 
 class TestMathFunctions(unittest.TestCase):
- def test_add_positive_numbers(self):
- self.assertEqual(add(2, 3), 5)
+    def test_add_positive_numbers(self):
+        self.assertEqual(add(2, 3), 5)
 
- def test_add_negative_numbers(self):
- self.assertEqual(add(-2, -3), -5)
+    def test_add_negative_numbers(self):
+        self.assertEqual(add(-2, -3), -5)
 
- def test_add_zero(self):
- self.assertEqual(add(0, 0), 0)
+    def test_add_zero(self):
+        self.assertEqual(add(0, 0), 0)
 ```
 
 Neste exemplo, temos uma função `add()` que soma dois números. A classe `TestMathFunctions` contém três métodos de teste que verificam o comportamento da função `add()` em diferentes cenários.
@@ -61,7 +61,7 @@ Você também pode usar o módulo `unittest` diretamente em seu código para exe
 
 ```python
 if __name__ == '__main__':
- unittest.main()
+    unittest.main()
 ```
 
 O `unittest` é uma ferramenta poderosa e versátil para escrever testes automatizados em Python. Ele fornece uma estrutura sólida e padronizada, facilitando a manutenção e a evolução do conjunto de testes ao longo do tempo.
@@ -76,89 +76,89 @@ Vamos continuar explorando o módulo `unittest` em detalhes, aprofundando-se nos
 
 - **Importação do Módulo:**
 
- ```python
- import unittest
- ```
+```python
+import unittest
+```
 
 - **Criação de uma Classe de Teste:**
 - Todas as classes de teste devem herdar de `unittest.TestCase`.
 - Os métodos de teste devem começar com a palavra "test" para que o framework os reconheça.
 
- ```python
- class TesteBasico(unittest.TestCase):
- def test_exemplo(self):
- self.assertEqual(soma(1, 2), 3)
- ```
+```python
+class TesteBasico(unittest.TestCase):
+    def test_exemplo(self):
+        self.assertEqual(soma(1, 2), 3)
+```
 
 ### 2. Métodos Comuns de Asserção
 
 - **assertEqual(a, b):** Verifica se `a` é igual a `b`.
 
- ```python
- self.assertEqual(soma(2, 2), 4)
- ```
+```python
+self.assertEqual(soma(2, 2), 4)
+```
 
 - **assertTrue(x):** Verifica se `x` é verdadeiro.
 
- ```python
- self.assertTrue(verdadeiro)
- ```
+```python
+self.assertTrue(verdadeiro)
+```
 
 - **assertFalse(x):** Verifica se `x` é falso.
 
- ```python
- self.assertFalse(falso)
- ```
+```python
+self.assertFalse(falso)
+```
 
 - **assertIn(a, b):** Verifica se `a` está em `b`.
 
- ```python
- self.assertIn(3, [1, 2, 3])
- ```
+```python
+self.assertIn(3, [1, 2, 3])
+```
 
 - **assertRaises(exception, func, *args, **kwargs):** Verifica se uma exceção é levantada.
 
- ```python
- self.assertRaises(ValueError, int, 'a')
- ```
+```python
+self.assertRaises(ValueError, int, 'a')
+```
 
 ### 3. Configuração e Limpeza
 
 - **setUp:** Método chamado antes de cada método de teste.
 
- ```python
- def setUp(self):
- self.lista = [1, 2, 3]
- ```
+```python
+def setUp(self):
+    self.lista = [1, 2, 3]
+```
 
 - **tearDown:** Método chamado após cada método de teste.
 
- ```python
- def tearDown(self):
- del self.lista
- ```
+```python
+def tearDown(self):
+    del self.lista
+```
 
 ### 4. Rodando os Testes
 
 - **Executar diretamente no script:**
 
- ```python
- if __name__ == '__main__':
- unittest.main()
- ```
+```python
+if __name__ == '__main__':
+    unittest.main()
+```
 
 ### 5. Organização de Testes
 
 - **Agrupando Testes:**
 - Vários métodos de teste podem ser agrupados em uma única classe para testar funcionalidades relacionadas.
 
- ```python
- class TesteOperacoesBasicas(unittest.TestCase):
- def test_soma(self):
- self.assertEqual(soma(1, 2), 3)
- def test_subtracao(self):
- self.assertEqual(subtracao(4, 2), 2)
- ```
+```python
+class TesteOperacoesBasicas(unittest.TestCase):
+    def test_soma(self):
+        self.assertEqual(soma(1, 2), 3)
+    def test_subtracao(self):
+        self.assertEqual(subtracao(4, 2), 2)
+```
 
 - **Dividindo em Múltiplos Arquivos:**
 - Organize testes em diferentes arquivos para manter a estrutura do código limpa e gerenciável.
@@ -167,54 +167,51 @@ Vamos continuar explorando o módulo `unittest` em detalhes, aprofundando-se nos
 
 - **Testando Exceções com Context Manager:**
 
- ```python
- with self.assertRaises(ZeroDivisionError):
- 1 / 0
- ```
+```python
+with self.assertRaises(ZeroDivisionError):
+    1 / 0
+```
 
 ### 7. Test Suites
 
 - **Criando um Test Suite:**
 - Agrupa vários testes que podem ser executados juntos.
 
- ```python
- def suite():
- suite = unittest.TestSuite()
- suite.addTest(TesteOperacoesBasicas('test_soma'))
- suite.addTest(TesteOperacoesBasicas('test_subtracao'))
- return suite
+```python
+def suite():
+    suite = unittest.TestSuite()
+    suite.addTest(TesteOperacoesBasicas('test_soma'))
+    suite.addTest(TesteOperacoesBasicas('test_subtracao'))
+    return suite
 
- if __name__ == '__main__':
- runner = unittest.TextTestRunner()
- runner.run(suite())
- ```
+if __name__ == '__main__':
+    runner = unittest.TextTestRunner()
+    runner.run(suite())
+```
 
 ### 8. Testando Código Assíncrono
 
-- **Uso de Asyncio:** Unittest tem suporte para testar código assíncrono usando `asyncio`.
+- **Uso de Asyncio:** Unittest tem suporte para testar código assíncrono com a classe `IsolatedAsyncioTestCase`.
 
- ```python
- import asyncio
-
- class TesteAssincrono(unittest.TestCase):
- def test_async(self):
- loop = asyncio.get_event_loop()
- resultado = loop.run_until_complete(coroutine_exemplo())
- self.assertEqual(resultado, esperado)
- ```
+```python
+class TesteAssincrono(unittest.IsolatedAsyncioTestCase):
+    async def test_async(self):
+        resultado = await coroutine_exemplo()
+        self.assertEqual(resultado, esperado)
+```
 
 ### 9. Mocking
 
 - **Mock Objects:** Usados para substituir partes do sistema em testes.
 
- ```python
- from unittest.mock import MagicMock
+```python
+from unittest.mock import MagicMock
 
- def test_mock():
- mock = MagicMock()
- mock.metodo_retorna(3)
- mock.metodo.assert_called_with(3)
- ```
+def test_mock():
+    mock = MagicMock()
+    mock.metodo(3)
+    mock.metodo.assert_called_with(3)
+```
 
 ---
 

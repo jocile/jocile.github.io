@@ -14,16 +14,16 @@ description: "Guia de consulta rápida com os comandos mais comuns do Git para c
 
 Git é um controle de versões e GitHub é o repositório na internet. Os comandos a seguir são executados em um terminal de comandos, dentro da pasta onde os arquivos serão monitorados.
 
-## Comando mais comuns
+## Comandos mais comuns
 
 ### Iniciando o controle de versões em uma pasta
 
 - `git init` - inicia um repositório na pasta atual;
 - `git config --global user.name "Fulano de Tal"` - Configurar o nome do usuário;
 - `git config --global user.email fulanodetal@exemplo.br` - Configurar o email do usuário;
-- `git config init.defaultBranch main` - inicia a ramificação principal.
+- `git config --global init.defaultBranch main` - define `main` como ramificação padrão dos próximos repositórios (rode antes do `git init`).
 
-Acesse o repositório do GitHub, clique em CODE (botão verde), e copie o link;
+Faça pelo menos um commit (veja a próxima seção), porque o primeiro `push` falha em um repositório vazio. Depois acesse o repositório do GitHub, clique em CODE (botão verde), e copie o link;
 
 - `git remote add origin https://github.com/jocile/sistema-bancario.git`
 - `git branch -M main`
@@ -34,7 +34,7 @@ Acesse o repositório do GitHub, clique em CODE (botão verde), e copie o link;
 - `git status` - mostra o estado atual do repositório local;
 - `git add .` - adiciona todos arquivos pra o controle de versões, o ponto marca todos;
 - `git commit -m "Comentário"` - confirma as alterações
-- `git push -m "comentário"` - envia para o GitHub.
+- `git push` - envia os commits para o GitHub (o comentário vai no `commit`, não no `push`).
 
 ### Clonando um repositório existente
 
@@ -55,7 +55,7 @@ Acesse o repositório do GitHub, clique em CODE (botão verde), e copie o link;
 - `git log -p meus-arquivos` - histórico de arquivos
 - `git log --after="MMM DD YYYY"` - histórico a partir de uma data
 - `git log --before="MMM DD YYYY"` - histórico antes de uma data
-- `git log --autor=nome-autor` - histórico do autor
+- `git log --author=nome-autor` - histórico do autor
 - `git diff` - mostrar diferenças
 - `git mergetool` - usa a ferramenta gráfica para resolver conflitos
 
@@ -65,15 +65,15 @@ Acesse o repositório do GitHub, clique em CODE (botão verde), e copie o link;
 - `git rm arquivo` - remove o arquivo do stage e do diretório de trabalho
 - `git commit -m "Comentário"` - confirma as alterações
 - `git commit -v` - inclui as diferenças (diff) da sua alteração
-- `git commit -am "comentário"` - adiciona e confirma comentando.
+- `git commit -am "comentário"` - adiciona e confirma as alterações dos arquivos já monitorados (arquivos novos ainda precisam de `git add`).
 
 ## Desfazendo
 
 - `git checkout arquivo` - remove as modificações no arquivo que ainda não foi adicionado
 - `git checkout .` - remove as modificações ainda não foram adicionadas
-- `git clean -df` - apaga novos arquivos que não foram adicionados
-- `git reset` - apaga novos arquivos que foram adicionados
-- `git revert HEAD` - desfaz o commit
+- `git clean -df` - apaga definitivamente novos arquivos e pastas que não foram adicionados (use `git clean -dn` antes, para ver o que seria apagado)
+- `git reset` - tira os arquivos do stage (desfaz o `git add`), sem apagar nada da pasta
+- `git revert HEAD` - desfaz o último commit criando um novo commit, sem apagar o histórico
 - `git commit --amend` - renomear a mensagem do último commit
 
 ## Remoto
@@ -93,15 +93,15 @@ Acesse o repositório do GitHub, clique em CODE (botão verde), e copie o link;
 
 ## Ramificações
 
-- `git branch` - Identifica a versão em que o projeto se encontra.
-- `git branch -a` - lista os branches
+- `git branch` - lista os branches locais e marca com `*` o atual
+- `git branch -a` - lista todos os branches, locais e remotos
 - `git checkout nome-do-branch` - trocar, alternar de branch (muda o projeto para o branch)
-- `git checkout master` - retornar a ultima versão do projeto
+- `git checkout main` - voltar ao branch principal (em repositórios antigos, `master`)
 - `git branch nome-do-branch` - criar um branch
 - `git checkout -b nome-do-branch` - criar um branch e selecioná-lo em apenas um passo (atalho)
-- `git reset --hard nome-do-branch` - força o seu branch atual a ficar idêntico ao branch alvo
-- `git branch -d nome-do-branch` - deletar um branch
-- `git push origin nome-do-branch` - Para deletar um branch remoto enviar um push após deletar local
+- `git reset --hard nome-do-branch` - força o seu branch atual a ficar idêntico ao branch alvo (**descarta** as alterações não commitadas)
+- `git branch -d nome-do-branch` - deletar um branch local
+- `git push origin --delete nome-do-branch` - deletar um branch remoto (apagar o local não apaga o remoto)
 - `git merge nome-do-branch` - une o branch ao branch em que o projeto se encontra
 - `git branch -m novo-nome-da-branch` - renomeia o branch;
 
@@ -111,7 +111,7 @@ Acesse o repositório do GitHub, clique em CODE (botão verde), e copie o link;
 - `git show v1.4` - detalhar tag;
 - `git tag v1.4-lw` - criar a tag tipo leve;
 - `git tag -a v1.4 -m "my version 1.4"` - criar a tag anotada;
-- `git tag -a v1.2 9fceb02` - criar uma tag para um branch específico;
+- `git tag -a v1.2 9fceb02` - criar uma tag para um commit específico;
 - `git push origin v1.5` - enviar a tag para o servidor;
 - `git push origin --tags` - enviar todas tags para o servidor;
 - `git checkout -b version2 v2.0.0` - criar um branch a partir de uma tag;
@@ -122,7 +122,7 @@ Define as variáveis de configuração:
 
 - global - uso global do usuário;
 - system - configurações do sistema;
-- local - referente à pasta local;
+- local - referente ao repositório atual;
 
 Principais comandos:
 
@@ -136,9 +136,9 @@ Principais comandos:
 
 ### Credenciais de autenticação
 
-- Acessar o GitHub em Settings, Developer Settigns e configurar uma credencial tipo token classic;
-- `git config credential.helper cache` - salva a credencial temporariamente (computador compartilhado);
-- `git config --global credential.helper store` - salva a credencial permanentemente (único usuário no sistema) ;
+- Acessar o GitHub em Settings, Developer Settings e configurar uma credencial tipo token classic;
+- `git config credential.helper cache` - salva a credencial temporariamente na memória (Linux e macOS);
+- `git config --global credential.helper store` - salva a credencial permanentemente em um arquivo de **texto puro**, sem criptografia; nunca use em computador compartilhado, como o do laboratório;
 - `git config --global credential.helper`  - visualizar variável de configuração global.
 
 ## Referências 

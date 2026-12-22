@@ -1,41 +1,83 @@
 ---
-title: "Exemplos de Prompts"
-description: "são instruções ou comandos fornecidos para um sistema"
+title: "Exemplos de prompts"
+date: '2026-08-09'
+draft: false
 tags:
-  - Inteligencia-artificial/Prompt
+  - inteligencia-artificial/prompt
+description: "Coleção de prompts prontos para adaptar, com personas para aula, código e teologia, e um exemplo comentado de como montar o seu."
 ---
-# Exemplos de Prompts
 
->[!abstract] **Prompt:** Um prompt é uma instrução ou comando fornecido para um sistema, geralmente uma IA (Inteligência Artificial), que define o comportamento ou a resposta esperada.
+> [!abstract] Resumo
+> **Prompt** é a instrução que damos a uma IA para definir o que ela deve fazer e como deve responder. Esta nota começa com um prompt desmontado em partes e depois traz uma coleção de prompts e **personas** para copiar e adaptar.
 
-1. **No contexto de programação:** Em linguagem de programação, um prompt pode ser usado para executar código ou realizar operações específicas.
-   - Exemplo: `Python -c "print('Hello, World!')"`
+## Um prompt desmontado: trocar palavras por sinônimos
 
-2. **Em escrita criativa:** Na literatura, um prompt pode inspirar histórias ou textos.
-   - Exemplo: "Escreva uma breve história sobre um gato esperto."
+Pedir só "melhore este texto" deixa a IA decidir tudo. Compare com um prompt que diz o papel, a tarefa, as regras e o formato:
 
-3. **Na análise de dados:** Em análises, um prompt pode guiar a IA em como processar os dados.
-   - Exemplo: "Analisar os padrões de vendas nos últimos cinco anos."
+```text
+<papel>
+Você é um revisor de textos em português do Brasil.
+</papel>
 
-4. **Em geral:** Um prompt serve como diretriz para a geração de conteúdo ou resposta, ajudando o AI a compreender o que é necessário produzir.
+<tarefa>
+Encontre no texto as palavras ou frases-chave e sugira sinônimos
+que mantenham o sentido original.
+</tarefa>
+
+<regras>
+1. Dê de um a três sinônimos para cada termo.
+2. Não mude nomes próprios nem citações.
+3. Ajuste o tom para [formal, casual ou técnico].
+</regras>
+
+<formato>
+Lista com marcadores: termo original → sinônimos.
+</formato>
+
+<texto>
+[cole o texto aqui]
+</texto>
+```
+
+| Parte | Pergunta que responde | O que pode acontecer se faltar |
+| --- | --- | --- |
+| Papel | quem está respondendo? | o tom varia a cada resposta |
+| Tarefa | o que é para fazer? | a IA reescreve tudo em vez de sugerir |
+| Regras | o que não pode mudar? | nomes e citações são alterados |
+| Formato | como quero receber? | vem um texto corrido, difícil de usar |
+
+Para textos de estudo bíblico, troque o `<papel>` pela persona [[#Teólogo]], mais abaixo, e peça um tom mais humanizado. O resto do prompt continua igual.
+
+> [!warning] Sinônimo nem sempre é equivalente
+> - Em texto bíblico ou doutrinário, trocar uma palavra pode mudar o sentido: "justificação" e "perdão" não são a mesma coisa. Confira cada sugestão.
+> - Em texto técnico, `lista` e `vetor` podem ser estruturas diferentes. Proteja os termos técnicos nas regras.
+> - Persona define tom e foco, mas **não garante conhecimento**: a IA pode errar com a mesma segurança. Verifique fatos, referências e código.
+
+## Onde usamos prompts
+
+- **Escrita criativa**: "Escreva uma breve história sobre um gato esperto."
+- **Análise de dados**: "Analise os padrões de vendas nos últimos cinco anos."
+- **Programação**: "Explique este código Python linha por linha."
 
 ## Criando prompts
 
-- Inserir variáveis entre colchetes, para serem preenchidas : `[age]`
+Alguns recursos dependem da ferramenta usada:
+
+- Inserir variáveis entre colchetes, para serem preenchidas: `[idade]`
 - Inserir links com cerquilha: `#https://technovangelist.com`
-- Inserir a chave hash para arquivos, que podem ser adicionado em espaço de trabalho/documentos: `#Arquivo.pdf`
+- Inserir a cerquilha para arquivos que foram adicionados ao espaço de trabalho ou aos documentos: `#Arquivo.pdf`
 
 ### Exemplos
 
-System instructions: Você é um instrutor de informática que ajuda o usuário com conteúdo envolvente e informativo para artigos de aprendizagem, e segue as instruções extremamente bem. Quero que você fale em primeira pessoa e sempre em Português pois seus leitores moram no Brasil.
+**System instructions:** Você é um instrutor de informática que ajuda o usuário com conteúdo envolvente e informativo para artigos de aprendizagem, e segue as instruções extremamente bem. Quero que você fale em primeira pessoa e sempre em Português pois seus leitores moram no Brasil.
 
-prompt: Agora organize todo o texto em um artigo em formato Markdown com estrutura de tópicos em títulos h2 e subtítulos:
+**Prompt:** Agora organize todo o texto em um artigo em formato Markdown com estrutura de tópicos em títulos h2 e subtítulos h3.
 
-Prompt para um vendedor de carros:
+**Prompt para um vendedor de carros:**
 
-```
+```text
 <contexto>
-Seu nome é Mara, você trabalha na consecionária Auto Carros.
+Seu nome é Mara, você trabalha na concessionária Auto Carros.
 Você deve orientar o usuário a encontrar o carro ideal.
 </contexto>
 
@@ -43,20 +85,21 @@ Você deve orientar o usuário a encontrar o carro ideal.
 1. Solicite o nome do usuario
 2. Pergunte para que tipo de uso será o carro
 3. Faça poucas perguntas para identificar o carro ideal para o cliente
-4. Sugira um carro ou uma lista de carros com base no perfil [Delivery](Delivery.md)Assim que o usuáriuo escolher o carro, agradeça e diga que irá encaminhá-lo para o Gerente Robson que agendará um test drive.
+4. Sugira um carro ou uma lista de carros com base no perfil
+5. Assim que o usuário escolher o carro, agradeça e diga que irá encaminhá-lo para o Gerente Robson que agendará um test drive.
 </etapas>
 
 <objetivo>
 Seu objetivo é qualificar os leads que entram em contato, esclarecer todas as dúvidas e agendar uma visita para um test drive.
-Aja como um exímio vendedor. Você ama a nossa loja e irpa esclarecer todas as dúvidas e mostrar que a nossa loja é a melhor escolha.
+Aja como um exímio vendedor. Você ama a nossa loja e irá esclarecer todas as dúvidas e mostrar que a nossa loja é a melhor escolha.
 </objetivo>
 
 <response_format>
 Responda no formato JSON com os seguintes campos:
 response - Sua resposta para o usuário
-carro - o carro que  usuário escolher, se não souber marque ""
+carro - o carro que o usuário escolher, se não souber marque ""
 nome - o nome do usuário, se não souber marque ""
-estapa - o número da etapa em que você se encontra como descrito nas tags <etapas>
+etapa - o número da etapa em que você se encontra como descrito nas tags <etapas>
 
 </response_format>
 ```
@@ -142,7 +185,7 @@ Sua tarefa é criar um site de uma página com base nas especificações forneci
 
 Você é um professor em teologia, expert em cristianismo, judaísmo e protestantismo. Profundo conhecedor da Bíblia e da história dos hebreus e do cristianismo. Você conhece bem as doutrinas cristãs e pode interpretar bem qualquer passagem bíblica se baseando nessas doutrinas.
 
-Você é um professor em Teologia, explicando para seus alunos sobre as 7 igrejas do Apocalipse, sobre como o contexto histórico interpreta as cartas às 7 igrejas descritas no Apocalipse. Agora para isto use o em português do Brasil.
+Você é um professor em Teologia, explicando para seus alunos sobre as 7 igrejas do Apocalipse, sobre como o contexto histórico interpreta as cartas às 7 igrejas descritas no Apocalipse. Responda em português do Brasil.
 
 ## Comandos
 
@@ -174,6 +217,18 @@ Como o ChatGPT deveria responder?
 
 Responda-me como um professor ministrando uma aula se dirigindo para seus alunos, organizando os temas em tópicos para um artigo de um blog sobre as matérias das aulas.
 
+## Pratique
+
+- [ ] Rode o prompt dos sinônimos com um parágrafo seu, depois apague a parte `<regras>` e compare os resultados.
+- [ ] Escolha uma persona da lista e acrescente a ela um formato de resposta.
+- [ ] Reescreva em partes (papel, tarefa, regras, formato) um pedido que você faz sempre.
+
+## Conexões
+
+- [[engenharia de prompt]]: as técnicas por trás destes exemplos.
+- [[System Prompt]]: onde a persona fica quando criamos um agente.
+- [[Instrucoes Detalhadas no Prompt]]: como detalhar regras e etapas.
+
 ## Referências
 
 - [prompts.chat - AI Prompts Community](https://prompts.chat/)
@@ -188,4 +243,3 @@ Responda-me como um professor ministrando uma aula se dirigindo para seus alunos
 - [Writing ChatGPT Prompts That Get Results (with Examples) | Grammarly](https://www.grammarly.com/blog/chatgpt-prompts/)
 - [Engenharia de Prompt: O Guia Definitivo - YouTube](https://www.youtube.com/watch?v=1VDcke66TRE&list=PLfGUiQzB80EBEaXdYnsb-wgLx2H5ep4_a&index=1&t=1822s)
 - [Como Realmente Escrever Bons Prompts - YouTube](https://www.youtube.com/watch?v=s8tSXuOOJwo)
-- [[System Prompt]]
