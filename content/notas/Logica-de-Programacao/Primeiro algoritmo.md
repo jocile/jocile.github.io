@@ -1,5 +1,5 @@
 ---
-title: Adição
+title: "Primeiro algoritmo"
 description: 'Algoritmo:'
 date: '2026-09-14'
 draft: false
@@ -69,15 +69,12 @@ programa {
 Em Python
 
 ```python
-print(1 + 1)
->>> 2
+print(1 + 1)  # 2
 
 # Subtração
-print(10 - 2)
->>> 8
+print(10 - 2)  # 8
 
 # Multiplicação
-print(4 * 3)
->>> 12
+print(4 * 3)  # 12
 ```
 

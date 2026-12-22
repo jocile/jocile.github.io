@@ -1,7 +1,6 @@
 ---
-title: Python com Colab
-description: plataforma gratuita baseada em nuvem que permite aos usuários escrever
-  e executar código Python diretamente em um navegador da web
+title: "Lógica da Programação Orientada a Objetos"
+description: "Os conceitos centrais da Programação Orientada a Objetos, com exemplos práticos para rodar no Google Colab."
 date: '2026-09-14'
 draft: false
 tags:

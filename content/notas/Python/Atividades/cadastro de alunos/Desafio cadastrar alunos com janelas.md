@@ -1,6 +1,6 @@
 ---
-title: Função para adicionar aluno à lista
-description: /Python/tkinter /Python
+title: "Desafio: cadastrar alunos com janelas"
+description: "Exemplo de cadastro de alunos com janelas em Python, usando Tkinter."
 date: '2026-09-26'
 draft: false
 tags:

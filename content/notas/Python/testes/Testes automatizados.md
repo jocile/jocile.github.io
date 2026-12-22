@@ -1,5 +1,5 @@
 ---
-title: test_calculator.py
+title: "Testes automatizados"
 description: "Test-Driven Development (TDD) é uma abordagem de desenvolvimento de software que se baseia na repetição de um curto ciclo de desenvolvimento: primeiro o…"
 date: 2026-09-17
 draft: false

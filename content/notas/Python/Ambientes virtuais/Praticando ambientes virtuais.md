@@ -1,5 +1,5 @@
 ---
-title: Pacotes que quero instalar
+title: "Praticando ambientes virtuais"
 description: 'Objetivo: Criar e usar um ambiente virtual Python para gerenciar dependências
   de projetos.'
 date: '2026-09-17'

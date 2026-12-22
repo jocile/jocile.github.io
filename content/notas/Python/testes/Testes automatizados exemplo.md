@@ -1,5 +1,5 @@
 ---
-title: aluno.py
+title: "Testes automatizados: exemplo"
 description: Vamos implementar testes automatizados para a funcionalidade de cadastro
   de alunos utilizando as bibliotecas unittest e pytest. Esses testes garantirão que
   as…

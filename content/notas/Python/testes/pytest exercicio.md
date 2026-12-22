@@ -1,5 +1,5 @@
 ---
-title: tests/test_cadastro_usuarios.py
+title: "Exercício com pytest"
 description: Neste artigo, vamos aplicar a metodologia de Desenvolvimento Orientado
   a Testes (TDD) utilizando pytest. No TDD, escrevemos os testes primeiro e depois…
 date: '2026-09-17'

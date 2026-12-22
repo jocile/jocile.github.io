@@ -1,5 +1,5 @@
 ---
-title: 'Implementação da classe SistemaBancario:'
+title: "Desafio: conta bancária 2"
 description: Implemente um sistema que gerencie várias contas bancárias. Cada conta
   será representada como uma instância da classe ContaBancaria criada no desafio…
 date: '2026-09-26'

@@ -1,5 +1,5 @@
 ---
-title: Eventos detalhados
+title: "Cronologia da história dos hebreus"
 description: gráfico de suas origens genealógicas até os grandes eventos que moldaram
   sua trajetória
 tags:

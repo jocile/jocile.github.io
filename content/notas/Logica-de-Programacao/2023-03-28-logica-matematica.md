@@ -1,5 +1,5 @@
 ---
-title: ou <> ( diferente)
+title: "Lógica matemática"
 description: 'Chamamos de operadores matemáticos ou aritméticos o conjunto de símbolos
   que representa as operações básicas da matemática, a saber:'
 date: '2026-09-14'
@@ -49,7 +49,7 @@ Exemplos:
  - 15 DIV 7 resulta 2
 - 15 MOD 7 resulta 1
 - INT( 34.567 ) resulta 34
-- FRAC( 546.34 ) resulta 34
+- FRAC( 546.34 ) resulta 0.34
 - ABS ( -34 ) resulta 34
 ```
 
@@ -128,15 +128,13 @@ Resolução:
 
 Vamos resolver essa expressão passo a passo:
 
-```plaintext
-
 1. Primeiramente, vamos resolver a parte interna de cada função:
 
 ```plaintext
- _2 ** 3 = 8
+ 2 ** 3 = 8
  4 ** 2 = 16
  INT( -15 / 2 ) = INT( -7.5 ) = -8
- ABS( -8 ) = 8_
+ ABS( -8 ) = 8
 
 ```
 
