@@ -166,6 +166,13 @@ class Execucao(ComPasta):
                          {("link-privado", "secreto"), ("link-inexistente", "sumido"),
                           ("sem-nota", "solto"), ("quantidade-errada", "a.md")})
 
+    def test_quantidade_soma_tabela_e_notas_da_subpasta(self):
+        (self.pasta / "Java").mkdir()
+        self.nota("Java.md", "---\nquantidade: 2\n---\nhttps://github.com/jocile/a")
+        self.nota("Java/A.md", "https://github.com/jocile/a")
+        self.nota("Java/B.md", "https://github.com/jocile/b")
+        self.assertEqual(avisos(self.pasta, "jocile", [repo("a"), repo("b")], set()), [])
+
 
 if __name__ == "__main__":
     unittest.main()

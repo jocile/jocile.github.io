@@ -163,8 +163,11 @@ def avisos(pasta: Path, usuario: str, repos: list[dict], excluir: set[str]) -> l
     for nome, repo in sorted(por_nome.items()):
         if not repo["privado"] and nome not in links and nome not in excluir:
             achados.append({"tipo": "sem-nota", "alvo": nome})
-    citados = Counter(nota for notas in links.values() for nota in notas)
+    # Um projeto conta para a categoria se está em "Java.md" ou numa nota da pasta "Java/".
+    citados = Counter(c for notas in links.values() for c in {n.split("/")[0].removesuffix(".md") + ".md" for n in notas})
     for nota, total in sorted(citados.items()):
+        if not (pasta / nota).exists():
+            continue
         m = re.search(r"^quantidade:\s*(\d+)", (pasta / nota).read_text(encoding="utf-8", errors="replace"), re.M)
         if m and int(m.group(1)) != total:
             achados.append({"tipo": "quantidade-errada", "alvo": nota, "na_nota": int(m.group(1)), "citados": total})
