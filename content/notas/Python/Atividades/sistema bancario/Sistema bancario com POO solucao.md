@@ -1,5 +1,5 @@
 ---
-title: Sistema Bancario Com Poo Solucao
+title: "Sistema bancário com POO: solução"
 description: 'Diagrama de classes em UML:'
 date: '2026-09-26'
 draft: false
@@ -141,7 +141,7 @@ class Historico:
             {
                 "tipo": transacao.__class__.__name__,
                 "valor": transacao.valor,
-                "data": datetime.now().strftime("%d-%m-%Y %H:%M:%s"),
+                "data": datetime.now().strftime("%d-%m-%Y %H:%M:%S"),
             }
         )
 

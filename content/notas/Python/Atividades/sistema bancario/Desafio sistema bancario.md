@@ -54,7 +54,7 @@ Os valores devem ser exibidos utilizando o formato R\$ xxx.xx, exemplo:
 # Menu pra escolher
 menu = '''
 Escolha:
-  [d] depósitar
+  [d] depositar
   [s] sacar
   [e] extrato
   [x] sair
@@ -75,8 +75,13 @@ while True:
     if opcao == 's':
         valor = float(input('Digite o valor do saque: R$ '))
         if quantidade_de_saques > 0:
-            if valor <= saldo:
+            if valor <= 0:
+                print('Digite um valor maior que zero')
+            elif valor > limite_de_saque:
+                print(f'O limite por saque é de R$ {limite_de_saque}')
+            elif valor <= saldo:
                 saldo -= valor
+                quantidade_de_saques -= 1
                 print(f'Saque de R$ {valor} confirmado!\nSaldo: R$ {saldo}')
             else:
                 print(f'Infelizmente não será possível sacar o dinheiro por falta de saldo\nSaldo: R$ {saldo}')

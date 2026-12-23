@@ -15,6 +15,8 @@ excalidraw-open-md: true
 
 ![[Diagrama de POO com Python.excalidraw]]
 
+%%
+
 # Excalidraw Data
 
 ## Text Elements
@@ -173,7 +175,7 @@ Paper ^V8tOmlcY
 OpenLDAP
 Directory ^sVjBhhT9
 
-%%
+
 ## Drawing
 ```compressed-json
 N4KAkARALgngDgUwgLgAQQQDwMYEMA2AlgCYBOuA7hADTgQBuCpAzoQPYB2KqATLZMzYBXUtiRoIACyhQ4zZAHoFAc0JRJQgEYA6bGwC2CgF7N6hbEcK4OCtptbErHALRY8RMpWdx8Q1TdIEfARcZgRmBShcZQUebR4Adm0AZho6IIR9BA4oZm4AbXAwUDBS6HhxdEDsKI5lYLTSyEYWdi40ZISAFn4yltZOADlOMW4eAAYARgA2cYAOcenp5N7I

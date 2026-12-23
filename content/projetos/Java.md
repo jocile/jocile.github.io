@@ -3,7 +3,7 @@ title: ☕ Java
 description: Framework Spring, Hibernate, TDD, APIs REST e Android Studio
 tags:
   - projetos
-quantidade: 40
+quantidade: 39
 ---
 
 ## ☕ Java (Spring Boot, JPA, POO e Android)
