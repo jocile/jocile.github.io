@@ -28,6 +28,14 @@ cssclasses:
 > [!tip] 🗓 Próximas turmas no Senac em Sobral
 > [[cursos_senac_sobral#INFORMÁTICA BÁSICA - SOBRAL - NOITE - 2027.12.4|Informática básica]] · [[cursos_senac_sobral_psg#Assistente de Tecnologias da Informação|Assistente de TI]] · [[cursos_senac_sobral|todos os cursos]] · [[cursos_senac_sobral_psg|gratuitos (PSG)]]
 
+## Para o seu negócio
+
+| Serviço | O que resolve | Veja |
+| --- | --- | --- |
+| 📱 App sob medida | Encomendas e pagamentos saem do caderno e vão para o celular | [[servicos/apps-sob-medida\|Veja o app e peça um orçamento]] |
+| 🤖 Agente de IA | A tarefa repetida fica pronta para você conferir | [[servicos/agentes-de-ia-sob-medida\|Veja três agentes em uso]] |
+| 💬 Não sabe qual? | Conte o que mais dá trabalho hoje | [Fale comigo](mailto:contato@jocile.com) |
+
 ## Explore
 
 | Assunto | O que tem |
@@ -46,12 +54,12 @@ cssclasses:
 
 | ✨ Novidade                                                                                                           | Data  |
 | -------------------------------------------------------------------------------------------------------------------- | ----- |
+| [[App para confeitaria\|🧁 App para Confeitaria]]                                                        | 23/12 |
 | [[Sistema bancario com POO solucao\|Sistema bancário com POO: solução]]  | 23/12 |
 | [[Desafio sistema bancario\|Desafio sistema bancário]]                   | 23/12 |
 | [[Java\|☕ Java]]                                                                                         | 23/12 |
 | [[Condicionais com Python]]                                                 | 23/12 |
 | [[Open WebUI\|Open WebUI: chat no navegador para modelos locais]] | 23/12 |
-| [[notas/Inteligencia Artificial/Cursos de Inteligência Artificial.md\|Cursos de Inteligência Artificial]]            | 23/12 |
 
 <!-- SerializedQuery END -->
 

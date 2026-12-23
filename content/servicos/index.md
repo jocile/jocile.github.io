@@ -3,9 +3,14 @@ title: 💼 Serviços
 description: "Aplicativos e agentes de IA sob medida para pequenos negócios"
 tags:
   - servicos
+cssclasses:
+  - cards
+  - cards-cols-2
 ---
 
-- [[apps-sob-medida|📱 Apps profissionais sob medida para pequenos negócios]]: aplicativos para o celular com testes automatizados, segurança e backup, do controle de encomendas ao catálogo online, com o exemplo do app de uma confeitaria.
-- [[agentes-de-ia-sob-medida|🤖 Criação de agentes de IA sob medida]]: um agente para a tarefa que você repete toda semana, com limites claros e a sua aprovação, e três exemplos em uso.
+| Serviço | O que resolve | Veja |
+| --- | --- | --- |
+| 📱 App sob medida | Encomendas, clientes e pagamentos saem do caderno e vão para o celular | [[apps-sob-medida\|Veja o app e peça um orçamento]] |
+| 🤖 Agente de IA sob medida | A tarefa que você repete toda semana fica pronta para você conferir | [[agentes-de-ia-sob-medida\|Três agentes em uso]] |
 
-📧 Contato: [contato@jocile.com](mailto:contato@jocile.com)
+Não sabe qual dos dois? Conte o que mais dá trabalho: 📧 **[contato@jocile.com](mailto:contato@jocile.com)**
