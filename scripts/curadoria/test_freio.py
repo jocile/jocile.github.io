@@ -48,6 +48,13 @@ class Freio(unittest.TestCase):
         codigo, saida = self.rodar(self.a, c)
         self.assertEqual((codigo, saida["parar"], saida["dias"]), (0, True, ["2026-12-22", "2026-12-23"]))
 
+    def test_cinco_itens_enchem_so_aquele_curador(self):
+        cheia = self.fila("cheia", *[("aguardando-voce", "2026-12-23")] * 5)
+        quase = self.fila("quase", *[("aguardando-voce", "2026-12-23")] * 4)
+        saida = self.rodar(cheia, quase)[1]
+        self.assertEqual(saida["itens"], {"cheia": 5, "quase": 4})
+        self.assertEqual((saida["cheios"], saida["parar"]), (["cheia"], False))
+
 
 if __name__ == "__main__":
     unittest.main()
