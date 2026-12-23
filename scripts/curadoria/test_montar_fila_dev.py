@@ -122,6 +122,31 @@ class Fila(unittest.TestCase):
         self.assertEqual(mesclar(VAZIA, [repo("a", privado=True)], "2026-12-23")["itens"], [])
 
 
+class DuasContas(unittest.TestCase):
+    def test_mesmo_nome_nas_duas_contas_vira_dois_itens(self):
+        fila = mesclar(VAZIA, [repo("App", dono="jocile", conta="principal"),
+                               repo("App", dono="turma", conta="exercicios")], "2026-12-23")
+        self.assertEqual([i["id"] for i in fila["itens"]], ["repo:app", "repo:turma/app"])
+
+    def test_exercicios_vem_depois_da_conta_principal_e_antes_do_java(self):
+        fila = mesclar(VAZIA, [repo("j", linguagem="Java"), repo("e", conta="exercicios", dono="turma"), repo("p"),
+                               repo("f", conta="exercicios", dono="turma", fork=True)], "2026-12-23")
+        self.assertEqual([(i["nome"], i["prioridade"]) for i in fila["itens"]], [("p", 100), ("e", 150), ("j", 200), ("f", 300)])
+
+    def test_parecidos_do_mais_novo_ao_mais_antigo(self):
+        repos = [repo("cadastro6", push="2023-06-16"), repo("cadastro07", push="2023-06-23"),
+                 repo("projeto-cadastro", push="2024-01-01"), repo("Cadastro", push="2026-01-01", dono="turma", conta="exercicios"),
+                 repo("cadastro-de-clientes"), repo("2048"), repo("cadastro", fork=True)]
+        itens = {i["id"]: i for i in mesclar(VAZIA, repos, "2026-12-23")["itens"]}
+        self.assertEqual(itens["repo:cadastro6"]["parecidos"], ["repo:turma/cadastro", "repo:projeto-cadastro", "repo:cadastro07"])
+        self.assertNotIn("parecidos", itens["repo:cadastro-de-clientes"])
+        self.assertNotIn("parecidos", itens["repo:2048"])
+
+    def test_parecido_que_sumiu_sai_do_item(self):
+        fila = mesclar(VAZIA, [repo("a1"), repo("a2")], "2026-12-23")
+        self.assertNotIn("parecidos", mesclar(fila, [repo("a1")], "2026-12-24")["itens"][0])
+
+
 class Execucao(ComPasta):
     def setUp(self):
         super().setUp()
@@ -156,6 +181,21 @@ class Execucao(ComPasta):
         self.assertEqual(self.rodar(0, "\n".join(json.dumps(no(name=n)) for n in ("App", "fora"))), 0)
         itens = json.loads(self.saida.read_text(encoding="utf-8"))["itens"]
         self.assertEqual([(i["nome"], i["notas"]) for i in itens], [("App", ["a.md"])])
+
+    def test_grava_as_duas_contas(self):
+        self.nota("a.md", "---\nquantidade: 2\n---\nhttps://github.com/jocile/app https://github.com/turma/app")
+        self.args += ["--exercicios", "turma"]
+        self.assertEqual(self.rodar(0, json.dumps(no(name="App"))), 0)
+        fila = json.loads(self.saida.read_text(encoding="utf-8"))
+        self.assertEqual([(i["id"], i["dono"], i["notas"]) for i in fila["itens"]],
+                         [("repo:app", "jocile", ["a.md"]), ("repo:turma/app", "turma", ["a.md"])])
+        self.assertEqual(fila["avisos"], [])
+
+    def test_exercicio_sem_nota_nao_gera_aviso(self):
+        self.nota("a.md", "https://github.com/jocile/app")
+        self.args += ["--exercicios", "turma"]
+        self.assertEqual(self.rodar(0, json.dumps(no(name="App"))), 0)
+        self.assertEqual(json.loads(self.saida.read_text(encoding="utf-8"))["avisos"], [])
 
     def test_avisos(self):
         self.nota("a.md", "---\nquantidade: 5\n---\n" + " ".join(

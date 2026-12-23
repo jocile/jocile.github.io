@@ -10,7 +10,9 @@ Se o GitHub não responder, a fila existente não é alterada.
 
 Uso:
   python -X utf8 scripts/curadoria/montar_fila_dev.py --usuario USUARIO --projetos content/projetos \\
-      --clones PASTA_DOS_CLONES --saida FILA.json [--excluir REPO --excluir ...] [--dry-run]
+      --clones PASTA_DOS_CLONES --saida FILA.json [--exercicios OUTRO_USUARIO ...] [--excluir REPO ...] [--dry-run]
+
+--usuario é a conta principal; --exercicios, contas só de exercícios de aula (não precisam de nota em projetos).
 """
 
 from __future__ import annotations
@@ -26,6 +28,7 @@ from datetime import date
 from pathlib import Path
 
 NIVEIS_CLONES = 4
+PALAVRAS_GENERICAS = {"projeto", "meu", "meus", "de", "do", "da", "com", "old"}
 # Linguagens usadas nas turmas atuais: estes projetos são analisados antes.
 LINGUAGENS_DE_AULA = {"Python", "Jupyter Notebook", "HTML", "CSS", "JavaScript", "TypeScript", "PHP", "Blade"}
 
@@ -125,7 +128,29 @@ def repos_do_github(usuario: str) -> list[dict]:
 def classificar(repo: dict) -> tuple[str, int]:
     if repo["fork"]:
         return "triagem-fork", 300
+    if repo.get("conta") == "exercicios":
+        return "analisar", 150
     return "analisar", 100 if repo["linguagem"] in LINGUAGENS_DE_AULA or repo["pagina"] else 200
+
+
+def marcar_parecidos(itens: list[dict]) -> None:
+    """Liga repositórios com o mesmo nome, sem contar número, separador e palavras genéricas.
+
+    É só uma pista: nome igual não prova que o conteúdo é o mesmo.
+    """
+    grupos: dict[str, list[dict]] = {}
+    for item in itens:
+        item.pop("parecidos", None)
+        if item["fork"] or item.get("ausente"):
+            continue
+        palavras = [p for p in re.findall(r"[a-z]+", item["nome"].lower()) if p not in PALAVRAS_GENERICAS]
+        if palavras:
+            grupos.setdefault("".join(palavras), []).append(item)
+    for grupo in grupos.values():
+        grupo.sort(key=lambda i: i["push"], reverse=True)
+        for item in grupo:
+            if len(grupo) > 1:
+                item["parecidos"] = [i["id"] for i in grupo if i is not item]
 
 
 def mesclar(anterior: dict, repos: list[dict], hoje: str) -> dict:
@@ -136,7 +161,8 @@ def mesclar(anterior: dict, repos: list[dict], hoje: str) -> dict:
         if repo["privado"]:
             continue
         fase, prioridade = classificar(repo)
-        id_ = f"repo:{repo['nome'].lower()}"
+        dono = f"{repo['dono'].lower()}/" if repo.get("conta") == "exercicios" else ""
+        id_ = f"repo:{dono}{repo['nome'].lower()}"
         item = antigos.pop(id_, {"id": id_, "status": "pendente", "lote": None, "adicionado": hoje})
         item = item | repo | {"fase": fase, "prioridade": prioridade}
         item.pop("ausente", None)
@@ -144,14 +170,17 @@ def mesclar(anterior: dict, repos: list[dict], hoje: str) -> dict:
     # O que sobrou não está mais na lista: só fica se já houve trabalho nele.
     itens += [i | {"ausente": True} for i in antigos.values() if i["status"] != "pendente" or i.get("lote")]
 
+    marcar_parecidos(itens)
+
     itens.sort(key=lambda i: i["push"], reverse=True)
-    itens.sort(key=lambda i: (i["prioridade"], "", "") if i["prioridade"] == 100
+    itens.sort(key=lambda i: (i["prioridade"], "", "") if i["prioridade"] < 200
                else (i["prioridade"], i["linguagem"] or "~", i["nome"].lower()))
     return {"atualizado": hoje, "itens": itens, "avisos": []}
 
 
-def avisos(pasta: Path, usuario: str, repos: list[dict], excluir: set[str]) -> list[dict]:
-    """Diferenças entre as notas de projetos e o GitHub."""
+def avisos(pasta: Path, usuario: str, repos: list[dict], excluir: set[str],
+           links_exercicios: dict[str, list[str]] | None = None) -> list[dict]:
+    """Diferenças entre as notas de projetos e a conta principal; os links de exercícios só contam na quantidade."""
     links = links_das_notas(pasta, usuario)
     por_nome = {r["nome"].lower(): r for r in repos}
     achados = []
@@ -164,7 +193,7 @@ def avisos(pasta: Path, usuario: str, repos: list[dict], excluir: set[str]) -> l
         if not repo["privado"] and nome not in links and nome not in excluir:
             achados.append({"tipo": "sem-nota", "alvo": nome})
     # Um projeto conta para a categoria se está em "Java.md" ou numa nota da pasta "Java/".
-    citados = Counter(c for notas in links.values() for c in {n.split("/")[0].removesuffix(".md") + ".md" for n in notas})
+    citados = Counter(c for notas in [*links.values(), *(links_exercicios or {}).values()] for c in {n.split("/")[0].removesuffix(".md") + ".md" for n in notas})
     for nota, total in sorted(citados.items()):
         if not (pasta / nota).exists():
             continue
@@ -177,26 +206,33 @@ def avisos(pasta: Path, usuario: str, repos: list[dict], excluir: set[str]) -> l
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--usuario", required=True)
+    ap.add_argument("--exercicios", action="append", default=[], help="outra conta, só de exercícios; repetível")
     ap.add_argument("--projetos", type=Path, required=True, help="pasta com as notas de projetos")
     ap.add_argument("--clones", type=Path, required=True, help="pasta que contém os clones locais")
     ap.add_argument("--saida", type=Path, required=True)
-    ap.add_argument("--excluir", action="append", default=[], help="repositório fora da fila; repetível")
+    ap.add_argument("--excluir", action="append", default=[], help="repositório fora da fila (dono/nome nas contas de exercícios); repetível")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     excluir = {e.lower() for e in a.excluir}
 
+    contas = {a.usuario: "principal"} | {u: "exercicios" for u in a.exercicios}
     try:
-        repos = repos_do_github(a.usuario)
+        repos = {u: repos_do_github(u) for u in contas}
     except (RuntimeError, OSError) as e:
         print(f"erro: {e}. A fila não foi alterada.", file=sys.stderr)
         return 1
-    links, clones = links_das_notas(a.projetos, a.usuario), clones_locais(a.clones, a.usuario)
-    na_fila = [r | {"notas": links.get(r["nome"].lower(), []), "clone": clones.get(r["nome"].lower())}
-               for r in repos if r["nome"].lower() not in excluir]
+    links = {u: links_das_notas(a.projetos, u) for u in contas}
+    na_fila = []
+    for u, conta in contas.items():
+        clones = clones_locais(a.clones, u)
+        na_fila += [r | {"dono": u, "conta": conta, "notas": links[u].get(r["nome"].lower(), []),
+                         "clone": clones.get(r["nome"].lower())}
+                    for r in repos[u] if (r["nome"] if conta == "principal" else f"{u}/{r['nome']}").lower() not in excluir]
     anterior = json.loads(a.saida.read_text(encoding="utf-8")) if a.saida.exists() else {"itens": []}
     antes = {i["id"] for i in anterior["itens"]}
     fila = mesclar(anterior, na_fila, date.today().isoformat())
-    fila["avisos"] = avisos(a.projetos, a.usuario, repos, excluir)
+    fila["avisos"] = avisos(a.projetos, a.usuario, repos[a.usuario], excluir,
+                             {f"{u}/{nome}": notas for u in a.exercicios for nome, notas in links[u].items()})
 
     print(f"Itens novos nesta execução: {sum(i['id'] not in antes for i in fila['itens'])}")
     for (fase, status), n in sorted(Counter((i["fase"], i["status"]) for i in fila["itens"]).items()):
