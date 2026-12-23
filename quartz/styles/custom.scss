@@ -369,3 +369,45 @@ article a.external {
     --bg: #c9a24a12;
   }
 }
+
+/* =========== Barras de progresso (padrão visual das notas) ===========
+   Uso na nota: <progress value="23" max="34"></progress>; class="ok" quando estiver completo. */
+article progress {
+  appearance: none;
+  display: inline-block;
+  width: 100%;
+  min-width: 5rem;
+  height: 0.5rem;
+  border: none;
+  border-radius: 4px;
+  overflow: hidden;
+  vertical-align: middle;
+  background-color: var(--lightgray);
+  color: var(--secondary);
+
+  &::-webkit-progress-bar {
+    background-color: var(--lightgray);
+  }
+  &::-webkit-progress-value {
+    background-color: var(--secondary);
+  }
+  &::-moz-progress-bar {
+    background-color: var(--secondary);
+  }
+
+  &.ok::-webkit-progress-value {
+    background-color: #5e6b2e;
+  }
+  &.ok::-moz-progress-bar {
+    background-color: #5e6b2e;
+  }
+}
+
+:root[saved-theme="dark"] article progress.ok {
+  &::-webkit-progress-value {
+    background-color: #a7b56a;
+  }
+  &::-moz-progress-bar {
+    background-color: #a7b56a;
+  }
+}
