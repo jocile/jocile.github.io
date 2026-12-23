@@ -411,3 +411,25 @@ article progress {
     background-color: #a7b56a;
   }
 }
+
+/* =========== Várias telas na mesma linha ===========
+   No celular, imagens com largura definida (![[tela.png|200]]) no mesmo parágrafo empilhavam
+   e empurravam o texto para longe: lá elas ficam lado a lado, com rolagem horizontal. */
+@media (max-width: 600px) {
+  article p:has(> .image-embed[width] + .image-embed[width]) {
+    display: flex;
+    gap: 0.5rem;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+
+    > .image-embed {
+      flex: 0 0 60%;
+      scroll-snap-align: start;
+    }
+    > .image-embed img {
+      width: 100%;
+      height: auto;
+      margin: 0;
+    }
+  }
+}

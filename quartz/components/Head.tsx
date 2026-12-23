@@ -128,5 +128,20 @@ export default (() => {
     )
   }
 
+  // Ajuste deste site: o plugin explorer só recolhe o menu ao carregar a página. Se a tela fica
+  // estreita depois (janela redimensionada, celular girado), o menu aberto cobria o texto. Aqui
+  // ele fecha ao entrar no layout de celular (800px, o $mobile do variables.scss) e reabre ao sair.
+  Head.afterDOMLoaded = `
+    window.matchMedia("(max-width: 800px)").addEventListener("change", (event) => {
+      document.documentElement.classList.remove("mobile-no-scroll")
+      for (const explorer of document.querySelectorAll("div.explorer")) {
+        explorer.classList.toggle("collapsed", event.matches)
+        for (const button of explorer.querySelectorAll(".explorer-toggle")) {
+          button.setAttribute("aria-expanded", String(!event.matches))
+        }
+      }
+    })
+  `
+
   return Head
 }) satisfies QuartzComponentConstructor
