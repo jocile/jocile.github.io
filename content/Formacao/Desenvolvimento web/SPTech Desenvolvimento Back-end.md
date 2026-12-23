@@ -1,8 +1,10 @@
 ---
 quartz-properties: true
 description: Lista de disciplinas da formação
-status: 🏗️ em progresso
+status: ⏹️ Encerrado
 horas-aula: 73
+aulas-feitas: 9
+aulas-total: 15
 habilidades:
   - Webdesign
   - Lógica de programação
@@ -22,6 +24,9 @@ tags:
 title: SPTech Desenvolvimento Back-end
 ---
 # SPTech Desenvolvimento Back-end
+
+> [!info] Encerrado em 23/12/2026
+> Fiz 9 das 15 partes, com todo o conteúdo de PHP. Parei para focar na [[Engenheiro de Agentes de IA|engenharia de agentes]].
 
 > [!summary]- Conteúdo
 > - Lógica de Programação Essencial

@@ -8,7 +8,7 @@ habilidades:
   - TypeScript
   - CRUD
   - dashboard
-link: "[Prof. Nelio Alves - Devsuperior: Escola de Programação](https://web.dio.me/track/santander-excel-com-inteligencia-artificial)"
+link: "[Prof. Nelio Alves - Devsuperior: Escola de Programação](https://devsuperior.com.br/)"
 certificado: "![[BootCamp React.png]]"
 started: 2021-11-15
 finished: 2024-03-27

@@ -5,8 +5,10 @@ topics:
   - Excel
   - Copilot
   - Dashboards
-status: 🏗️ em progresso
+status: ⏸️ Pausado
 horas-aula: 26
+aulas-feitas: 11
+aulas-total: 19
 habilidades:
   - GitHub Copilot
   - Inteligência Artificial

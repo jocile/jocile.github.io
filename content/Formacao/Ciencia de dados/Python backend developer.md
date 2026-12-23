@@ -2,8 +2,10 @@
 quartz-properties: true
 title: Python backend developer
 description: Lista de disciplinas da formação
-status: 🏗️ em progresso
+status: ⏸️ Pausado
 horas-aula: 35
+aulas-feitas: 11
+aulas-total: 29
 habilidades:
   - "[[Python]]"
   - POO

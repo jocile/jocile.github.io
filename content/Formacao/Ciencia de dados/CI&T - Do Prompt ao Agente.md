@@ -1,8 +1,10 @@
 ---
 quartz-properties: true
 description: uma jornada educacional gratuita para quem quer sair do básico e aprender a usar Inteligência Artificial em tarefas reais do dia a dia dev
-status: 🏗️ em progresso
+status: ⏸️ Pausado
 horas-aula: 35
+aulas-feitas: 7
+aulas-total: 16
 habilidades:
   - GitHub Copilot
   - Inteligência Artificial

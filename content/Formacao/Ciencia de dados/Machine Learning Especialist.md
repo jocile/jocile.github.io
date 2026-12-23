@@ -6,8 +6,10 @@ tags:
   - excalidraw
   - Inteligencia-artificial/Machine-Learning
   - Formação
-status: 🏗️ em progresso
+status: ⏸️ Pausado
 horas-aula: 92
+aulas-feitas: 20
+aulas-total: 44
 habilidades:
   - "[[notas/Inteligencia Artificial/Machine Learning/index]]"
   - "[[Inteligência Artificial]]"

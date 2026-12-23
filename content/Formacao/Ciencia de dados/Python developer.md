@@ -2,8 +2,10 @@
 quartz-properties: true
 title: Python developer
 description: Lista de disciplinas da formação
-status: 🏗️ em progresso
+status: ⏸️ Pausado
 horas-aula: 64
+aulas-feitas: 22
+aulas-total: 34
 habilidades:
   - "[[Python]]"
   - Lógica
@@ -28,7 +30,7 @@ tags:
 > - [ ] Integrando Python com SQLite e MongoDB
 > - [ ] Criando uma API com Flask no Ambiente COLAB
 > - [ ] Análise de dados com Python e Pandas
-> - [ ] Criando um Pacote de Processamento de Imagens com Python
+> - [x] Criando um Pacote de Processamento de Imagens com Python
 > - [ ] Consumindo a API do Twitter com Python
 
 > [!summary]- Fundamentos de Python

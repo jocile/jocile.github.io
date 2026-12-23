@@ -5,8 +5,10 @@ topics:
   - Excel
   - PowerBI
   - Dashboards
-status: 🏗️ em progresso
+status: ⏸️ Pausado
 horas-aula: 90
+aulas-feitas: 7
+aulas-total: 45
 habilidades:
   - Excel
   - Power BI
@@ -27,8 +29,8 @@ title: Excel e power BI
 # Klabin - Excel e Power BI Dashboards
 
 >[!check]- Desafios de projeto:
-> - [ ] Crie Um Portfólio Vencedor
-> - [ ] Contribuindo em um Projeto Open Source no GitHub
+> - [x] Crie Um Portfólio Vencedor
+> - [x] Contribuindo em um Projeto Open Source no GitHub
 > - [ ] Construindo seu Primeiro Projeto Lógico de Banco de Dados
 > - [ ] Construa um Projeto Lógico de Banco de Dados do Zero
 > - [ ] Criando um Dashboard de Vendas do Xbox com Excel

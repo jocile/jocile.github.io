@@ -12,7 +12,7 @@ habilidades:
 link: "[Pós-Graduação - UNINTA](https://uninta.edu.br/site/pos-graduacao/)"
 certificado: ""
 started: 2007-01-20
-finished: 2025-12-01
+finished: 2022-02-01
 tags:
   - Formação
   - Computação

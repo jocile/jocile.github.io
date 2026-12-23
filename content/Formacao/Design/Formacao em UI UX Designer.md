@@ -2,8 +2,10 @@
 quartz-properties: true
 title: Formação em UX Designer
 description: Lista de disciplinas da formação em designe de interfaces
-status: 🏗️ em progresso
+status: ⏸️ Pausado
 horas-aula: 30
+aulas-feitas: 5
+aulas-total: 16
 habilidades:
   - Webdesign
   - FrontEnd

@@ -1,7 +1,7 @@
 ---
 quartz-properties: true
 description: Dominando análise, manipulação e visualização de dados com Python.
-status: 🏗️ em progresso
+status: ⏸️ Pausado
 horas-aula: 104
 habilidades:
   - Análise de Dados

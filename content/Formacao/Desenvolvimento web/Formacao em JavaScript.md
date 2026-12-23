@@ -2,8 +2,10 @@
 quartz-properties: true
 title: Formação em JavaScript
 description: Lista de disciplinas da formação em java Script
-status: 🏗️ em progresso
+status: ⏸️ Pausado
 horas-aula: 39
+aulas-feitas: 10
+aulas-total: 18
 habilidades:
   - JavaScript
   - Lógica
