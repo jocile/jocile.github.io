@@ -107,6 +107,10 @@ def main(argv: list[str] | None = None) -> int:
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(texto, encoding="utf-8", newline="\n")
     print(f"Quadro gravado em {destino}")
+    if (a.privado / "carreira").is_dir():
+        import quadro_cursos  # aqui dentro porque ele importa este módulo
+
+        quadro_cursos.gravar(a.privado, a.site)  # falha dele não derruba o quadro das filas
     return 0
 
 
