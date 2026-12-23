@@ -71,8 +71,13 @@ def montar(notas: list[dict], projetos: list[dict], publicar: list[str]) -> str:
 
     colunas = [("A fazer", a_fazer), (f"Revisar projetos ({LIMITE_DE_ITENS})", [cartao(i, dev) for i in com(projetos, "aguardando-voce")]),
                (f"Revisar notas ({LIMITE_DE_ITENS})", revisar_notas), ("Publicar", a_publicar), ("Pronto", pronto)]
+    return quadro("Kanban das notas e projetos", colunas)
+
+
+def quadro(titulo_da_nota: str, colunas: list[tuple[str, list[str]]]) -> str:
+    """Nota no formato do plugin. "Coluna (5)" vira limite de 5 cartões."""
     corpo = "\n\n\n".join(f"## {titulo}\n\n" + "\n".join(f"- [ ] {c}" for c in cartoes) for titulo, cartoes in colunas)
-    return ("---\n\nkanban-plugin: board\ntitle: Kanban das notas e projetos\ndraft: true\n\n---\n\n" + corpo +
+    return (f"---\n\nkanban-plugin: board\ntitle: {titulo_da_nota}\ndraft: true\n\n---\n\n" + corpo +
             f"\n\n\n\n\n%% kanban:settings\n```\n{json.dumps(CONFIG)}\n```\n%%\n")
 
 
