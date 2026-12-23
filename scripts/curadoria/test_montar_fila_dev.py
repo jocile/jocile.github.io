@@ -55,6 +55,12 @@ class Leitura(ComPasta):
         self.nota("a.md", "Veja https://github.com/jocile/jocile.github.io.")
         self.assertEqual(links_das_notas(self.pasta, "jocile"), {"jocile.github.io": ["a.md"]})
 
+    def test_nota_individual_em_subpasta(self):
+        (self.pasta / "Java").mkdir()
+        self.nota("Java.md", "https://github.com/jocile/app")
+        self.nota("Java/App.md", "https://github.com/jocile/app")
+        self.assertEqual(links_das_notas(self.pasta, "jocile"), {"app": ["Java.md", "Java/App.md"]})
+
     def test_readme_com_outro_nome(self):
         self.assertEqual(normalizar_repo(no(entradas=[("src.py", 9), ("readme.TXT", 321)]))["readme_bytes"], 321)
 

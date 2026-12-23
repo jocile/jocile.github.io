@@ -51,11 +51,12 @@ def links_das_notas(pasta: Path, usuario: str) -> dict[str, list[str]]:
     """Repositório em minúsculas -> notas que o citam."""
     padrao = re.compile(rf"github\.com/{re.escape(usuario)}/([\w.-]+)", re.I)
     achados: dict[str, list[str]] = {}
-    for nota in sorted(pasta.glob("*.md")):
+    for nota in sorted(pasta.rglob("*.md"), key=lambda n: (len(n.parts), n)):  # categorias antes das notas
+        relativo = nota.relative_to(pasta).as_posix()
         for nome in padrao.findall(nota.read_text(encoding="utf-8", errors="replace")):
             nome = nome.lower().rstrip(".").removesuffix(".git")
-            if nome and nota.name not in achados.setdefault(nome, []):
-                achados[nome].append(nota.name)
+            if nome and relativo not in achados.setdefault(nome, []):
+                achados[nome].append(relativo)
     return achados
 
 
