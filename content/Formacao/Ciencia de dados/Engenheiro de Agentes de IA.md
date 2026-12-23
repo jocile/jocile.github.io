@@ -38,6 +38,9 @@ title: Engenheiro de Agentes de IA
 | Agentes de atendimento no n8n | <progress value="3" max="6" aria-label="Agentes de atendimento no n8n: 3 de 6 cursos"></progress> | 3 de 6 |
 | Hermes Agent | <progress value="1" max="3" aria-label="Hermes Agent: 1 de 3 cursos"></progress> | 1 de 3 |
 
+> [!example] O que já faço com isso
+> [[agentes-de-ia-sob-medida|Agentes de IA sob medida]], com três exemplos em uso.
+
 > [!info]- Como contei
 > Grade conferida em 23/12/2026: 8 trilhas, com 75h41 de vídeo. O total de 34 não conta os cursos repetidos entre trilhas, como **Fundamentos da IA Generativa**, nem os projetos e o material complementar.
 >
