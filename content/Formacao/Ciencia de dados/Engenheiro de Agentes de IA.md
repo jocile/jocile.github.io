@@ -2,9 +2,9 @@
 quartz-properties: true
 description: Dominando os frameworks mais avançados para criar agentes de IA com Python.
 status: 🏗️ em progresso
-horas-aula: 75:41
-aulas-feitas: 23
-aulas-total: 34
+horas-aula: 43:58
+aulas-feitas: 12
+aulas-total: 22
 habilidades:
   - Inteligência Artificial
   - "[[n8n]]"
@@ -20,33 +20,95 @@ tags:
 title: Engenheiro de Agentes de IA
 ---
 
-## 23 de 34 cursos concluídos
+## 12 de 22 cursos concluídos
 
-<progress value="23" max="34" aria-label="23 de 34 cursos concluídos"></progress>
+<progress value="12" max="22" aria-label="Cursos concluídos: 12 de 22"></progress>
 
 > [!tip] Próximo curso
-> **LangChain 1.0 na prática: agentes e RAG com Python**, para criar um agente que responde com base em documentos.
+> **[LangChain 1.0 na prática: agentes e RAG com Python](https://hub.asimov.academy/curso/langchain-1-0-na-pratica/)**, já começado, para criar um agente que responde com base em documentos.
 
 | Trilha | Progresso | Cursos |
 | --- | --- | --- |
-| Ecossistema Claude | <progress value="5" max="5" class="ok" aria-label="Ecossistema Claude: 5 de 5 cursos"></progress> | 5 de 5 ✅ |
-| Agentes com GPT | <progress value="3" max="3" class="ok" aria-label="Agentes com GPT: 3 de 3 cursos"></progress> | 3 de 3 ✅ |
-| Aplicações AI com Python | <progress value="7" max="8" aria-label="Aplicações AI com Python: 7 de 8 cursos"></progress> | 7 de 8 |
-| Aplicações inteligentes com IA | <progress value="4" max="6" aria-label="Aplicações inteligentes com IA: 4 de 6 cursos"></progress> | 4 de 6 |
-| Ferramentas para desenvolvedores | <progress value="4" max="6" aria-label="Ferramentas para desenvolvedores: 4 de 6 cursos"></progress> | 4 de 6 |
-| OpenClaw | <progress value="2" max="3" aria-label="OpenClaw: 2 de 3 cursos"></progress> | 2 de 3 |
-| Agentes de atendimento no n8n | <progress value="3" max="6" aria-label="Agentes de atendimento no n8n: 3 de 6 cursos"></progress> | 3 de 6 |
-| Hermes Agent | <progress value="1" max="3" aria-label="Hermes Agent: 1 de 3 cursos"></progress> | 1 de 3 |
+| Criando seu Time de Agentes no Claude | <progress value="3" max="3" class="ok" aria-label="Criando seu Time de Agentes no Claude: 3 de 3"></progress> | 3 de 3 ✅ |
+| Agentes pessoais com Hermes Agent | <progress value="1" max="3" aria-label="Agentes pessoais com Hermes Agent: 1 de 3"></progress> | 1 de 3 |
+| Agentes de atendimento humanizados | <progress value="0" max="4" aria-label="Agentes de atendimento humanizados: 0 de 4"></progress> | 0 de 4 |
+| Aplicações inteligentes com IA | <progress value="3" max="6" aria-label="Aplicações inteligentes com IA: 3 de 6"></progress> | 3 de 6 |
+| Aplicações AI com Python | <progress value="7" max="8" aria-label="Aplicações AI com Python: 7 de 8"></progress> | 7 de 8 |
 
 > [!example] O que já faço com isso
 > [[agentes-de-ia-sob-medida|Agentes de IA sob medida]], com três exemplos em uso.
 
-> [!info]- Como contei
-> Grade conferida em 23/12/2026: 8 trilhas, com 75h41 de vídeo. O total de 34 não conta os cursos repetidos entre trilhas, como **Fundamentos da IA Generativa**, nem os projetos e o material complementar.
->
-> Fora desta formação, concluí também a trilha **Criando seu Time de Agentes no Claude** (12/2026), sobre equipes de agentes no Claude Code.
+## Grade atual
 
-## Produtividade pessoal com IA
+> [!summary]- Criando seu Time de Agentes no Claude (2h51)
+> - [x] Comece por aqui - Criando seu Time de Agentes no Claude
+> - [x] Seus 3 Primeiros Agentes em 30 Minutos
+> - [x] Abrindo meu Setup Pessoal de Agentes no Claude
+>
+> **Projeto**
+> - [x] Jarvis - seu agente pessoal com Claude Code
+
+> [!summary]- Agentes pessoais com Hermes Agent (3h36)
+> - [ ] Comece por aqui - Criando Agentes Pessoais com Hermes Agent
+> - [x] Fundamentos da IA Generativa
+> - [ ] Hermes Agent
+
+> [!summary]- Agentes de atendimento humanizados (2h58)
+> - [ ] Comece por Aqui - Agentes de Atendimento Humanizado
+> - [ ] Seu Agente no WhatsApp Hoje
+> - [ ] Seu Agente de Atendimento 24h
+> - [ ] Seu Agente Conhece Tudo Sobre Seu Negócio
+>
+> **Projetos**
+> - [ ] Claude Code 24h na VPS
+> - [ ] Agente Que Agenda (secretárIA)
+> - [ ] Clone do Seu Melhor Atendente (em breve)
+>
+> **Complementar**
+> - [ ] Como Precificar um Software
+
+> [!summary]- Aplicações inteligentes com IA (10h16)
+> - [x] Comece por aqui - Trilha Aplicações inteligentes com IA
+> - [x] Fundamentos da IA Generativa
+> - [ ] Pensando como um Programador (usando Python e IA) (aulas novas a ver)
+> - [ ] Coder Toolbox - Conceitos essenciais para programar com IA (aulas novas a ver)
+> - [x] Masterclass Criando Interfaces Absurdas com IA
+> - [ ] Criando Sistemas Agenticos com [[Langchain]]
+>
+> **Projeto**
+> - [ ] Langclean - Um agente de limpeza do computador
+
+> [!summary]- Aplicações AI com Python (26h51)
+> - [x] Comece por aqui - Aplicações IA com Python
+> - [x] Fundamentos da IA Generativa
+> - [x] Por dentro das LLMs - como funcionam modelos como o ChatGPT?
+> - [x] Introdução à Lógica de Programação
+> - [x] Aprendendo Python: Conceitos Básicos
+> - [x] Criando seu Setup para Programação Python
+> - [x] [[engenharia de prompt|Engenharia de Prompts]] ([[Diagrama de Engenharia de Prompts.excalidraw|diagrama]])
+> - [ ] Criando Agentes com Agno (em andamento)
+>
+> **Projetos**
+> - [ ] Agente de Curadoria de Notícias
+> - [ ] Agente de IA para criação de conteúdo
+> - [ ] FilmPro - Agente para Recomendação de Filmes
+> - [ ] Auto Retoucher - Criando uma AI para fotógrafos
+> - [ ] Agente de IA para atendimento no WhatsApp com Agno
+> - [ ] Newsletter Financeira com Agno
+>
+> **Webapps**
+> - [x] Git e GitHub - Controle de Versão e Colaboração
+> - [ ] APIs para iniciantes - HTTP, Requests e APIs com Python (em andamento)
+> - [ ] FastAPI na Prática: Criando APIs Modernas em Python
+>
+> **Frameworks alternativos**
+> - [ ] LangChain 1.0 na prática - Agentes e RAG com Python (em andamento)
+> - [ ] Sistemas Multi-agentes com CrewAI
+> - [ ] Modelos Alternativos com Hugging Face
+
+## Outras trilhas da escola
+
+Estavam nesta formação e hoje são trilhas separadas. O que já fiz continua valendo.
 
 > [!summary]- Dominando o ecossistema Claude (8h02)
 > - [x] Comece por aqui - Dominando o ecossistema Claude
@@ -56,7 +118,7 @@ title: Engenheiro de Agentes de IA
 > - [x] Claude Avançado: Skills, Conectores, Artefatos e SubAgents
 >
 > **Projeto**
-> - [ ] Jarvis - seu agente pessoal com Claude Code
+> - [x] Jarvis - seu agente pessoal com Claude Code
 >
 > **Projetos para professores**
 > - [ ] Gerador de plano de aula alinhado a objetivo/BNCC
@@ -81,32 +143,10 @@ title: Engenheiro de Agentes de IA
 > **Projeto**
 > - [ ] Criando um assistente pessoal com OpenClaw
 
-> [!summary]- Criando Agentes Pessoais com Hermes Agent (3h36)
-> - [ ] Comece por aqui - Criando Agentes Pessoais com Hermes Agent
-> - [x] Fundamentos da IA Generativa
-> - [ ] Hermes Agent
-
 > [!summary]- Agentes com GPT (2h23)
 > - [x] Comece por aqui - Agentes com GPT
 > - [x] Fundamentos da IA Generativa
 > - [x] Criando agentes com GPT
-
-## Criando sistemas profissionais de inteligência artificial
-
-> [!summary]- Aplicações inteligentes com IA (10h17)
-> - [x] Comece por aqui - Trilha Aplicações inteligentes com IA
-> - [x] Fundamentos da IA Generativa
-> - [x] Pensando como um Programador (usando Python e IA)
-> - [x] Coder Toolbox - Conceitos essenciais para programar com IA
-> - [ ] Masterclass Criando Interfaces Absurdas com IA
-> - [ ] Criando Sistemas Agenticos com [[Langchain]]
->
-> **Projeto**
-> - [ ] Langclean - Um agente de limpeza do computador
->
-> **Para se aprofundar**
-> - [x] Por dentro das LLMs - como funcionam modelos como o ChatGPT?
-> - [ ] LangChain 1.0 na prática - Agentes e RAG com Python
 
 > [!summary]- Ferramentas de AI para Desenvolvedores (8h51)
 > - [ ] Comece por aqui - Ferramentas de AI para Desenvolvedores
@@ -128,42 +168,13 @@ title: Engenheiro de Agentes de IA
 > - [ ] IA de Agendamento no Google Agenda
 > - [ ] UGC Factory - Crie um fluxo para produzir vídeos UGC
 
-> [!summary]- Aplicações AI com Python (26h52)
-> - [x] Comece por aqui - Aplicações IA com Python
-> - [x] Fundamentos da IA Generativa
-> - [x] Por dentro das LLMs - como funcionam modelos como o ChatGPT?
-> - [x] Introdução à Lógica de Programação
-> - [x] Aprendendo Python: Conceitos Básicos
-> - [x] Criando seu Setup para Programação Python
-> - [x] [[engenharia de prompt|Engenharia de Prompts]] - [[Diagrama de Engenharia de Prompts.excalidraw|Diagrama]]
-> - [ ] Criando Agentes com Agno
+> [!info]- Como contei
+> Grade e progresso conferidos na área do aluno em 23/12/2026: 5 trilhas, com 43h58 de vídeo. Antes, a contagem seguia as 8 trilhas da página de divulgação e dava 23 de 34.
 >
-> **Projetos**
-> - [ ] Agente de Curadoria de Notícias
-> - [ ] Agente de IA para criação de conteúdo
-> - [ ] FilmPro - Agente para Recomendação de Filmes
-> - [ ] Auto Retoucher - Criando uma AI para fotógrafos
-> - [ ] Agente de IA para atendimento no WhatsApp com Agno
-> - [ ] Newsletter Financeira com Agno
->
-> **Webapps**
-> - [x] Git e GitHub - Controle de Versão e Colaboração
-> - [ ] APIs para iniciantes - HTTP, Requests e APIs com Python
-> - [ ] FastAPI na Prática: Criando APIs Modernas em Python
->
-> **Frameworks alternativos**
-> - [ ] LangChain 1.0 na prática - Agentes e RAG com Python
-> - [ ] Sistemas Multi-agentes com CrewAI
-> - [ ] Modelos Alternativos com Hugging Face
+> O total de 22 não conta cursos repetidos entre trilhas, projetos nem material complementar. Curso que recebeu aulas novas volta a contar como em andamento.
 
-> [!example]- Novos projetos da formação
-> Aparecem na página da formação, fora das listas das trilhas:
-> - [ ] Agente Que Agenda (secretárIA)
-> - [ ] Claude Code 24h na VPS
-> - [ ] Clone do Seu Melhor Atendente (em breve)
-
-> [!note]- Saíram da grade
-> Estavam na versão anterior desta nota e não aparecem mais na página da formação nem nas trilhas:
+> [!note]- Cursos que saíram da grade
+> Não estão mais nas trilhas da formação:
 > - MCPs na prática: conectando sua IA a qualquer ferramenta em Python
 > - Assistente pessoal com n8n: ChatGPT + Gmail e Google Agenda
 > - Provador de roupas virtual com SeeDream e Veo3

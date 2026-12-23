@@ -1,15 +1,15 @@
 ---
 quartz-properties: true
 title: Machine Learning Especialist
-description: Gráfico das disciplinas do cursos de Escpecialista em Machine Learning
+description: Progresso e grade da formação de especialista em Machine Learning
 tags:
   - excalidraw
   - Inteligencia-artificial/Machine-Learning
   - Formação
 status: ⏸️ Pausado
 horas-aula: 92
-aulas-feitas: 20
-aulas-total: 44
+aulas-feitas: 25
+aulas-total: 50
 habilidades:
   - "[[notas/Inteligencia Artificial/Machine Learning/index]]"
   - "[[Inteligência Artificial]]"
@@ -21,156 +21,96 @@ started: 2026-04-02
 finished:
 ---
 
-# Machine Learning Especialist
-
-![[Grafico de Machine Learning Especialist.excalidraw]]
-
->[!check]- Desafios de projeto:
-> - [x] [Treinamento de Redes Neurais com Transfer Learning](https://github.com/jocile/TransferLearning)
-> - [x] [Redução de Dimensionalidade em Imagens para Redes Neurais](https://github.com/jocile/reducao-de-dimensionalidade)
-> - [ ] Cálculo de Métricas de Avaliação de Aprendizado
-> - [ ] Criação de Uma Base de Dados e Treinamento da Rede YOLO
-> - [ ] Criando um Sistema de Reconhecimento Facial do Zero
-> - [ ] Criando um Sistema de Recomendação por Imagens Digitais
-> - [ ] Criando um sistema de assistência virtual do zero
-
-## Text Elements
-Machine Learning
-Especialist ^lE0QYidb
-
-Módulo 1
-Introdução ^ZKTtEXGP
-
-1. Introdução ao Machine Learnig ^iqkgrZLZ
-
-2. Métodos de Machile Learning bioinspirados ^hrZO0naO
-
-3. Redes Neurais Artificiais ^Wjpvmr9J
-
-4. Algoritmos Genéticos ^qJEuKQdG
-
-5. Algoritmos de SVM
-Máquina de vetores de Suporte ^K3bNY6do
-
-6. Criação e utilização de Datasets ^QkrR4fha
-
-Módulo 2
-Programação para ML ^lE1lmY3w
-
-1. Linguagens de programação para ML ^rcNFWR2O
-
-2. Python para Machine Learning ^iWYymJQN
-
-3. Scilab (Mathlab) para Machine Learning ^09mxF7gX
-
-4. R para Machine Learning ^oTzM3FIE
-
-5. Instalação de bibliotecas e dependências ^7bKKPJai
-
-6. Plataformas de colaboração: GitHub e Colab ^TIIlAC6E
-
-Módulo 3
-Algoritmos de treinamento ^60TZ67C3
-
-1. Treinamento supervisionado ^DuAgSn2U
-
-2. Treinamento não-supervisionado ^zofQhyQW
-
-3. Algoritmos de classificação ^Oto7qZn7
-
-4. Algoritmos de regressão ^lmMlPA94
-
-5. Algoritmos de clusterização ^3A0bgj3Q
-
-6. Extração de features e redução e redução de dimensionamento ^r5UV73ps
-
-Módulo 4
-Teoria do aprendizado estatístico ^6JFUqzwo
-
-1. Método de validação ^tr1qsYRk
-
-2. Métodos de otimização ^tfVNTLkY
-
-3. Otimização de modelos em hiperparâmetros ^07wFEpzC
-
-4. Métricas de avaliação de desempenho ^rEsOTVA4
-
-Módulo 5
-Deep Learning ^uvYU6oKQ
-
-1. Tipos de redes de Deep Learning ^LeR0bdwf
-
-2. Redes de classificação ^a6ra3mFK
-
-3. Redes de detecção ^e4NkKdDr
-
-4. Redes de segmentação ^Ee25cVmY
-
-5. Aplicação de Deep Learning ^x970yy0o
-
-Módulo 6
-Deep Learning Frameworks ^0OFD9ixi
-
-1. Bibliotecas de [[notas/Inteligencia Artificial/Machine Learning/index]] ^jExyyufP
-
-2. Bibliotecas Pandas e Scikit-Learning ^TG4xV0iO
-
-3. Frameworks de [[notas/Inteligencia Artificial/Machine Learning/index]] ^LSzanhLg
-
-4. Desenvolvimento de algoritmos no TensorFlow ^JhEhM6Lo
-
-5. Desenvolvimento de algoritmos no Keras ^ZwhVGgpi
-
-6. Ambientes de projetos colaborativos ^Zx6xyfyK
-
-Módulo 7
-Processamento de imagens ^RRfLeXDB
-
-1. Introdução ao processamento de imagens ^kbBtxPuh
-
-2. Métodos de processamentos de imagens ^xV3XCURm
-
-3. Segmentação de imagens ^V1NoJSXt
-
-4. Programação com OpenCV ^osMxWVv7
-
-5. Filtros de detecção de bordas ^sZONB8UN
-
-6. Filtros de eliminação de ruídos ^AWLViGHc
-
-Módulo 8
-Visão computacional com [[notas/Inteligencia Artificial/Machine Learning/index]] ^TbLx6xJV
-
-1. Introdução à visão computacional ^s2jXTvMz
-
-2. Algoritmos de rastreamento de objetos ^0SOaLRF7
-
-3. Algoritmos de reconhecimento de objetos ^ZDlTLign
-
-4. Algoritmos de visão em imagens 2D e 3D ^QjCwYkL3
-
-5. Implementação e testes de algoritmos de visão ^KUKMF9BL
-
-Aprendizado por reforço ^MWZDPvSX
-
-Algoritmos determinísticos ^XUwugXGO
-
-Algoritmos heurísticos ^jcnQGODd
-
-Lógica booleana ^PB1UGWC3
-
-Lógica difusa (fuzzy) ^ZwTEaien
-
-Algoritmos de colônia de formigas ou abelhas ^QZExZlbo
-
-Roteamento em robótica ^Rx6w3cBu
-
-Roteamento em redes ^fr5aCl8e
-
-Algoritmo supervisionado ^HaABRaJ3
-
-Algoritmo de classificação ^IG3WzjwX
-
-Algoritmo de detecção ^5wVFhDPX
-
-Segmentação de imagens  ^oHXosnbq
+## 25 de 50 atividades concluídas
+
+<progress value="25" max="50" aria-label="Atividades concluídas: 25 de 50"></progress>
+
+> [!tip] Para retomar
+> **Projeto de métricas de avaliação**: fecha o quarto módulo e a metade teórica do curso.
+
+| Módulo | Progresso | Atividades |
+| --- | --- | --- |
+| Introdução ao Machine Learning | <progress value="7" max="7" class="ok" aria-label="Introdução ao Machine Learning: 7 de 7"></progress> | 7 de 7 ✅ |
+| Programação | <progress value="8" max="8" class="ok" aria-label="Programação: 8 de 8"></progress> | 8 de 8 ✅ |
+| Algoritmos de treinamento | <progress value="6" max="6" class="ok" aria-label="Algoritmos de treinamento: 6 de 6"></progress> | 6 de 6 ✅ |
+| Aprendizado estatístico | <progress value="4" max="5" aria-label="Aprendizado estatístico: 4 de 5"></progress> | 4 de 5 |
+| Deep Learning | <progress value="0" max="6" aria-label="Deep Learning: 0 de 6"></progress> | 0 de 6 |
+| Frameworks de Deep Learning | <progress value="0" max="6" aria-label="Frameworks de Deep Learning: 0 de 6"></progress> | 0 de 6 |
+| Processamento de imagens | <progress value="0" max="7" aria-label="Processamento de imagens: 0 de 7"></progress> | 0 de 7 |
+| Visão computacional | <progress value="0" max="5" aria-label="Visão computacional: 0 de 5"></progress> | 0 de 5 |
+
+> [!example]- Gráfico das disciplinas
+> ![[Grafico de Machine Learning Especialist.excalidraw]]
+
+## Grade
+
+> [!summary]- Introdução ao Machine Learning
+> - [x] Apresentação da Formação Machine Learning Specialist
+> - [x] Introdução ao Machine Learning
+> - [x] Métodos de Machine Learning Bioinspirados
+> - [x] Redes Neurais Artificiais
+> - [x] Algoritmos Genéticos
+> - [x] Algoritmos de SVM (Support Vector Machine)
+> - [x] Classificação de Problemas: Explorando Datasets
+
+> [!summary]- Programação
+> - [x] Linguagens de Programação para Machine Learning
+> - [x] Python para Machine Learning na Prática
+> - [x] Scilab para Machine Learning
+> - [x] R para Machine Learning
+> - [x] Conhecendo o Anaconda, TensorFlow e SciPy
+> - [x] **Desafio de código:** Desafios Básicos: Programação para Machine Learning
+> - [x] Introdução ao COLAB
+> - [x] **Projeto:** [Treinamento de Redes Neurais com Transfer Learning](https://github.com/jocile/TransferLearning)
+
+> [!summary]- Algoritmos de treinamento
+> - [x] Treinamento Não-Supervisionado em Machine Learning
+> - [x] Treinamento Supervisionado para Machine Learning
+> - [x] Aprendizado por Reforço em Machine Learning
+> - [x] Algoritmos de Regressão para Machine Learning
+> - [x] Extração de Features e Redução de Dimensionalidade em Dados
+> - [x] **Projeto:** [Redução de Dimensionalidade em Imagens para Redes Neurais](https://github.com/jocile/reducao-de-dimensionalidade)
+
+> [!summary]- Aprendizado estatístico
+> - [x] Métodos de Validação de Treinamento
+> - [x] Métodos de Otimização de Aprendizado
+> - [x] Otimização de Modelos em Hiperparâmetros
+> - [x] Modelos de Machine Learning: Métricas de Avaliação de Desempenho
+> - [ ] **Projeto:** Cálculo de Métricas de Avaliação de Aprendizado
+
+> [!summary]- Deep Learning
+> - [ ] Tipos de Redes de Deep Learning
+> - [ ] Redes de Classificação para Deep Learning
+> - [ ] Redes de Detecção em Deep Learning
+> - [ ] Redes de Segmentação em Deep Learning
+> - [ ] Aplicações Práticas com Deep Learning
+> - [ ] **Projeto:** Criação de Uma Base de Dados e Treinamento da Rede YOLO
+
+> [!summary]- Frameworks de Deep Learning
+> - [ ] Introdução às Bibliotecas de Machine Learning
+> - [ ] Conhecendo as Bibliotecas Pandas e Scikit-Learn
+> - [ ] Frameworks para Machine Learning
+> - [ ] Desenvolvimento de Algoritmos no Keras
+> - [ ] Ambientes de Projetos Colaborativos de Machine Learning
+> - [ ] **Projeto:** Criando um Sistema de Reconhecimento Facial do Zero
+
+> [!summary]- Processamento de imagens
+> - [ ] Introdução ao Processamento De Imagens Digitais
+> - [ ] Aplicações de Processamento De Imagens Digitais
+> - [ ] Métodos de Segmentação Com OpenCV
+> - [ ] Programando Com OpenCV: Abordagens práticas
+> - [ ] Algoritmos de Processamento de Imagens Digitais para Detecção de Bordas em Objetos 2D
+> - [ ] Filtros de Eliminação de ruídos em imagens digitais
+> - [ ] **Projeto:** Criando um Sistema de Recomendação por Imagens Digitais
+
+> [!summary]- Visão computacional
+> - [ ] Introdução à Visão Computacional
+> - [ ] Algoritmos para Rastreamento de Objetos em Imagens
+> - [ ] Visão Computacional 3D e seus algoritmos
+> - [ ] Algoritmos para Processamento de Linguagem Natural
+> - [ ] **Projeto:** Criando um sistema de assistência virtual do zero
+
+> [!info]- Como contei
+> Grade e progresso conferidos na DIO em 23/12/2026. Não entram na conta os materiais complementares, as lives e a avaliação do curso.
+>
+> O gráfico foi feito com uma grade anterior, e alguns nomes mudaram.

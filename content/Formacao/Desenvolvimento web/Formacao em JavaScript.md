@@ -1,7 +1,7 @@
 ---
 quartz-properties: true
 title: Formação em JavaScript
-description: Lista de disciplinas da formação em java Script
+description: Progresso e grade da formação em JavaScript
 status: ⏸️ Pausado
 horas-aula: 39
 aulas-feitas: 10
@@ -21,38 +21,50 @@ tags:
   - Webdesign
 ---
 
-# Formação em JavaScript
+## 10 de 18 atividades concluídas
 
->[!check]- Desafios de projeto:
-> - [ ] Construindo uma Pokédex com JavaScript
-> - [ ] Publicando Seu Portfólio Profissional no GitHub Pages
+<progress value="10" max="18" aria-label="Atividades concluídas: 10 de 18"></progress>
 
-> [!summary]- Aprenda a Programar do Zero com JavaScript
-> - Apresentação Formação JavaScript
-> - Primeiros Passos Com JavaScript
-> - Conhecendo Funções JavaScript
-> - Criando Objetos e Classes em JavaScript
-> - Arrays e Estruturas de [[Repeticoes com JavaScript]]
-> - Importação e Exportação com JavaScript
-> - Consolide Seu Conhecimento com Desafios de Código JavaScript
-> - Desafios de Código - Formação JavaScript Developer
+> [!tip] Para retomar
+> **Protocolo HTTP e PokeAPI**, que já está em 33% e leva ao projeto da Pokédex.
 
-> [!summary]- JavaScript para Web: Fundamentos de HTML, CSS e APIs na Prática
-> - Introdução ao Desenvolvimento Web com JavaScript
-> - Criando um Projeto com HTML/CSS para Listagem de Pokémon
-> - Dominando o Protocolo HTTP e Integrando com a PokeAPl
-> - Desafio de projeto - Construindo uma Pokédex com JavaScript
+| Módulo | Progresso | Atividades |
+| --- | --- | --- |
+| JavaScript do zero | <progress value="8" max="8" class="ok" aria-label="JavaScript do zero: 8 de 8"></progress> | 8 de 8 ✅ |
+| JavaScript para web | <progress value="2" max="4" aria-label="JavaScript para web: 2 de 4"></progress> | 2 de 4 |
+| Conceitos avançados | <progress value="0" max="4" aria-label="Conceitos avançados: 0 de 4"></progress> | 0 de 4 |
+| Currículo online | <progress value="0" max="2" aria-label="Currículo online: 0 de 2"></progress> | 0 de 2 |
 
-> [!summary]- Dominando Conceitos Avançados em JavaScript
-> - Aprendendo Variáveis, Escopo e Tipos de dados no JavaScript
-> - Orientação a Protótipo com JavaScript
-> - Funções e Manipulação de Listas com JavaScript
-> - Promises e Assincronismo com JavaScript
+## Grade
 
-> [!summary]- Currículo Online com HTML, CSS e JavaScript: Da Prototipação ao Deploy
-> - Criando e Estilizando uma Página de Portfólio Profissional com CSS e
-> - Desafio de projeto - Publicando Seu Portfólio Profissional no GitHub Pages
+> [!summary]- JavaScript do zero
+> - [x] Apresentação da Formação JavaScript Developer
+> - [x] Primeiros Passos Com JavaScript
+> - [x] Conhecendo Funções JavaScript
+> - [x] Criando Objetos e Classes em JavaScript
+> - [x] Arrays e Estruturas de Repetição em JavaScript
+> - [x] Importação e Exportação com JavaScript
+> - [x] Consolide Seu Conhecimento com Desafios de Código JavaScript
+> - [x] **Desafio de código:** Desafios de Código - Formação JavaScript Developer
 
-## Referências
+> [!summary]- JavaScript para web
+> - [x] Introdução ao Desenvolvimento Web com JavaScript
+> - [x] Criando um Projeto com HTML/CSS para Listagem de Pokémon
+> - [ ] Dominando o Protocolo HTTP e Integrando com a PokeAPI (33% feito)
+> - [ ] **Projeto:** Construindo uma Pokédex com JavaScript
 
-- [Repositório de Referência da Trilha "JavaScript Developer".](https://github.com/digitalinnovationone/javascript-developer-m1)
+> [!summary]- Conceitos avançados
+> - [ ] Aprendendo Variáveis, Escopo e Tipos de dados no JavaScript
+> - [ ] Orientação a Protótipo com JavaScript
+> - [ ] Funções e Manipulação de Listas com JavaScript
+> - [ ] Promises e Assincronismo com JavaScript
+
+> [!summary]- Currículo online
+> - [ ] Criando e Estilizando uma Página de Portfólio Profissional com CSS e JavaScript
+> - [ ] **Projeto:** Publicando Seu Portfólio Profissional no GitHub Pages
+
+> [!info]- Como contei
+> Grade e progresso conferidos na DIO em 23/12/2026. Não entram na conta os materiais complementares, as lives e a avaliação do curso.
+
+> [!note]- Referência
+> [Repositório da trilha JavaScript Developer](https://github.com/digitalinnovationone/javascript-developer-m1)
