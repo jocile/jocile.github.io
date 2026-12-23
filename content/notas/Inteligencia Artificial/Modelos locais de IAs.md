@@ -1,121 +1,118 @@
 ---
-title: Modelos locais de IAs
-description: A principal vantagem em usar modelos locais é que além de não necessitar de internet, não ter os tradicionais limites pagos de uso, e ainda poder treinar e testar diferentes modelos de IAs.
+title: "Modelos locais de IA"
 tags:
-  - Inteligencia-artificial/Ollama
-  - Inteligencia-artificial/LLM
+  - inteligencia-artificial/ollama
+  - inteligencia-artificial/llm
+description: "Como rodar um modelo de IA no próprio computador, escolher o tamanho certo para a sua máquina e saber quando a nuvem é melhor."
 ---
 
-## Modelos locais de IAs
+> [!abstract] Resumo
+> Um **modelo local** é uma IA que roda no seu computador, sem internet e sem pagar por uso. Vamos conversar com um, escolher o tamanho que cabe na sua máquina e entender o que se perde em relação à nuvem.
 
-A principal vantagem em usar modelos locais é que além de não necessitar de internet, não ter os tradicionais limites pagos de uso, e ainda poder treinar e testar diferentes modelos de IAs.
+## Uma conversa sem internet
 
-### O que é um modelo de linguagem
+Com o [[Ollama local|Ollama]] instalado, abra o terminal e rode:
 
-Um modelo de linguagem é um sistema de inteligência artificial que aprende a gerar ou processar texto com base em exemplos de treinamento. Ele é treinado em grandes quantidades de texto para aprender a prever a próxima palavra ou frase com base no contexto anterior. 
-
-Os modelos de linguagem podem ser usados para diversas tarefas, como:
-
-- Tradução automática
-- Geração de texto
-- Resumo automático 
-- Resposta a perguntas
-- Gerar e explicar códigos de programação.
-
-Os modelos de linguagem mais recentes, como o GPT-4 da OpenAI, são baseados em redes neurais profundas e apresentam um desempenho impressionante em várias tarefas de processamento de linguagem.
-
-Embora o termo não tenha uma definição formal, ele geralmente se refere a modelos de aprendizado profundo que possuem uma contagem de parâmetros da ordem de bilhões ou mais. Esses modelos de propósito geral se destacam em uma ampla gama de tarefas, em vez de serem treinados para uma tarefa específica.
-
-Além de prever a próxima palavra, modelos de linguagem neural com treinamento e contagem de parâmetros suficientes são capazes de capturar grande parte da sintaxe e semântica da linguagem humana. Eles também demonstram considerável conhecimento geral sobre o mundo e são capazes de "memorizar" uma grande quantidade de fatos durante o treinamento.
-
-Em contraste, a definição mais básica de um modelo de linguagem refere-se ao conceito de atribuir probabilidades a sequências de palavras, com base na análise de corpora de texto. Esses modelos podem variar de complexidade, desde modelos simples de n-gram até modelos de rede neural mais sofisticados.
-
-### Usando os modelos locais de linguagem
-
-Para usar os modelos de linguagem precisamos de uma interface de comunicação, foi por isso que o ChatGPT popularizou o uso dos modelos, por facilitar a interação como um chat.
-
-#### Interfaces para usar os modelos locais
-
-1. Primeiramente instale o Ollama e com ele execute os modelos locais:
- - [Ollama](https://ollama.com/): é uma plataforma que fornece acesso local a uma variedade de modelos de linguagem, incluindo o Llama 3, Gemma 2, CodeLlama e outros. Ela oferece uma interface por API para interagir com esses modelos de maneira fácil e acessível.
-
-1. Em seguida instale uma interface para gerenciar os prompts e as notas geradas, a mais simples é um plugin no Chrome, e a mais moderna é a Msty:
- - [ollama-ui: Simple HTML UI para o Ollama](https://github.com/rtcfirefly/ollama-ui) - É uma interface Web para o Ollama que interage através de um plugin do Chrome.
- - [Open WebUI](https://docs.openwebui.com/): é uma interface web intuitiva e de código aberto que permite interagir com a API do Ollama para usar diversos modelos de linguagem, incluindo o Mistral, Llama 3 e outros. Ela fornece recursos avançados como geração de código, análise de texto e até mesmo integração com APIs externas.
- - Extensões: permitem acessar os modelos em editores de código, como o VsCode, de forma a interagir com a API do Ollama e auxiliar na programação, atuando de forma local de maneira similar ao Copilot do Windows. Exemplos de extensões são o [Cody](https://marketplace.visualstudio.com/items?itemName=sourcegraph.cody-ai) e o [⚡️ Continue](https://docs.continue.dev/quickstart).
- - [msty.app](https://msty.app/) - Interface para acessar o Ollama de fácil instalação, com ela monte sua base de conhecimento a partir de documentos e pastas, com gerenciamento de prompts, uso de modelos em paralelo, instrução personalizada de modelos, modo offline, auto update, simplesmente a melhor!
-
-#### Como usar localmente os modelos
-
-- **Ollama**: Na plataforma [Ollama local](Ollama%20local.md), você pode selecionar o modelo de linguagem desejado (como Llama 3, Gemma 2 ou CodeLlama) e então interagir com ele através do terminal do linux ou Prompt do Windows. Você pode enviar comandos, perguntas, solicitar tarefas de codificação, gerar texto e muito mais. A interface também fornece opções para ajustar parâmetros como o tamanho da saída.
-- Em [github.com/ollama/ollama](https://github.com/ollama/ollama) podemos fazer o download e instalar conforme seu sistema operacional, e usar um modelo digitando no prompt:
-
-```powershell
-ollama run llama3
+```shell
+ollama run qwen3.5:4b "Explique em duas frases o que é uma variável em Python."
 ```
 
-- Com este comando, o Ollama baixa e executa o modelo llama3, ou outros modelos, veja a lista em [library](https://ollama.com/library), isso simplifica o acesso e a interação com esses poderosos modelos de linguagem, permitindo que desenvolvedores, pesquisadores e usuários em geral possam aproveitar seus recursos de maneira intuitiva e acessível.
-- Os principais comandos do Ollama são:
-	- `ollama pull llama3` - atualiza o modelo;
-	- `ollama rm llama3` - remove o modelo;
-	- `ollama show llama3` - mostra informações do modelo;
-	- `ollama list` - lista os modelos instalados.
-- Para uma interface com mais recursos use o Msty, com gerenciamento de seus documentos como uma base de pesquisa, gerenciamento de prompts, personalização de modelos, etc.
+Na primeira vez, o Ollama baixa o modelo (3,3 GB). Depois, a resposta sai do seu próprio computador.
 
-### Principais diferenças entre os modelos de linguagem
+> [!question] Preveja
+> Desligue o Wi-Fi e repita o comando. Funciona? E se você trocar por um modelo que nunca usou?
 
-#### Llama 3 vs Gemma 2
+> [!success]- Resposta
+> O `qwen3.5:4b` funciona, porque já está no seu disco. O modelo novo falha, porque ainda precisa ser baixado.
 
-- O Llama 3 é um modelo de linguagem de grande porte (até 65 bilhões de parâmetros) desenvolvido pela Anthropic, enquanto o Gemma 2 é um modelo menor (9B e 27B) desenvolvido pela Google.
-- O Llama 3 é focado em tarefas gerais de linguagem, enquanto o Gemma 2 é mais voltado para aplicações de código e programação.
-- Apesar de menor, o Gemma 2 tem um desempenho comparável ao Llama 3 em algumas tarefas de codificação.
+## O que é um modelo de linguagem
 
-#### CodeLlama vs StarCoder
+> [!info] Modelo de linguagem
+> É um programa treinado com muito texto para prever a continuação mais provável de uma frase. De previsão em previsão, ele responde, resume, traduz e escreve código.
 
-- O CodeLlama é um modelo de linguagem especializado em tarefas de programação, desenvolvido pela Anthropic.
-- O StarCoder é um modelo similar, desenvolvido pelo projeto BigCode, que também se concentra em geração de código em diversas linguagens de programação.
-- O CodeLlama 34B supera o desempenho de outros modelos open-source em benchmarks de codificação, como HumanEval e MBPP.
-- Versões fine-tuned do CodeLlama, como o Phind-CodeLlama, alcançam resultados ainda melhores nesses benchmarks.
+O nome do modelo já traz informação. Em `qwen3.5:4b`:
 
-#### Mistral vs Claude
+| Parte | Significado |
+| --- | --- |
+| `qwen3.5` | a família e a versão |
+| `4b` | cerca de 4 bilhões de **parâmetros**, os números ajustados no treinamento |
 
-- O Mistral é um modelo open-source de 7 bilhões de parâmetros, desenvolvido com técnicas como Grouped Query Attention e Sliding Window Attention para melhorar a eficiência.
-- O Claude é um modelo proprietário da Anthropic, com foco em tarefas gerais de linguagem, não sendo especializado em codificação como o Mistral.
-- Apesar de menor, o Mistral tem um desempenho comparável ao CodeLlama 7B em tarefas de programação, mantendo bom desempenho em outras tarefas de linguagem.
+Em geral, dentro da mesma família, mais parâmetros trazem respostas melhores e exigem mais memória.
 
-Em resumo, os modelos diferem principalmente no tamanho, foco (codificação vs. linguagem geral) e desempenho em benchmarks específicos de programação. Modelos como CodeLlama, StarCoder e versões fine-tuned se destacam em tarefas de codificação, enquanto modelos como Llama 3, Gemma 2 e Mistral têm um escopo mais amplo.
+## Qual modelo cabe no meu computador?
 
-### Tabela comparativa
+O modelo inteiro precisa caber na memória, de preferência na da placa de vídeo. Use o tamanho do download como **mínimo** e deixe uma folga para a conversa e para os outros programas.
 
-Aqui está uma tabela comparando as principais diferenças entre os modelos de linguagem mencionados:
+| Modelo | Quem fez | Download | Bom para |
+| --- | --- | --- | --- |
+| `gemma3:1b` | Google | 0,8 GB | testar em computador fraco |
+| `llama3.2:3b` | Meta | 2,0 GB | conversa e resumo |
+| `qwen3.5:4b` | Alibaba | 3,3 GB | uso geral, com imagens |
+| `qwen2.5-coder:7b` | Alibaba | 4,7 GB | programação |
+| `deepseek-r1:8b` | DeepSeek | 5,2 GB | raciocínio passo a passo |
+| `gpt-oss:20b` | OpenAI | 14 GB | raciocínio e agentes, em máquina forte |
 
-| Modelo | Tamanho | Foco | Destaques |
-|--------|---------|------|-----------|
-| Llama 3 | Até 65B parâmetros | Tarefas gerais de linguagem | Modelo de grande porte da Anthropic |
-| Gemma 2 | 9B e 27B parâmetros | Aplicações de código e programação | Bom desempenho em tarefas de codificação, apesar de menor |
-| CodeLlama | 34B parâmetros | Tarefas de programação | Supera outros modelos open-source em benchmarks de codificação como HumanEval e MBPP |
-| StarCoder | - | Geração de código em diversas linguagens | Modelo do projeto BigCode, similar ao CodeLlama |
-| Mistral | 7B parâmetros | Tarefas gerais de linguagem e codificação | Técnicas como Grouped Query Attention e Sliding Window Attention para eficiência; bom desempenho em tarefas de programação |
-| Claude | - | Tarefas gerais de linguagem | Modelo proprietário da Anthropic, não especializado em codificação |
+> [!tip] Por onde começar
+> Escolha o menor modelo que resolve a sua tarefa. Se a resposta não servir, suba um degrau. Para calcular melhor, veja [[Modelo de IA Ideal para o seu Hardware]].
 
-Observações adicionais:
+Estes comandos ajudam a administrar o que você baixou:
 
-- Versões fine-tuned do CodeLlama, como o Phind-CodeLlama, alcançam resultados ainda melhores em benchmarks de codificação.
-- Apesar de menor, o Mistral tem um desempenho comparável ao CodeLlama 7B em tarefas de programação, mantendo bom desempenho em outras tarefas de linguagem.
+| Comando | Para que serve |
+| --- | --- |
+| `ollama list` | ver os modelos baixados e o tamanho de cada um |
+| `ollama ps` | ver o que está na memória e se usa a placa de vídeo |
+| `ollama show qwen3.5:4b` | ver parâmetros, contexto e capacidades |
+| `ollama rm qwen3.5:4b` | apagar o modelo e liberar o disco |
 
-### Referências
+## Do terminal para uma tela
 
-Gerado por [Perplexity IA](https://www.perplexity.ai/)
+O Ollama é o motor. Por cima dele, você escolhe como conversar:
 
-- [Processamento de Linguagem Natural - 15  Modelos de Linguagem](https://brasileiraspln.com/livro-pln/1a-edicao/parte7/cap15/cap15.html)
-- [As diferenças nos modelos de linguagem](https://www.meioemensagem.com.br/proxxima/diferencas-modelos-de-linguagem)
-- [Modelo de linguagem – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Modelo_de_linguagem)
-- [Modelos de linguagem de grande escala – Wikipédia, a enciclopédia livre](https://pt.wikipedia.org/wiki/Modelos_de_linguagem_de_grande_escala)
-- [O Que São Large Language Models (LLMs)? - Data Science Academy](https://blog.dsacademy.com.br/o-que-sao-large-language-models-llms/)
-- [Ollama library](https://ollama.com/library)
-- [🏡 Home | Open WebUI](https://docs.openwebui.com/)
-- [Streaming language models – Replicate](https://replicate.com/collections/streaming-language-models)
-- [Top Open-Source LLMs for Coding](https://www.e2enetworks.com/blog/top-8-open-source-llms-for-coding)
-- [Philipp Schmid no LinkedIn: Large-scale Near-deduplication Behind BigCode](https://www.linkedin.com/posts/philipp-schmid-a6a2bb196_large-scale-near-deduplication-behind-bigcode-activity-7064989685030215681-cjbo)
-- [GitHub - continuedev/what-llm-to-use: 👀 What LLM to use?](https://github.com/continuedev/what-llm-to-use)
-- [EvalPlus Leaderboard](https://evalplus.github.io/leaderboard.html)
+| Quero... | Use |
+| --- | --- |
+| um chat no navegador | [[Open WebUI]] |
+| um aplicativo pronto para instalar | [Msty Studio](https://msty.ai/studio) ou [[Gpt4all\|GPT4All]] |
+| ajuda dentro do VS Code | [Continue](https://docs.continue.dev/guides/ollama-guide) |
+| criar o meu próprio chat | [[Chatbot com IA local]] |
+| montar uma equipe de agentes | [[Instalando Crewia\|CrewAI]] |
+
+## Local ou nuvem?
+
+| Critério | Modelo local | Modelo na nuvem |
+| --- | --- | --- |
+| Privacidade | o texto não precisa sair do computador | o texto vai para a empresa |
+| Custo | o computador e a energia | assinatura ou preço por uso |
+| Internet | só para baixar | sempre |
+| Qualidade | limitada pela sua máquina | acesso aos modelos maiores |
+| Velocidade | depende da sua placa de vídeo | costuma ser alta em qualquer computador |
+
+## Armadilhas e contrapontos
+
+> [!warning] Cuidado
+> - **Local não quer dizer correto.** Modelo pequeno inventa fatos com a mesma segurança de um grande. Confira o que importa.
+> - **Local não quer dizer sempre privado.** No Ollama, os modelos com `cloud` no nome rodam em servidores da empresa.
+> - **"De graça" tem limite.** Não há mensalidade, mas o modelo ocupa disco, memória e energia.
+> - **Leia a licença** antes de usar em um produto. Cada família tem a sua, e nem todas são livres para qualquer uso.
+> - **Quando não usar:** se a tarefa exige a melhor qualidade e não envolve dados sigilosos, a nuvem costuma dar menos trabalho.
+
+> [!warning] Conferir atualização
+> Modelos e tamanhos conferidos na biblioteca do Ollama em 23/12/2026. Surgem modelos novos todo mês; o modo de escolher muda bem menos do que a lista.
+
+## Pratique
+
+- [ ] Baixe dois modelos da tabela que caibam no seu computador.
+- [ ] Faça a mesma pergunta aos dois e anote qual respondeu melhor e qual foi mais rápido.
+- [ ] Pergunte algo que você domina e procure um erro na resposta.
+- [ ] Com o modelo carregado, rode `ollama ps` e veja se ele usa a placa de vídeo (`GPU`) ou o processador (`CPU`).
+
+## Conexões
+
+- **Instalar o motor:** [[Ollama local]]
+- **Escolher pelo hardware:** [[Modelo de IA Ideal para o seu Hardware]]
+- **Perguntar melhor:** [[engenharia de prompt|Engenharia de prompt]]
+
+## Referências
+
+- [Biblioteca de modelos do Ollama](https://ollama.com/library)
+- [Ollama no GitHub](https://github.com/ollama/ollama)
+- [Modelos de linguagem de grande escala (Wikipédia)](https://pt.wikipedia.org/wiki/Modelos_de_linguagem_de_grande_escala)

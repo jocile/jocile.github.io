@@ -52,8 +52,7 @@ O Google Colab é uma ferramenta valiosa para qualquer pessoa interessada em apr
 - [Google Colab 2024 na prática - YouTube](https://www.youtube.com/watch?v=_PmZWGRSRLc)
 - [INF0018\_1\_Introducao\_Python.ipynb - Colab](https://colab.research.google.com/github/gbnegrini/monitoria-processamento-imagens/blob/main/INF0018_1_Introducao_Python.ipynb#scrollTo=hUEgsSznbQDn)
 - **Documentação Oficial:** [https://colab.research.google.com/docs](https://colab.research.google.com/docs)
-- **Guia de Iniciantes:** [https://www.gcpython.org/guides/colab/getting-started/](https://www.gcpython.org/guides/colab/getting-started/)
-- **[Kaggle](https://www.kaggle.com/):** Um site incrível para data science com notebooks do Google Colab.
+- **[Kaggle](https://www.kaggle.com/):** Um site incrível para data science, com notebooks próprios que rodam no navegador.
 
 Vídeos:
 

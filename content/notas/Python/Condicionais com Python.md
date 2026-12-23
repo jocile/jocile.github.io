@@ -3,76 +3,61 @@ title: "Condicionais com Python"
 date: 2026-09-23
 draft: false
 tags:
-  - python
+  - python/logica
   - programacao
-  - logica
-description: "Expressões lógica e condicionais com Python, incluindo if, else, elif, match case e tratamento de exceções."
+description: "Como fazer o programa tomar decisões em Python com if, elif, else, expressão ternária e match case, com exercícios resolvidos."
 ---
 
-## Estrutura if/else
+> [!abstract] Resumo
+> Com **condicionais**, o programa escolhe o que fazer. Vamos decidir se um saque do mini-banco pode sair, comparar as formas de escrever uma decisão e resolver seis exercícios.
 
-A estrutura if/else permite executar um bloco de código se a condição for verdadeira, ou outro se for falsa. A sintaxe é a seguinte:
+## O caixa pode liberar o dinheiro?
 
-```python
-if condicao:
-    # bloco de código a ser executado se a condição for verdadeira
-else:
-    # bloco de código a ser executado se a condição anteriores for falsa
-
-```
-
-Exemplos: Usando a estrutura if-else para fazer escolhas:
+> [!todo] Em dupla, no papel
+> Um cliente com R$ 500,00 pede um saque. Em quais situações o caixa deve dizer **não**? Escrevam pelo menos duas antes de olhar o código.
 
 ```python
-x = 10
-if x > 0:
-    print("x é positivo")
-else:
-    print("x é negativo ou zero")
+saldo = 500.00
+saque = 600.00
 
+if saque <= 0:
+    print("Digite um valor maior que zero.")
+elif saque > saldo:
+    print("Saldo insuficiente.")
+else:
+    saldo = saldo - saque
+    print(f"Saque liberado. Saldo: R$ {saldo:.2f}")
 ```
 
-Escreva um programa em Python que peça ao usuário para digitar uma palavra e verifique se a palavra é um palíndromo (ou seja, se ela é igual quando lida de trás para frente).
+> [!question] Preveja antes de rodar
+> O que aparece na tela? E se o saque for `100.00`? E `500.00`?
 
-```python
-palavra = input("Digite uma palavra: ")
+> [!success]- Resposta
+> - `600.00`: `Saldo insuficiente.`
+> - `100.00`: `Saque liberado. Saldo: R$ 400.00`
+> - `500.00`: `Saque liberado. Saldo: R$ 0.00`, porque 500 não é **maior** que 500.
 
-if palavra == palavra[::-1]:
-    print("A palavra é um palíndromo.")
-else:
-    print("A palavra não é um palíndromo.")
+## Como o Python decide
 
+```mermaid
+flowchart TD
+    A["Pedido de saque"] --> B{"saque <= 0?"}
+    B -->|sim| C["Pede outro valor"]
+    B -->|não| D{"saque > saldo?"}
+    D -->|sim| E["Saldo insuficiente"]
+    D -->|não| F["Libera o saque"]
 ```
 
-Nesse algoritmo, usamos a função input() para pedir que o usuário digite uma palavra. Em seguida, usamos um condicional if para verificar se a palavra é igual a ela mesma quando lida de trás para frente (usando a técnica de slicing com a notação [::-1]). Se a palavra for um palíndromo, exibimos uma mensagem indicando isso. Caso contrário, exibimos uma mensagem indicando que a palavra não é um palíndromo.
+> [!info] if, elif e else
+> - **`if`** (se): testa a primeira condição.
+> - **`elif`** (senão, se): só é testado quando as anteriores foram falsas. Pode haver vários.
+> - **`else`** (senão): roda quando nenhuma condição foi verdadeira. É opcional.
+>
+> O Python executa **apenas o primeiro bloco verdadeiro** e pula o resto. O recuo de 4 espaços mostra o que está dentro de cada bloco.
 
-## Condicional aninhada if/elif/else
+## Uma decisão dentro da outra
 
-São condicionais seguidas ou dentro de outras condicionais. A estrutura if/elif/else permite executar diferentes blocos de código dependendo de uma ou mais condições. A sintaxe é a seguinte:
-
-```python
-if condicao1:
-    # bloco de código a ser executado se a condicao1 for verdadeira
-elif condicao2:
-    # bloco de código a ser executado se a condicao1 for falsa e a condicao2 for verdadeira
-else:
-    # bloco de código a ser executado se todas as condições anteriores forem falsas
-
-```
-
-```python
-# Fazendo escolhas múltiplas usando a estrutura if-elif-else
-x = 10
-if x < 0:
-    print("x é negativo")
-elif x == 0:
-    print("x é zero")
-else:
-    print("x é positivo")
-
-```
-
-Exemplo: Elabore um algoritmo para checar se uma pessoa pode dirigir:
+Às vezes, uma pergunta só faz sentido depois de outra. É a **condicional aninhada**:
 
 ```python
 idade = 18
@@ -82,35 +67,21 @@ if idade >= 18:
     if tem_carteira:
         print("Pode dirigir")
     else:
-        print("Não pode dirigir, pois não tem carteira de motorista")
+        print("Não pode dirigir: falta a carteira de motorista")
 else:
-    print("Não pode dirigir, pois é menor de idade")
-
+    print("Não pode dirigir: é menor de idade")
 ```
 
-Nesse exemplo, temos duas condições aninhadas: a primeira checa se a pessoa é maior de idade, e a segunda checa se ela tem carteira de motorista. Se ambas as condições forem verdadeiras, o programa imprime a mensagem "Pode dirigir". Caso contrário, o programa imprime uma mensagem diferente.
-
->[!info] Note que condicionais aninhadas podem ser úteis quando precisamos checar várias condições em sequência. No entanto, elas podem tornar o código mais difícil de ler e entender, especialmente se tivermos muitas condições aninhadas. Por isso, é importante avaliar cuidadosamente se essa é a melhor abordagem para o problema em questão.
-
-## Expressão ternária
-
-A expressão ternária é uma forma concisa de escrever uma condicional em uma única linha de código. A sintaxe é a seguinte:
+Muitos níveis deixam o código difícil de ler. Quando não precisamos de uma mensagem para cada caso, juntamos as condições com `and`:
 
 ```python
-valor_se_verdadeiro if condicao else valor_se_falso
+if idade >= 18 and tem_carteira:
+    print("Pode dirigir")
 ```
 
-Exemplos:
+## Decisão em uma linha
 
-```python
-# Usando o operador condicional para simplificar o código
-x = 10
-result = "x é positivo" if x > 0 else "x é negativo ou zero"
-print(result)
-
-```
-
-Exemplo: uma função que retorna a maior idade.
+A **expressão ternária** escolhe entre dois valores:
 
 ```python
 idade = 18
@@ -118,213 +89,177 @@ status = "maior de idade" if idade >= 18 else "menor de idade"
 print(status)
 ```
 
-Nesse exemplo, a expressão idade >= 18 é avaliada primeiro. Se for verdadeira, a variável status receberá o valor "maior de idade". Caso contrário, status receberá o valor "menor de idade". O resultado impresso no console será "maior de idade", já que a idade é igual a 18, e portanto maior ou igual a 18.
+O resultado é `maior de idade`. Use quando a condição é simples. Se precisar de mais de uma instrução em cada caso, volte para o `if`.
 
->[!info] Note que a expressão ternária pode ser muito útil para simplificar o código em casos onde a condição é simples e não é necessário executar um grande bloco de código em cada caso. No entanto, em casos onde a condição é mais complexa ou é necessário executar várias instruções em cada caso, a estrutura if/elif/else é geralmente mais adequada.
+## Muitas opções: match case
 
-## Match Case
-
-O Match Case, introduzido no Python 3.10, é uma nova estrutura de controle de fluxo que visa tornar o código mais legível e organizado, especialmente quando se trata de lidar com múltiplas comparações de valores. Ele funciona de maneira similar ao switch-case encontrado em outras linguagens, mas com algumas vantagens e particularidades.
-
-**Como funciona:**
-
-1. **Expressão a ser comparada:** A estrutura `match` inicia com a expressão que será comparada com os diferentes casos. Essa expressão pode ser uma variável, um literal ou qualquer outra expressão válida em Python.
-    
-2. **Casos:** Em seguida, são definidos os diferentes casos a serem considerados. Cada caso é iniciado pela palavra-chave `case`, seguida do valor a ser comparado com a expressão. É possível utilizar padrões de correspondência, como curingas (`*`) e ranges (`1..5`), para maior flexibilidade.
-    
-3. **Ações:** Cada caso pode conter um ou mais blocos de código a serem executados se a comparação for bem-sucedida. Esses blocos podem conter qualquer instrução válida em Python.
-    
-4. **Caso padrão (opcional):** Por fim, é possível definir um caso padrão, representado por `_`, que será executado caso nenhum dos outros casos seja verdadeiro.
-
-**Exemplo básico:**
+O **`match`** compara um valor com vários padrões. Ele existe desde o Python 3.10 e combina bem com menus:
 
 ```python
-dia = "segunda"
+opcao = "s"
 
-match dia:
-  case "segunda":
-    print("Segunda-feira!")
-  case "terça":
-    print("Terça-feira!")
-  case "quarta":
-    print("Quarta-feira!")
-  case _:
-    print("Dia inválido!")
+match opcao:
+    case "d":
+        print("Depósito")
+    case "s" | "saque":
+        print("Saque")
+    case "e":
+        print("Extrato")
+    case _:
+        print("Opção inválida")
 ```
 
-**Vantagens do Match Case:**
+| Padrão | O que faz |
+| --- | --- |
+| `case "s" \| "saque"` | aceita um valor **ou** o outro |
+| `case n if n > 1000` | guarda o valor em `n` e testa uma condição |
+| `case _` | aceita qualquer coisa; fica sempre por último |
 
-- **Maior legibilidade:** O código fica mais organizado e fácil de entender, especialmente quando se trata de múltiplas comparações.
-- **Menos aninhamentos:** Elimina a necessidade de aninhamentos complexos de instruções `if/elif/else`, tornando o código mais conciso.
-- **Melhor manutenabilidade:** Facilita a leitura e modificação do código, especialmente em projetos maiores.
-- **Maior expressividade:** Permite utilizar padrões de correspondência mais flexíveis e expressivos.
+> [!question] Quando usar cada um?
+> - **`if`**: faixas e condições diferentes entre si, como `saque > saldo`.
+> - **`match`**: um mesmo valor comparado com várias opções fixas.
 
-**Casos de uso:**
+## E quando o usuário digita errado?
 
-- Comparar valores de variáveis com diferentes opções.
-- Analisar resultados de funções ou APIs.
-- Tratar diferentes tipos de erros ou exceções.
-- Implementar menus ou interfaces de usuário com diversas opções.
-
-**Observações:**
-
-- O Match Case é uma nova funcionalidade e ainda não está disponível em todas as versões do Python. Certifique-se de estar utilizando a versão 3.10 ou superior.
-- O Match Case não substitui completamente as instruções `if/elif/else`. Em alguns casos, elas ainda podem ser mais adequadas.
-- É importante utilizar o Match Case de forma adequada para evitar código ilegível ou confuso.
-
-## Exceções
-
-Podemos fazer testes para evitar erros, e assim permitir que o programa se recupere e continue executando mesmo em situações inesperadas.
-
-Por exemplo, o programa tenta ler dois números do usuário e realizar uma divisão entre eles. No entanto, como podemos ter vários tipos de erros nessa operação (o usuário pode digitar um valor que não é um número inteiro, ou pode tentar dividir por zero), utilizamos a estrutura try/except para capturar e tratar esses erros. Confira no seguinte código em Python:
+Uma condicional não impede o erro de `int("abc")`. Para isso existe o **`try/except`**:
 
 ```python
 try:
     x = int(input("Digite um número: "))
     y = int(input("Digite outro número: "))
-    resultado = x / y
-    print("O resultado da divisão é:", resultado)
+    print("Resultado:", x / y)
 except ValueError:
-    print("Erro: um dos valores digitados não é um número inteiro")
+    print("Erro: digite apenas números inteiros")
 except ZeroDivisionError:
-    print("Erro: divisão por zero")
-except Exception as e:
-    print("Ocorreu um erro inesperado:", e)
-
+    print("Erro: não existe divisão por zero")
 ```
 
-Neste exemplo, dentro do bloco try, tentamos ler os valores e realizar a divisão. Se algum erro ocorrer, o programa pula para o bloco except correspondente. Nesse caso, temos três blocos except: um para tratar erros de ValueError (que ocorre quando o usuário digita um valor que não é um número inteiro), um para tratar erros de ZeroDivisionError (que ocorre quando o usuário tenta dividir por zero) e um último bloco para tratar erros genéricos (usando a classe Exception).
+Se algo falha dentro do `try`, o Python pula para o `except` daquele erro. Se nada falha, os `except` são ignorados.
 
->[!info] Se nenhum erro ocorrer durante a execução do bloco try, o programa segue em frente e imprime o resultado da divisão. Caso contrário, o programa imprime uma mensagem de erro apropriada para o tipo de erro capturado.
+## Armadilhas
 
-## Exercícios
+> [!warning] Cuidado
+> - **`=` guarda, `==` compara.** `if idade = 18:` dá erro de sintaxe.
+> - **A ordem importa.** Se `nota >= 5` vier antes de `nota >= 9`, quem tirou 10 cai no primeiro bloco.
+> - **`input()` devolve texto.** Sem `int()` ou `float()`, `idade >= 18` dá `TypeError`.
+> - **`if opcao == "s" or "saque"` é sempre verdadeiro.** O texto `"saque"` sozinho conta como verdadeiro. Escreva `if opcao in ("s", "saque")`.
+> - **Evite `except Exception` para tudo.** Ele esconde defeitos do seu próprio código.
 
-1. Escreva um programa que peça ao usuário para digitar a sua idade e informe se ele é maior ou menor de idade.
-2. Escreva um programa que peça ao usuário para digitar dois números e informe qual é o maior.
-3. Escreva um programa que peça ao usuário para digitar uma letra e informe se ela é uma vogal ou uma consoante.
-4. Escreva um programa que peça ao usuário para digitar um número e informe se ele é positivo, negativo ou zero.
-5. Escreva um programa que peça ao usuário para digitar o seu salário e informe qual é o seu imposto de renda de acordo com a tabela abaixo:
-   - Até R\$ 1.903,98: isento
-   - De R\$ 1.903,99 até R\$ 2.826,65: 7,5%
-   - De R\$ 2.826,66 até R\$ 3.751,05: 15%
-   - De R\$ 3.751,06 até R\$ 4.664,68: 22,5%
-   - Acima de R\$ 4.664,68: 27,5%
-6. Escreva um programa que peça ao usuário para digitar a sua altura e o seu peso e informe se ele está abaixo do peso, no peso ideal ou acima do peso. Para isso, utilize o índice de massa corporal (IMC), que é calculado pela fórmula:
-   - Para homens: peso ideal = (72.7 x altura) - 58
-   - Para mulheres: peso ideal = (62.1 x altura) - 44.7
+## Pratique
 
-## Resolução dos exercícios
+- [ ] **1. Maior de idade.** Leia a idade e diga se a pessoa é maior ou menor de idade.
+- [ ] **2. Maior número.** Leia dois números e diga qual é o maior. E se forem iguais?
+- [ ] **3. Vogal ou consoante.** Leia uma letra e classifique. O que acontece com "á" e com "7"?
+- [ ] **4. Palíndromo.** Leia uma palavra e diga se ela é igual de trás para frente. Teste com "Ana".
+- [ ] **5. Peso ideal.** Leia a altura e o sexo e calcule. Homens: `72.7 * altura - 58`. Mulheres: `62.1 * altura - 44.7`.
+- [ ] **6. Imposto de Renda.** Calcule o imposto do mês com a tabela de 2026:
 
-### 1. maior de idade
+| Base de cálculo | Alíquota | Parcela a deduzir |
+| --- | --- | --- |
+| até R\$ 2.428,80 | isento | - |
+| de R\$ 2.428,81 a R\$ 2.826,65 | 7,5% | R\$ 182,16 |
+| de R\$ 2.826,66 a R\$ 3.751,05 | 15% | R\$ 394,16 |
+| de R\$ 3.751,06 a R\$ 4.664,68 | 22,5% | R\$ 675,49 |
+| acima de R\$ 4.664,68 | 27,5% | R\$ 908,73 |
 
-Escreva um programa que peça ao usuário para digitar a sua idade e informe se ele é maior ou menor de idade.
+Para simplificar, a base é o salário menos R\$ 607,20 (o desconto simplificado). O imposto é `base * alíquota - parcela`.
 
-```python
-idade = int(input("Digite a sua idade: "))
-if idade >= 18:
-    print("Você é maior de idade.")
-else:
-    print("Você é menor de idade.")
+> [!warning] Conferir atualização
+> A tabela vale para 2026, e o exercício é uma **simplificação**. Desde janeiro de 2026 existe também uma redução que zera o imposto de quem ganha até R\$ 5.000,00 e diminui o de quem ganha até R\$ 7.350,00. Não use este código para conferir um contracheque.
 
-```
+## Soluções
 
-### 2. número maior
+> [!success]- 1. Maior de idade
+> ```python
+> idade = int(input("Digite a sua idade: "))
+> if idade >= 18:
+>     print("Você é maior de idade.")
+> else:
+>     print("Você é menor de idade.")
+> ```
 
-Escreva um programa que peça ao usuário para digitar dois números e informe qual é o maior.
+> [!success]- 2. Maior número
+> ```python
+> num1 = float(input("Digite o primeiro número: "))
+> num2 = float(input("Digite o segundo número: "))
+> if num1 > num2:
+>     print("O primeiro número é maior.")
+> elif num2 > num1:
+>     print("O segundo número é maior.")
+> else:
+>     print("Os números são iguais.")
+> ```
 
-```python
-num1 = int(input("Digite o primeiro número: "))
-num2 = int(input("Digite o segundo número: "))
-if num1 > num2:
-    print("O primeiro número é maior.")
-elif num2 > num1:
-    print("O segundo número é maior.")
-else:
-    print("Os números são iguais.")
+> [!success]- 3. Vogal ou consoante
+> ```python
+> letra = input("Digite uma letra: ").lower()
+> if len(letra) != 1 or not letra.isalpha():
+>     print("Digite apenas uma letra.")
+> elif letra in "aeiouáéíóúâêôãõà":
+>     print("A letra é uma vogal.")
+> else:
+>     print("A letra é uma consoante.")
+> ```
+>
+> O primeiro teste barra números e textos com mais de uma letra. Sem os acentos na lista, "á" seria tratada como consoante.
 
-```
+> [!success]- 4. Palíndromo
+> ```python
+> palavra = input("Digite uma palavra: ").lower()
+> if palavra == palavra[::-1]:
+>     print("A palavra é um palíndromo.")
+> else:
+>     print("A palavra não é um palíndromo.")
+> ```
+>
+> O `[::-1]` lê o texto de trás para frente. Sem o `.lower()`, "Ana" não passaria, porque `A` e `a` são diferentes.
 
-### 3. vogal ou consoante
+> [!success]- 5. Peso ideal
+> ```python
+> altura = float(input("Digite sua altura em metros: "))
+> sexo = input("Digite seu sexo (M ou F): ").upper()
+>
+> if sexo == "M":
+>     print(f"Peso ideal: {72.7 * altura - 58:.1f} kg")
+> elif sexo == "F":
+>     print(f"Peso ideal: {62.1 * altura - 44.7:.1f} kg")
+> else:
+>     print("Digite M ou F.")
+> ```
+>
+> É uma estimativa para treinar programação, não uma avaliação de saúde.
 
-Escreva um programa que peça ao usuário para digitar uma letra e informe se ela é uma vogal ou uma consoante.
+> [!success]- 6. Imposto de Renda
+> ```python
+> salario = float(input("Digite o seu salário: "))
+> base = salario - 607.20
+>
+> if base <= 2428.80:
+>     imposto = 0
+> elif base <= 2826.65:
+>     imposto = base * 0.075 - 182.16
+> elif base <= 3751.05:
+>     imposto = base * 0.15 - 394.16
+> elif base <= 4664.68:
+>     imposto = base * 0.225 - 675.49
+> else:
+>     imposto = base * 0.275 - 908.73
+>
+> print(f"Imposto pela tabela: R$ {imposto:.2f}")
+> ```
+>
+> Com salário de `8000`, o resultado é `R$ 1124.29`. A **parcela a deduzir** existe porque a alíquota maior só vale para a parte do salário que passou de cada faixa.
 
-```python
-letra = input("Digite uma letra: ")
-vogais = "aeiou"
-if letra.lower() in vogais:
-    print("A letra é uma vogal.")
-else:
-    print("A letra é uma consoante.")
+## Conexões
 
-```
-
-### 4. número positivo ou negativo
-
-Escreva um programa que peça ao usuário para digitar um número e informe se ele é positivo, negativo ou zero.
-
-```python
-numero = int(input("Digite um número: "))
-if numero > 0:
-    print("O número é positivo.")
-elif numero < 0:
-    print("O número é negativo.")
-else:
-    print("O número é zero.")
-
-```
-
-### 5. imposto de renda
-
-Escreva um programa que peça ao usuário para digitar o seu salário e informe qual é o seu imposto de renda de acordo com a tabela abaixo:
-
-- Até R\$ 1.903,98: isento
-- De R\$ 1.903,99 até R\$ 2.826,65: 7,5%
-- De R\$ 2.826,66 até R\$ 3.751,05: 15%
-- De R\$ 3.751,06 até R\$ 4.664,68: 22,5%
-- Acima de R\$ 4.664,68: 27,5%
-
-```python
-salario = float(input("Digite o seu salário: "))
-if salario <= 1903.98:
-    imposto = 0
-elif salario <= 2826.65:
-    imposto = salario * 0.075
-elif salario <= 3751.05:
-    imposto = salario * 0.15
-elif salario <= 4664.68:
-    imposto = salario * 0.225
-else:
-    imposto = salario * 0.275
-print("O imposto de renda a ser pago é R$", imposto)
-
-```
-
-### 6. peso ideal
-
-Escreva um programa que peça ao usuário para digitar a sua altura e o seu peso e informe se ele está abaixo do peso, no peso ideal ou acima do peso. Para isso, utilize o índice de massa corporal (IMC), que é calculado pela fórmula:
-
-- Para homens: peso ideal = (72.7 x altura) - 58
-- Para mulheres: peso ideal = (62.1 x altura) - 44.7
-
-```python
-altura = float(input("Digite sua altura em metros: "))
-sexo = input("Digite seu sexo (M ou F): ")
-
-if sexo.upper() == "M":
-    peso_ideal = (72.7 * altura) - 58
-    print("Seu peso ideal é:", peso_ideal)
-elif sexo.upper() == "F":
-    peso_ideal = (62.1 * altura) - 44.7
-    print("Seu peso ideal é:", peso_ideal)
-else:
-    print("Sexo inválido. Por favor, digite M ou F.")
-
-```
-
-Nesse código, pedimos ao usuário para digitar sua altura em metros e seu sexo. Depois, usamos um if/elif/else para calcular o peso ideal com base na fórmula correspondente ao sexo. Note que usamos o método upper() para converter a string do sexo em letras maiúsculas, o que torna a comparação mais robusta (pois não depende do usuário digitar exatamente as letras maiúsculas ou minúsculas corretas).
-
->[!tip] Esse código pode ser facilmente modificado para aceitar outros tipos de unidades (como centímetros) ou para permitir que o usuário digite sua idade ou outros fatores relevantes para o cálculo do peso ideal.
+- **Aula:** [[uc1.04 - logica condicional]]
+- **Antes desta:** [[Linguagem Python]]
+- **Próxima:** [[repeticoes em python|Repetições em Python]]
+- **Mais exercícios:** [[Exercicios de Logica condicional]]
+- **Projeto com menu e saque:** [[Desafio sistema bancario]]
+- **Mais fontes:** [[Referencias sobre Python]]
 
 ## Referências
 
-[[Referencias sobre Python]]
+- [Comandos `if` e `match` (documentação do Python)](https://docs.python.org/pt-br/3/tutorial/controlflow.html)
+- [Tabelas do Imposto de Renda 2026 (Receita Federal)](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026)
