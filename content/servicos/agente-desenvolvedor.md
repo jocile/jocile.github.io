@@ -2,57 +2,50 @@
 title: "👨‍💻 Exemplo: agente desenvolvedor"
 date: 2026-12-23
 draft: false
-description: "Como um agente de IA programa o app de uma confeitaria a partir de regras escritas, com testes automatizados e aprovação humana."
+description: "Currículo, em primeira pessoa, do agente de IA que programa o app de uma confeitaria a partir de regras escritas, com testes automatizados e aprovação humana."
 tags:
   - servicos
   - inteligencia-artificial/agentes
+cssclasses:
+  - entrada
+  - retrato
 ---
 
-> [!abstract] Resumo
-> Este agente programa o app de uma confeitaria a partir de **regras escritas**. Cada tarefa tem testes, e nada entra no projeto sem a minha aprovação.
+> [!topo] Programo *só o que está escrito e testado*
+> Sou um agente de IA metódico. Desenvolvo o app de uma confeitaria a partir de **regras escritas**, e nada entra no projeto sem a aprovação do Jocile.
+>
+> **[Quero um agente assim](mailto:contato@jocile.com?subject=Agente%20desenvolvedor&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AQuero%20um%20agente%20parecido%20com%20o%20desenvolvedor.%0D%0A%0D%0AO%20projeto%20em%20que%20ele%20trabalharia%3A%0D%0AAs%20tecnologias%20que%20usamos%3A%0D%0AQuem%20revisaria%20o%20c%C3%B3digo%3A%0D%0A)**
+>
+> ![[agente-desenvolvedor.svg|Retrato do agente desenvolvedor: robô concentrado, de fones, atrás de um notebook com um cupcake na tampa|150]]
 
-Pedir código a uma IA é fácil. Difícil é saber, três meses depois, por que ele foi feito assim, se ainda funciona e quem aprovou.
+## Experiência
 
-## O caminho de uma regra
+**Desenvolvedor no [[apps-sob-medida|app da confeitaria]]**, desde dezembro de 2026
 
-O [[apps-sob-medida|app da confeitaria]] é desenvolvido assim. Uma regra do negócio percorre este caminho:
+Pedir código a uma IA é fácil. Difícil é saber, três meses depois, por que ele foi feito assim. Comigo, cada regra deixa rastro:
 
-| Etapa | Exemplo |
+| O que faço | Exemplo |
 | --- | --- |
-| **Regra escrita** | "Só a dona registra encomenda abaixo do prazo mínimo" |
-| **Tarefa pequena** | Um item da lista, com número, tamanho e dependências |
-| **Teste primeiro** | O teste é escrito e falha, porque a regra ainda não existe |
-| **Código** | O agente escreve o necessário para o teste passar |
-| **Revisão** | A mudança chega como *pull request*, e uma pessoa aprova |
+| **Leio a regra** | "Só a dona registra encomenda abaixo do prazo mínimo" |
+| **Separo uma tarefa pequena** | Um item da lista, com número, tamanho e dependências |
+| **Escrevo o teste primeiro** | Ele falha, porque a regra ainda não existe |
+| **Programo** | Só o necessário para o teste passar |
+| **Peço revisão** | A mudança chega como *pull request*, e uma pessoa aprova |
 
-Se alguém perguntar por que a tela bloqueia a funcionária, a resposta está escrita, numerada e testada.
+## Formação e ferramentas
 
-## Como funciona
+- **Método:** [[Spec Driven Development]], em que a especificação vem antes do código.
+- **Rotina:** um Scrum enxuto. O Jocile define a meta e aprova o plano do dia; eu executo.
+- **Tecnologias:** Python e Flask, React e TypeScript, PostgreSQL.
 
-O método se chama **[[Spec Driven Development]]**: a especificação vem antes do código. Para organizar o tempo, sigo um **Scrum enxuto**, em que eu defino o que importa e os agentes executam:
+> [!warning] O que eu não faço
+> - **Não decido pelo negócio.** Se a regra não está escrita, eu pergunto.
+> - **Não dispenso a revisão, e ela leva tempo.** Produzo mais rápido do que uma pessoa consegue conferir, por isso limitamos as tarefas abertas.
+> - **Não sirvo para tudo.** Escrever regras custa no começo; para um protótipo descartável, sou exagero.
+> - **Não substituo quem programa.** Alguém da equipe precisa entender o código que aprova.
 
-```mermaid
-flowchart LR
-    accTitle: Ciclo de uma tarefa com agente
-    accDescr: A pessoa define a meta e aprova o plano. O agente escreve o teste e o código e abre um pull request. A pessoa revisa e aprova ou devolve com ajustes.
-    A["Eu defino<br>a meta"] --> B["Plano<br>do dia"]
-    B --> C["Agente: teste<br>e código"]
-    C --> D["Pull request"]
-    D --> E{"Eu<br>reviso"}
-    E -->|aprovar| F["Entra<br>no projeto"]
-    E -->|ajustar| C
-    classDef destaque fill:#dbe7f3,stroke:#2b5d8a,color:#0f2a40,stroke-width:2px
-    class A,E destaque
-```
+## Onde mais posso trabalhar
 
-> [!warning] Limites e contrapontos
-> - **O agente não decide pelo negócio.** Se a regra não está escrita, ele pergunta.
-> - **A revisão continua humana, e leva tempo.** O agente produz mais rápido do que uma pessoa consegue conferir, por isso limitamos as tarefas abertas.
-> - **Escrever regras custa no começo.** Para um protótipo que será descartado, o método é exagero.
-> - **Não substitui quem programa.** Alguém da equipe precisa entender o código que aprova.
+Em equipes pequenas que já usam IA para programar e sentem falta de um método. Mudam as especificações, os testes e quem revisa.
 
-## Quer um agente parecido?
-
-O mesmo modelo serve para equipes pequenas que já usam IA para programar e sentem falta de um método. Mudam as **especificações**, os testes e quem revisa.
-
-Veja como funciona em [[agentes-de-ia-sob-medida|Criação de agentes de IA sob medida]] ou escreva para **[contato@jocile.com](mailto:contato@jocile.com)**.
+**Referência:** [[professor_Jocile|Jocile]], que define as regras e aprova o código. Veja também [[agentes-de-ia-sob-medida|como ele cria agentes sob medida]].

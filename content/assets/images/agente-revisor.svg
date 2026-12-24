@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="t"><title id="t">Agente revisor: robô detetive, de boné xadrez e lupa que amplia um dos olhos, com a sobrancelha erguida</title>
+<rect width="300" height="300" fill="#c9d8df"/>
+<!-- mural de pistas -->
+<g><rect x="14" y="30" width="58" height="44" rx="4" fill="#fffdf9" transform="rotate(-6 43 52)"/><rect x="234" y="58" width="54" height="42" rx="4" fill="#fffdf9" transform="rotate(7 261 79)"/>
+<path d="M43 34C100 8 190 14 261 62" fill="none" stroke="#b0432f" stroke-width="3"/>
+<circle cx="43" cy="34" r="5" fill="#b0432f"/><circle cx="261" cy="62" r="5" fill="#b0432f"/>
+<g fill="none" stroke="#2f5d7c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M34 48l-8 8 9 7M51 46l9 7-8 8"/></g>
+<g stroke="#b0432f" stroke-width="5" stroke-linecap="round"><path d="M254 74l14 14M268 74l-14 14"/></g></g>
+<!-- sobretudo -->
+<path d="M58 300c0-54 36-82 92-82s92 28 92 82z" fill="#a9824f"/>
+<path d="M150 300l-46-74 28-10 18 28 18-28 28 10z" fill="#8a673a"/><path d="M132 217h36l-18 27z" fill="#f9f6f0"/>
+<path d="M145 232h10l5 30-10 12-10-12z" fill="#b0432f"/>
+<!-- cabeça -->
+<rect x="136" y="200" width="28" height="22" rx="6" fill="#7f8c94"/>
+<rect x="68" y="134" width="16" height="36" rx="7" fill="#7f8c94"/><rect x="216" y="134" width="16" height="36" rx="7" fill="#7f8c94"/>
+<rect x="80" y="86" width="140" height="122" rx="36" fill="#f4f1ea" stroke="#7f8c94" stroke-width="5"/>
+<!-- boné de detetive -->
+<path d="M78 108c2-46 32-68 72-68s70 22 72 68z" fill="#8a673a"/>
+<clipPath id="c"><path d="M78 108c2-46 32-68 72-68s70 22 72 68z"/></clipPath>
+<g clip-path="url(#c)" stroke="#6d4f2a" stroke-width="5" opacity=".75"><path d="M100 30v90M125 30v90M150 30v90M175 30v90M200 30v90M70 62h160M70 86h160"/></g>
+<path d="M66 110c24-13 144-13 168 0 5 11-3 16-13 14-40-9-102-9-142 0-10 2-18-3-13-14z" fill="#6d4f2a"/>
+<circle cx="150" cy="39" r="8" fill="#b0432f"/>
+<!-- olho comum e sobrancelha erguida -->
+<circle cx="185" cy="154" r="10" fill="#24333d"/><circle cx="188" cy="151" r="3" fill="#fff"/>
+<path d="M170 134q16-9 30 1" fill="none" stroke="#24333d" stroke-width="5" stroke-linecap="round"/>
+<!-- boca de lado, franca -->
+<path d="M148 188q18 7 36-5" fill="none" stroke="#24333d" stroke-width="5" stroke-linecap="round"/>
+<!-- lupa -->
+<path d="M88 192l-34 50" stroke="#7a4a21" stroke-width="15" stroke-linecap="round"/>
+<circle cx="112" cy="157" r="38" fill="#eaf5fa" stroke="#24333d" stroke-width="7"/>
+<circle cx="114" cy="158" r="21" fill="#2f5d7c"/><circle cx="114" cy="158" r="12" fill="#17242c"/><circle cx="121" cy="150" r="5.5" fill="#fff"/>
+<path d="M88 140q8-14 22-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<circle cx="60" cy="236" r="17" fill="#7f8c94"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="t"><title id="t">Agente desenvolvedor: robô concentrado, de fones e lápis atrás da orelha, atrás de um notebook com um cupcake na tampa e uma lista de tarefas conferida</title>
+<rect width="300" height="300" fill="#26424f"/>
+<!-- lista conferida -->
+<g transform="rotate(5 250 82)"><rect x="216" y="36" width="70" height="92" rx="6" fill="#fffdf9"/><rect x="236" y="30" width="30" height="12" rx="4" fill="#d4a373"/>
+<g fill="none" stroke="#5f7d3f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M225 60l5 5 9-10M225 82l5 5 9-10"/></g><rect x="226" y="100" width="12" height="12" rx="2" fill="none" stroke="#9c9189" stroke-width="3"/>
+<g fill="#c9bda6"><rect x="246" y="58" width="32" height="5" rx="2"/><rect x="246" y="80" width="28" height="5" rx="2"/><rect x="246" y="104" width="30" height="5" rx="2"/></g></g>
+<!-- colchetes de código -->
+<g fill="none" stroke="#5f8799" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M34 52L16 72l18 20M54 46L44 98"/></g>
+<!-- corpo -->
+<path d="M60 300c0-54 34-82 90-82s90 28 90 82z" fill="#d4a373"/>
+<path d="M122 219q28 24 56 0l-6 24q-22 14-44 0z" fill="#b98350"/>
+<!-- cabeça -->
+<rect x="136" y="198" width="28" height="24" rx="6" fill="#8d9aa3"/>
+<rect x="82" y="78" width="136" height="126" rx="36" fill="#f4f1ea" stroke="#8d9aa3" stroke-width="5"/>
+<!-- visor -->
+<rect x="96" y="112" width="108" height="56" rx="24" fill="#17242c"/>
+<g fill="#8fe0c4"><rect x="118" y="128" width="14" height="24" rx="6"/><rect x="168" y="128" width="14" height="24" rx="6"/></g>
+<g stroke="#24333d" stroke-width="5" stroke-linecap="round"><path d="M112 100l22 4M188 100l-22 4"/></g>
+<path d="M136 184h28" stroke="#24333d" stroke-width="5" stroke-linecap="round"/>
+<!-- fones -->
+<path d="M76 138C70 44 230 44 224 138" fill="none" stroke="#b0432f" stroke-width="11" stroke-linecap="round"/>
+<rect x="60" y="120" width="26" height="50" rx="11" fill="#b0432f"/><rect x="214" y="120" width="26" height="50" rx="11" fill="#b0432f"/>
+<!-- lápis atrás da orelha -->
+<g transform="rotate(-32 222 104)"><rect x="196" y="99" width="50" height="10" fill="#ffdf7e"/><path d="M246 99l14 5-14 5z" fill="#f0d9b5"/><path d="M255 102.200l5 1.800-5 1.800z" fill="#24333d"/><rect x="190" y="99" width="8" height="10" rx="2" fill="#e08a72"/></g>
+<!-- notebook com cupcake na tampa -->
+<rect x="80" y="222" width="140" height="84" rx="9" fill="#e5e0d8" stroke="#b9b2a7" stroke-width="3"/>
+<g><path d="M133 263h34l-6 24h-22z" fill="#b0432f"/><path d="M129 264c-6-13 6-19 10-17 1-11 21-11 22 0 5-2 16 4 10 17z" fill="#f2b9c4"/><circle cx="150" cy="238" r="5" fill="#b0432f"/><path d="M143 266l3 19M157 266l-3 19" stroke="#8c3324" stroke-width="2.500"/></g>
+<circle cx="78" cy="274" r="16" fill="#8d9aa3"/><circle cx="222" cy="274" r="16" fill="#8d9aa3"/>
+</svg>

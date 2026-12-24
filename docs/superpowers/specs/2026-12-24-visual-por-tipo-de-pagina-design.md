@@ -277,8 +277,7 @@ já preenche. Se as visitas forem poucas, isso dá um sinal, não uma prova.
 1. A trilha é um cartão único, e não quatro cartões em duas colunas como no primeiro teste. É o que a
    base gera sem HTML na nota.
 2. O diagrama de "Como trabalho" vira quatro etapas numeradas.
-3. A Início não tem botão: ela atende três públicos, e os cartões "Por onde começar" já encaminham. Usa
-   `entrada` mais a classe `inicio`, que só cuida da foto, e o topo reaproveita o texto que já existia.
+3. A Início não tem botão: ela atende três públicos, e os cartões "Por onde começar" já encaminham. Usa `entrada` mais a classe `retrato`, que só cuida da foto redonda e também serve aos currículos dos agentes (`servicos/agente-*`), e o topo reaproveita o texto que já existia.
 4. Os tons de fundo por área (turmas azulado, serviços pêssego, teologia lilás) ficaram de fora. São
    mais seis cores para manter e nenhum dos três objetivos depende deles.
 5. Neste desenho, só a página de Lógica troca o Dataview pela base.

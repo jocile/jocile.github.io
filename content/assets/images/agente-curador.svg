@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="t"><title id="t">Agente curador: robô de óculos redondos, sereno, com fichas de arquivo nas mãos, diante de uma estante</title>
+<rect width="300" height="300" fill="#e9dcc3"/>
+<!-- estante -->
+<g>
+<rect y="0" width="300" height="118" fill="#d9c5a0"/>
+<rect y="112" width="300" height="9" fill="#a9824f"/>
+<g><rect x="18" y="40" width="17" height="72" rx="2" fill="#2f5d7c"/><rect x="37" y="52" width="13" height="60" rx="2" fill="#b0432f"/><rect x="52" y="34" width="20" height="78" rx="2" fill="#6f8a5b"/><rect x="74" y="48" width="12" height="64" rx="2" fill="#f4eee0"/>
+<rect x="214" y="46" width="14" height="66" rx="2" fill="#f4eee0"/><rect x="230" y="34" width="20" height="78" rx="2" fill="#b0432f"/><rect x="252" y="50" width="13" height="62" rx="2" fill="#2f5d7c"/><rect x="267" y="42" width="17" height="70" rx="2" fill="#c98f3e"/></g>
+<g fill="#ffffff" opacity=".45"><rect x="18" y="54" width="17" height="4"/><rect x="52" y="48" width="20" height="4"/><rect x="230" y="50" width="20" height="4"/><rect x="267" y="56" width="17" height="4"/></g>
+</g>
+<!-- corpo: colete e gravata -->
+<path d="M62 300c0-52 34-80 88-80s88 28 88 80z" fill="#2f5d7c"/>
+<path d="M128 221h44l-22 44z" fill="#f9f6f0"/>
+<path d="M150 236l-20-11v22zM150 236l20-11v22z" fill="#b0432f"/><circle cx="150" cy="236" r="5" fill="#8c3324"/>
+<!-- cabeça -->
+<rect x="136" y="200" width="28" height="24" rx="6" fill="#8d9aa3"/>
+<circle cx="150" cy="60" r="7" fill="#ffdf7e"/><rect x="147" y="64" width="6" height="18" fill="#8d9aa3"/>
+<rect x="70" y="128" width="16" height="36" rx="7" fill="#8d9aa3"/><rect x="214" y="128" width="16" height="36" rx="7" fill="#8d9aa3"/>
+<rect x="82" y="80" width="136" height="126" rx="38" fill="#f4f1ea" stroke="#8d9aa3" stroke-width="5"/>
+<!-- olhos serenos, meio fechados -->
+<g fill="#24333d"><path d="M108 141a13 13 0 0 0 26 0z"/><path d="M166 141a13 13 0 0 0 26 0z"/></g>
+<g stroke="#24333d" stroke-width="4" stroke-linecap="round"><path d="M106 141h30M164 141h30"/></g>
+<!-- óculos -->
+<g fill="#ffffff" fill-opacity=".22" stroke="#7a4a21" stroke-width="5"><circle cx="121" cy="144" r="25"/><circle cx="179" cy="144" r="25"/></g>
+<path d="M146 142q4-5 8 0" fill="none" stroke="#7a4a21" stroke-width="5"/>
+<path d="M132 181q18 13 36 0" fill="none" stroke="#24333d" stroke-width="5" stroke-linecap="round"/>
+<g fill="#e7a58f" opacity=".6"><circle cx="102" cy="178" r="7"/><circle cx="198" cy="178" r="7"/></g>
+<!-- fichas -->
+<g stroke="#a9824f" stroke-width="2.5"><rect x="92" y="246" width="88" height="54" rx="4" fill="#f0e3c6" transform="rotate(-9 136 273)"/><rect x="106" y="250" width="92" height="56" rx="4" fill="#fffdf9" transform="rotate(4 152 278)"/></g>
+<g transform="rotate(4 152 278)"><rect x="114" y="258" width="34" height="6" rx="3" fill="#b0432f"/><rect x="114" y="270" width="74" height="4" rx="2" fill="#c9bda6"/><rect x="114" y="280" width="62" height="4" rx="2" fill="#c9bda6"/></g>
+<circle cx="98" cy="274" r="15" fill="#8d9aa3"/><circle cx="207" cy="278" r="15" fill="#8d9aa3"/>
+</svg>

@@ -7,7 +7,7 @@ showReadingTime: false
 showComma: false
 cssclasses:
 - entrada
-- inicio
+- retrato
 - cards
 - cards-cols-3
 ---
@@ -17,7 +17,7 @@ cssclasses:
 >
 > 📧 [contato@jocile.com](mailto:contato@jocile.com) · 📄 [[curriculo|Currículo]]
 >
-> ![[avatar.jpeg|150]]
+> ![[avatar.jpeg|Foto do professor Jocilé|150]]
 
 ## Por onde começar
 

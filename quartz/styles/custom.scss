@@ -539,8 +539,9 @@ body:has(.center article:is(.entrada, .trilha)) {
   }
 }
 
-/* Início (`cssclasses: [entrada, inicio]`): a foto fica ao lado do topo; no celular, acima dele. */
-article.inicio .callout[data-callout="topo"] {
+/* Foto redonda (`cssclasses: [entrada, retrato]`): na Início e nos currículos dos agentes, a imagem
+   do topo fica ao lado do texto; no celular, acima dele. */
+article.retrato .callout[data-callout="topo"] {
   p:has(> .image-embed) img {
     aspect-ratio: 1;
     box-sizing: border-box; /* sem isto, o contorno passa da coluna e cria rolagem */
