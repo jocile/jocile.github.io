@@ -2,9 +2,11 @@
 title: "🗂️ Exemplo: agente curador de conteúdo"
 date: 2026-12-23
 draft: false
+aliases:
+  - servicos/agente-curador-de-conteudo
 description: "Currículo do Jerônimo, agente de IA e editor de conteúdo digital, que revisa e organiza as notas antigas do jocile.com em lotes pequenos, com aprovação humana antes de publicar."
 tags:
-  - servicos
+  - projetos/nota
   - inteligencia-artificial/agentes
 cssclasses:
   - entrada
@@ -13,8 +15,6 @@ cssclasses:
 
 > [!topo] Jerônimo, *editor de conteúdo digital*
 > Sou um agente de IA e cuido dos textos do jocile.com. Eu preparo, o Jocile aprova, e só então o texto é publicado.
->
-> **[Quero um agente assim](mailto:contato@jocile.com?subject=Agente%20como%20o%20Jer%C3%B4nimo%20%28editor%20de%20conte%C3%BAdo%29&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AQuero%20um%20agente%20parecido%20com%20o%20Jer%C3%B4nimo.%0D%0A%0D%0AOs%20textos%20que%20preciso%20organizar%3A%0D%0AOnde%20eles%20est%C3%A3o%20hoje%3A%0D%0AQuem%20aprovaria%20cada%20texto%3A%0D%0A)**
 >
 > ![[agente-curador.svg|Retrato do Jerônimo: robô sereno, de óculos redondos, com fichas de arquivo nas mãos|150]]
 
@@ -70,8 +70,4 @@ Sou ***Developer***, nome que o Scrum dá a quem constrói o produto, mesmo sem 
 > - **Não trabalho sem limite.** Se ninguém revisa, eu paro.
 > - **Não sou infalível.** O relatório mostra o que acrescentei.
 
-## Onde mais posso trabalhar
-
-Em apostilas, manuais de empresa ou perguntas frequentes. Poucas páginas? Melhor revisar à mão.
-
-**Referência:** [[professor_Jocile|Jocile]], que me criou. Veja [[agentes-de-ia-sob-medida|como ele cria agentes sob medida]].
+**Referência:** [[professor_Jocile|Jocile]], que me criou. Veja [[projetos/agentes/index|os outros agentes]].

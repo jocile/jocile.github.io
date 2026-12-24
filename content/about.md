@@ -13,7 +13,7 @@ description: "O que há no site do professor Jocilé, como se orientar por ele e
 | [[turmas/index\|🧑‍💼 Turmas]] | Aulas de cada curso, com exercícios |
 | [[notas/index\|📄 Notas]] | Programação, [[notas/Inteligencia Artificial/index\|inteligência artificial]], [[notas/Arquitetura-de-Sistemas/index\|arquitetura de sistemas]] e [[notas/Web designer/index\|web design]] |
 | [[projetos/index\|💻 Projetos]] | Código em Python, Java, React, PHP e outros |
-| [[servicos/index\|💼 Serviços]] | Aplicativos e agentes de IA sob medida |
+| [[servicos/index\|💼 Serviços]] | Aplicativos personalizados para pequenos negócios |
 | [[Formacao/index\|🎓 Formação]] | Cursos que fiz e que faço, com o progresso |
 | [[teologia/index\|📖 Teologia]] | Estudos bíblicos, como [[teologia/Escatologia/index\|Escatologia]], [[teologia/Cristologia/index\|Cristologia]] e [[teologia/Novo Testamento/index\|Novo Testamento]] |
 | [[vagas/index\|📌 Vagas]] | Onde procurar trabalho em tecnologia |
@@ -42,7 +42,7 @@ flowchart LR
 
 > [!info]- Ferramentas que uso
 > - **Escrita:** [[markdown|Markdown]] no Obsidian, com [[Plugins do Obsidian|plugins]] como Dataview e Excalidraw
-> - **IA:** [[ClaudeCode|Claude Code]], os [[agentes-de-ia-sob-medida|agentes que criei]], [[Notebooklm|NotebookLM]] e [[Ollama local|Ollama]], que roda no meu computador
+> - **IA:** [[ClaudeCode|Claude Code]], os [[projetos/agentes/index|agentes que criei]], [[Notebooklm|NotebookLM]] e [[Ollama local|Ollama]], que roda no meu computador
 > - **Publicação:** [código no GitHub](https://github.com/jocile/jocile.github.io), [Quartz 5](https://quartz.jzhao.xyz/) e [GitHub Pages](https://docs.github.com/pt/pages)
 
 > [!quote]- Arquiteto, jardineiro ou bibliotecário?

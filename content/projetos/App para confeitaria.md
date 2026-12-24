@@ -17,11 +17,11 @@ quantidade: 1
 > [!abstract] Encomendas, sinal e prazos no celular
 > PWA para uma **confeiteira real**, que recebe quase todos os pedidos pelo WhatsApp e controla tudo entre conversas, caderno e memória.
 >
-> **Situação:** Fase 1 (gestão de encomendas) em desenvolvimento, em piloto de uso interno. Repositório privado.
+> Feito em fases, com a aprovação da confeiteira em cada uma. Repositório privado.
 
 ![[app-confeitaria-configuracoes.png|200]] ![[app-confeitaria-catalogo.png|200]] ![[app-confeitaria-pedido.png|200]]
 
-*Amostras de design, com dados fictícios. O catálogo e o Pix são da Fase 2, ainda planejada.*
+*Amostras de design, com dados fictícios.*
 
 ## O ciclo de uma encomenda
 
@@ -116,7 +116,7 @@ flowchart LR
 > | --- | --- |
 > | Back-end | `pytest`, `ruff`, `mypy`, Schemathesis (testes de contrato) |
 > | Front-end | Vitest, Testing Library, ESLint, `tsc` |
-> | Ponta a ponta | Playwright (planejado) |
+> | Ponta a ponta | Playwright |
 > | Documentação | `markdownlint` em todos os `.md` |
 > | Segurança | gitleaks, Bandit, pip-audit, npm audit, Trivy |
 >

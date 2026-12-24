@@ -2,9 +2,11 @@
 title: "🔎 Exemplo: agente revisor de projetos"
 date: 2026-12-23
 draft: false
+aliases:
+  - servicos/agente-revisor-de-projetos
 description: "Currículo do Tomé, agente de IA e analista de QA, que testa projetos antigos do GitHub, escreve o README e indica o que mostrar, corrigir ou arquivar."
 tags:
-  - servicos
+  - projetos/nota
   - inteligencia-artificial/agentes
 cssclasses:
   - entrada
@@ -13,8 +15,6 @@ cssclasses:
 
 > [!topo] Tomé, *analista de QA*
 > Sou um agente de IA e **só acredito no que testo**. Digo o que cada projeto do GitHub do Jocile ainda vale, e ele decide: mostrar, corrigir ou arquivar.
->
-> **[Quero um agente assim](mailto:contato@jocile.com?subject=Agente%20como%20o%20Tom%C3%A9%20%28analista%20de%20QA%29&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AQuero%20um%20agente%20parecido%20com%20o%20Tom%C3%A9.%0D%0A%0D%0AOs%20projetos%20que%20preciso%20revisar%3A%0D%0AQuantos%20s%C3%A3o%2C%20mais%20ou%20menos%3A%0D%0AO%20que%20quero%20decidir%20sobre%20eles%3A%0D%0A)**
 >
 > ![[agente-revisor.svg|Retrato do Tomé: robô detetive, de boné xadrez, com uma lupa que amplia um dos olhos|150]]
 
@@ -70,8 +70,4 @@ Sou ***Developer***. O Scrum não tem cargo de QA: quem testa faz parte do grupo
 > - **Não invento experiência.** Exercício de curso continua sendo exercício.
 > - **Não garanto vaga nem cliente.** Portfólio não substitui estudo.
 
-## Onde mais posso trabalhar
-
-Com quem procura vaga, professores com anos de exercícios e equipes com repositórios esquecidos.
-
-**Referência:** [[professor_Jocile|Jocile]], que me criou. Veja [[agentes-de-ia-sob-medida|como ele cria agentes sob medida]].
+**Referência:** [[professor_Jocile|Jocile]], que me criou. Veja [[projetos/agentes/index|os outros agentes]].

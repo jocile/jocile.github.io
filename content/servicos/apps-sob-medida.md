@@ -11,49 +11,34 @@ cssclasses:
 ---
 
 > [!topo] Tire o seu negócio *do caderno e do WhatsApp*
-> Eu crio **aplicativos para o celular**, feitos em torno de como **você** já trabalha: encomendas, clientes, sinal e entregas num lugar só.
+> Eu crio **aplicativos para o celular**, feitos em torno de como **você** já trabalha: pedidos, clientes, pagamentos e prazos num lugar só.
 >
 > **[Solicite um orçamento](mailto:contato@jocile.com?subject=Or%C3%A7amento%20de%20app%20sob%20medida&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AMeu%20neg%C3%B3cio%20%C3%A9%3A%0D%0AO%20que%20mais%20d%C3%A1%20trabalho%20hoje%3A%0D%0AComo%20controlo%20isso%20agora%20%28caderno%2C%20planilha%2C%20WhatsApp%29%3A%0D%0AQuantas%20pessoas%20v%C3%A3o%20usar%3A%0D%0APara%20quando%20preciso%3A%0D%0A)**
->
-> [Lista de espera do app para confeitaria](mailto:contato@jocile.com?subject=Lista%20de%20espera%3A%20app%20para%20confeitaria&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AQuero%20saber%20quando%20o%20app%20para%20confeitarias%20estiver%20pronto.%0D%0A%0D%0ANome%20da%20confeitaria%3A%0D%0ACidade%3A%0D%0A)
->
-> ![[app-confeitaria-catalogo.png|200]] ![[app-confeitaria-pedido.png|200]]
 
-*Telas ilustrativas, com dados fictícios. O catálogo e o Pix ainda não estão prontos.*
-
-## Um exemplo real: a confeitaria
+## O que muda no dia a dia
 
 | Antes | Com o app |
 | --- | --- |
-| Pedidos espalhados nas conversas | Cada encomenda tem um status |
-| Conta de cabeça para saber quem pagou | O app calcula o sinal e o que falta receber |
+| Pedidos espalhados nas conversas | Cada pedido tem um status |
+| Conta de cabeça para saber quem pagou | O app calcula o que falta receber |
+| Todos com o mesmo acesso | Cada pessoa vê e faz só o que lhe cabe |
 
-**Hoje:** a gestão de encomendas está em desenvolvimento, em piloto com a confeiteira.
+As regras ficam em configuração, e os dados do seu negócio ficam isolados dos demais.
 
-> [!example]- O que mais o app resolve
-> | Antes                                         | Com o app                                                             |
-> | --------------------------------------------- | --------------------------------------------------------------------- |
-> | Pedidos espalhados nas conversas              | Cada encomenda tem um status: orçamento, confirmada, pronta, entregue |
-> | Conta de cabeça para saber quem pagou o sinal | O app calcula o sinal e mostra quanto falta receber                   |
-> | Pedido aceito sem tempo de produzir           | Avisa quando o prazo é curto, mas quem decide é a dona                |
-> | Entregas demais no mesmo dia                  | Mostra quantas entregas já estão marcadas para cada data              |
-> | Funcionária e dona com o mesmo acesso         | Cada uma vê e faz só o que lhe cabe                                   |
-> | Medo de perder tudo se o celular quebrar      | Backup diário, cifrado e guardado fora do servidor                    |
-
-> [!info]- As três fases do projeto
-> O app cresce por fases. Cada uma só começa quando a anterior está em uso e aprovada pela confeiteira:
+> [!tip]- Painel de resultados
+> Quando os pedidos já estão no app, o painel compara o resultado com a **meta que você definiu**. Escolhemos até cinco indicadores, porque número demais ninguém acompanha.
 >
-> | Fase | O que entrega                                                                            | Situação                         |
-> | ---- | ---------------------------------------------------------------------------------------- | -------------------------------- |
-> | 1    | **Gestão de encomendas**: clientes, pedidos, sinal, prazos e entregas do dia             | 🚧 Em desenvolvimento, em piloto |
-> | 2    | **Catálogo online**: os clientes veem os produtos e os preços e fazem o pedido pelo link | 📋 Planejada                     |
-> | 3    | **Para outras confeitarias**: o mesmo app, com as regras de cada negócio configuráveis   | 📋 Planejada                     |
+> | Nível | Pergunta | Indicador | De onde vem o dado |
+> | --- | --- | --- | --- |
+> | Estratégico | Estou crescendo? | Faturamento do mês e a meta | Pedidos entregues e pagos |
+> | Estratégico | Sobra dinheiro? | Margem por produto | Custo de cada produto, que precisa ser cadastrado |
+> | Tático | O que vende mais? | Produtos mais pedidos e valor médio por pedido | Itens dos pedidos |
+> | Operacional | Entrego no dia certo? | Entregas feitas no prazo | Data combinada e data da entrega |
+> | Operacional | Quem falta pagar? | Saldo a receber | Pagamentos registrados |
 >
-> A fase 3 já está prevista na arquitetura: cada negócio tem os próprios dados isolados dos demais, e as regras (percentual do sinal, prazos, limite de entregas por dia) ficam em configuração, não no código.
->
-> ![[app-confeitaria-configuracoes.png|200]]
+> O painel mostra o que está acontecendo. Ele não garante lucro: quem decide o que mudar é você.
 
-Serve também para salões, oficinas, ateliês, pequenas lojas e quem atende por agendamento.
+Quer ver as telas? Há [[servicos/index#Exemplos de proposta|uma proposta de exemplo por tipo de negócio]].
 
 ## Como trabalho
 
@@ -71,10 +56,7 @@ Serve também para salões, oficinas, ateliês, pequenas lojas e quem atende por
 
 ## Peça um orçamento
 
-| Você quer | Caminho |
-| --- | --- |
-| Um app para a **sua** rotina | 📧 **[Solicite um orçamento](mailto:contato@jocile.com?subject=Or%C3%A7amento%20de%20app%20sob%20medida&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AMeu%20neg%C3%B3cio%20%C3%A9%3A%0D%0AO%20que%20mais%20d%C3%A1%20trabalho%20hoje%3A%0D%0AComo%20controlo%20isso%20agora%20%28caderno%2C%20planilha%2C%20WhatsApp%29%3A%0D%0AQuantas%20pessoas%20v%C3%A3o%20usar%3A%0D%0APara%20quando%20preciso%3A%0D%0A)** |
-| O **app da confeitaria**, quando estiver pronto | 📝 **[Entre na lista de espera](mailto:contato@jocile.com?subject=Lista%20de%20espera%3A%20app%20para%20confeitaria&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AQuero%20saber%20quando%20o%20app%20para%20confeitarias%20estiver%20pronto.%0D%0A%0D%0ANome%20da%20confeitaria%3A%0D%0ACidade%3A%0D%0A)** |
+📧 **[Solicite um orçamento](mailto:contato@jocile.com?subject=Or%C3%A7amento%20de%20app%20sob%20medida&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AMeu%20neg%C3%B3cio%20%C3%A9%3A%0D%0AO%20que%20mais%20d%C3%A1%20trabalho%20hoje%3A%0D%0AComo%20controlo%20isso%20agora%20%28caderno%2C%20planilha%2C%20WhatsApp%29%3A%0D%0AQuantas%20pessoas%20v%C3%A3o%20usar%3A%0D%0APara%20quando%20preciso%3A%0D%0A)**
 
 A primeira conversa não tem custo nem compromisso.
 
@@ -140,10 +122,6 @@ Cada regra do seu negócio vira um teste automático, e o projeto prevê backup 
 > - **PWA** (aplicativo web progressivo): instala no celular direto do navegador.
 > - **Docker** e **HTTPS automático** na hospedagem, com atualizações de segurança acompanhadas semanalmente.
 
-Detalhes técnicos: [[App para confeitaria|🧁 App para Confeitaria]].
-
 ## Vamos conversar?
 
 Só uma dúvida? **[contato@jocile.com](mailto:contato@jocile.com)**.
-
-Sua tarefa é mais de escrever, organizar ou conferir? Talvez um [[agentes-de-ia-sob-medida|agente de IA]] resolva melhor.

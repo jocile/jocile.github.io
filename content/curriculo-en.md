@@ -95,7 +95,7 @@ I enjoy solving problems and teaching others how. [[professor_Jocile|More about 
 [[projetos/index|See all]].
 
 > [!example]- Project details
-> **Bakery app** (in development, being piloted)
+> **Bakery app**
 >
 > - I write the rules before the code, using [[Spec Driven Development|Spec-Driven Development]], and every acceptance criterion has a test.
 >

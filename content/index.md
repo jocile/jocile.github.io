@@ -12,7 +12,7 @@ cssclasses:
 - cards-cols-3
 ---
 
-> [!topo] Ensino programação *e crio apps e agentes de IA*
+> [!topo] Ensino programação *e crio apps personalizados*
 > Olá 👋 Sou o [[professor_Jocile|professor Jocilé]], do [Senac Ceará](https://www.fecomercio-ce.com.br/senacce/). Aqui ficam as minhas aulas, notas e projetos.
 >
 > 📧 [contato@jocile.com](mailto:contato@jocile.com) · 📄 [[curriculo|Currículo]]
@@ -24,7 +24,7 @@ cssclasses:
 | Você é | O que encontra | Comece aqui |
 | --- | --- | --- |
 | 👨‍💻 Aluno | Aulas, exercícios e soluções | [[turmas/logica de programacao/index\|Turma mais recente: Lógica de programação]] |
-| 💼 Dono de negócio | Aplicativos e agentes de IA sob medida | [[servicos/index\|Veja os serviços e exemplos]] |
+| 💼 Dono de negócio | App personalizado para gerir por resultados | [[servicos/index\|Veja o serviço e peça um orçamento]] |
 | 🔎 Curioso por tecnologia | Python, IA, web e redes, com exemplos | [[notas/index\|Notas sobre tecnologia]] |
 
 > [!tip] 🗓 Próximas turmas no Senac em Sobral
@@ -34,9 +34,9 @@ cssclasses:
 
 | Serviço | O que resolve | Veja |
 | --- | --- | --- |
-| 📱 App sob medida | Encomendas e pagamentos saem do caderno e vão para o celular | [[servicos/apps-sob-medida\|Veja o app e peça um orçamento]] |
-| 🤖 Agente de IA | A tarefa repetida fica pronta para você conferir | [[servicos/agentes-de-ia-sob-medida\|Veja três agentes em uso]] |
-| 💬 Não sabe qual? | Conte o que mais dá trabalho hoje | [Fale comigo](mailto:contato@jocile.com) |
+| 📱 App personalizado | Vitrine, pedidos e painel de resultados num serviço só | [[servicos/index\|Veja as três partes]] |
+| 📝 Exemplos de proposta | Um por tipo de negócio, com as telas | [[servicos/index#Exemplos de proposta\|Veja os exemplos]] |
+| 💬 Tem dúvida? | Conte o que mais dá trabalho hoje | [Fale comigo](mailto:contato@jocile.com) |
 
 ## Explore
 

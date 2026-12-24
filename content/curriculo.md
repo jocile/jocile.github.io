@@ -94,7 +94,7 @@ Gosto de resolver problemas e ensinar o caminho. [[professor_Jocile|Mais sobre m
 [[projetos/index|Ver todos]].
 
 > [!example]- Detalhes dos projetos
-> **App para confeitaria** (em desenvolvimento, em piloto)
+> **App para confeitaria**
 >
 > - Escrevo as regras antes do código, com [[Spec Driven Development]], e cada critério de aceite tem um teste.
 >
