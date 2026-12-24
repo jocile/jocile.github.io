@@ -8,7 +8,7 @@ tags:
 
 ---
 
-O Sistema Johnny.Decimal ==é um método de organização de arquivos (digitais ou físicos) focado em numeração e hierarquia==. Enquanto o _PARA_ foca em projetos e o _Zettelkasten_ em ideias, o Johnny.Decimal foca em encontrar qualquer coisa em menos de 2 segundos.
+O Sistema Johnny.Decimal é um método de organização de arquivos (digitais ou físicos) focado em ==numeração e hierarquia==. Enquanto o _PARA_ foca em projetos e o _Zettelkasten_ em ideias, o Johnny.Decimal foca em encontrar qualquer coisa em menos de 2 segundos.
 
 Ele resolve o problema de nomes de pastas vagos (como "Vários" ou "Documentos") usando uma estrutura lógica de números.
 

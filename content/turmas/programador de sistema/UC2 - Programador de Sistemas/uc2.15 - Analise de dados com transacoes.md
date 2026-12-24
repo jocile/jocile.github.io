@@ -11,7 +11,7 @@ aula: 15
 
 > [!note] Criando segurança de estruturas de dados com transações
 >
-> Uma **transação em banco de dados** ==é uma unidade de trabalho que agrupa várias operações SQL para que elas funcionem sob a regra do "tudo ou nada"==. No **SQLite**, as transações garantem que os dados permaneçam consistentes, seguros e que o banco de dados cumpra as propriedades **ACID** (Atomicidade, Consistência, Isolamento e Durabilidade), mesmo que ocorra uma queda de energia ou erro no código no meio do processo. [[1](https://coddy.tech/docs/pt/sqlite/transactions), [2](https://translate.google.com/translate?u=https://www.geeksforgeeks.org/sqlite/sqlite-transaction/&hl=pt&sl=en&tl=pt&client=sge), [3](https://www.usinadepesquisa.com/?p=7659)]
+> Uma **transação em banco de dados** é uma ==unidade de trabalho== que agrupa várias operações SQL para que elas funcionem sob a regra do "==tudo ou nada==". No **SQLite**, as transações garantem que os dados permaneçam consistentes, seguros e que o banco de dados cumpra as propriedades **ACID** (Atomicidade, Consistência, Isolamento e Durabilidade), mesmo que ocorra uma queda de energia ou erro no código no meio do processo. [[1](https://coddy.tech/docs/pt/sqlite/transactions), [2](https://translate.google.com/translate?u=https://www.geeksforgeeks.org/sqlite/sqlite-transaction/&hl=pt&sl=en&tl=pt&client=sge), [3](https://www.usinadepesquisa.com/?p=7659)]
 
 > [!todo] 🖥️ Atividades
 >

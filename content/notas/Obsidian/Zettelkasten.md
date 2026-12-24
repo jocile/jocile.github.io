@@ -7,7 +7,7 @@ tags:
 - método
 ---
 
-O Zettelkasten (termo alemão para "caixa de notas") ==é um sistema de gestão de conhecimento e escrita criado pelo sociólogo Niklas Luhmann==. Diferente de um simples caderno de anotações, ele funciona como um "segundo cérebro" que conecta ideias de forma orgânica. [^1] [^2] [^3] [^4] [^5]
+O Zettelkasten (termo alemão para "caixa de notas") é um ==sistema de gestão de conhecimento== e escrita criado pelo sociólogo Niklas Luhmann. Diferente de um simples caderno de anotações, ele funciona como um "segundo cérebro" que conecta ideias de forma orgânica. [^1] [^2] [^3] [^4] [^5]
 
 Em vez de organizar notas por tópicos fixos ou pastas (como no Método PARA), o Zettelkasten foca em conexões entre pensamentos individuais. [^6]
 

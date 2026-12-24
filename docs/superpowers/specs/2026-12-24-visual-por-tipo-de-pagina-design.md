@@ -1,6 +1,6 @@
 # Visual por tipo de página
 
-**Situação:** aguardando aprovação. Nada deste desenho foi aplicado ao site.
+**Situação:** aprovado em 2026-12-24. Etapas 1 e 2 aplicadas; etapas 3 e 4 pendentes.
 
 ## Como fica, em um exemplo
 
@@ -209,6 +209,7 @@ todas as aulas.
 ### 5. Aulas e notas
 
 - `==termo==` marca **um termo ou expressão curta**, no máximo um ou dois por seção.
+- **Sem link dentro da marca:** no modo escuro, o azul do link sobre ela tem contraste 3,8, abaixo de 4,5.
 - Nove notas publicadas já usam a marca em trechos de 7 a 34 palavras. Com o amarelo, elas ficariam
   pesadas, então a marca passa a cobrir só o termo. O texto não muda.
 
@@ -257,12 +258,14 @@ já preenche. Se as visitas forem poucas, isso dá um sinal, não uma prova.
 
 ## Riscos
 
-| Risco                                                | O que fazer                                                                     |
-| ---------------------------------------------------- | ------------------------------------------------------------------------------- |
-| A fórmula se comportar diferente no Obsidian         | o site continua certo, porque quem monta a página é o Quartz; ajustar a fórmula |
-| Uma versão nova mudar o HTML da base                 | o cartão perde o visual, mas a tabela continua legível; conferir a cada upgrade |
-| A marca-texto virar enfeite e perder o efeito        | a regra de um ou dois por seção                                                 |
-| Uma turma mudar de datas e os blocos ficarem errados | os blocos dependem do número da aula, não da data                               |
+| Risco                                                                                             | O que fazer                                                                     |
+| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| A fórmula se comportar diferente no Obsidian                                                      | o site continua certo, porque quem monta a página é o Quartz; ajustar a fórmula |
+| Uma versão nova mudar o HTML da base                                                              | o cartão perde o visual, mas a tabela continua legível; conferir a cada upgrade |
+| A marca-texto virar enfeite e perder o efeito                                                     | a regra de um ou dois por seção                                                 |
+| Uma turma mudar de datas e os blocos ficarem errados                                              | os blocos dependem do número da aula, não da data                               |
+| Etapa 3: o botão "Abrir mapa da nota", no ar desde 2026-12-24, competir com "Começar pela aula 1" | deixar um dos dois como secundário; decidir antes de aplicar a `trilha`         |
+| Etapa 4: a classe `entrada` esconder o mapa da nota na Início                                     | perguntar ao Jocile se ele quer o mapa ali antes de aplicar a classe            |
 
 ## Decisões minhas, para você conferir
 

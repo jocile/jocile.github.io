@@ -13,7 +13,7 @@ tags:
 
 #organização
 
-==Integrar o [[Metodo PARA]], o [[Zettelkasten]] e o [[Sistema Johnny.Decimal]]== no Obsidian cria um sistema de produtividade completo: o Johnny.Decimal cuida da estrutura de pastas, o PARA da priorização e o Zettelkasten das notas de pensamento.
+Integrar o [[Metodo PARA]], o [[Zettelkasten]] e o [[Sistema Johnny.Decimal.md|Sistema Johnny.Decimal]] no Obsidian cria um ==sistema de produtividade completo==: o Johnny.Decimal cuida da estrutura de pastas, o PARA da priorização e o Zettelkasten das notas de pensamento.
 
 Aqui está o passo a passo para essa arquitetura:
 
