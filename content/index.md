@@ -52,14 +52,14 @@ cssclasses:
 <!-- QueryToSerialize: TABLE WITHOUT ID link(file.path, default(title, file.name)) AS "✨ Novidade", dateformat(file.mtime, "dd/MM") AS "Data" FROM "notas" OR "turmas" OR "projetos" OR "teologia" WHERE !draft AND file.name != "index" SORT file.mtime DESC LIMIT 6 -->
 <!-- SerializedQuery: TABLE WITHOUT ID link(file.path, default(title, file.name)) AS "✨ Novidade", dateformat(file.mtime, "dd/MM") AS "Data" FROM "notas" OR "turmas" OR "projetos" OR "teologia" WHERE !draft AND file.name != "index" SORT file.mtime DESC LIMIT 6 -->
 
-| ✨ Novidade                                                                                                           | Data  |
-| -------------------------------------------------------------------------------------------------------------------- | ----- |
-| [[App para confeitaria\|🧁 App para Confeitaria]]                                                        | 23/12 |
-| [[Sistema bancario com POO solucao\|Sistema bancário com POO: solução]]  | 23/12 |
-| [[Desafio sistema bancario\|Desafio sistema bancário]]                   | 23/12 |
-| [[Java\|☕ Java]]                                                                                         | 23/12 |
-| [[Condicionais com Python]]                                                 | 23/12 |
-| [[Open WebUI\|Open WebUI: chat no navegador para modelos locais]] | 23/12 |
+| ✨ Novidade                                                                              | Data  |
+| --------------------------------------------------------------------------------------- | ----- |
+| [[Ciencia de dados\|💻 Ciência de Dados]]                                   | 24/12 |
+| [[Java\|☕ Java]]                                                            | 24/12 |
+| [[Cadastro de alunos em Java]]             | 24/12 |
+| [[Sistema bancario em Python\|Sistema bancário em Python]] | 24/12 |
+| [[Inteligência Artificial]]   | 24/12 |
+| [[App para confeitaria\|🧁 App para Confeitaria]]                           | 23/12 |
 
 <!-- SerializedQuery END -->
 
