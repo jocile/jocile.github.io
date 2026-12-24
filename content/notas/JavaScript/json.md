@@ -1,7 +1,7 @@
 ---
 title: "JSON: guardar e trocar dados em texto"
 date: 2026-02-14
-draft: true
+draft: false
 tags:
   - javascript/json
   - python/arquivos

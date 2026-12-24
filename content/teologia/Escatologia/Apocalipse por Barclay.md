@@ -1,7 +1,7 @@
 ---
 title: "Apocalipse, comentário de William Barclay"
 date: 2025-03-04
-draft: true
+draft: false
 tags:
   - teologia/escatologia
   - teologia/bibliografia

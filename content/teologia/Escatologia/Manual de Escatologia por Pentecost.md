@@ -1,7 +1,7 @@
 ---
 title: "Manual de Escatologia, de J. Dwight Pentecost"
 date: 2025-01-19
-draft: true
+draft: false
 tags:
   - teologia/escatologia
   - teologia/bibliografia

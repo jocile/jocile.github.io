@@ -1,7 +1,7 @@
 ---
 title: "Atos dos Apóstolos, comentário de William Barclay"
 date: 2026-02-14
-draft: true
+draft: false
 tags:
   - Bíblia/Atos
   - teologia/bibliografia
