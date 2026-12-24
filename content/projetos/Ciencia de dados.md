@@ -6,6 +6,40 @@ tags:
 quantidade: 19
 ---
 
+## Projetos com nota
+
+```base
+filters:
+  and:
+    - file.inFolder("projetos/Ciencia de dados")
+    - file.hasTag("projetos/nota")
+formulas:
+  Projeto: link(file, title)
+  Repositório: link(repositorio, "GitHub")
+properties:
+  note.description:
+    displayName: Descrição
+  note.tecnologias:
+    displayName: Tecnologias
+  note.atualizado:
+    displayName: Última atualização
+  note.turmas:
+    displayName: Turmas
+views:
+  - type: table
+    name: Tabela
+    order:
+      - formula.Projeto
+      - description
+      - tecnologias
+      - atualizado
+      - turmas
+      - formula.Repositório
+    sort:
+      - property: atualizado
+        direction: DESC
+```
+
 ## 🐍 Python / Jupyter Notebook / Ciência de Dados
 
 | **Link do Repositório**                                                                                 | **Descrição**                                                                                            | **Última Atualização** |
@@ -25,7 +59,6 @@ quantidade: 19
 | [jocile/projeto-cadastro-de-alunos](https://github.com/jocile/projeto-cadastro-de-alunos)               | Projeto integrador da equipe de programador de sistemas do curso do Senac.                               | 11 de Jul de 2024      |
 | [jocile/projeto-conta-bancaria](https://github.com/jocile/projeto-conta-bancaria)                       | Projeto integrador da equipe de programador de sistemas do curso do Senac (Kivy).                        | 11 de Jul de 2024      |
 | [jocile/reducao-de-dimensionalidade](https://github.com/jocile/reducao-de-dimensionalidade)             | Desafio de Projeto: Redução de Dimensionalidade em Imagens para Redes Neurais da DIO.me.                 | 25 de Jun de 2025      |
-| [jocile/sistema-bancario](https://github.com/jocile/sistema-bancario)                                   | Desafio da trilha Python DIO.                                                                            | 02 de Jun de 2024      |
 | [jocile/teste](https://github.com/jocile/teste)                                                         | Uso para meus arquivos da aula de python.                                                                | 17 de Out de 2024      |
 | [jocile/TransferLearning](https://github.com/jocile/TransferLearning)                                   | Desafio de aplicar o método de Transfer Learning em uma rede de Deep Learning no Colab.                  | 23 de Mar de 2025      |
 | [jocile/nutrilab](https://github.com/jocile/nutrilab)                                                   | Client management system for nutritionists                                                               | 09 de Jul de 2022      |

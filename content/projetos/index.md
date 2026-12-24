@@ -10,6 +10,7 @@ filters:
   and:
     - file.inFolder(this.file.folder)
     - file.path != "projetos/index.md"
+    - '!file.hasTag("projetos/nota")'
 formulas:
   Título: link(file, title)
 views:
