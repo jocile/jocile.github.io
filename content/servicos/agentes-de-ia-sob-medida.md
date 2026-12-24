@@ -7,14 +7,15 @@ tags:
   - servicos
   - inteligencia-artificial/agentes
 cssclasses:
+  - entrada
   - cards
   - cards-cols-3
 ---
 
-> [!abstract] Um agente para a tarefa que você repete toda semana
+> [!topo] Um agente para a tarefa *que você repete toda semana*
 > Eu crio **agentes de IA personalizados**. O agente faz a parte demorada, mostra o resultado e espera a sua decisão no que importa.
 >
-> 📧 **[Conte a sua tarefa](mailto:contato@jocile.com)**
+> **[Conte a sua tarefa](mailto:contato@jocile.com?subject=Agente%20de%20IA%20sob%20medida&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AA%20tarefa%20que%20eu%20repito%20%C3%A9%3A%0D%0AQuanto%20tempo%20ela%20leva%3A%0D%0ACom%20que%20frequ%C3%AAncia%20eu%20fa%C3%A7o%3A%0D%0AOs%20programas%20que%20uso%20nela%3A%0D%0A)**
 
 ## Três agentes que criei e uso
 
@@ -39,20 +40,10 @@ Para trabalhos maiores, monto uma **equipe de agentes**: um pesquisa, outro escr
 
 ## Como funciona
 
-Da conversa ao agente em uso:
-
-```mermaid
-flowchart LR
-    accTitle: Etapas da criação de um agente sob medida
-    accDescr: Conversa sobre a tarefa, regras e limites escritos e aprovados, construção do agente, piloto com casos reais e entrega com treinamento. Os ajustes do piloto voltam para a construção.
-    A["Conversa<br>sobre a tarefa"] --> B["Regras e limites<br>aprovados por você"]
-    B --> C["Construção<br>do agente"]
-    C --> D["Piloto com<br>casos reais"]
-    D -->|ajustes| C
-    D --> E["Entrega e<br>treinamento"]
-    classDef destaque fill:#dbe7f3,stroke:#2b5d8a,color:#0f2a40,stroke-width:2px
-    class B,D destaque
-```
+1. **Conversa** sobre a tarefa.
+2. **Regras e limites** aprovados por você.
+3. **Construção e piloto** com casos reais, com ajustes.
+4. **Entrega** com treinamento.
 
 > [!tip]- O que você recebe
 > 1. **Agente configurado** para a sua tarefa, no seu computador ou na sua conta.

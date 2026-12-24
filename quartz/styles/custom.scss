@@ -476,6 +476,7 @@ article progress {
   .callout-title-inner {
     font: 700 clamp(2rem, 5vw, 2.8rem) / 1.08 var(--headerFont);
     letter-spacing: -0.03em;
+    text-wrap: balance;
     color: var(--dark);
 
     em {
@@ -556,8 +557,9 @@ article progress {
 /* O `.center` limita a regra à página aberta: a prévia de um link e a da busca copiam o artigo
    para fora dele, e sem isso a página de trás perdia a data e a coluna direita. */
 body:has(.center article.entrada) {
+  /* na coluna direita fica só o gráfico, com o mapa; sumário e backlinks saem */
   .breadcrumb-container,
-  .right.sidebar {
+  .right.sidebar > :not(.graph) {
     display: none;
   }
 }
@@ -608,13 +610,13 @@ article.entrada .el-ol > ol {
 /* =========== Página da turma: trilha de aulas ===========
    Uso na nota: `cssclasses: [trilha]`, um `> [!topo]` e um bloco `base` agrupado por fórmula.
    Quem monta a lista é a base; aqui só mudam as cores e os espaços. */
-body:has(.center article.trilha) {
-  /* A base já lista as aulas; a lista automática da pasta repetiria todas. */
+/* A lista automática da pasta repetiria a base da trilha e os cartões de Serviços. */
+body:has(.center article:is(.entrada, .trilha)) {
   .center .page-listing {
     display: none;
   }
 
-  /* O botão da página é o do topo. O do mapa fica discreto, na linha do título. */
+  /* O topo é o destaque da página. O botão do mapa fica discreto, na linha do título. */
   .page-header > .popover-hint {
     display: flex;
     flex-wrap: wrap;
@@ -625,6 +627,12 @@ body:has(.center article.trilha) {
 
   .page-header .breadcrumb-container {
     flex: 1 0 100%;
+  }
+
+  /* título longo quebra em linhas, em vez de empurrar o botão do mapa para baixo */
+  .page-header .article-title {
+    flex: 1 1 0;
+    min-width: 0;
   }
 
   .page-header .mapa-atalho {

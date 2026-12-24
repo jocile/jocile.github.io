@@ -1,6 +1,6 @@
 # Visual por tipo de página
 
-**Situação:** aprovado em 2026-12-24. Etapas 1, 2 e 3 aplicadas; etapa 4 pendente.
+**Situação:** aprovado em 2026-12-24. Etapas 1, 2 e 3 aplicadas; da etapa 4, falta a Início.
 
 ## Como fica, em um exemplo
 
@@ -101,7 +101,8 @@ itálico do topo e nos números.
 
 ### 3. Classe `entrada`: Serviços e Início
 
-- Esconde data, tempo de leitura, tags, caminho de navegação e a coluna direita.
+- Esconde data, tempo de leitura, tags, caminho de navegação, sumário, backlinks e a lista automática da
+  pasta. **O gráfico e o botão do mapa ficam**, a pedido do Jocile: a primeira versão os escondia.
 - Lista numerada solta no texto vira etapas `01`, `02`, `03`, `04`. Listas dentro de callouts não mudam.
 
 Em `servicos/apps-sob-medida.md`:

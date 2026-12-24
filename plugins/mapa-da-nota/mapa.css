@@ -35,16 +35,12 @@
   margin-top: 0.8rem;
 }
 /* As páginas de pasta, como as das turmas, não têm coluna direita em nenhuma tela. */
-body:not(:has(.sidebar.right > .graph, article.entrada)) .page-header .mapa-atalho {
+body:not(:has(.sidebar.right > .graph)) .page-header .mapa-atalho {
   display: inline-flex;
 }
 @media (max-width: 1200px) {
   .page-header .mapa-atalho {
     display: inline-flex;
-  }
-  /* As páginas de entrada escondem o gráfico de propósito. */
-  body:has(article.entrada) .mapa-atalho {
-    display: none;
   }
 }
 
