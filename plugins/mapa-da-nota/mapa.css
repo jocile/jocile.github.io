@@ -1,35 +1,97 @@
-/* A raiz não ocupa espaço na coluna: o botão vai para o quadro do gráfico (mapa.cliente.js). */
-.mapa-da-nota {
-  display: contents;
-}
-
 .mapa-abrir {
-  display: flex;
+  display: inline-flex;
+  gap: 0.5rem;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 28px;
-  padding: 0;
-  color: var(--dark);
-  background: none;
-  border: none;
-  border-radius: 4px;
-  opacity: 0.6;
+  min-height: 40px;
+  padding: 0 1.1rem;
+  font: 600 0.9rem / 1.2 var(--bodyFont);
+  color: var(--light);
+  /* Anel em degradê: o fundo cobre só o miolo e o degradê aparece na borda. */
+  background:
+    linear-gradient(var(--secondary), var(--secondary)) padding-box,
+    linear-gradient(100deg, var(--tertiary), var(--secondary) 35% 65%, var(--tertiary)) border-box;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  box-shadow: 0 2px 14px color-mix(in srgb, var(--secondary) 35%, transparent);
   cursor: pointer;
+  transition: box-shadow 0.25s;
 }
+.mapa-abrir:hover {
+  box-shadow: 0 2px 24px color-mix(in srgb, var(--secondary) 70%, transparent);
+}
+.mapa-abrir:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 2px;
+}
+
+/* O atalho só aparece no topo da nota (não na prévia dos links) e onde o gráfico não está ao lado. */
+.mapa-atalho,
 .mapa-abrir[hidden] {
   display: none;
 }
-.mapa-abrir:hover,
-.mapa-abrir:focus-visible {
-  background: var(--lightgray);
+@media (max-width: 1200px) {
+  .page-header .mapa-atalho {
+    display: inline-flex;
+    min-height: 44px;
+    margin-top: 0.8rem;
+  }
+  /* As páginas de entrada escondem o gráfico de propósito. */
+  body:has(article.entrada) .mapa-atalho {
+    display: none;
+  }
+}
+
+/* O quadro do gráfico: botão principal embaixo e o geral no alto. O `.sidebar.right` faz estas
+   regras valerem mais que as do plugin do gráfico, que vêm depois. */
+.sidebar.right > .graph > .graph-outer {
+  height: 290px;
+  border-color: color-mix(in srgb, var(--secondary) 45%, var(--lightgray));
+  border-radius: 12px;
+}
+.sidebar.right > .graph > .graph-outer > .graph-container {
+  height: 250px; /* o mínimo que o plugin do gráfico desenha */
+}
+.graph-outer > .mapa-no-quadro {
+  position: absolute;
+  right: 0.7rem;
+  bottom: 0.7rem;
+  left: 0.7rem;
+}
+.sidebar.right > .graph > .graph-outer > .global-graph-icon {
+  display: inline-flex;
+  gap: 0.35rem;
+  align-items: center;
+  width: auto;
+  height: 30px;
+  padding: 0 0.7rem;
+  margin: 0.5rem;
+  background: var(--light);
+  border: 1px solid var(--gray);
+  border-radius: 999px;
   opacity: 1;
 }
-.graph-outer > .mapa-abrir {
-  position: absolute;
-  top: 0;
-  right: 32px;
-  margin: 0.2rem;
+.sidebar.right > .graph > .graph-outer > .global-graph-icon::after {
+  font: 600 0.78rem / 1 var(--bodyFont);
+  content: "Todo o site";
+}
+.sidebar.right > .graph > .graph-outer > .global-graph-icon svg {
+  width: 15px;
+  height: 15px;
+}
+.sidebar.right > .graph > .graph-outer > .global-graph-icon:hover {
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+@media (max-width: 800px) {
+  /* Ao lado dos backlinks, o quadro ficava com 150 px. O id é necessário para vencer o
+     `flex: 1` que o Quartz dá a tudo nesta coluna. */
+  .page > #quartz-body .sidebar.right > .graph {
+    flex: 1 1 100%;
+  }
+  .sidebar.right > .graph > .graph-outer > .global-graph-icon {
+    height: 36px;
+  }
 }
 
 .mapa-janela {
@@ -112,17 +174,19 @@
 }
 .mapa-linhas path {
   fill: none;
-  stroke: var(--gray);
-  stroke-width: 1.2;
-  opacity: 0.45;
+  stroke: var(--secondary);
+  stroke-width: 1.6;
+  opacity: 0.55;
 }
 .mapa-linhas path[data-zona="direita"] {
+  stroke: var(--gray);
+  stroke-width: 1.2;
   stroke-dasharray: 3 4;
-  opacity: 0.3;
+  opacity: 0.35;
 }
 .mapa-linhas path[data-destaque] {
   stroke: var(--secondary);
-  stroke-width: 2.2;
+  stroke-width: 2.6;
   opacity: 1;
 }
 
@@ -252,6 +316,7 @@
   color: var(--light);
   background: var(--secondary);
   border-radius: 14px;
+  box-shadow: 0 0 44px color-mix(in srgb, var(--secondary) 45%, transparent);
 }
 .mapa-centro h3 {
   margin: 0;

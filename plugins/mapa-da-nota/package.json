@@ -24,8 +24,8 @@
       "MapaDaNota": {
         "displayName": "Mapa da nota",
         "description": "Botão no gráfico que abre o mapa da nota em tela grande",
-        "defaultPosition": "right",
-        "defaultPriority": 11
+        "defaultPosition": "beforeBody",
+        "defaultPriority": 32
       }
     },
     "capabilities": {

@@ -167,8 +167,8 @@ plugins:
   - source: "./plugins/mapa-da-nota"
     enabled: true
     layout:
-      position: right
-      priority: 11
+      position: beforeBody
+      priority: 32
   - source: "@quartz-community/search"
     enabled: true
     layout:
@@ -317,11 +317,13 @@ layout:
     folder:
       exclude:
         - reader-mode
+        - mapa-da-nota
       positions:
         right: []
     tag:
       exclude:
         - reader-mode
+        - mapa-da-nota
       positions:
         right: []
     canvas: {}

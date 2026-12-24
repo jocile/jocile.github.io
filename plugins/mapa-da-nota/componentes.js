@@ -28,23 +28,25 @@ const zona = (nome) =>
     h("ul", null),
   )
 
-/** Botão no gráfico da nota e a janela do mapa, que o script preenche ao abrir. */
+const botao = (classe, atributos) =>
+  h(
+    "button",
+    { type: "button", class: `mapa-abrir ${classe}`, "aria-haspopup": "dialog", ...atributos },
+    icone("M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"),
+    "Abrir mapa da nota",
+  )
+
+/**
+ * Dois botões e a janela do mapa, que o script preenche ao abrir. O atalho aparece sob o título
+ * onde o gráfico cai para o fim da página; o outro vai para dentro do quadro do gráfico.
+ */
 export const MapaDaNota = () => {
   const Componente = () =>
     h(
       "div",
       { class: "mapa-da-nota" },
-      h(
-        "button",
-        {
-          type: "button",
-          class: "mapa-abrir",
-          title: "Ampliar: mapa desta nota",
-          "aria-label": "Abrir o mapa desta nota em tela grande",
-          "aria-haspopup": "dialog",
-        },
-        icone("M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"),
-      ),
+      botao("mapa-atalho"),
+      botao("mapa-no-quadro", { hidden: true }),
       h(
         "dialog",
         { class: "mapa-janela", "aria-labelledby": "mapa-titulo" },

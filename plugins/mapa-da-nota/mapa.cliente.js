@@ -32,18 +32,23 @@ const resumoDe = (nota) => {
 }
 
 function prepararMapa() {
-  const raiz = document.querySelector(".mapa-da-nota")
-  const janela = raiz?.querySelector(".mapa-janela")
-  const abrir = raiz?.querySelector(".mapa-abrir")
+  // `.page-header` é necessário: a prévia dos links copia o topo da página, com o mapa junto.
+  const raiz = document.querySelector(".page-header .mapa-da-nota")
   const slugDaPagina = document.body.dataset.slug
-  if (!janela || !abrir || !slugDaPagina) return
-  if (slugDaPagina.startsWith("tags/") || slugDaPagina === "404") {
-    abrir.hidden = true
-    return
-  }
+  if (!raiz || !slugDaPagina) return
+  const janela = raiz.querySelector(".mapa-janela")
+  const botoes = raiz.querySelectorAll(".mapa-abrir")
 
-  // O botão fica ao lado do que abre o gráfico geral. Sem gráfico, fica onde está.
-  document.querySelector(".graph-outer")?.append(abrir)
+  const quadro = document.querySelector(".graph-outer")
+  if (quadro) {
+    const noQuadro = raiz.querySelector(".mapa-no-quadro")
+    noQuadro.hidden = false
+    quadro.append(noQuadro)
+    // O texto visível "Todo o site" vem do mapa.css; o rótulo original está em inglês.
+    quadro
+      .querySelector(".global-graph-icon")
+      ?.setAttribute("aria-label", "Todo o site: abrir o gráfico geral")
+  }
 
   const controle = new AbortController()
   const { signal } = controle
@@ -130,7 +135,16 @@ function prepararMapa() {
   }
 
   const animar = (origem) => {
-    if (!origem || semMovimento()) return
+    if (semMovimento()) return
+    // As linhas acendem do centro para fora. O recorte fica no SVG inteiro porque as linhas são
+    // redesenhadas durante a animação, quando a janela muda de tamanho ou uma lista rola.
+    const { offsetLeft, offsetTop, offsetWidth, offsetHeight } = centro
+    const meio = `${offsetLeft + offsetWidth / 2}px ${offsetTop + offsetHeight / 2}px`
+    linhas.animate(
+      [{ clipPath: `circle(0px at ${meio})` }, { clipPath: `circle(100% at ${meio})` }],
+      { duration: 700, easing: "ease-out" },
+    )
+    if (!origem) return
     const destino = caixaDoCentro()
     const dx = origem.left + origem.width / 2 - (destino.left + destino.width / 2)
     const dy = origem.top + origem.height / 2 - (destino.top + destino.height / 2)
@@ -141,7 +155,7 @@ function prepararMapa() {
       ],
       { duration: 280, easing: "cubic-bezier(0.2, 0.8, 0.2, 1)" },
     )
-    for (const parte of [linhas, ...janela.querySelectorAll(".mapa-zona")]) {
+    for (const parte of janela.querySelectorAll(".mapa-zona")) {
       parte.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 320, easing: "ease-in" })
     }
   }
@@ -178,7 +192,7 @@ function prepararMapa() {
     mapa ??= criarMapa(indice)
     if (signal.aborted) return
     if (!mapa.existe(slugDaPagina)) {
-      abrir.hidden = true
+      for (const botao of botoes) botao.hidden = true
       return
     }
     visitadas = []
@@ -189,7 +203,7 @@ function prepararMapa() {
   const semAtalho = (evento) =>
     evento.button === 0 && !evento.ctrlKey && !evento.metaKey && !evento.shiftKey && !evento.altKey
 
-  abrir.addEventListener("click", abrirMapa, { signal })
+  for (const botao of botoes) botao.addEventListener("click", abrirMapa, { signal })
   janela.querySelector(".mapa-fechar").addEventListener("click", () => janela.close(), { signal })
   voltar.addEventListener("click", () => visitadas.length && centralizar(visitadas.pop()), {
     signal,
