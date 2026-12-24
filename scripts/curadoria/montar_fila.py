@@ -16,7 +16,7 @@ Uso:
   python scripts/curadoria/montar_fila.py --sortear --novo content --saida content/private/curadoria/fila.json
 
 --sortear não altera a fila: mostra uma nota publicada do site, ainda não revisada, escolhida ao acaso.
-A data é a semente, então o resultado é o mesmo em qualquer computador no mesmo dia.
+Nota de teologia só é sorteada se o autor já disse que é dele (triagem_origem.py). A data é a semente, então o resultado é o mesmo em qualquer computador no mesmo dia.
 """
 
 from __future__ import annotations
@@ -108,6 +108,9 @@ def sortear(itens: list[dict], novo: Path, dia: str) -> dict | None:
     candidatas = []
     for i in sorted(itens, key=lambda i: i["id"]):
         if i["fase"] != "revisar-existente" or i["status"] != "pendente" or i["origem"] in ja_vistas:
+            continue
+        # Teologia só entra depois da triagem de origem; o que é cópia se reescreve por pasta (triagem_origem.py).
+        if (i["origem"].startswith("teologia/") or i.get("origem_perguntada") or i.get("origem_texto")) and i.get("origem_texto") != "minha":
             continue
         p = novo / i["origem"]
         if p.exists() and not re.search(r"^draft:\s*['\"]?true", frontmatter(ler(p)), re.M):
