@@ -5,12 +5,28 @@ tags:
 - Inteligencia-artificial
 ---
 
-<!-- QueryToSerialize: TABLE WITHOUT ID dateformat(file.mtime, "dd.MM.yy") as "Data", file.link AS "🤖 Páginas em Inteligência Artificial", dg-metatags.description AS "📄 Descrição" FROM "23-Inteligencia-Artificial" WHERE dg-publish AND class!="mapa" SORT file.mtime DESC -->
-<!-- SerializedQuery: TABLE WITHOUT ID dateformat(file.mtime, "dd.MM.yy") as "Data", file.link AS "🤖 Páginas em Inteligência Artificial", dg-metatags.description AS "📄 Descrição" FROM "23-Inteligencia-Artificial" WHERE dg-publish AND class!="mapa" SORT file.mtime DESC -->
-
-| Data | 🤖 Páginas em Inteligência Artificial | 📄 Descrição |
-| ---- | ------------------------------------- | ------------ |
-
-<!-- SerializedQuery END -->
-
-[[Principal]]
+```base
+filters:
+  and:
+    - file.inFolder(this.file.folder)
+    - file.ext == "md"
+    - file.path != this.file.path
+    - file.name != "index"
+    - draft != true
+formulas:
+  Página: link(file, if(title, title, file.name))
+  Data: file.mtime.format("DD/MM/YY")
+properties:
+  note.description:
+    displayName: Descrição
+views:
+  - type: table
+    name: Páginas
+    order:
+      - formula.Página
+      - description
+      - formula.Data
+    sort:
+      - property: file.mtime
+        direction: DESC
+```

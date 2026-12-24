@@ -226,7 +226,6 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub Community: https://github.com/jocile/jocile.github.io/discussions
         LinkedIn: https://www.linkedin.com/in/jocileserra
         Instagram: https://www.instagram.com/jocileserra
         YouTube: https://www.youtube.com/@jocileserra

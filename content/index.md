@@ -21,7 +21,7 @@ cssclasses:
 
 | Você é | O que encontra | Comece aqui |
 | --- | --- | --- |
-| 👨‍💻 Aluno | Aulas, exercícios e soluções | [[turmas/logica de programacao/index\|Turma atual: Lógica de programação]] |
+| 👨‍💻 Aluno | Aulas, exercícios e soluções | [[turmas/logica de programacao/index\|Turma mais recente: Lógica de programação]] |
 | 💼 Dono de negócio | Aplicativos e agentes de IA sob medida | [[servicos/index\|Veja os serviços e exemplos]] |
 | 🔎 Curioso por tecnologia | Python, IA, web e redes, com exemplos | [[notas/index\|Notas sobre tecnologia]] |
 
