@@ -1,8 +1,13 @@
-Com base no **Modelo Pedagógico Senac**, o desenvolvimento do **Projeto Integrador (PI)** desdobra-se em quatro etapas sequenciais. Cada fase possui participantes específicos, momentos de realização e, fundamentalmente, **entregáveis e produtos de aprendizagem característicos**.
-
-Abaixo apresento a síntese comparativa e o detalhamento dos produtos gerados em cada etapa.
-
 ---
+title: "Etapas do Projeto Integrador"
+description: "O que entregar em cada uma das quatro etapas do Projeto Integrador do Senac e quem avalia o quê, em uma tabela comparativa e no detalhe."
+date: '2026-11-23'
+draft: false
+tags:
+  - didatica
+---
+
+Com base no **Modelo Pedagógico Senac**, o desenvolvimento do **Projeto Integrador (PI)** desdobra-se em quatro etapas sequenciais. Cada fase possui participantes específicos, momentos de realização e, fundamentalmente, **entregáveis e produtos de aprendizagem característicos**.
 
 ## Etapas
 
@@ -72,10 +77,6 @@ A avaliação acompanha todo o ciclo de vida do PI e se desdobra ao longo de sua
 - **Docente da UCPI:** Tem a atribuição formal de orientar o projeto, acompanhar o plano de ação, registrar as observações formativas e **atribuir as menções finais do PI** segundo os indicadores normativos.
 - **Docentes das Demais UCs:** Avaliam o desenvolvimento das competências específicas em suas aulas, garantindo que os alunos adquiram os saberes e desenvolvam os insumos necessários para aplicar no Projeto Integrador.
 
----
+## Conexões
 
-📝 Se quiser, posso elaborar uma **rubrica de avaliação prática** em formato de tabela exemplificando como avaliar o desempenho do aluno em cada um desses 3 indicadores do PI!
-
----
-
-[[DocTec4_Integrador_2022]]
+- [[DocTec4_Integrador_2022|Projeto Integrador no Senac (DocTec 4)]]: resumo, trechos literais e o PDF oficial
