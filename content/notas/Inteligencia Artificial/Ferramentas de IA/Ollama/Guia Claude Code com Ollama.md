@@ -33,9 +33,11 @@ Como especialista, reforço: a escolha do modelo é ditada pela sua VRAM (memór
 
 |Tier de Hardware|Configuração Sugerida|Modelos Recomendados|Performance Esperada|
 |---|---|---|---|
-|**Budget**|16GB RAM, CPU/GPU Integrada|**Llama 3.2 8B**, **Mistral 7B**|Útil para scripts simples e explicações; lento para refatoração.|
-|**Mid-Range**|32GB RAM, RTX 4060 (8GB/16GB VRAM)|**Gemma 4 26B MoE**, **Qwen3-Coder 14B**|**Sweet spot:** ~300 tokens/seg (MoE) e alta precisão agêntica.|
-|**High-End**|64GB RAM, RTX 4090/5090 (24GB+ VRAM)|**Qwen3-Coder 480B-A35B**, **Gemma 4 31B Dense**|Nível profissional; edições rápidas em codebases massivas.|
+|**Budget**|16GB RAM, CPU/GPU Integrada|**Llama 3.1 8B** (4,9 GB), **Mistral 7B**|Útil para scripts simples e explicações; lento para refatoração.|
+|**Mid-Range**|32GB RAM, placa com 8GB a 16GB de VRAM|**Gemma 4 12B** (7,7 GB), **Gemma 4 26B MoE** (16 GB)|Bom equilíbrio; o de 26B usa também a RAM e fica mais lento.|
+|**High-End**|64GB RAM, RTX 4090/5090 (24GB+ VRAM)|**Qwen3-Coder 30B** (19 GB), **Gemma 4 31B Dense** (19 GB)|Os mais indicados para o Claude Code entre os locais.|
+
+Os tamanhos são os da [biblioteca do Ollama](https://ollama.com/library), sem contar a memória do contexto. O Qwen3-Coder 480B não serve para um computador comum: pede pelo menos 250 GB de memória.
 
 ### Alternativa: Modelos em Nuvem do Ollama (Cloud Models)
 
@@ -61,10 +63,17 @@ Para quem precisa de controle total sobre o ambiente ou integrações específic
 
 1. **Instalação do Ollama:** Baixe em `ollama.com` ou via terminal (`curl -fsSL https://ollama.ai/install.sh | sh`).
 2. **Instalação do Claude Code:** `npm install -g @anthropic-ai/claude-code`.
-3. **Variáveis de Ambiente:** Configure seu perfil do shell (`.zshrc` ou `.bashrc`):
-4. **Download do Modelo:** `ollama pull qwen3-coder:14b`.
+3. **Variáveis de Ambiente:** Acrescente ao seu perfil do shell (`.zshrc` ou `.bashrc`):
 
-**💡 Pro-Tip Especialista:** Algumas ferramentas legadas procuram especificamente pelo nome "claude-3-5-sonnet". Você pode "enganar" o sistema usando o comando de cópia do Ollama: `ollama cp qwen3-coder:14b claude-3-5-sonnet` Isso permite usar modelos locais em ferramentas com modelos hardcoded.
+   ```bash
+   export ANTHROPIC_BASE_URL=http://localhost:11434
+   export ANTHROPIC_AUTH_TOKEN=ollama
+   export ANTHROPIC_API_KEY=""
+   ```
+
+4. **Download do Modelo:** `ollama pull qwen3-coder:30b`.
+
+**💡 Pro-Tip Especialista:** Algumas ferramentas legadas procuram especificamente pelo nome "claude-3-5-sonnet". Você pode "enganar" o sistema usando o comando de cópia do Ollama: `ollama cp qwen3-coder:30b claude-3-5-sonnet` Isso permite usar modelos locais em ferramentas com modelos hardcoded.
 
 ## 5. Aprendizado Prático: Executando seu Primeiro Agente
 
@@ -72,15 +81,17 @@ Com o ambiente pronto, é hora de validar a inteligência agêntica. O Claude Co
 
 ### Exercício Prático: Refatoração e Documentação
 
-Inicie o agente com: `claude --model qwen3-coder:14b`. Uma vez dentro da interface, tente o seguinte comando:
+Inicie o agente com: `claude --model qwen3-coder:30b`. Uma vez dentro da interface, tente o seguinte comando:
 
 _"Analise este projeto. Gere testes unitários para todas as funções do diretório /src que ainda não os possuem e, em seguida, use o comando_ `_/loop_` _para monitorar se novos arquivos criados seguem o padrão de documentação do README."_
 
-### Visualização com Nanobanana
+### Exercício com interface
 
-Para projetos que envolvem interface, o Claude Code integra-se ao **Nanobanana**. Peça ao agente:
+Peça ao agente:
 
-_"Crie um dashboard interativo em Tailwind para os dados de vendas deste CSV e use o Nanobanana para gerar o preview visual."_ O Nanobanana permitirá que o agente gere pré-visualizações interativas de HTML e Tailwind em tempo real.
+_"Crie um dashboard em HTML e Tailwind para os dados de vendas deste CSV, em um único arquivo."_
+
+Depois, abra o arquivo no navegador para ver o resultado.
 
 ## 6. Limitações Reais e Estratégias Híbridas
 

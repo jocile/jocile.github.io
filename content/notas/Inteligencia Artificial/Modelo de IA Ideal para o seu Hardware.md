@@ -18,7 +18,7 @@ O "cérebro" de um modelo de linguagem é composto por **parâmetros** (os "B" d
 
 A grande mudança em 2026 é a popularização dos modelos **MoE (Mixture of Experts)**. Diferente dos modelos "Densos", onde cada token processado exige o cálculo de todos os parâmetros, os modelos MoE ativam apenas uma fração (especialistas) por vez. Isso permite que um modelo de 30B ofereça inteligência de alto nível ocupando menos espaço e rodando com a velocidade de um modelo de 3B.
 
-**A Regra de Ouro da Memória (Edição 2026)** Para modelos quantizados (formato **GGUF q4_K_M**), calcule aproximadamente **0.7 GB a 1 GB de VRAM para cada 1 bilhão de parâmetros**. No entanto, modelos MoE "socam acima do seu peso": um **Qwen 3.5 Coder 30B-A3B** (que ativa apenas 3B parâmetros) pode rodar em GPUs de 16GB, enquanto um modelo denso de 30B exigiria 24GB+ apenas para o carregamento base.
+**A Regra de Ouro da Memória (Edição 2026)** Para modelos quantizados (formato **GGUF q4_K_M**), calcule aproximadamente **0.7 GB a 1 GB de VRAM para cada 1 bilhão de parâmetros**. No entanto, modelos MoE "socam acima do seu peso": um **Qwen3-Coder 30B** (que ativa apenas 3B parâmetros) pode rodar em GPUs de 16GB com uma parte na RAM, enquanto um modelo denso de 30B exigiria 24GB+ apenas para o carregamento base.
 
 _Compreendido o peso dos parâmetros, vamos analisar as faixas de hardware específicas para o seu computador._
 
@@ -58,15 +58,15 @@ O ecossistema Ollama agora permite alternar entre execução local pura e modelo
 
 _Ideais para laptops e máquinas com 16GB de RAM total._
 
-- **Qwen 3.5 Coder 4B/8B:** O mais ágil para correções rápidas de bugs.
-- **Llama 3.2 8B:** Excelente equilíbrio entre instrução e lógica geral.
+- **Qwen 3.5 4B/9B:** O mais ágil para correções rápidas de bugs.
+- **Llama 3.1 8B:** Excelente equilíbrio entre instrução e lógica geral.
 - **Phi-4 14B:** A escolha para quem precisa de lógica matemática superior em hardware leve.
 
 #### **Modelos Locais Médios/Pesados (20B-30B+)**
 
 _Exigem GPUs de 16GB-24GB ou Macs com 32GB+._
 
-- **Qwen 3.5 Coder 30B-A3B:** Atualmente o "padrão ouro" para agentes locais; o MoE permite rodar com 16GB de VRAM, embora 24GB sejam recomendados para janelas de contexto longas.
+- **Qwen3-Coder 30B:** Feito para programar com agentes. Ocupa 19 GB: com 24GB de VRAM cabe na placa; com 16GB, usa também a RAM e fica mais lento.
 - **Gemma 4 26B MoE:** O equilíbrio perfeito entre inteligência e velocidade de geração.
 - **gpt-oss:20b:** Modelo robusto para automação de infraestrutura.
 
@@ -104,11 +104,11 @@ Esqueça a configuração manual de variáveis de ambiente. Em 2026, a recomenda
 
 |Se seu hardware tem...|E a tarefa é...|Estratégia Recomendada|Comando Ollama|
 |---|---|---|---|
-|**6 GB VRAM**|Simples / Scripting|**Local Leve**|`ollama launch claude --model qwen3.5-coder:4b`|
-|**8 GB VRAM**|Simples / Scripting|**Local Leve**|`ollama launch claude --model qwen3.5-coder:7b`|
+|**6 GB VRAM**|Simples / Scripting|**Local Leve**|`ollama launch claude --model qwen3.5:4b`|
+|**8 GB VRAM**|Simples / Scripting|**Local Leve**|`ollama launch claude --model qwen3.5:9b`|
 |**16 GB - 24 GB**|Dev Diário / Agente|**Local MoE**|`ollama launch claude --model gemma4:26b`|
 |**Qualquer HW**|Refatoração de Sistema|**Ollama Cloud**|`ollama launch claude --model glm-5:cloud`|
-|**Mac Studio / 4090**|Pesquisa / Raciocínio|**Local Pesado**|`ollama launch claude --model qwen3.5-coder:30b`|
+|**Mac Studio / 4090**|Pesquisa / Raciocínio|**Local Pesado**|`ollama launch claude --model qwen3-coder:30b`|
 
 Com este roteiro, você garante estabilidade e evita erros de _Out of Memory_ (OOM), permitindo que o Claude Code opere como um verdadeiro membro sênior da sua equipe de desenvolvimento.
 
