@@ -579,6 +579,25 @@ article.retrato .callout[data-callout="topo"] {
   }
 }
 
+/* Na impressão (ou "Salvar como PDF") não há como clicar: os blocos recolhidos saem abertos.
+   As margens dos filhos ficam em zero por causa de `callouts.scss`; o espaço vem da grade. */
+@media print {
+  .callout.is-collapsed .callout-content {
+    display: grid;
+    gap: 0.5rem;
+    padding: 1.4rem 0 0.8rem;
+  }
+
+  .callout.is-collapsed .callout-content > * {
+    height: auto;
+    overflow: visible;
+  }
+
+  .callout .fold-callout-icon {
+    display: none;
+  }
+}
+
 /* Lista numerada solta na página vira etapas; a de dentro de callout não tem .el-ol e fica como está. */
 article.entrada .el-ol > ol {
   display: grid;

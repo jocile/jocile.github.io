@@ -1,6 +1,6 @@
 ---
 title: "📄 Currículo"
-description: "Instrutor de TI e desenvolvedor de sistemas. Docência desde 2018, projetos em React, Java e Python e formação em análise de dados."
+description: "Instrutor de TI e desenvolvedor de sistemas. Docência desde 2018, projetos em React, Java e Python e estudo de agentes de IA."
 aliases:
   - CV
   - Currículo
@@ -8,104 +8,152 @@ tags:
   - curriculo
   - carreira
   - tecnologia
+cssclasses:
+  - entrada
+  - retrato
 ---
 
-> [!abstract] Resumo profissional
-> Instrutor de TI e desenvolvedor de sistemas, bacharel em Ciência da Computação e com especialização em Redes e Segurança de Sistemas. Leciona informática, lógica e programação desde 2018, com 28 turmas no SENAC Ceará entre 2022 e 2026, e supervisionou turmas de estágio profissional em escolas estaduais. Desenvolve com React, Next.js, TypeScript, Java (Spring Boot), PHP (Laravel) e Python, e estuda análise de dados e agentes de IA.
-
-> [!info] Contato e links
-> [profjocile@gmail.com](mailto:profjocile@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jocileserra/) · [GitHub](https://github.com/jocile) · [Site](https://jocile.com)
+> [!topo] Jocilé, *instrutor de TI e desenvolvedor*
+> Ensino informática desde 2018 e crio aplicativos e agentes de IA.
 >
-> 🌐 [[curriculo-en|English version]]
+> **[Fale comigo](mailto:contato@jocile.com?subject=Contato%20pelo%20curr%C3%ADculo)**
+>
+> [LinkedIn](https://www.linkedin.com/in/jocileserra/) · [GitHub](https://github.com/jocile) · 🌐 [[curriculo-en|English version]]
+>
+> ![[avatar.jpeg|Foto do professor Jocilé|150]]
 
-## Experiência profissional
+## Quem sou
 
-### Instrutor de Informática e Desenvolvimento de Sistemas · SENAC Ceará
+Com ideias, sou um pouco arquiteto, jardineiro e bibliotecário: planejo, cultivo e organizo. [[professor_Jocile|Mais sobre mim]].
 
-*11/2022 – presente · meio período*
+## Habilidades pessoais
 
-- Ministrou [[turmas/index|28 turmas]], de cerca de 20 alunos cada, em 10 cursos: Programador de Sistemas, Programador Web, Assistente de TI, Programação em Python, Lógica de Programação, Excel, Segurança Digital, Web Designer, Editor de Projeto Visual Gráfico e Informática Básica.
-- Conduziu as aulas práticas em laboratório de informática, com metodologias ativas e tecnologias como Django, Flask, Node.js com Express, SQL, MySQL e Figma.
-- Ministrou três turmas de Excel, nos níveis básico e avançado.
-- Integrou ferramentas de inteligência artificial ao ensino.
+- **Didática:** 28 turmas em 10 cursos no Senac.
+- **Adaptação:** da informática básica ao código.
+- **Aprendizado constante:** de Java e React aos agentes de IA.
+- **Organização:** este site é o meu caderno aberto.
 
-### Instrutor de Informática · SENAC Ceará
+## Experiência
 
-*10/2021 – 12/2021 · temporário*
+**Agora:** leciono no Senac, desenvolvo o app de uma confeitaria e estudo para ser [[Engenheiro de Agentes de IA|engenheiro de agentes de IA]].
 
-- Ministrou aulas e atividades laboratoriais de informática, com hardware, Windows, Word, Excel e PowerPoint.
+| Período | Função | Onde |
+| --- | --- | --- |
+| **11/2022 até hoje** | Instrutor de Informática e Desenvolvimento de Sistemas | Senac Ceará |
+| 08/2019 a 08/2023 | Professor de Redes de Computadores | Centec, em escolas estaduais |
+| 10/2021 a 12/2021 | Instrutor de Informática | Senac Ceará (temporário) |
+| 03/2018 a 12/2018 | Professor de Redes de Computadores | Pronatec |
 
-### Professor EMI de Redes de Computadores · Centec (Centro de Ensino Tecnológico), em escolas estaduais profissionais (EEEP)
-
-*08/2019 – 08/2023 · meio período*
-
-- Lecionou nos cursos técnicos de Redes de Computadores, Informática e Desenvolvimento de Sistemas, em turmas de cerca de 50 alunos, lotado em escolas estaduais profissionais conforme a demanda, incluindo a EEEP Guimar Belchior Aguiar.
-- Ministrou disciplinas como Laboratório de Software, Análise e Programação, Sistemas Operacionais, Administração de Redes e Infraestrutura de Redes.
-- Supervisionou turmas de estágio profissional dos alunos do último ano, em empresas parceiras do governo do estado.
-
-### Professor de Redes de Computadores · Pronatec (Governo do Estado do Ceará), EEEP Juarez Távora
-
-*03/2018 – 12/2018 · temporário*
-
-- Lecionou no curso técnico: Meios de Comunicação de Dados, Montagem e Instalação de Sistemas Informáticos, Softwares de Aplicação, Resolução de Problemas, Restabelecimento e Otimização de uma Estação de Trabalho e TCC.
+> [!example]- O que fiz em cada lugar
+> **Senac Ceará, desde 11/2022** (meio período)
+>
+> - Ministrei [[turmas/index|28 turmas]], de cerca de 20 alunos cada, em 10 cursos: Programador de Sistemas, Programador Web, Assistente de TI, Programação em Python, Lógica de Programação, Excel, Segurança Digital, Web Designer, Editor de Projeto Visual Gráfico e Informática Básica.
+> - Conduzi as aulas práticas em laboratório de informática, com metodologias ativas e tecnologias como Django, Flask, Node.js com Express, SQL, MySQL e Figma.
+> - Ministrei três turmas de Excel, nos níveis básico e avançado.
+> - Integrei ferramentas de inteligência artificial ao ensino.
+>
+> **Centec, em escolas estaduais profissionais (EEEP), de 08/2019 a 08/2023** (meio período)
+>
+> - Lecionei nos cursos técnicos de Redes de Computadores, Informática e Desenvolvimento de Sistemas, em turmas de cerca de 50 alunos, lotado em escolas conforme a demanda, incluindo a EEEP Guimar Belchior Aguiar.
+> - Ministrei disciplinas como Laboratório de Software, Análise e Programação, Sistemas Operacionais, Administração de Redes e Infraestrutura de Redes.
+> - Supervisionei turmas de estágio profissional dos alunos do último ano, em empresas parceiras do governo do estado.
+>
+> **Senac Ceará, de 10/2021 a 12/2021** (temporário)
+>
+> - Ministrei aulas e atividades de laboratório de informática, com hardware, Windows, Word, Excel e PowerPoint.
+>
+> **Pronatec (Governo do Estado do Ceará), EEEP Juarez Távora, de 03/2018 a 12/2018** (temporário)
+>
+> - Lecionei no curso técnico: Meios de Comunicação de Dados, Montagem e Instalação de Sistemas Informáticos, Softwares de Aplicação, Resolução de Problemas, Restabelecimento e Otimização de uma Estação de Trabalho e TCC.
 
 ## Projetos
 
-### Jardim digital de notas
+| Projeto | O que faz | Feito com |
+| --- | --- | --- |
+| [[App para confeitaria\|App para confeitaria]] | Organiza encomendas, sinal e prazos | Flask, React, PostgreSQL |
+| [[cursos_senac_sobral\|Cursos do Senac Sobral]] | Reúne cursos e [[cursos_senac_sobral_psg\|bolsas]] | Python, Selenium |
+| [Maná das Ruas](https://jocile.com/mana-das-ruas/) | Divulga um grupo que apoia pessoas em situação de rua | Bootstrap |
+| [Estudos bíblicos](https://jocile.com/estudos-biblicos/) | Biblioteca de estudos, com busca | Next.js, TypeScript |
 
-[Site](https://jocile.github.io) · Projeto pessoal
+**Para as aulas:** [[Sistema bancario em Python|banco em Python]] e [[Cadastro de alunos em Java|cadastro em Java]]. [[projetos/index|Ver todos]].
 
-- Publicou notas de aulas e formações em um site Quartz v5, com build e deploy automatizados pelo GitHub Actions no GitHub Pages.
-- Reduziu o tempo de build ao pular a recompilação de plugins quando o cache é válido.
-- Reorganizou o SCSS do site de cerca de 13.000 para cerca de 1.600 linhas, em 32 seções.
-- Desenvolveu em Python um script que formata notas do Obsidian para publicação no Quartz.
+> [!example]- Detalhes dos projetos
+> **App para confeitaria** (em desenvolvimento, em piloto)
+>
+> - Escrevo as regras antes do código, com [[Spec Driven Development]], e cada critério de aceite tem um teste.
+>
+> **Cursos do Senac Sobral** ([código](https://github.com/jocile/cursos-senacce))
+>
+> - Desenvolvi scripts que consultam o site do Senac Ceará e exportam cursos, bolsas e vagas para Markdown e CSV.
+>
+> **Maná das Ruas** ([código](https://github.com/jocile/mana-das-ruas))
+>
+> - Montei o site do grupo, com serviços, galeria de ações e contato, para celular e computador.
+>
+> **Estudos bíblicos** ([código](https://github.com/jocile/estudos-biblicos))
+>
+> - Desenvolvi o site em Next.js e o publiquei no GitHub Pages.
+> - Corrigi falhas de deploy e de integração contínua (exportação estática, assetPrefix, trailingSlash e lockfile do pnpm) e migrei o projeto para o pnpm 11.
+>
+> **Este site, em Quartz v5**
+>
+> - Publiquei notas de aulas e formações com build e deploy automatizados pelo GitHub Actions no GitHub Pages.
+> - Reduzi o tempo de build ao pular a recompilação de plugins quando o cache é válido.
+> - Reorganizei o SCSS do site de cerca de 13.000 para cerca de 1.600 linhas, em 32 seções.
+> - Desenvolvi em Python um script que formata notas do Obsidian para publicação no Quartz.
+>
+> **DSCatalog** ([código](https://github.com/jocile/dscatalog))
+>
+> - Desenvolvi um catálogo de produtos com Spring Boot e React, no bootcamp da DevSuperior.
+>
+> **Projetos de aula**
+>
+> - Sistema bancário em Python: o mesmo problema em quatro versões, do código em sequência às classes.
+> - Cadastro de alunos em Java: programa de janela, com exercícios de Git tirados do próprio histórico.
+>
+> **Desafios da [[Formação React Developer]]** (DIO, 12/2025)
+>
+> - Desenvolvi cinco desafios de projeto com React, TypeScript e JavaScript, publicados no [GitHub](https://github.com/jocile).
 
-### Estudos bíblicos (Next.js)
+## Meu papel numa equipe Scrum
 
-[GitHub](https://github.com/jocile) · Projeto pessoal
+Nos meus projetos, sou o ***Product Owner***. Os ***Developers*** são agentes de IA que criei: [[agente-curador-de-conteudo|Jerônimo]], [[agente-revisor-de-projetos|Tomé]] e [[agente-desenvolvedor|Bento]].
 
-- Desenvolveu um site em Next.js para estudos bíblicos, publicado no GitHub Pages.
-- Corrigiu falhas de deploy e de integração contínua (exportação estática, assetPrefix, trailingSlash e lockfile do pnpm) e migrou o projeto para o pnpm 11.
+## Formação
 
-### Desafios de projeto, Formação React Developer
+- [[Especializacao em Redes e Seguranca|Especialização em Redes e Segurança de Sistemas]], UNINTA (2016 a 2022)
+- [[Ciencias da Computacao|Bacharelado em Ciência da Computação]], UVA (2007 a 2013)
+- [[Tecnico em Eletroeletronica|Técnico em Eletroeletrônica]], Centec (2006 a 2008)
 
-[GitHub](https://github.com/jocile) · DIO · 12/2025
-
-- Desenvolveu cinco desafios de projeto com React, TypeScript e JavaScript, publicados no GitHub.
-
-## Formação acadêmica
-
-- [[Especializacao em Redes e Seguranca|Especialização em Redes de Computadores e Segurança de Sistemas]], Faculdades INTA (2016 – 02/2022)
-- [[Ciencias da Computacao|Bacharelado em Ciência da Computação]], Universidade Estadual Vale do Acaraú (UVA) (2007 – 2013)
-- [[Tecnico em Eletroeletronica|Técnico em Eletroeletrônica]], Centec (2006 – 2008)
+> [!example]- Certificados e cursos
+> - Git e GitHub: Controle de Versão e Colaboração, Asimov Academy (07/2026)
+> - Dominando Automações com n8n, Asimov Academy (05/2026)
+> - [[Formação React Developer]], DIO (12/2025)
+> - [[Formacao em PHP Experience|PHP Experience]], DIO (09/2025)
+> - Introdução ao Excel e Power BI Dashboards com a Klabin, DIO (09/2025)
+> - [[Suzano Python Developer]], DIO (06/2025)
+> - [[Fundamentos de Python|Formação Python Fundamentals]], DIO (09/2024)
+> - Fundamentos de Business Intelligence (BI), DIO (09/2024)
+> - [[BootCamp React|Bootcamp React edição 3.0]] (160 h), DevSuperior (03/2024)
+> - [[BootCamp Spring|Bootcamp Spring edição 3.0]], DevSuperior (01/2024)
+> - AWS Academy Cloud Foundations, Amazon Web Services (04/2022)
+>
+> **Em andamento:** [[Engenheiro de Agentes de IA]]. **Pausado:** [[Analista de Dados]] (incluindo Power BI).
+>
+> Lista completa em [[Formacao/index|Minhas formações]].
 
 ## Habilidades técnicas
 
-- **Front-end:** HTML5, CSS3, Bootstrap, JavaScript, TypeScript, React, Next.js
-- **Back-end:** Python (Django, Flask), Java (Spring Boot, Spring Security, JPA/Hibernate), PHP (Laravel), Node.js (Express), APIs REST
-- **Bancos de dados:** SQL, MySQL
-- **Dados e automação:** Excel (tabelas dinâmicas, fórmulas, dashboards), Python, n8n, fundamentos de Business Intelligence e de Machine Learning
-- **IA:** engenharia de prompts, Microsoft Copilot Studio, agentes com CrewAI (introdução), Claude Code, GitHub Copilot
-- **Design:** Figma
-- **Ferramentas:** Git, GitHub, Docker, Linux, Maven, JUnit
-- **Metodologias:** Scrum, metodologias ágeis, TDD, metodologias ativas de aprendizagem
-- **Redes e segurança:** Administração de Redes, Cisco IT Essentials, Cisco Endpoint Security, CyberOps Associate (curso)
+**Programação:** JavaScript, TypeScript, React, Next.js, Python, Java, PHP, Node.js e SQL.
+**Ferramentas:** Claude Code, n8n, Excel, Git e Linux.
 
-> [!note] Em formação
-> [[Analista de Dados]] (incluindo Power BI) e [[Engenheiro de Agentes de IA]].
-
-## Certificados
-
-- Git e GitHub: Controle de Versão e Colaboração, Asimov Academy (07/2026)
-- Dominando Automações com n8n, Asimov Academy (05/2026)
-- [[Formação React Developer]], DIO (12/2025)
-- [[Formacao em PHP Experience|PHP Experience]], DIO (09/2025)
-- Introdução ao Excel e Power BI Dashboards com a Klabin, DIO (09/2025)
-- [[Suzano Python Developer]], DIO (06/2025)
-- [[Fundamentos de Python|Formação Python Fundamentals]], DIO (09/2024)
-- Fundamentos de Business Intelligence (BI), DIO (09/2024)
-- [[BootCamp React|Bootcamp React edição 3.0]] (160 h), DevSuperior (03/2024)
-- [[BootCamp Spring|Bootcamp Spring edição 3.0]], DevSuperior (01/2024)
-- AWS Academy Cloud Foundations, Amazon Web Services (04/2022)
-
-Lista completa em [[Formacao/index|Minhas formações]].
+> [!example]- Lista completa
+> - **Front-end:** HTML5, CSS3, Bootstrap, JavaScript, TypeScript, React, Next.js
+> - **Back-end:** Python (Django, Flask), Java (Spring Boot, Spring Security, JPA/Hibernate), PHP (Laravel), Node.js (Express), APIs REST
+> - **Bancos de dados:** SQL, MySQL
+> - **Dados e automação:** Excel (tabelas dinâmicas, fórmulas, dashboards), Python, n8n, fundamentos de Business Intelligence e de Machine Learning
+> - **IA:** engenharia de prompts, Microsoft Copilot Studio, agentes com CrewAI (introdução), Claude Code, GitHub Copilot
+> - **Design:** Figma
+> - **Ferramentas:** Git, GitHub, Docker, Linux, Maven, JUnit
+> - **Metodologias:** Scrum, metodologias ágeis, TDD, metodologias ativas de aprendizagem
+> - **Redes e segurança:** Administração de Redes, Cisco IT Essentials, Cisco Endpoint Security, CyberOps Associate (curso)
