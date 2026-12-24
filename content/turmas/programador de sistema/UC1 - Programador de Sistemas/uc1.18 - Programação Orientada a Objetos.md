@@ -21,4 +21,4 @@ aula: 18
 
 ![[solucao dos exercicios da uc1#Bicicletario]]
 
-⬅️ Aula anterior: [[uc1.17 - Exercicios com Manipulação de arquivos]] | ➡️ Próxima aula: [[uc1.18]]
+⬅️ Aula anterior: [[uc1.17 - Exercicios com Manipulação de arquivos]] | ➡️ Próxima aula: [[uc2.01 - Introducao a Banco de Dados e SGBD]]

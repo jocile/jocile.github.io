@@ -263,7 +263,7 @@ def carregar_contas(nome_arquivo):
 
 ## Pratique no Colab: o cadastro de contas
 
-Use o notebook da aula no Google Colab ([[Python com Colab]]). Os desafios estão na nota [[Desafio bancario criando contas]], e há mais sobre dicionários em [[Dicionarios - editar]]. Em grupos, comece pelo nível que preferir.
+Use o notebook da aula no Google Colab ([[Python com Colab]]). Os desafios estão na nota [[Desafio bancario criando contas]], e há mais sobre dicionários em [[Dicionarios|Dicionários em Python]]. Em grupos, comece pelo nível que preferir.
 
 > [!todo] Nível 1: completar a busca
 >

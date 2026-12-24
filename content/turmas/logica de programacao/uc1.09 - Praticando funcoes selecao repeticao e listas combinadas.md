@@ -126,7 +126,7 @@ Nos problemas aparecem dados de vários tipos. Para decidir como guardá-los, aj
 | Vários valores ligados por posição | listas paralelas | `nomes[i]` e `notas[i]` |
 | Um valor que não muda | constante | `PRECO_INGRESSO = 20.00` |
 
-Veja também [[Diagrama de estruturas de dados com Python-]] e [[Condicionais-em-python]]. Na aula 11, vamos conhecer o dicionário, que guarda os dados de **um item** juntos, em vez de em listas separadas.
+Veja também [[Diagrama de estruturas de dados com Python-]] e [[Condicionais com Python]]. Na aula 11, vamos conhecer o dicionário, que guarda os dados de **um item** juntos, em vez de em listas separadas.
 
 ## Qualidade do código
 

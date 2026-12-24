@@ -19,4 +19,4 @@ aula: 16
 
 ![[solucao dos exercicios da uc1#Desafio total de compras]]
 
-⬅️ Aula anterior: [[uc1.15 - Prática de desenvolvimento de sistema]] | ➡️ Próxima aula: [[uc1.18 - Programação Orientada a Objetos]]
+⬅️ Aula anterior: [[uc1.15 - Prática de desenvolvimento de sistema]] | ➡️ Próxima aula: [[uc1.17 - Exercicios com Manipulação de arquivos]]
