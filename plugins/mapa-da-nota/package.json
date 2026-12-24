@@ -1,0 +1,39 @@
+{
+  "name": "mapa-da-nota",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mapa da nota em tela grande, com posições fixas no estilo do TheBrain",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "import": "./index.js"
+    },
+    "./components": {
+      "import": "./componentes.js"
+    }
+  },
+  "quartz": {
+    "name": "mapa-da-nota",
+    "displayName": "Mapa da nota",
+    "category": [
+      "component"
+    ],
+    "quartzVersion": ">=5.1.0",
+    "components": {
+      "MapaDaNota": {
+        "displayName": "Mapa da nota",
+        "description": "Botão no gráfico que abre o mapa da nota em tela grande",
+        "defaultPosition": "right",
+        "defaultPriority": 11
+      }
+    },
+    "capabilities": {
+      "requires": {
+        "globals": [
+          "fetchData"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,330 @@
+/* A raiz não ocupa espaço na coluna: o botão vai para o quadro do gráfico (mapa.cliente.js). */
+.mapa-da-nota {
+  display: contents;
+}
+
+.mapa-abrir {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  color: var(--dark);
+  background: none;
+  border: none;
+  border-radius: 4px;
+  opacity: 0.6;
+  cursor: pointer;
+}
+.mapa-abrir[hidden] {
+  display: none;
+}
+.mapa-abrir:hover,
+.mapa-abrir:focus-visible {
+  background: var(--lightgray);
+  opacity: 1;
+}
+.graph-outer > .mapa-abrir {
+  position: absolute;
+  top: 0;
+  right: 32px;
+  margin: 0.2rem;
+}
+
+.mapa-janela {
+  box-sizing: border-box;
+  width: 92vw;
+  max-width: 1500px;
+  height: 88vh;
+  max-height: none;
+  padding: 0;
+  overflow: hidden;
+  color: var(--darkgray);
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 12px;
+}
+.mapa-janela[open] {
+  display: flex;
+  flex-direction: column;
+}
+.mapa-janela::backdrop {
+  background: rgb(0 0 0 / 55%);
+}
+
+.mapa-topo {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid var(--lightgray);
+}
+.mapa-topo h2 {
+  flex: 1;
+  margin: 0;
+  font-size: 1.05rem;
+}
+.mapa-topo button {
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: center;
+  min-width: 36px;
+  min-height: 36px;
+  padding: 0 0.6rem;
+  justify-content: center;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--dark);
+  background: none;
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.mapa-topo button:hover:not(:disabled) {
+  border-color: var(--secondary);
+}
+.mapa-topo button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.mapa-palco {
+  position: relative;
+  display: grid;
+  flex: 1;
+  grid-template:
+    "acima acima acima" fit-content(30%)
+    "esquerda centro direita" minmax(0, 1fr)
+    "abaixo abaixo abaixo" fit-content(30%)
+    / minmax(0, 1fr) minmax(280px, 1.1fr) minmax(0, 1fr);
+  gap: 1.6rem 3.5rem;
+  min-height: 0;
+  padding: 1rem 1.5rem;
+}
+.mapa-linhas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+.mapa-linhas path {
+  fill: none;
+  stroke: var(--gray);
+  stroke-width: 1.2;
+  opacity: 0.45;
+}
+.mapa-linhas path[data-zona="direita"] {
+  stroke-dasharray: 3 4;
+  opacity: 0.3;
+}
+.mapa-linhas path[data-destaque] {
+  stroke: var(--secondary);
+  stroke-width: 2.2;
+  opacity: 1;
+}
+
+.mapa-zona {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.mapa-zona[hidden] {
+  display: none;
+}
+.mapa-zona h3 {
+  flex: none;
+  margin: 0 0 0.4rem;
+  font-family: var(--bodyFont);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--gray);
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.mapa-zona ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  justify-content: center;
+  min-height: 0;
+  padding: 5px;
+  margin: 0;
+  overflow-y: auto;
+  list-style: none;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gray) transparent;
+}
+.mapa-zona li {
+  margin: 0;
+}
+.mapa-zona[data-zona="acima"] {
+  grid-area: acima;
+  justify-content: flex-end;
+}
+.mapa-zona[data-zona="abaixo"] {
+  grid-area: abaixo;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+}
+.mapa-zona[data-zona="abaixo"] h3 {
+  margin: 0.4rem 0 0;
+}
+.mapa-zona[data-zona="esquerda"] {
+  grid-area: esquerda;
+  justify-content: center;
+}
+.mapa-zona[data-zona="direita"] {
+  grid-area: direita;
+  justify-content: center;
+}
+.mapa-zona[data-zona="esquerda"] ul,
+.mapa-zona[data-zona="direita"] ul {
+  flex-flow: column nowrap;
+  justify-content: flex-start;
+}
+.mapa-zona[data-zona="esquerda"] li {
+  align-self: flex-end;
+}
+.mapa-zona[data-zona="esquerda"] h3 {
+  text-align: right;
+}
+.mapa-zona[data-zona="direita"] h3 {
+  text-align: left;
+}
+.mapa-zona[data-zona="direita"] li {
+  align-self: flex-start;
+}
+
+.mapa-zona a {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  max-width: 260px;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--dark);
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 10px;
+}
+.mapa-zona a:hover,
+.mapa-zona a:focus-visible {
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+.mapa-zona a small {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--secondary);
+}
+.mapa-zona[data-zona="direita"] a {
+  font-size: 0.82rem;
+  font-weight: 400;
+}
+
+/* Porta: a nota leva a outras. */
+.mapa-zona a i {
+  position: absolute;
+  bottom: -4px;
+  left: calc(50% - 3px);
+  width: 6px;
+  height: 6px;
+  background: var(--gray);
+  border-radius: 50%;
+}
+
+.mapa-centro {
+  position: relative;
+  grid-area: centro;
+  align-self: center;
+  max-height: 100%;
+  padding: 1rem 1.2rem;
+  overflow-y: auto;
+  text-align: center;
+  color: var(--light);
+  background: var(--secondary);
+  border-radius: 14px;
+}
+.mapa-centro h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: inherit;
+  outline: none;
+}
+.mapa-centro p {
+  margin: 0.5rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  color: inherit;
+}
+.mapa-centro a {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  margin-top: 0.8rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--secondary);
+  background: var(--light);
+  border-radius: 8px;
+}
+.mapa-centro a:hover {
+  color: var(--dark);
+}
+.mapa-centro a:focus-visible {
+  outline: 2px solid var(--light);
+  outline-offset: 2px;
+}
+
+/* Telas estreitas: uma coluna que rola, sem linhas. A legenda diz a direção. */
+@media (max-width: 800px) {
+  .mapa-janela {
+    width: 100vw;
+    max-width: 100vw;
+    height: 100dvh;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+  }
+  .mapa-palco {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    overflow-y: auto;
+  }
+  .mapa-linhas {
+    display: none;
+  }
+  .mapa-zona,
+  .mapa-centro {
+    flex: none;
+    align-self: stretch;
+    max-height: none;
+  }
+  .mapa-palco .mapa-zona ul {
+    flex-flow: row wrap;
+    justify-content: center;
+    overflow: visible;
+  }
+  .mapa-zona[data-zona="abaixo"] {
+    flex-direction: column;
+  }
+  .mapa-zona[data-zona="abaixo"] h3 {
+    margin: 0 0 0.4rem;
+  }
+  .mapa-palco .mapa-zona h3 {
+    text-align: center;
+  }
+  .mapa-zona a {
+    max-width: 100%;
+    padding: 0.55rem 0.9rem;
+  }
+}

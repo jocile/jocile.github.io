@@ -160,6 +160,15 @@ plugins:
     layout:
       position: right
       priority: 10
+  # Plugin local, em plugins/mapa-da-nota. Não use `quartz plugin add` nem
+  # `plugin install --from-config` com ele: os dois gravam no quartz.lock.json o caminho
+  # absoluto desta máquina, que não existe no GitHub Actions, e o deploy falha.
+  # Sem entrada no lockfile, o próprio build cria o vínculo.
+  - source: "./plugins/mapa-da-nota"
+    enabled: true
+    layout:
+      position: right
+      priority: 11
   - source: "@quartz-community/search"
     enabled: true
     layout:
