@@ -1,35 +1,53 @@
 ---
-title: ℹ️ Sobre
-description: Sobre este site
+title: ℹ️ Sobre este site
+description: "O que há no site do professor Jocilé, como se orientar por ele e como as notas são escritas, revisadas e publicadas."
 ---
 
-## Sobre este site
+> [!abstract] Um jardim digital
+> Este é o caderno aberto do [[professor_Jocile|professor Jocilé]], com aulas, notas e projetos. Num blog, os textos saem prontos. Aqui, eu corrijo e amplio as notas com o tempo, e a data no topo mostra a última mudança.
 
-Alguns dizem que existem três tipos diferentes de anotadores: o arquiteto, o jardineiro, e o bibliotecário. Em poucas palavras, arquitetos gostam de planejar, jardineiros gostam de cultivar e bibliotecários gostam de colecionar. Eu gosto de um pouquinho de cada.
+## O que você encontra
 
-## Organização
+| Parte do site | O que tem |
+| --- | --- |
+| [[turmas/index\|🧑‍💼 Turmas]] | Aulas de cada curso, com exercícios |
+| [[notas/index\|📄 Notas]] | Programação, [[notas/Inteligencia Artificial/index\|inteligência artificial]], [[notas/Arquitetura-de-Sistemas/index\|arquitetura de sistemas]] e [[notas/Web designer/index\|web design]] |
+| [[projetos/index\|💻 Projetos]] | Código em Python, Java, React, PHP e outros |
+| [[servicos/index\|💼 Serviços]] | Aplicativos e agentes de IA sob medida |
+| [[Formacao/index\|🎓 Formação]] | Cursos que fiz e que faço, com o progresso |
+| [[teologia/index\|📖 Teologia]] | Estudos bíblicos, como [[teologia/Escatologia/index\|Escatologia]], [[teologia/Cristologia/index\|Cristologia]] e [[teologia/Novo Testamento/index\|Novo Testamento]] |
+| [[vagas/index\|📌 Vagas]] | Onde procurar trabalho em tecnologia |
 
-A organização do cofre é baseada em domínios temáticos, utilizando uma hierarquia de pastas bem definida para separar os contextos de trabalho, ensino e estudo:
+A teoria fica em Notas, e as aulas apontam para ela.
 
-- [[Formacao/index|Formação]]: Notas sobre aprendizado técnico, cursos realizados e trilhas de conhecimento.
-- [[notas/index|Notas]]: Documentação detalhada sobre áreas técnicas (ex: [[notas/Arquitetura-de-Sistemas/index|Arquitetura de Sistemas]] , [[notas/Inteligencia Artificial/index|Inteligência Artificial]], [[notas/Web Designer/index|Web Design]]).
-- [[Projetos/index|Projetos]]: Documentação de projetos práticos, códigos-fonte e reflexões sobre o ciclo de vida de desenvolvimento de software.
-- [[ Turmas/index|Turmas]]: Gestão administrativa e pedagógica de cursos ou turmas (cronogramas e materiais de apoio).
-- [[Teologia/index|Teologia]]: Extenso repositório de estudos bíblicos e teológicos (ex: [[teologia/Escatologia/index|Escatologia]] [[teologia/Cristologia/index|Cristologia]], [[teologia/Novo Testamento/index|Novo Testamento]]).
+## Como se orientar
 
-## Ferramentas utilizadas
+- **Pesquisar** procura em todo o site.
+- **Abrir mapa da nota** desenha as notas ligadas à que você está lendo.
+- **[Tópicos](/tags/)** separa tudo por assunto.
 
-- As notas são escritas em [[markdown]];
-- Organizadas com [[Obsidian]] e seus poderosos [[Plugins do Obsidian|plugins]] (como Dataview e Excalidraw);
-- O conteúdo é enriquecido por [[agentes de ia]] como [[Notebooklm]], [Copilot](https://www.obsidiancopilot.com/en), [Gemini](https://github.com/allenhutchison/obsidian-gemini), e localmente com [[Ollama local|ollama]];
-- O código fonte é salvo no [Github](https://github.com/jocile/jocile.github.io) e publicado com o [GitHub Pages](https://docs.github.com/pt/pages), usando como modelo o [Quartz 5](https://quartz.jzhao.xyz/);
-- Recomendações ou problemas podem ser relatados em [ nossa página de discussões no GitHub](https://github.com/jocile/jocile.github.io/discussions) . Sinta-se à vontade para explorar e contribuir com este espaço.
+## Como uma nota chega até aqui
 
-## [[/tags/|Tópicos]]
+Escrevo no [[Obsidian]]. Agentes de IA, como o [[agente-curador-de-conteudo|Jerônimo]], ajudam na revisão, e só vai ao ar o que eu aprovo.
 
-- **[[projetos/index|Desenvolvimento de Software]]:** (React, Java, Python, PHP, Arquitetura de Sistemas, Engenharia de Software)
-- **Inteligência Artificial:** (Engenharia de Agentes, LLMs, Machine Learning, Automação de Processos)
-- **Teologia e Estudos Bíblicos:** (Cristologia, Escatologia, Bibliologia, História dos Hebreus, Novo Testamento)
-- **Educação:** (Gestão de turmas, cronogramas de ensino, lógica de programação)
-- **Design:** (UI/UX, Web Design, HTML/CSS)
-- **Análise de Dados:** (Excel, Power BI, Ciência de Dados)
+```mermaid
+flowchart LR
+    accTitle: Caminho de uma nota até o site
+    accDescr: Escrevo a nota no Obsidian, agentes de IA ajudam a revisar e eu decido. Se aprovo, o GitHub publica no site. Se não aprovo, a nota volta para a escrita.
+    A["Escrevo no<br>Obsidian"] --> B["Agentes de IA<br>ajudam a revisar"]
+    B --> C{"Eu<br>aprovo?"}
+    C -->|Sim| D["O GitHub<br>publica"]
+    C -->|Não| A
+```
+
+> [!info]- Ferramentas que uso
+> - **Escrita:** [[markdown|Markdown]] no Obsidian, com [[Plugins do Obsidian|plugins]] como Dataview e Excalidraw
+> - **IA:** [[ClaudeCode|Claude Code]], os [[agentes-de-ia-sob-medida|agentes que criei]], [[Notebooklm|NotebookLM]] e [[Ollama local|Ollama]], que roda no meu computador
+> - **Publicação:** [código no GitHub](https://github.com/jocile/jocile.github.io), [Quartz 5](https://quartz.jzhao.xyz/) e [GitHub Pages](https://docs.github.com/pt/pages)
+
+> [!quote]- Arquiteto, jardineiro ou bibliotecário?
+> Alguns dizem que existem três tipos de anotadores. Arquitetos gostam de planejar, jardineiros gostam de cultivar e bibliotecários gostam de colecionar. Eu gosto de um pouquinho de cada.
+
+## Encontrou um erro?
+
+Conte nas [discussões do GitHub](https://github.com/jocile/jocile.github.io/discussions) ou por [e-mail](mailto:contato@jocile.com). Sugestões também são bem-vindas.
