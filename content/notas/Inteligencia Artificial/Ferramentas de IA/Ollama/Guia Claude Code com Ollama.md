@@ -95,7 +95,7 @@ Depois, abra o arquivo no navegador para ver o resultado.
 
 ## 6. Limitações Reais e Estratégias Híbridas
 
-Seja pragmático. Embora os modelos locais de 2026 sejam impressionantes, a **Edit Accuracy** (precisão de edição) ainda varia. O Claude Sonnet 4 (nuvem) mantém ~98% de acerto em refatorações complexas multi-arquivos, enquanto os melhores locais (Gemma 4/Qwen3) oscilam entre 70% e 80%.
+Seja pragmático. Os modelos locais melhoraram muito, mas ainda costumam errar mais que os da nuvem quando a mudança envolve vários arquivos. Confira cada edição e rode os testes antes de aceitar.
 
 ### Estratégia Estratégica:
 
