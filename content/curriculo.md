@@ -24,23 +24,39 @@ cssclasses:
 
 ## Quem sou
 
-Com ideias, sou um pouco arquiteto, jardineiro e bibliotecário: planejo, cultivo e organizo. [[professor_Jocile|Mais sobre mim]].
+Cuido de ideias como arquiteto, jardineiro e bibliotecário. [[professor_Jocile|Mais sobre mim]].
 
 ## Habilidades pessoais
 
-- **Didática:** 28 turmas em 10 cursos no Senac.
-- **Adaptação:** da informática básica ao código.
-- **Aprendizado constante:** de Java e React aos agentes de IA.
-- **Organização:** este site é o meu caderno aberto.
+- **Didática:** 28 turmas em 10 cursos, da informática básica ao código.
+- **Pensamento analítico:** transformo pedidos em regras escritas e testadas.
+- **Foco no usuário:** meu app parte da rotina de uma confeiteira.
+- **Liderança:** supervisionei estágios e coordeno agentes de IA.
+- **Aprendizado contínuo:** de Java e React a agentes de IA.
+
+> [!example]- Cursos que reforçam cada uma
+> **Já concluí, na DIO**
+>
+> - **Pensamento analítico:** Pensamento Computacional
+> - **Foco no usuário:** Modelagem de Negócios
+> - **Liderança:** Liderança de Negócios com Cultura Ágil e Projetos ágeis com SCRUM
+>
+> **Para reforçar**
+>
+> - **Didática:** [Linguagem Simples](https://www.escolavirtual.gov.br/cursos/primeiros-passos-para-uso-de-linguagem-simples), Enap
+> - **Pensamento analítico:** [[Analista de Dados]], Asimov Academy
+> - **Foco no usuário:** [[Formacao em UI UX Designer|UX Designer]], DIO
+> - **Liderança:** [Product Owner Learning Path](https://www.scrum.org/pathway/product-owner-learning-path), Scrum.org
+> - **Aprendizado contínuo:** [[Engenheiro de Agentes de IA]], Asimov Academy (em andamento)
 
 ## Experiência
 
-**Agora:** leciono no Senac, desenvolvo o app de uma confeitaria e estudo para ser [[Engenheiro de Agentes de IA|engenheiro de agentes de IA]].
+**Agora:** leciono no Senac, desenvolvo um app e estudo para ser [[Engenheiro de Agentes de IA|engenheiro de agentes de IA]].
 
 | Período | Função | Onde |
 | --- | --- | --- |
 | **11/2022 até hoje** | Instrutor de Informática e Desenvolvimento de Sistemas | Senac Ceará |
-| 08/2019 a 08/2023 | Professor de Redes de Computadores | Centec, em escolas estaduais |
+| 08/2019 a 08/2023 | Professor de Redes de Computadores | Centec, escolas estaduais |
 | 10/2021 a 12/2021 | Instrutor de Informática | Senac Ceará (temporário) |
 | 03/2018 a 12/2018 | Professor de Redes de Computadores | Pronatec |
 
@@ -72,10 +88,10 @@ Com ideias, sou um pouco arquiteto, jardineiro e bibliotecário: planejo, cultiv
 | --- | --- | --- |
 | [[App para confeitaria\|App para confeitaria]] | Organiza encomendas, sinal e prazos | Flask, React, PostgreSQL |
 | [[cursos_senac_sobral\|Cursos do Senac Sobral]] | Reúne cursos e [[cursos_senac_sobral_psg\|bolsas]] | Python, Selenium |
-| [Maná das Ruas](https://jocile.com/mana-das-ruas/) | Divulga um grupo que apoia pessoas em situação de rua | Bootstrap |
+| [Maná das Ruas](https://jocile.com/mana-das-ruas/) | Divulga o apoio a pessoas em situação de rua | Bootstrap |
 | [Estudos bíblicos](https://jocile.com/estudos-biblicos/) | Biblioteca de estudos, com busca | Next.js, TypeScript |
 
-**Para as aulas:** [[Sistema bancario em Python|banco em Python]] e [[Cadastro de alunos em Java|cadastro em Java]]. [[projetos/index|Ver todos]].
+[[projetos/index|Ver todos]].
 
 > [!example]- Detalhes dos projetos
 > **App para confeitaria** (em desenvolvimento, em piloto)
@@ -108,8 +124,8 @@ Com ideias, sou um pouco arquiteto, jardineiro e bibliotecário: planejo, cultiv
 >
 > **Projetos de aula**
 >
-> - Sistema bancário em Python: o mesmo problema em quatro versões, do código em sequência às classes.
-> - Cadastro de alunos em Java: programa de janela, com exercícios de Git tirados do próprio histórico.
+> - [[Sistema bancario em Python|Sistema bancário em Python]]: o mesmo problema em quatro versões, do código em sequência às classes.
+> - [[Cadastro de alunos em Java]]: programa de janela, com exercícios de Git tirados do próprio histórico.
 >
 > **Desafios da [[Formação React Developer]]** (DIO, 12/2025)
 >
@@ -117,7 +133,7 @@ Com ideias, sou um pouco arquiteto, jardineiro e bibliotecário: planejo, cultiv
 
 ## Meu papel numa equipe Scrum
 
-Nos meus projetos, sou o ***Product Owner***. Os ***Developers*** são agentes de IA que criei: [[agente-curador-de-conteudo|Jerônimo]], [[agente-revisor-de-projetos|Tomé]] e [[agente-desenvolvedor|Bento]].
+Sou o ***Product Owner***, e os ***Developers*** são agentes de IA que criei: [[agente-curador-de-conteudo|Jerônimo]], [[agente-revisor-de-projetos|Tomé]] e [[agente-desenvolvedor|Bento]].
 
 ## Formação
 
