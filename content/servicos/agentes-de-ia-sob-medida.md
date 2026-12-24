@@ -13,7 +13,7 @@ cssclasses:
 ---
 
 > [!topo] Um agente para a tarefa *que você repete toda semana*
-> Eu crio **agentes de IA personalizados**. O agente faz a parte demorada, mostra o resultado e espera a sua decisão no que importa.
+> Crio **agentes de IA personalizados**. O agente faz a parte demorada, mostra o resultado e espera a sua decisão no que importa.
 >
 > **[Conte a sua tarefa](mailto:contato@jocile.com?subject=Agente%20de%20IA%20sob%20medida&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AA%20tarefa%20que%20eu%20repito%20%C3%A9%3A%0D%0AQuanto%20tempo%20ela%20leva%3A%0D%0ACom%20que%20frequ%C3%AAncia%20eu%20fa%C3%A7o%3A%0D%0AOs%20programas%20que%20uso%20nela%3A%0D%0A)**
 
@@ -21,9 +21,11 @@ cssclasses:
 
 | Agente | O que faz | O que continua comigo |
 | --- | --- | --- |
-| [[agente-curador-de-conteudo\|🗂️ Curador de conteúdo]] | Organiza as notas antigas deste site | Aprovo cada texto |
-| [[agente-revisor-de-projetos\|🔎 Revisor de projetos]] | Testa os meus projetos do GitHub | Decido o destino de cada um |
-| [[agente-desenvolvedor\|👨‍💻 Desenvolvedor]] | Programa o app de uma confeitaria | Defino as regras e aprovo o código |
+| [[agente-curador-de-conteudo\|🗂️ Jerônimo]] | **Editor de conteúdo digital:** organiza as notas deste site | Aprovo cada texto |
+| [[agente-revisor-de-projetos\|🔎 Tomé]] | **Analista de QA:** testa meus projetos do GitHub | Decido o destino de cada um |
+| [[agente-desenvolvedor\|👨‍💻 Bento]] | **Desenvolvedor full stack:** programa o app de uma confeitaria | Defino as regras e aprovo o código |
+
+Numa equipe Scrum, sou o ***Product Owner***, e os três são ***Developers***.
 
 ## O que posso criar para você
 
@@ -33,7 +35,7 @@ cssclasses:
 | 🔗 Automação entre aplicativos | Lê o formulário, preenche a planilha e avisa por e-mail | n8n |
 | 💬 Assistente pessoal | Lembra tarefas e responde no seu canal de mensagens | OpenClaw |
 
-Para trabalhos maiores, monto uma **equipe de agentes**: um pesquisa, outro escreve, outro confere.
+Para trabalhos maiores, monto uma **equipe**: um agente pesquisa, outro escreve, outro confere.
 
 > [!note]- Ainda em estudo
 > Atendimento profissional no WhatsApp, busca em grandes bases de documentos (**RAG**) e agentes programados com LangChain, Agno ou CrewAI ainda estão na minha formação. Se o seu caso pedir um deles, eu digo logo na primeira conversa.

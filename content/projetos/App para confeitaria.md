@@ -74,7 +74,7 @@ Cada critério de aceite tem um teste com o seu número, e o CI **falha se algum
 > [!note]- Desenvolvimento assistido por IA
 > O código é escrito com o **Claude Code**, o assistente de programação da Anthropic, trabalhando a partir da especificação: as regras numeradas, os critérios de aceite e o contrato OpenAPI. A IA acelera a escrita, a revisão e os testes, e a especificação mais o CI garantem que nada chega ao app sem cumprir uma regra aprovada e passar nos testes.
 >
-> Veja o [[agente-desenvolvedor|agente que programa este app]].
+> Veja o [[agente-desenvolvedor|Bento, o agente que programa este app]].
 
 ## Arquitetura
 
