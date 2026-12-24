@@ -1,258 +1,161 @@
 ---
-title: ClaudeCode
-description: "agente que pode executar tarefas complexas de programação e automação de ponta a ponta"
-tags: 
+title: Claude Code
+description: "Como uso o Claude Code para programar e cuidar deste site: primeiros passos, recursos principais e cuidados."
+tags:
   - Inteligencia-artificial/Ferramentas
 ---
-# Claude Code Guia Avançado: Dominando Agentes Multiplicadores
 
-> [!summary] O Claude Code não é apenas mais um chatbot de perguntas e respostas, criado pela Anthropic, ele é uma aplicação que roda dentro do seu terminal, permitindo que a IA controle o seu computador, execute comandos, analise arquivos, rode testes e até tire prints da tela. É, essencialmente, um agente que pode executar tarefas complexas de programação e automação de ponta a ponta.
+> [!abstract] O agente que programa comigo
+> O Claude Code, da Anthropic, lê os arquivos de um projeto, escreve código e roda comandos, sempre dentro do que autorizo.
 
-> [!tip] Aprenda a transformar o Claude Code de uma ferramenta útil para um **multiplicador de produtividade** usando Model Context Protocol (MCP), Skills personalizadas e Sub-agentes em paralelo.
+## Comece por aqui
 
-## Visão Geral Avançada
+1. Instale pelo PowerShell:
 
-O Claude Code vai muito além da programação tradicional. Ao combinar **MCPs** ([[Model Context Protocol|Model Context Protocol]]), **[[Skills]] customizadas** e **Sub-agentes**, você cria uma infraestrutura de [[agentes de ia]] que pode:
-- Conectar-se a ferramentas externas sem limites
-- Especializar-se em tarefas específicas com prompts reutilizáveis
-- Executar múltiplos projetos simultaneamente em paralelo
+   ```powershell
+   irm https://claude.ai/install.ps1 | iex
+   ```
 
-## Antes de Começar (Pré-requisitos Avançados)
+2. Na pasta do projeto, abra o Claude:
 
-- Ter uma assinatura paga do Claude (Pro ou superior) ou uma conta no [Claude Console](https://platform.claude.com/). O plano gratuito não inclui o Claude Code
-- Conhecimento intermediário do Claude Code básico
-- Familiaridade com terminal e estrutura de projetos
-- Acesso a ferramentas externas que deseja integrar (Google Drive, Notion, Figma, etc.)
+   ```powershell
+   cd meu-projeto
+   claude
+   ```
 
-## Parte 1: Model Context Protocol (MCP) - Expandindo o Universo da IA
+3. Peça algo que só lê arquivos:
 
-### O que é MCP?
+   ```text
+   Explique este projeto para um aluno iniciante.
+   ```
 
-O **[[Model Context Protocol]]** permite conectar o Claude Code a qualquer ferramenta externa. Enquanto o Claude básico opera no terminal do seu computador, os MCPs expandem seus "olhos e mãos" para ferramentas nativas de outras plataformas:
-- 📧 Gmail/Google Calendar
-- 🎨 Figma (design)
-- ✍️ Notion (documentação)
-- ☁️ Google Drive/OneDrive
-- 🔗 Microsoft Teams/Office 365
+> [!warning] Precisa de conta paga
+> O plano gratuito não inclui o Claude Code. Sem assinatura, dá para testar com [[Guia Claude Code com Ollama|modelos locais]].
 
->[!important] Sem MCPs, o Claude Code trabalha com os seus arquivos, o terminal e a web. Com MCPs ativos, ele vira um agente autônomo capaz de acessar e modificar seus dados em plataformas externas.
+## Como eu uso
 
-### Como Configurar um MCP (Passo a Passo)
-
-#### Passo 1: Obter o endereço do servidor MCP
-
-Copie o endereço (URL) que a ferramenta informa na documentação dela.
-
-**Exemplos práticos:**
-- **Figma:** Conecte-se para ler/arquivar designs com prompts como *"Me mostre as capas dos projetos anteriores"*
-- **Google Drive:** Acesse documentos e planilhas diretamente no código do agente
-- **Notion/Bases:** Crie ou edite páginas/documents sem sair do terminal
-
-#### Passo 2: Instalar o MCP no terminal
-
-Este exemplo conecta o Notion:
-
-```bash
-claude mcp add --transport http notion https://mcp.notion.com/mcp
-claude mcp list
-```
-
-O segundo comando mostra se a conexão funcionou. Se aparecer `Needs authentication`, abra o Claude Code, digite `/mcp` e faça o login.
-
-#### Passo 3: Usar o MCP no Projeto Real
-
-Com o MCP conectado, basta pedir em português. Use `@` para apontar um arquivo ou uma pasta:
-
-```text
-Analise os dados da pasta @DT7 e crie uma página no Notion com o resumo das vendas.
-```
-
-**Fluxo recomendado:**
-1. **Modo Planejamento:** Digitar `/plan` ou apertar `Shift+Tab`, e pedir para o Claude criar o plano + usar MCP de desenho (Sketchpad)
-2. **Revisão humana:** Aprovar o design antes da implementação final
-3. **Execução:** Apertar `Shift+Tab` até o modo `acceptEdits`, que aceita as edições de arquivos sem perguntar a cada uma
-
-## Parte 2: Skills - Especialização do Agente
-
-### O que são Skills?
-
-**Skills** são arquivos Markdown personalizados que funcionam como "plugins" de comportamento para o Claude Code. Eles contêm prompts especializados e instruções reutilizáveis que carregam apenas quando necessário para a tarefa específica.
-
->[!info] **Analogia:** Pense em Skills como specializações profissionais - um médico tem skills diferentes de um advogado, assim você pode fazer seu agente se comportar como especialista front-end ou designer UI/UX.
-
-### Estrutura de Arquivo Skill Recomendada
-
-```markdown
----
-name: frontend-design-expert
-description: Cria interfaces modernas e responsivas. Use ao criar ou revisar dashboards, layouts e telas.
----
-
-# Frontend Design Expert
-
-## Instruções
-
-- Priorizar designs com animações sutis e micro-interações
-- Usar a paleta de cores do design system fornecido
-- Criar primeiro o layout do celular (mobile-first)
-- Organizar os filtros por categoria
-
-## Regras de ouro
-
-1. Revisar o design system antes de criar componentes
-2. Priorizar acessibilidade e usabilidade sobre estética
-3. Explicar as decisões de design importantes
-4. Sugerir variações quando houver mais de uma boa solução
-```
-
-A `description` é o campo mais importante: é por ela que o Claude decide quando usar a skill. Para chamar a skill direto, digite `/` e o nome dela.
-
-### Onde Salvar Skills?
-
-Dois locais principais:
-1. **`~/.claude/skills/<nome>/SKILL.md`** - Valem para todos os seus projetos
-2. **`.claude/skills/<nome>/SKILL.md`** - Valem só para o projeto (recomendado para experimentação)
-
-```bash
-mkdir -p .claude/skills/frontend-design-expert
-nano .claude/skills/frontend-design-expert/SKILL.md
-```
-
-Para ver as skills disponíveis, digite `/skills` no Claude Code.
-
-## Parte 3: Sub-Agentes - Multiplicando a Produtividade
-
-### O que são Sub-Agents?
-
-**Sub-agentes** permitem que o Claude Code instancie múltiplas versões de si mesmo para trabalhar **em paralelo**. Em vez de uma única IA fazendo tudo sequencialmente, você pode ter 3-10 agentes trabalhando simultaneamente em diferentes tarefas relacionadas.
-
->[!important] O que antes levava horas (ou semanas) hoje roda em minutos com paralelismo massivo - como se contratasse um time inteiro dentro do terminal.
-
-### Por que usar Sub-Agents?
-
-| Cenário | Sem Sub-agentes | Com 3x Sub-agentes |
-|---------|-----------------|-------------------|
-| Criar dashboard | ~4 horas sequenciais | ~15 min em paralelo |
-| Revisão de código complexo | Review iterativo lento | Análise simultânea por especialistas |
-| Brainstorming criativo | Ideias lineares limitadas | 3+ direções exploradas ao mesmo tempo |
-
-### Passo a Passo para Criar Sub-Agentes Paralelos
-
-#### Passo 1: Preparar o Contexto Base Comum
-
-Crie um arquivo de contexto compartilhado que todos os sub-agentes receberão:
-
-```markdown
-# Dashboard Design Challenge - Briefing Common
-
-**Objetivo:** 
-
-Criar variações inovadoras do dashboard de vendas baseado no design system fornecido.
-
-**Requisitos obrigatórios para TODOS os agentes:**
-
-- Respeitar estritamente o sistema de cores e tipografia definido
-- Manter consistência com os dados da DT7 (pasta anexada)
-- Focar em UI única, não funcional diferente dos outros
-
-**Critérios de sucesso:**
-
-1. Originalidade visual > familiaridade
-2. Clareza hierárquica entre métricas principais/secundárias  
-3. Navegação intuitiva e descoberta natural da informação
-4. Design que transcende templates genéricos comuns
-```
-
-#### Passo 2: Instalar Skill de Frontend (Pré-requisito)
-
-Salve a skill da Parte 2 em `.claude/skills/`. Os sub-agentes também podem usar as skills do projeto.
-
-#### Passo 3: Iniciar Sub-Agents em Paralelo (Exemplo Prático)
-
-**Prompt completo:**
-
-```text
-Use a skill frontend-design-expert e suba três sub-agentes em paralelo para criar variações do nosso dashboard. Peça que sejam bem criativos.
-
-Briefing comum:
-- Analise o design system fornecido
-- Use os dados da pasta @DT7 como base
-- Crie 3 identidades visuais completamente diferentes uma da outra
-```
-
-#### Passo 4: Gerenciar Sub-Agents em Tempo Real
-
-Durante a execução, você verá múltiplos agentes trabalhando simultaneamente. Para controlar o fluxo:
-
-**Opções de comando:**
-
-| Comando | Quando usar |
-|---------|-------------|
-| `/tasks` | Ver os sub-agentes em execução e os que já terminaram |
-| `/model` | Trocar o modelo da sessão por um mais leve ou mais capaz |
-| `/clear` | Começar uma conversa nova, com o contexto vazio |
-
-#### Passo 5: Coletivar e Analisar Resultados
-
-Após ~3-5 minutos (dependendo da complexidade), colete as variações geradas. No exemplo prático, o resultado foi **três dashboards com identidades completamente distintas**:
-1. Dashboard minimalista focado em clareza de dados críticos
-2. Variante técnica escura com layout expandido para visualização detalhada  
-3. Estilo jornalístico com tipografia forte e hierarquia editorial
-
-## Parte 4: Fluxo de Trabalho Recomendado (Workflow)
-
-### Para Projetos Novos do Zero
+A regra vem antes do código, como no [[Spec Driven Development]], e nada entra sem o meu sim.
 
 ```mermaid
-graph TD
-    A[Iniciar Projeto] --> B{Precisa integrar MCP?}
-    B -- Sim --> C[Instalar com claude mcp add]
-    B -- Não --> D[Usar CLAUDE.md padrão]
-    C & D --> E[Modo Planejamento: Criar Plano Detalhado]
-    E --> F{Requer Design Visual?}
-    F -- Sim --> G[Ativar Skill + 3 Sub-agentes Paralelos]
-    F -- Não --> H[Código sequencial normal]
-    G --> I[Aprovar/Refinar Designs]
-    H & I --> J[Execução Automática Final]
+flowchart LR
+    accTitle: Como trabalho com o Claude Code
+    accDescr: Escrevo a regra, o Claude escreve o teste e o código, e os testes rodam. Se falham, ele corrige. Se passam, eu decido se a mudança entra no projeto ou se a regra precisa mudar.
+    R["Escrevo<br>a regra"] --> C["Claude escreve<br>teste e código"]
+    C --> T{"Testes<br>passam?"}
+    T -->|Não| C
+    T -->|Sim| A{"Eu<br>aprovo?"}
+    A -->|Não| R
+    A -->|Sim| P["Entra no<br>projeto"]
 ```
 
-### Checklist de Configuração Inicial
+| Onde | O que ele faz | O que fica comigo |
+| --- | --- | --- |
+| [[App para confeitaria]] | Escreve código e testes | As regras do negócio |
+| Este site | Revisa notas e ajusta o visual | O que vai ao ar |
+| [[projetos/index\|Meus projetos]] | Procura falhas | Aceitar ou recusar |
 
-- [ ] Assinatura paga do Claude ou conta no Console ativa
-- [ ] `CLAUDE.md` configurado com preferências globais (se necessário)
-- [ ] MCPs necessários instalados e testados (`claude mcp list`)
-- [ ] Skills salvas em `~/.claude/skills` ou no projeto
-- [ ] Modo de operação escolhido: Planejamento → Aprovação → Auto (recomendado)
+## Quatro recursos
 
-## Solução de Problemas Comuns
+| Recurso | Para que serve | Exemplo |
+| --- | --- | --- |
+| Regras | CLAUDE.md, lido no início da conversa | [Regras deste site](https://github.com/jocile/jocile.github.io/blob/v5/CLAUDE.md) |
+| [[Skills\|Skill]] | Passo a passo de uma tarefa | [Diagramas Mermaid](https://github.com/jocile/jocile.github.io/blob/v5/.claude/skills/mermaid-quartz/SKILL.md) |
+| Sub-agente | Especialista com conversa própria | [[agente-curador-de-conteudo\|Jerônimo]] |
+| [[Model Context Protocol\|MCP]] | Ligação com outros programas | Notion, Figma, Google Drive |
 
-### Sub-Agente não está seguindo a Skill instalada?
+> [!example]- Criar o CLAUDE.md
+> Digite `/init`. O Claude lê o projeto e escreve a primeira versão. Depois, acrescente uma regra a cada erro que não quiser ver de novo:
+>
+> ```markdown
+> - Responda em português do Brasil.
+> - Rode os testes antes de dizer que terminou.
+> - Nunca publique sem o meu sim.
+> ```
 
-**Causa provável:** A `description` não deixa claro quando usar a skill\
-**Solução rápida:** Confira com `/skills` se ela aparece na lista e cite o nome dela no pedido.
+> [!example]- Criar uma skill
+> Salve o arquivo em um destes lugares:
+>
+> - `.claude/skills/<nome>/SKILL.md`, para valer só no projeto
+> - `~/.claude/skills/<nome>/SKILL.md`, para valer em todos os seus projetos
+>
+> ```markdown
+> ---
+> name: criar-dashboard
+> description: Cria dashboards claros e responsivos. Use ao criar ou revisar telas com gráficos e indicadores.
+> ---
+>
+> 1. Leia o design system do projeto antes de começar.
+> 2. Faça primeiro o layout do celular.
+> 3. Destaque no máximo três indicadores.
+> 4. Explique as decisões de design.
+> ```
+>
+> O Claude usa a `description` para decidir quando chamar a skill. Você também pode chamá-la com `/criar-dashboard`, e `/skills` mostra todas.
 
-### MCP está dando erro de conexão?
+> [!example]- Criar um sub-agente
+> Salve como `.claude/agents/revisor.md`:
+>
+> ```markdown
+> ---
+> name: revisor
+> description: Revisa o código e aponta falhas. Use depois de cada mudança.
+> tools: Read, Glob, Grep
+> ---
+>
+> Procure erros, testes que faltam e nomes confusos.
+> Entregue uma lista, do mais grave ao mais leve.
+> ```
+>
+> Só com essas três ferramentas, ele lê o projeto, mas não altera nada.
+>
+> Vários sub-agentes podem trabalhar ao mesmo tempo:
+>
+> ```text
+> Suba três sub-agentes em paralelo. Cada um cria uma versão diferente
+> do dashboard com os dados da pasta @vendas. Depois, compare as três.
+> ```
 
-**Causa provável:** O login expirou ou o endereço mudou\
-**Solução rápida:**
-- Ver a situação com `claude mcp list`
-- Refazer o login no Claude Code com `/mcp`
+> [!example]- Conectar um MCP
+> Este exemplo liga o Claude Code ao Notion. Rode no terminal:
+>
+> ```powershell
+> claude mcp add --transport http notion https://mcp.notion.com/mcp
+> claude mcp list
+> ```
+>
+> Se aparecer `Needs authentication`, abra o Claude Code, digite `/mcp` e faça o login. Depois, basta pedir:
+>
+> ```text
+> Resuma os dados da pasta @vendas e crie uma página no Notion com o resultado.
+> ```
 
-### Contexto ficando gigante e lento?
+> [!info]- Comandos úteis
+> | Comando | Para que serve |
+> | --- | --- |
+> | `/plan` | Ver o plano antes de ele mudar qualquer arquivo |
+> | `Shift+Tab` | Trocar o modo de permissão |
+> | `@arquivo` | Apontar um arquivo ou uma pasta |
+> | `/model` | Trocar o modelo |
+> | `/context` | Ver o que ocupa a memória da conversa |
+> | `/compact` | Resumir a conversa para liberar espaço |
+> | `/clear` | Começar uma conversa nova |
+> | `/tasks` | Ver os sub-agentes em execução |
+> | `/permissions` | Escolher o que ele pode fazer sem perguntar |
 
-**Sintoma:** Tempo de resposta aumenta >30%, tokens usados por interação crescem exponencialmente\
-**Solução rápida:**
+> [!bug]- Quando algo não funciona
+> - **A skill não é usada:** confira se ela aparece em `/skills` e deixe a `description` mais clara.
+> - **O MCP não conecta:** veja a situação com `claude mcp list` e refaça o login em `/mcp`.
+> - **As respostas pioraram numa conversa longa:** use `/compact` ou comece outra com `/clear`.
 
-```text
-/compact mantenha só as decisões e o que falta fazer
-```
+## Cuidados
 
-O comando `/context` mostra o que está ocupando espaço.
+- **Confira tudo:** ele erra com a mesma segurança com que acerta.
+- **Proteja os dados:** nada de senhas nem dados de clientes.
+- **Peça o plano** antes de mudanças grandes.
 
-## Tópicos Relacionados
-
-- **Documentação oficial:** [MCP](https://code.claude.com/docs/en/mcp), [skills](https://code.claude.com/docs/en/skills), [sub-agentes](https://code.claude.com/docs/en/sub-agents) e [comandos](https://code.claude.com/docs/en/commands)
-- **Community Skills Repository:** awesome-claude-skills no GitHub  
-- **Sub-Agent Patterns:** Padrões de paralelismo para complexidade escalável em produção real
-- Este guia é baseado na demonstração prática da [Claude Code MasterClass - Do ZERO ao EXPERT em 30 minutos](https://www.youtube.com/watch?v=CDrPw6vvxwc)
-- [O Guia Completo do Claude em 2026: Os 5 Níveis de Uso (Iniciante ao Avançado) - YouTube](https://www.youtube.com/watch?v=R8zzSZTXzb4)
+> [!note]- Para aprender mais
+> - [Claude Code 101](https://academy.claude.com/courses/claude-code-101), curso gratuito da Anthropic
+> - [Documentação oficial](https://code.claude.com/docs/pt/overview)
+> - Vídeo: [Claude Code MasterClass - Do ZERO ao EXPERT em 30 minutos](https://www.youtube.com/watch?v=CDrPw6vvxwc), da Asimov Academy
+> - Vídeo: [O Guia Completo do Claude em 2026](https://www.youtube.com/watch?v=R8zzSZTXzb4), da Hashtag, com [[O Guia Completo do Claude em 2026|resumo em nota]]
+> - Notas ligadas: [[agentes de ia|agentes de IA]] e [[Harness]]
