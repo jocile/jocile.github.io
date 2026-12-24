@@ -42,6 +42,7 @@ Para qualquer operação da CLI do Quartz (preview, plugins, upgrade, deploy que
 - **Aulas** seguem o padrão `ucN.NN - Título.md` com frontmatter `title`, `date`, `draft`, `tags` (ex.: `logica/aulas/uc1`), `description`, `uc`, `aula`. Para criar aulas novas use a skill `aula-publicavel-quartz`; para revisar frontmatter/wikilinks, `obsidian-quartz-formatter`.
 - `draft: true` esconde a nota. Aulas com data futura e `draft: false` já ficam visíveis no site.
 - As tabelas nos `index.md` das turmas são geradas pelo plugin **Dataview Serializer** do Obsidian (blocos `<!-- QueryToSerialize -->` / `<!-- SerializedQuery -->`). A tabela abaixo deles é saída gerada: atualize-a no Obsidian ou mantenha o mesmo formato à mão, sem apagar os comentários.
+- **Exceção: `turmas/logica de programacao/index.md`** lista as aulas com uma **base** (bloco `base`) e `cssclasses: [trilha]`. Quem monta a lista é o Quartz, a cada build, a partir de `uc`, `aula`, `date`, `title` e `draft` de cada aula; não escreva a tabela à mão. Os blocos saem do número da aula, na fórmula `Bloco`. O total de aulas, as horas e as datas do topo são texto: atualize-os se a turma mudar.
 - `note-properties` só exibe as propriedades listadas em `includedProperties` no YAML (ex.: `Carga-horária`, `Período`, `status`); propriedades novas precisam ser adicionadas lá para aparecer.
 
 ### Convenções do vault (de `content/gemini-scribe/AGENTS.md`)

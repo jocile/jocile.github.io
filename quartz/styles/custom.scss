@@ -449,10 +449,12 @@ article progress {
 :root {
   --tijolo: #b0432f; /* 5,3:1 sobre o creme */
   --serifada: "Source Serif 4", Georgia, serif;
+  --cartao: #fffdf9;
 }
 
 :root[saved-theme="dark"] {
   --tijolo: #e08a72; /* 6,8:1 sobre o marrom */
+  --cartao: #262019;
 }
 
 .callout[data-callout="topo"] {
@@ -551,11 +553,18 @@ article progress {
   }
 }
 
-body:has(article.entrada) {
+/* O `.center` limita a regra à página aberta: a prévia de um link e a da busca copiam o artigo
+   para fora dele, e sem isso a página de trás perdia a data e a coluna direita. */
+body:has(.center article.entrada) {
   .breadcrumb-container,
-  .content-meta,
-  .tags,
   .right.sidebar {
+    display: none;
+  }
+}
+
+body:has(.center article:is(.entrada, .trilha)) {
+  .content-meta,
+  .tags {
     display: none;
   }
 
@@ -592,6 +601,156 @@ article.entrada .el-ol > ol {
     > strong:first-child {
       display: block;
       color: var(--dark);
+    }
+  }
+}
+
+/* =========== Página da turma: trilha de aulas ===========
+   Uso na nota: `cssclasses: [trilha]`, um `> [!topo]` e um bloco `base` agrupado por fórmula.
+   Quem monta a lista é a base; aqui só mudam as cores e os espaços. */
+body:has(.center article.trilha) {
+  /* A base já lista as aulas; a lista automática da pasta repetiria todas. */
+  .center .page-listing {
+    display: none;
+  }
+
+  /* O botão da página é o do topo. O do mapa fica discreto, na linha do título. */
+  .page-header > .popover-hint {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.3rem 0.5rem;
+  }
+
+  .page-header .breadcrumb-container {
+    flex: 1 0 100%;
+  }
+
+  .page-header .mapa-atalho {
+    margin: 0;
+    padding: 0 0.9rem;
+    border: 1px solid color-mix(in srgb, var(--secondary) 45%, var(--lightgray));
+    background: none;
+    box-shadow: none;
+    color: var(--secondary);
+    font-size: 0.85rem;
+
+    &:hover {
+      background-color: var(--highlight);
+    }
+
+    /* cabe ao lado do título da turma em 390 px */
+    @media (max-width: 600px) {
+      padding: 0 0.6rem;
+      font-size: 0.8rem;
+    }
+  }
+}
+
+article.trilha {
+  /* "mini-banco" não quebra no hífen */
+  .callout[data-callout="topo"] .callout-title-inner em {
+    white-space: nowrap;
+  }
+
+  /* "Showing 15 of 15 entries" e o nome da propriedade antes de cada bloco */
+  .bases-view-meta,
+  .bases-table-group-property {
+    display: none;
+  }
+
+  .bases-page .table-container {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid var(--lightgray);
+    border-radius: 12px;
+    background-color: var(--cartao);
+  }
+
+  .bases-table {
+    margin: 0;
+    border: none;
+    border-radius: 0;
+
+    /* fora da vista, mas ainda lido por leitores de tela */
+    thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+
+    /* o columnSize da base serve ao Obsidian; no celular, estouraria a tela */
+    [style] {
+      width: auto !important;
+      min-width: 0 !important;
+    }
+
+    td {
+      min-width: 0; /* o Quartz reserva 75px por coluna */
+      padding: 0 0.9rem;
+      border: none;
+      border-top: 1px solid var(--lightgray);
+      font-size: 1rem;
+      line-height: 1.4;
+
+      /* número da aula */
+      &:first-child:not([colspan]) {
+        width: 1%;
+        padding-right: 0;
+        font: italic 500 1.15rem / 1.4 var(--serifada);
+        text-align: right;
+        color: var(--tijolo);
+      }
+
+      /* data */
+      &:last-child:not([colspan]) {
+        width: 1%;
+        white-space: nowrap;
+        color: var(--gray);
+        font-size: 0.9rem;
+      }
+
+      /* o link ocupa a célula toda, para o dedo acertar no celular */
+      a.internal {
+        display: block;
+        padding: 0.65rem 0;
+        text-decoration: none;
+
+        &:hover {
+          background: none;
+          text-decoration: underline;
+        }
+      }
+    }
+
+    .bases-table-group-header td {
+      padding: 0.7rem 0.9rem;
+      border-bottom: none;
+      background-color: var(--highlight);
+    }
+
+    tr:first-child td {
+      border-top: none;
+    }
+
+    .bases-table-group-label {
+      font: 700 1rem / 1.3 var(--headerFont);
+      color: var(--dark);
+    }
+
+    .bases-table-group-count {
+      padding: 0;
+      background: none;
+      color: var(--gray);
+      font-size: 0.85rem;
+
+      &::after {
+        content: " aulas";
+      }
     }
   }
 }

@@ -1,6 +1,6 @@
 # Visual por tipo de página
 
-**Situação:** aprovado em 2026-12-24. Etapas 1 e 2 aplicadas; etapas 3 e 4 pendentes.
+**Situação:** aprovado em 2026-12-24. Etapas 1, 2 e 3 aplicadas; etapa 4 pendente.
 
 ## Como fica, em um exemplo
 
@@ -170,10 +170,15 @@ views:
     sort:
       - property: aula
         direction: ASC
+    columnSize:
+      formula.Tema: 480
 ```
 ````
 
 - O número faz parte do nome do bloco porque a base ordena os grupos pelo texto.
+- O `columnSize` evita títulos cortados no Obsidian. No site ele viraria uma largura mínima fixa e
+  estouraria a tela do celular, então o CSS da `trilha` o anula.
+- O botão "Abrir mapa da nota" fica discreto, na linha do título. O principal é "Começar pela aula 1".
 - O CSS esconde o aviso em inglês "Showing 15 of 15 entries" e o nome da propriedade ("Bloco").
 - A lista automática do fim da página ("15 items neste arquivo") some. Hoje ela repete as 15 aulas
   logo abaixo da tabela.
@@ -246,26 +251,26 @@ já preenche. Se as visitas forem poucas, isso dá um sinal, não uma prova.
 
 ## O que já foi testado e o que não foi
 
-| Ponto                                                                            | Situação                                               |
-| -------------------------------------------------------------------------------- | ------------------------------------------------------ |
-| O Quartz aceita `[!topo]`, `cssclasses` e tabela com os comentários do Dataview  | testado num site temporário, fora do repositório       |
-| Topo e etapas, claro no computador, escuro no computador e no celular            | testado no navegador, sobre o site real                |
-| Cartão único da trilha, claro no computador e escuro no celular                  | testado no navegador, sobre o site real                |
-| Base agrupada com as 15 aulas reais: 15 de 15, na ordem, com acento e data curta | testado num site temporário, fora do repositório       |
-| A mesma base aberta no Obsidian                                                  | **não testado**: é o 1º passo da etapa 3               |
-| Rolagem lateral das telas do app dentro do topo, no celular                      | **não testada**: no teste, as telas ficaram empilhadas |
-| Página Início                                                                    | **não testada**                                        |
+| Ponto                                                                            | Situação                                                              |
+| -------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| O Quartz aceita `[!topo]`, `cssclasses` e tabela com os comentários do Dataview  | testado num site temporário, fora do repositório                      |
+| Topo e etapas, claro no computador, escuro no computador e no celular            | testado no navegador, sobre o site real                               |
+| Cartão único da trilha, claro no computador e escuro no celular                  | testado no navegador, sobre o site real                               |
+| Base agrupada com as 15 aulas reais: 15 de 15, na ordem, com acento e data curta | testado num site temporário, fora do repositório                      |
+| A mesma base aberta no Obsidian 1.16.2                                           | testado em 2026-12-24: 15 aulas, quatro blocos, acento e data `dd/MM` |
+| Rolagem lateral das telas do app dentro do topo, no celular                      | **não testada**: no teste, as telas ficaram empilhadas                |
+| Página Início                                                                    | **não testada**                                                       |
 
 ## Riscos
 
-| Risco                                                                                             | O que fazer                                                                     |
-| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| A fórmula se comportar diferente no Obsidian                                                      | o site continua certo, porque quem monta a página é o Quartz; ajustar a fórmula |
-| Uma versão nova mudar o HTML da base                                                              | o cartão perde o visual, mas a tabela continua legível; conferir a cada upgrade |
-| A marca-texto virar enfeite e perder o efeito                                                     | a regra de um ou dois por seção                                                 |
-| Uma turma mudar de datas e os blocos ficarem errados                                              | os blocos dependem do número da aula, não da data                               |
-| Etapa 3: o botão "Abrir mapa da nota", no ar desde 2026-12-24, competir com "Começar pela aula 1" | deixar um dos dois como secundário; decidir antes de aplicar a `trilha`         |
-| Etapa 4: a classe `entrada` esconder o mapa da nota na Início                                     | perguntar ao Jocile se ele quer o mapa ali antes de aplicar a classe            |
+| Risco                                                                        | O que fazer                                                                                                |
+| ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| A fórmula se comportar diferente no Obsidian                                 | o site continua certo, porque quem monta a página é o Quartz; ajustar a fórmula                            |
+| Uma versão nova mudar o HTML da base                                         | o cartão perde o visual, mas a tabela continua legível; conferir a cada upgrade                            |
+| A marca-texto virar enfeite e perder o efeito                                | a regra de um ou dois por seção                                                                            |
+| Uma turma mudar de datas e os blocos ficarem errados                         | os blocos dependem do número da aula, não da data                                                          |
+| Etapa 4: a classe `entrada` esconder o mapa da nota na Início                | perguntar ao Jocile se ele quer o mapa ali antes de aplicar a classe                                       |
+| A prévia de um link copiar o artigo e aplicar o visual dele à página de trás | as regras no `body` exigem `.center article.<classe>`; corrigido na etapa 3, valia também para a `entrada` |
 
 ## Decisões minhas, para você conferir
 
