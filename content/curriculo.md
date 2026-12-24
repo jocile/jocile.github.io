@@ -126,6 +126,8 @@ Nos meus projetos, sou o ***Product Owner***. Os ***Developers*** são agentes d
 - [[Tecnico em Eletroeletronica|Técnico em Eletroeletrônica]], Centec (2006 a 2008)
 
 > [!example]- Certificados e cursos
+> **Onde estudei:** Faculdades INTA (hoje UNINTA), Universidade Estadual Vale do Acaraú (UVA) e Centro de Ensino Tecnológico (Centec).
+>
 > - Git e GitHub: Controle de Versão e Colaboração, Asimov Academy (07/2026)
 > - Dominando Automações com n8n, Asimov Academy (05/2026)
 > - [[Formação React Developer]], DIO (12/2025)
@@ -152,8 +154,8 @@ Nos meus projetos, sou o ***Product Owner***. Os ***Developers*** são agentes d
 > - **Back-end:** Python (Django, Flask), Java (Spring Boot, Spring Security, JPA/Hibernate), PHP (Laravel), Node.js (Express), APIs REST
 > - **Bancos de dados:** SQL, MySQL
 > - **Dados e automação:** Excel (tabelas dinâmicas, fórmulas, dashboards), Python, n8n, fundamentos de Business Intelligence e de Machine Learning
-> - **IA:** engenharia de prompts, Microsoft Copilot Studio, agentes com CrewAI (introdução), Claude Code, GitHub Copilot
+> - **IA:** engenharia de prompts, Microsoft Copilot Studio, agentes com CrewAI (introdução), Claude Code, GitHub Copilot, Antigravity
 > - **Design:** Figma
-> - **Ferramentas:** Git, GitHub, Docker, Linux, Maven, JUnit
+> - **Ferramentas:** Git, GitHub, Docker, Linux, Maven, JUnit, Obsidian, Quartz
 > - **Metodologias:** Scrum, metodologias ágeis, TDD, metodologias ativas de aprendizagem
 > - **Redes e segurança:** Administração de Redes, Cisco IT Essentials, Cisco Endpoint Security, CyberOps Associate (curso)
