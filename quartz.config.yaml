@@ -317,7 +317,6 @@ layout:
     folder:
       exclude:
         - reader-mode
-        - mapa-da-nota
       positions:
         right: []
     tag:
