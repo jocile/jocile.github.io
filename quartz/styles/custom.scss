@@ -433,3 +433,178 @@ article progress {
     }
   }
 }
+
+/* =========== Páginas de entrada: topo e etapas ===========
+   Desenho: docs/superpowers/specs/2026-12-24-visual-por-tipo-de-pagina-design.md
+   Uso na nota: `cssclasses: [entrada]` e um callout `> [!topo] Título *em itálico*`.
+   O link em negrito dentro do topo vira o botão (um por página). */
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("static/fonts/source-serif-4-italic-500.woff2") format("woff2");
+}
+
+:root {
+  --tijolo: #b0432f; /* 5,3:1 sobre o creme */
+  --serifada: "Source Serif 4", Georgia, serif;
+}
+
+:root[saved-theme="dark"] {
+  --tijolo: #e08a72; /* 6,8:1 sobre o marrom */
+}
+
+.callout[data-callout="topo"] {
+  --color: var(--dark); /* sem isto, o título herda o azul padrão dos callouts */
+  margin: 0.5rem 0 1rem;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: none;
+
+  .callout-icon {
+    display: none;
+  }
+
+  .callout-title {
+    padding: 0;
+  }
+
+  .callout-title-inner {
+    font: 700 clamp(2rem, 5vw, 2.8rem) / 1.08 var(--headerFont);
+    letter-spacing: -0.03em;
+    color: var(--dark);
+
+    em {
+      font-family: var(--serifada);
+      font-weight: 500;
+    }
+  }
+
+  .callout-content {
+    padding: 0;
+    font-size: 1.08rem;
+
+    > p {
+      margin: 0.9rem 0 0;
+    }
+  }
+
+  strong > a.external,
+  strong > a.internal {
+    display: inline-block;
+    margin-right: 0.8rem;
+    padding: 0.7rem 1.2rem;
+    border-radius: 7px;
+    background-color: var(--secondary);
+    color: var(--light);
+    text-decoration: none;
+
+    &:hover {
+      background-color: var(--dark);
+      color: var(--light);
+    }
+
+    /* o ícone de link externo sai escuro sobre o azul */
+    svg {
+      display: none;
+    }
+  }
+}
+
+/* Telas do app ao lado do texto. A última linha (1fr) absorve a sobra de altura das imagens. */
+@media (min-width: 801px) {
+  .callout[data-callout="topo"]:has(.image-embed) {
+    display: grid;
+    grid-template-columns: 1fr 44%;
+    grid-template-rows: repeat(3, auto) 1fr;
+    column-gap: 1.5rem;
+    align-items: start;
+
+    .callout-content {
+      display: contents;
+    }
+
+    p {
+      font-size: 1.08rem;
+    }
+
+    p:has(> .image-embed) {
+      display: flex;
+      grid-column: 2;
+      grid-row: 1 / 5;
+      gap: 0.6rem;
+      margin: 0;
+
+      .image-embed {
+        flex: 1 1 0;
+      }
+
+      img {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        border-radius: 12px;
+      }
+    }
+  }
+}
+
+body:has(article.entrada) {
+  .breadcrumb-container,
+  .content-meta,
+  .tags,
+  .right.sidebar {
+    display: none;
+  }
+
+  h1.article-title {
+    margin: 0;
+    font: 600 0.8rem / 1.4 var(--bodyFont);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--tijolo);
+  }
+}
+
+/* Lista numerada solta na página vira etapas; a de dentro de callout não tem .el-ol e fica como está. */
+article.entrada .el-ol > ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1.4rem;
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    margin: 0;
+    padding: 0;
+    line-height: 1.45;
+
+    &::before {
+      content: counter(list-item, decimal-leading-zero);
+      display: block;
+      font: italic 500 2.4rem / 1.15 var(--serifada);
+      color: var(--tijolo);
+    }
+
+    > strong:first-child {
+      display: block;
+      color: var(--dark);
+    }
+  }
+}
+
+/* =========== Item ativo do menu lateral ===========
+   O tertiary tinha só 2,1:1 sobre o creme. As pastas já são azuis, então a barra evita
+   depender só da cor. */
+.explorer-content ul li > a.active {
+  color: var(--secondary);
+  box-shadow: -3px 0 0 var(--secondary);
+}
+
+:root[saved-theme="dark"] .explorer-content ul li > a.active {
+  color: var(--tertiary);
+  box-shadow: -3px 0 0 var(--tertiary);
+}

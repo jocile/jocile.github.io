@@ -6,14 +6,18 @@ description: "Desenvolvo aplicativos profissionais para o celular, com testes au
 tags:
   - servicos
   - projetos
+cssclasses:
+  - entrada
 ---
 
-> [!abstract] Tire o seu negócio do caderno e do WhatsApp
+> [!topo] Tire o seu negócio *do caderno e do WhatsApp*
 > Eu crio **aplicativos para o celular**, feitos em torno de como **você** já trabalha: encomendas, clientes, sinal e entregas num lugar só.
 >
-> 📧 **[Solicite um orçamento](mailto:contato@jocile.com?subject=Or%C3%A7amento%20de%20app%20sob%20medida&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AMeu%20neg%C3%B3cio%20%C3%A9%3A%0D%0AO%20que%20mais%20d%C3%A1%20trabalho%20hoje%3A%0D%0AComo%20controlo%20isso%20agora%20%28caderno%2C%20planilha%2C%20WhatsApp%29%3A%0D%0AQuantas%20pessoas%20v%C3%A3o%20usar%3A%0D%0APara%20quando%20preciso%3A%0D%0A)**
-
-![[app-confeitaria-configuracoes.png|200]] ![[app-confeitaria-catalogo.png|200]] ![[app-confeitaria-pedido.png|200]]
+> **[Solicite um orçamento](mailto:contato@jocile.com?subject=Or%C3%A7amento%20de%20app%20sob%20medida&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AMeu%20neg%C3%B3cio%20%C3%A9%3A%0D%0AO%20que%20mais%20d%C3%A1%20trabalho%20hoje%3A%0D%0AComo%20controlo%20isso%20agora%20%28caderno%2C%20planilha%2C%20WhatsApp%29%3A%0D%0AQuantas%20pessoas%20v%C3%A3o%20usar%3A%0D%0APara%20quando%20preciso%3A%0D%0A)**
+>
+> [Lista de espera do app para confeitaria](mailto:contato@jocile.com?subject=Lista%20de%20espera%3A%20app%20para%20confeitaria&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AQuero%20saber%20quando%20o%20app%20para%20confeitarias%20estiver%20pronto.%0D%0A%0D%0ANome%20da%20confeitaria%3A%0D%0ACidade%3A%0D%0A)
+>
+> ![[app-confeitaria-catalogo.png|200]] ![[app-confeitaria-pedido.png|200]]
 
 *Telas ilustrativas, com dados fictícios. O catálogo e o Pix ainda não estão prontos.*
 
@@ -23,10 +27,8 @@ tags:
 | --- | --- |
 | Pedidos espalhados nas conversas | Cada encomenda tem um status |
 | Conta de cabeça para saber quem pagou | O app calcula o sinal e o que falta receber |
-| Entregas demais no mesmo dia | Mostra quantas já estão marcadas |
-| Medo de perder tudo com o celular | Backup diário, fora do servidor |
 
-**Hoje:** a gestão de encomendas está em desenvolvimento, em piloto com a confeiteira. O catálogo online vem depois.
+**Hoje:** a gestão de encomendas está em desenvolvimento, em piloto com a confeiteira.
 
 > [!example]- O que mais o app resolve
 > | Antes                                         | Com o app                                                             |
@@ -48,23 +50,17 @@ tags:
 > | 3    | **Para outras confeitarias**: o mesmo app, com as regras de cada negócio configuráveis   | 📋 Planejada                     |
 >
 > A fase 3 já está prevista na arquitetura: cada negócio tem os próprios dados isolados dos demais, e as regras (percentual do sinal, prazos, limite de entregas por dia) ficam em configuração, não no código.
+>
+> ![[app-confeitaria-configuracoes.png|200]]
 
 Serve também para salões, oficinas, ateliês, pequenas lojas e quem atende por agendamento.
 
 ## Como trabalho
 
-```mermaid
-flowchart LR
-    accTitle: Etapas do desenvolvimento do app
-    accDescr: Conversa sobre o negócio, regras escritas e aprovadas, desenvolvimento com testes automatizados, piloto no dia a dia e ajustes, voltando ao piloto até a fase ficar pronta.
-    A["Conversa<br>sobre o negócio"] --> B["Regras escritas<br>e aprovadas por você"]
-    B --> C["Desenvolvimento<br>com testes automatizados"]
-    C --> D["Piloto<br>no dia a dia"]
-    D --> E["Ajustes"]
-    E --> D
-    classDef destaque fill:#dbe7f3,stroke:#2b5d8a,color:#0f2a40,stroke-width:2px
-    class B,C destaque
-```
+1. **Conversa** sobre o seu negócio.
+2. **Regras escritas** e aprovadas por você.
+3. **Desenvolvimento** com testes automatizados.
+4. **Piloto** no dia a dia, com ajustes.
 
 > [!tip]- O que isso muda para você
 > Antes de escrever qualquer código, combinamos **por escrito** como o app deve funcionar. Cada regra vira uma frase numerada, que você aprova. Assim, mudar de ideia acontece no papel, quando ainda é barato. O método se chama **[[Spec Driven Development]]**.
@@ -144,7 +140,7 @@ Cada regra do seu negócio vira um teste automático, e o projeto prevê backup 
 > - **PWA** (aplicativo web progressivo): instala no celular direto do navegador.
 > - **Docker** e **HTTPS automático** na hospedagem, com atualizações de segurança acompanhadas semanalmente.
 
-Quer os detalhes técnicos? Veja o projeto [[App para confeitaria|🧁 App para Confeitaria]].
+Detalhes técnicos: [[App para confeitaria|🧁 App para Confeitaria]].
 
 ## Vamos conversar?
 
