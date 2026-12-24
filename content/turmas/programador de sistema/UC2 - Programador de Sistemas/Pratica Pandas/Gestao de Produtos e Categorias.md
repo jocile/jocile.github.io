@@ -207,13 +207,13 @@ print("\nConexão com o banco de dados encerrada com segurança.")
 
 Aqui está a solução completa do **Desafio de Vendas e Estoque**.
 
-Nesta solução, adicionamos a tabela `Vendas` com chave estrangeira apontando para a tabela `Produto`, registramos transações simulando a baixa no estoque e executamos a consulta de agregação (`SUM`, `GROUP BY`, `ORDER BY`, `LIMIT`) via SQL e Pandas para identificar o **produto campeão de vendas** [cite: 2, 10, 231, 239, 244].
+Nesta solução, adicionamos a tabela `Vendas` com chave estrangeira apontando para a tabela `Produto`, registramos transações simulando a baixa no estoque e executamos a consulta de agregação (`SUM`, `GROUP BY`, `ORDER BY`, `LIMIT`) via SQL e Pandas para identificar o **produto campeão de vendas**.
 
 ---
 
 ### 1. Atualização do Esquema (DDL - Criando a Tabela `Vendas`)
 
-A tabela `Vendas` conecta cada venda a um produto cadastrado através de uma **Chave Estrangeira (`FOREIGN KEY`)** [cite: 2, 10].
+A tabela `Vendas` conecta cada venda a um produto cadastrado através de uma **Chave Estrangeira (`FOREIGN KEY`)**.
 
 ```python
 import sqlite3
@@ -245,7 +245,7 @@ print("Tabela 'Vendas' criada com sucesso!")
 
 ### 2. Registrar Vendas e Dar Baixa no Estoque (DML + Transação)
 
-Para garantir a integridade dos dados, inserimos os registros de venda e atualizamos o saldo da coluna `estoque` na tabela `Produto` [cite: 2, 14]:
+Para garantir a integridade dos dados, inserimos os registros de venda e atualizamos o saldo da coluna `estoque` na tabela `Produto`:
 
 ```python
 # Dados de teste para registrar vendas: (id_produto, quantidade_vendida)
@@ -284,7 +284,7 @@ except sqlite3.Error as e:
 
 ### 3. Consulta SQL: Descobrindo o Produto Mais Vendido (DQL)
 
-Para encontrar o produto mais vendido, usamos um **`INNER JOIN`** para unir as tabelas `Produto` e `Vendas`, aplicamos a agregação **`SUM(v.quantidade)`**, agrupamos por produto (`GROUP BY`) e ordenamos de forma decrescente (`ORDER BY ... DESC`), limitando ao primeiro resultado (`LIMIT 1`) [cite: 2, 10, 120, 239, 244]:
+Para encontrar o produto mais vendido, usamos um **`INNER JOIN`** para unir as tabelas `Produto` e `Vendas`, aplicamos a agregação **`SUM(v.quantidade)`**, agrupamos por produto (`GROUP BY`) e ordenamos de forma decrescente (`ORDER BY ... DESC`), limitando ao primeiro resultado (`LIMIT 1`):
 
 ```python
 query_campeao = """
@@ -619,7 +619,7 @@ from bottle import Bottle, get, post, request, response, redirect, template, run
 
 app = Bottle()
 
-# Chave secreta usada para assinar digitalmente os cookies de sessão [cite: 307]
+# Chave secreta usada para assinar digitalmente os cookies de sessão
 CHAVE_SECRETA = "sua_chave_secreta_super_segura_12345"
 
 # ------------------------------------------------------------------
@@ -627,15 +627,15 @@ CHAVE_SECRETA = "sua_chave_secreta_super_segura_12345"
 # ------------------------------------------------------------------
 def requer_autenticacao(funcao_rota):
     """
-    Decorator que intercepta as requisições e valida o cookie assinado de sessão [cite: 307].
+    Decorator que intercepta as requisições e valida o cookie assinado de sessão.
     """
     @functools.wraps(funcao_rota)
     def wrapper(*args, **kwargs):
-        # Tenta ler e validar a assinatura digital do cookie de sessão [cite: 307]
+        # Tenta ler e validar a assinatura digital do cookie de sessão
         usuario_logado = request.get_cookie("usuario_sessao", secret=CHAVE_SECRETA)
         
         if not usuario_logado:
-            # Se o cookie estiver ausente ou foi alterado pelo usuário, bloqueia e envia para o login [cite: 304, 307]
+            # Se o cookie estiver ausente ou foi alterado pelo usuário, bloqueia e envia para o login
             redirect("/login?erro=Acesso+restrito.+Faça+login+para+continuar.")
             
         return funcao_rota(*args, **kwargs)
@@ -686,15 +686,15 @@ def processar_login():
     usuario = (request.forms.getunicode('usuario') or '').strip()
     senha = (request.forms.getunicode('senha') or '').strip()
 
-    # Em uma aplicação real, consulte a tabela 'usuarios' no SQLite usando hash seguro [cite: 44]
+    # Em uma aplicação real, consulte a tabela 'usuarios' no SQLite usando hash seguro
     if usuario == "admin" and senha == "senha123":
-        # Cria o cookie assinado criptograficamente [cite: 307]
+        # Cria o cookie assinado criptograficamente
         response.set_cookie(
             "usuario_sessao", 
             usuario, 
             secret=CHAVE_SECRETA, 
-            httponly=True,   # Impede que o cookie seja lido via JS no cliente (Proteção XSS) [cite: 305, 306]
-            max_age=3600     # Define o tempo de expiração da sessão para 1 hora [cite: 305]
+            httponly=True,   # Impede que o cookie seja lido via JS no cliente (Proteção XSS)
+            max_age=3600     # Define o tempo de expiração da sessão para 1 hora
         )
         redirect('/relatorio/ranking')
     else:
@@ -702,7 +702,7 @@ def processar_login():
 
 @app.get('/logout')
 def logout():
-    # Remove/expira a sessão gravada no navegador [cite: 304, 305]
+    # Remove/expira a sessão gravada no navegador
     response.delete_cookie("usuario_sessao")
     redirect('/login?erro=Sessão+encerrada+com+sucesso.')
 
@@ -710,9 +710,9 @@ def logout():
 # 3. ROTA PROTEGIDA DE RELATÓRIO
 # ------------------------------------------------------------------
 @app.get('/relatorio/ranking')
-@requer_autenticacao  # Aplica a verificação de autenticação nesta rota [cite: 300, 307]
+@requer_autenticacao  # Aplica a verificação de autenticação nesta rota
 def exibir_relatorio_protegido():
-    # Recupera o identificador do usuário autenticado no cookie [cite: 307]
+    # Recupera o identificador do usuário autenticado no cookie
     usuario_atual = request.get_cookie("usuario_sessao", secret=CHAVE_SECRETA)
     
     return f'''
@@ -749,7 +749,7 @@ if __name__ == '__main__':
 
 Para integrar a autenticação com uma tabela de **Usuários** no **SQLite** e armazenar senhas com **hashing seguro** (em vez de texto puro), vamos aplicar as seguintes práticas de segurança:
 
-1. **Nunca salvar senhas em texto puro**: Armazenamos apenas um *hash* da senha [cite: 255].
+1. **Nunca salvar senhas em texto puro**: Armazenamos apenas um *hash* da senha.
 2. **Uso de Salt (Sal)**: Adiciona-se um valor aleatório único antes do hash para evitar ataques de tabelas de comparação (*rainbow tables*).
 3. **Algoritmo de Hash Seguro**: Utilizaremos **PBKDF2 / SHA-256** (nativo do módulo `hashlib`) ou a biblioteca **`bcrypt`**.
 
@@ -757,7 +757,7 @@ Para integrar a autenticação com uma tabela de **Usuários** no **SQLite** e a
 
 ### **1. Estrutura da Tabela no SQLite (DDL)**
 
-No SQLite, criamos a tabela `usuarios` com colunas para o login, a senha criptografada e o salt gerado [cite: 87]:
+No SQLite, criamos a tabela `usuarios` com colunas para o login, a senha criptografada e o salt gerado:
 
 ```sql
 CREATE TABLE IF NOT EXISTS usuarios (
@@ -1000,7 +1000,7 @@ if __name__ == '__main__':
 
 ### **Resumo dos Componentes Integrados**
 
-1. **Tabela `usuarios`**: Armazena `usuario`, `senha_hash` e `salt` [cite: 87, 255].
+1. **Tabela `usuarios`**: Armazena `usuario`, `senha_hash` e `salt`.
 2. **PBKDF2-HMAC-SHA256**: O algoritmo de hash realiza 100.000 iterações com um salt exclusivo de 16 bytes.
 3. **Validação no Login**: A Rota `POST /login` consulta a linha do usuário no SQLite, recupera o `salt` salvo para recomputar o hash e utiliza `compare_digest` para garantir uma validação segura imune a *timing attacks*.
-4. **Cookie Assinado**: Em caso de sucesso, o Bottle assina digitalmente o cookie de sessão com a `CHAVE_SECRETA` [cite: 246].
+4. **Cookie Assinado**: Em caso de sucesso, o Bottle assina digitalmente o cookie de sessão com a `CHAVE_SECRETA`.

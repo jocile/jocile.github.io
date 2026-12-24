@@ -80,8 +80,8 @@ O SimpleTemplate oferece funções nativas pré-carregadas para evitar repetiç�
 
 Para conectar a rota do Bottle ao arquivo de template:
 
-1. Por padrão, o Bottle procura os arquivos de template com extensão **`.tpl`** na pasta **`./views/`** do projeto [cite: 145, 331].
-2. Na função manipuladora da rota, utiliza-se a função `template()` passando o nome do template e as variáveis como argumentos nomeados (ou via dicionário) [cite: 41, 277, 331].
+1. Por padrão, o Bottle procura os arquivos de template com extensão **`.tpl`** na pasta **`./views/`** do projeto.
+2. Na função manipuladora da rota, utiliza-se a função `template()` passando o nome do template e as variáveis como argumentos nomeados (ou via dicionário).
 
 ```python
 from bottle import route, run, template

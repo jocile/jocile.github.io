@@ -92,27 +92,27 @@ INNER JOIN clientes ON pedidos.cliente_id = clientes.id;
 
 ## Tabela associativa para relacionamentos
 
-Em modelagem relacional, um relacionamento **Muitos-para-Muitos (\\(N:M\\))** ocorre quando uma entidade pode estar associada a múltiplos registros de outra entidade e vice-versa [cite: 87, 235]. No caso de vendas:
+Em modelagem relacional, um relacionamento **Muitos-para-Muitos (\\(N:M\\))** ocorre quando uma entidade pode estar associada a múltiplos registros de outra entidade e vice-versa. No caso de vendas:
 
-* Um **Pedido** pode conter **múltiplos Produtos** [cite: 87, 235].
-* Um **Produto** pode estar presente em **múltiplos Pedidos** [cite: 87, 235].
+* Um **Pedido** pode conter **múltiplos Produtos**.
+* Um **Produto** pode estar presente em **múltiplos Pedidos**.
 
-Como os bancos de dados relacionais exigem valores atômicos e não permitem armazenar listas ou arrays diretamente em uma única coluna (conforme as regras da Primeira e Segunda Formas Normais - 1FN e 2FN) [cite: 87, 89], é necessário criar uma **Tabela Associativa** (também conhecida como tabela de junção ou *junction table*) [cite: 87].
+Como os bancos de dados relacionais exigem valores atômicos e não permitem armazenar listas ou arrays diretamente em uma única coluna (conforme as regras da Primeira e Segunda Formas Normais - 1FN e 2FN), é necessário criar uma **Tabela Associativa** (também conhecida como tabela de junção ou *junction table*).
 
 ---
 
 ### **1. Como Funciona a Tabela Associativa**
 
-A tabela associativa (frequentemente chamada de `itens_pedido` ou `pedido_produtos`) decompõe a relação \\(N:M\\) em dois relacionamentos \\(1:N\\) encadeados [cite: 87]:
+A tabela associativa (frequentemente chamada de `itens_pedido` ou `pedido_produtos`) decompõe a relação \\(N:M\\) em dois relacionamentos \\(1:N\\) encadeados:
 
-1. **Chave Primária Composta**: A chave primária da tabela associativa é formada pela junção das duas chaves estrangeiras advindas das tabelas principais (`pedido_id` e `produto_id`) [cite: 87, 88].
-2. **Atributos Próprios do Relacionamento**: Além das chaves, a tabela associativa armazena dados específicos daquela interseção, como a **quantidade** comprada e o **preço unitário congelado** no ato da compra (o que garante a integridade temporal do histórico financeiro caso o preço do produto mude no futuro) [cite: 6, 88].
+1. **Chave Primária Composta**: A chave primária da tabela associativa é formada pela junção das duas chaves estrangeiras advindas das tabelas principais (`pedido_id` e `produto_id`).
+2. **Atributos Próprios do Relacionamento**: Além das chaves, a tabela associativa armazena dados específicos daquela interseção, como a **quantidade** comprada e o **preço unitário congelado** no ato da compra (o que garante a integridade temporal do histórico financeiro caso o preço do produto mude no futuro).
 
 ---
 
 ### **2. Scripts SQL de Definição (DDL)**
 
-Abaixo está o script completo para criar as tabelas `pedidos`, `produtos` e a tabela associativa `itens_pedido` no SQLite [cite: 92]:
+Abaixo está o script completo para criar as tabelas `pedidos`, `produtos` e a tabela associativa `itens_pedido` no SQLite:
 
 ```sql
 -- 1. Ativação do controle de integridade referencial no SQLite
@@ -150,7 +150,7 @@ CREATE TABLE IF NOT EXISTS itens_pedido (
 );
 ```
 
-*(Modelagem e restrições DDL da tabela associativa baseadas nos materiais) [cite: 88, 92].*
+*(Modelagem e restrições DDL da tabela associativa baseadas nos materiais).*
 
 ---
 
@@ -158,7 +158,7 @@ CREATE TABLE IF NOT EXISTS itens_pedido (
 
 #### **a) Inserindo um Pedido com Múltiplos Produtos**
 
-Quando um cliente realiza uma compra contendo mais de um item, gera-se um registro na tabela `pedidos` e múltiplos registros na tabela associativa `itens_pedido` [cite: 93]:
+Quando um cliente realiza uma compra contendo mais de um item, gera-se um registro na tabela `pedidos` e múltiplos registros na tabela associativa `itens_pedido`:
 
 ```sql
 -- 1. Registra o Pedido para o cliente ID 1
@@ -173,11 +173,11 @@ VALUES
     (1, 202, 2, 120.00);
 ```
 
-*(Exemplo de inserção de itens com preço congelado) [cite: 93].*
+*(Exemplo de inserção de itens com preço congelado).*
 
 #### **b) Consultando o Pedido Completo com `INNER JOIN`**
 
-Para cruzar as três tabelas e obter a lista detalhada do pedido, realiza-se um encadeamento de `INNER JOIN` entre `pedidos`, `itens_pedido` e `produtos` [cite: 8, 93]:
+Para cruzar as três tabelas e obter a lista detalhada do pedido, realiza-se um encadeamento de `INNER JOIN` entre `pedidos`, `itens_pedido` e `produtos`:
 
 ```sql
 SELECT 
@@ -193,13 +193,13 @@ INNER JOIN produtos prod ON ip.produto_id = prod.id
 WHERE p.id = 1;
 ```
 
-*(Consulta de junção tripla baseada nos materiais) [cite: 8, 93].*
+*(Consulta de junção tripla baseada nos materiais).*
 
 ---
 
 ### **4. Exemplo Prático em Python com SQLite**
 
-Abaixo está o código em Python demonstrando a criação da estrutura e a gravação atômica de um pedido com múltiplos itens dentro de uma transação gerenciada [cite: 93, 98]:
+Abaixo está o código em Python demonstrando a criação da estrutura e a gravação atômica de um pedido com múltiplos itens dentro de uma transação gerenciada:
 
 ```python
 import sqlite3
@@ -252,7 +252,7 @@ itens = [
 criar_pedido_com_itens('meu_banco_de_dados.db', cliente_id=1, itens_compra=itens)
 ```
 
-*(Gravação atômica transacional em Python baseada nos materiais) [cite: 93, 98].*
+*(Gravação atômica transacional em Python baseada nos materiais).*
 
 ---
 
@@ -260,11 +260,11 @@ criar_pedido_com_itens('meu_banco_de_dados.db', cliente_id=1, itens_compra=itens
 
 ## Exemplo prático
 
-Para permitir que o usuário adicione dinamicamente **múltiplos produtos** a um mesmo pedido diretamente no navegador, combina-se o seguinte fluxo [cite: 1, 93]:
+Para permitir que o usuário adicione dinamicamente **múltiplos produtos** a um mesmo pedido diretamente no navegador, combina-se o seguinte fluxo:
 
 1. **Frontend (HTML + JavaScript)**: Um botão de "+ Adicionar Produto" duplica os campos de seleção (`<select name="produto_id">`) e quantidade (`<input name="quantidade">`) dinamicamente no DOM.
-2. **Recebimento no Bottle (`request.forms.getall`)**: Quando o formulário envia múltiplos campos com o mesmo atributo `name`, o Bottle captura todas as entradas como listas através do método `request.forms.getall('nome_do_campo')` [cite: 261].
-3. **Persistência Atômica no SQLite**: O servidor insere a ordem de compra principal na tabela `pedidos`, recupera o ID recém-gerado com `cursor.lastrowid` [cite: 86] e grava todos os itens em lote na tabela associativa `itens_pedido` com `cursor.executemany()` dentro de uma transação protegida por `commit()` e `rollback()` [cite: 37, 72, 81].
+2. **Recebimento no Bottle (`request.forms.getall`)**: Quando o formulário envia múltiplos campos com o mesmo atributo `name`, o Bottle captura todas as entradas como listas através do método `request.forms.getall('nome_do_campo')`.
+3. **Persistência Atômica no SQLite**: O servidor insere a ordem de compra principal na tabela `pedidos`, recupera o ID recém-gerado com `cursor.lastrowid` e grava todos os itens em lote na tabela associativa `itens_pedido` com `cursor.executemany()` dentro de uma transação protegida por `commit()` e `rollback()`.
 
 ---
 
@@ -351,7 +351,7 @@ function removerLinha(botao) {
 
 ### **Passo 2: Processamento no Python (`app.py`)**
 
-No backend Python, resgatam-se as listas de produtos e quantidades enviadas usando `request.forms.getall()`. Toda a gravação é executada dentro de um bloco transacional atômico [cite: 37, 261]:
+No backend Python, resgatam-se as listas de produtos e quantidades enviadas usando `request.forms.getall()`. Toda a gravação é executada dentro de um bloco transacional atômico:
 
 ```python
 import sqlite3
@@ -363,14 +363,14 @@ DB_PATH = Path(__file__).with_name("meu_banco_de_dados.db")
 def get_connection():
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row
-    conn.execute("PRAGMA foreign_keys = ON;")  # Garante integridade das FKs [cite: 98]
+    conn.execute("PRAGMA foreign_keys = ON;")  # Garante integridade das FKs
     return conn
 
 @post('/pedidos/cadastrar-multiplo')
 def cadastrar_pedido_multiplo():
     cliente_id = request.forms.get('cliente_id')
     
-    # Captura todas as ocorrências repetidas dos inputs 'produto_id' e 'quantidade' [cite: 261]
+    # Captura todas as ocorrências repetidas dos inputs 'produto_id' e 'quantidade'
     produtos_ids = request.forms.getall('produto_id')
     quantidades = request.forms.getall('quantidade')
 
@@ -381,15 +381,15 @@ def cadastrar_pedido_multiplo():
     cursor = conn.cursor()
 
     try:
-        # Abertura explícita de transação [cite: 10, 102]
+        # Abertura explícita de transação
         cursor.execute("BEGIN IMMEDIATE;")
 
-        # 1. Cria a ordem de compra principal na tabela 'pedidos' [cite: 99]
+        # 1. Cria a ordem de compra principal na tabela 'pedidos'
         cursor.execute(
             "INSERT INTO pedidos (cliente_id, status) VALUES (?, 'Pendente');", 
             (cliente_id,)
         )
-        # Recupera o ID gerado para o pedido [cite: 86]
+        # Recupera o ID gerado para o pedido
         pedido_id = cursor.lastrowid
 
         itens_para_inserir = []
@@ -402,7 +402,7 @@ def cadastrar_pedido_multiplo():
             prod_id = int(prod_id_str)
             qtd = int(qtd_str)
 
-            # Consulta o preço atual e verifica o saldo no estoque [cite: 99]
+            # Consulta o preço atual e verifica o saldo no estoque
             cursor.execute("SELECT preco, estoque FROM produtos WHERE id = ?;", (prod_id,))
             produto = cursor.fetchone()
 
@@ -412,13 +412,13 @@ def cadastrar_pedido_multiplo():
             if produto['estoque'] < qtd:
                 raise ValueError(f"Estoque insuficiente para o produto ID {prod_id}. Disponível: {produto['estoque']}")
 
-            # Congela o preço unitário do momento da venda [cite: 5, 96, 99]
+            # Congela o preço unitário do momento da venda
             preco_unitario = produto['preco']
             
-            # Prepara a tupla para o executemany [cite: 81, 99]
+            # Prepara a tupla para o executemany
             itens_para_inserir.append((pedido_id, prod_id, qtd, preco_unitario))
 
-            # Atualiza e dá baixa no estoque do produto [cite: 6, 99]
+            # Atualiza e dá baixa no estoque do produto
             cursor.execute(
                 "UPDATE produtos SET estoque = estoque - ? WHERE id = ?;", 
                 (qtd, prod_id)
@@ -427,18 +427,18 @@ def cadastrar_pedido_multiplo():
         if not itens_para_inserir:
             raise ValueError("Nenhum produto válido foi selecionado.")
 
-        # 3. Insere todos os itens em lote na tabela associativa [cite: 81, 96, 99]
+        # 3. Insere todos os itens em lote na tabela associativa
         cursor.executemany('''
             INSERT INTO itens_pedido (pedido_id, produto_id, quantidade, preco_unitario)
             VALUES (?, ?, ?, ?);
         ''', itens_para_inserir)
 
-        # Confirma a transação inteira no banco de dados [cite: 37, 71]
+        # Confirma a transação inteira no banco de dados
         conn.commit()
         redirect('/pedidos')
 
     except (ValueError, sqlite3.Error) as e:
-        # Em caso de qualquer erro ou falha de estoque, reverte tudo [cite: 37, 72]
+        # Em caso de qualquer erro ou falha de estoque, reverte tudo
         conn.rollback()
         redirect(f'/pedidos?erro={str(e)}')
     finally:

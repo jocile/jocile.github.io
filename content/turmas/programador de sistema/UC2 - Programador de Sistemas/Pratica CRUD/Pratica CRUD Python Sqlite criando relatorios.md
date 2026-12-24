@@ -154,14 +154,14 @@ def exibir_relatorio_vendas():
 
 Para exportar o relatório consolidado de vendas diretamente para um arquivo CSV, é possível seguir duas abordagens principais:
 
-1. **Via Rota no Bottle (Download direto pelo Navegador)**: O usuário clica em um botão na interface web e o servidor envia a planilha formatada para download automático [cite: 109, 111, 112].
-2. **Via Script Python / Pandas (Arquivo local em disco)**: O Python executa a consulta SQL e grava o arquivo `.csv` diretamente no computador [cite: 8, 30, 133].
+1. **Via Rota no Bottle (Download direto pelo Navegador)**: O usuário clica em um botão na interface web e o servidor envia a planilha formatada para download automático.
+2. **Via Script Python / Pandas (Arquivo local em disco)**: O Python executa a consulta SQL e grava o arquivo `.csv` diretamente no computador.
 
 ---
 
 ### **Abordagem 1: Download do CSV na Aplicação Web (Bottle)**
 
-Esta abordagem utiliza o módulo nativo `csv` do Python combinado com `io.StringIO` para construir a planilha em memória RAM [cite: 105] e define os cabeçalhos de resposta HTTP (`response.headers`) do Bottle para sinalizar ao navegador que um arquivo deve ser baixado [cite: 109, 111].
+Esta abordagem utiliza o módulo nativo `csv` do Python combinado com `io.StringIO` para construir a planilha em memória RAM e define os cabeçalhos de resposta HTTP (`response.headers`) do Bottle para sinalizar ao navegador que um arquivo deve ser baixado.
 
 #### **1. Adicionar o Botão no Template (`views/relatorio.tpl`)**
 
@@ -268,7 +268,7 @@ query = """
         c.nome AS 'Nome Cliente',
         c.email AS 'E-mail',
         COUNT(p.id) AS 'Total de Pedidos',
-        COALESCE(SUM(p.quantidade * p.preco_unitario), 0.0) AS 'Valor Total Gasto (R$ [cite: 8, 30, 56, 133])'
+        COALESCE(SUM(p.quantidade * p.preco_unitario), 0.0) AS 'Valor Total Gasto (R$)'
     FROM clientes c
     LEFT JOIN pedidos p ON c.id = p.cliente_id
     GROUP BY c.id, c.nome, c.email
@@ -288,25 +288,25 @@ print("Relatório CSV salvo com sucesso em 'relatorio_vendas_consolidado.csv'!")
 
 ### **Vantagens das Práticas Adotadas**
 
-* **Processamento In-Memory (`io.StringIO`)**: Na rota web do Bottle, a geração do arquivo é feita diretamente na memória sem salvar arquivos temporários desnecessários no disco do servidor [cite: 105, 109].
-* **Compatibilidade com Excel**: A utilização do delimitador `;` e do encoding `utf-8-sig` evita que o Microsoft Excel desconfigure a acentuação de caracteres ou misture as colunas ao abrir a planilha [cite: 133, 134].
+* **Processamento In-Memory (`io.StringIO`)**: Na rota web do Bottle, a geração do arquivo é feita diretamente na memória sem salvar arquivos temporários desnecessários no disco do servidor.
+* **Compatibilidade com Excel**: A utilização do delimitador `;` e do encoding `utf-8-sig` evita que o Microsoft Excel desconfigure a acentuação de caracteres ou misture as colunas ao abrir a planilha.
 
 📈 Quer ver como criar gráficos visuais de barras do faturamento por cliente usando Matplotlib ou Seaborn em Python?
 
 ## Criando gráficos visuais
 
-Para criar e exibir **gráficos de barras do faturamento por cliente** na sua aplicação web com **Bottle**, utiliza-se a biblioteca **Matplotlib** combinada ao **Pandas** para extrair os dados agrupados do **SQLite** [cite: 2, 5, 13].
+Para criar e exibir **gráficos de barras do faturamento por cliente** na sua aplicação web com **Bottle**, utiliza-se a biblioteca **Matplotlib** combinada ao **Pandas** para extrair os dados agrupados do **SQLite**.
 
 Existem duas abordagens principais para servir imagens de gráficos em aplicações web:
 
-1. **Salvando na Pasta Estática (`static/`)**: O gráfico é gerado e salvo como imagem PNG em disco, sendo servido pela rota de arquivos estáticos do Bottle [cite: 112, 245].
+1. **Salvando na Pasta Estática (`static/`)**: O gráfico é gerado e salvo como imagem PNG em disco, sendo servido pela rota de arquivos estáticos do Bottle.
 2. **Gerando Dinamicamente em Memória (`io.BytesIO`)**: A imagem é gerada na memória RAM e transmitida diretamente pela rota HTTP em tempo real.
 
 ---
 
 ### **1. Abordagem 1: Salvando o Gráfico na Pasta Estática (`static/`)**
 
-Esta é a abordagem mais simples e fácil de integrar com a rota estática `/static/<filepath:path>` já configurada [cite: 112, 245].
+Esta é a abordagem mais simples e fácil de integrar com a rota estática `/static/<filepath:path>` já configurada.
 
 #### **Passo 1: Configurar o Matplotlib para Servidor (Backend `Agg`)**
 
@@ -326,7 +326,7 @@ from bottle import get, template, static_file
 
 #### **Passo 2: Criar a Função de Geração do Gráfico de Barras**
 
-A função executa a consulta agregada com `pd.read_sql_query()`, desenha o gráfico de barras com Matplotlib [cite: 5, 13, 25] e salva a imagem na pasta `static/`:
+A função executa a consulta agregada com `pd.read_sql_query()`, desenha o gráfico de barras com Matplotlib e salva a imagem na pasta `static/`:
 
 ```python
 def gerar_grafico_faturamento():
@@ -399,7 +399,7 @@ Basta incluir a tag `<img src="/static/grafico_faturamento.png">` no template de
     <thead>
         <tr>
             <th>Cliente</th>
-            <th>Faturamento (R$ [cite: 5, 13, 25] [cite: 112])</th>
+            <th>Faturamento (R$)</th>
         </tr>
     </thead>
     <tbody>

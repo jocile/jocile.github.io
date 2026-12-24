@@ -381,6 +381,6 @@ conn.close()
 
 ## Dica didática
 
-Uma sequência boa é resolver cada pergunta **primeiro em Pandas e depois em SQL**, comparando os resultados lado a lado. Observe que `merge` = `JOIN`, `df[df.col == x]` = `WHERE` e `groupby` = `GROUP BY`. Se quiser, posso montar essa versão comparativa em duas colunas ou transformar tudo em um notebook `.ipynb` pronto para o Colab.
+Uma sequência boa é resolver cada pergunta **primeiro em Pandas e depois em SQL**, comparando os resultados lado a lado. Observe que `merge` = `JOIN`, `df[df.col == x]` = `WHERE` e `groupby` = `GROUP BY`.
 
->[!done] [Resolução no Gooble Colab](https://colab.research.google.com/drive/1t4RiMtGy8G618wU1hxLyBhumlSHOF4DV?usp=sharing)
+>[!done] [Resolução no Google Colab](https://colab.research.google.com/drive/1t4RiMtGy8G618wU1hxLyBhumlSHOF4DV?usp=sharing)
