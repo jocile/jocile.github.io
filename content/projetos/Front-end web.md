@@ -10,7 +10,7 @@ quantidade: 14
 
 | **Link do Repositório**                                                                             | **Descrição**                                                                          | **Última Atualização**  |
 | --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | ----------------------- |
-| [jocile/estudos-biblicos](https://github.com/jocile/estudos-biblicos)                               | Meus estudos bíblicos estruturados em Markdown com front-end em [[NextJS]]                                       | Recente / Ativo         |
+| [jocile/estudos-biblicos](https://github.com/jocile/estudos-biblicos)                               | Meus estudos bíblicos estruturados em Markdown com front-end em [Next.js](https://nextjs.org/)                                       | Recente / Ativo         |
 | [jocile/calculadora](https://github.com/jocile/calculadora)                                         | Desafio calculadora utilizando React.                                                  | 30 de Set de 2025       |
 | [jocile/catalogo-de-carros](https://github.com/jocile/catalogo-de-carros)                           | Desafio com um frontend de catálogo de carros em React (Forked).                       | Consolidado (Histórico) |
 | [jocile/calculadora-de-partidas](https://github.com/jocile/calculadora-de-partidas)                 | Desafio Calculadora de partidas Rankeadas na trilha de lógica da DIO.                  | Consolidado (Histórico) |

@@ -26,4 +26,4 @@ aula: 4
 > - [[Pratica cadastro de alunos com bd]]: Implementar comandos `CREATE TABLE`, inserir registros, excluir tabelas e verificar estrutura.
 > - Criar um banco de dados SQL que contenha as tabelas `alunos` e `matriculas`, estabelecendo relacionamento estrangeiro.
 
-⬅️ Aula anterior: [[uc2.03 - Modelagem de Dados - Modelo Conceitual MER]] | ➡️ Próxima aula: [[uc2.05]]
+⬅️ Aula anterior: [[uc2.03 - Modelagem de Dados - Modelo Conceitual MER]] | ➡️ Próxima aula: [[uc2.05 - SQL - Definição de Dados DDL]]

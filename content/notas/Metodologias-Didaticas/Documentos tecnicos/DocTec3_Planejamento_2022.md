@@ -346,7 +346,7 @@ KULLER, J. A.; RODRIGO, N. F. **Metodologia de desenvolvimento de competências*
 
 PRADO JÚNIOR, C. **Dialética do conhecimento** , São Paulo: Brasiliense, 1969.
 
-SENAC. DN. **Modelo pedagógico nacional** : (síntese). Rio de Janeiro, 2014. Disponível em: <<http://www.extranet.senac.br/modelopedagogiconacional/arquivos/Modelo%20> Pedag%C3%B3gico%20S%C3%ADntese.pdf>. Acesso em: 8 abr. 2015.
+SENAC. DN. **Modelo pedagógico nacional** : (síntese). Rio de Janeiro, 2014. Disponível em: `http://www.extranet.senac.br/modelopedagogiconacional/arquivos/Modelo%20Pedag%C3%B3gico%20S%C3%ADntese.pdf`. Acesso em: 8 abr. 2015.
 
 SENAC. DN. **Plano de curso** : cozinheiro. Rio de Janeiro, 2015.
 

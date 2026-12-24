@@ -131,7 +131,7 @@ classDiagram
 
 ## Referências
 
-- Xavier, Gley Fabiano Cardoso Lógica de programação E-book, capítulos 2, 4 e 8. Disponível em: <[bibliotecadigitalsenac](https://bibliotecadigitalsenac.com.br/#/content/uid/52c1e038-17d8-ee11-85fa-00224821b803/detail)> Acesso em 01/10/2026
+- Xavier, Gley Fabiano Cardoso Lógica de programação E-book, capítulos 2, 4 e 8. Disponível em: [bibliotecadigitalsenac](https://bibliotecadigitalsenac.com.br/#/content/uid/52c1e038-17d8-ee11-85fa-00224821b803/detail) Acesso em 01/10/2026
 - [Editor de diagramas Mermaid](https://mermaid.live/)
 
 %% ![Repositórios de desafios](Repositórios%20de%20desafios.md) %%

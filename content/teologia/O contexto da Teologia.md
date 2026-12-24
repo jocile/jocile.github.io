@@ -15,7 +15,7 @@ O novo contexto da teologia, avanços e retrocessos
 ## Pluralismo
 
 - Bíblia;
-- [TeologiaPatristica](TeologiaPatristica) - fé legalista;
+- [[Teologia Patristica|Teologia Patrística]] - fé legalista;
     
 - Escolástica;
 - Modernidade - razão;

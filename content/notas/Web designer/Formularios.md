@@ -268,5 +268,5 @@ Na próxima aula, vamos falar sobre os diferentes tipos de inputs em detalhes �
 ### Referências
 
 - [HTML Forms](https://www.w3schools.com/html/html_forms.asp)
-- [Exemplo de formulário de cadastro de alunos no GitHub]([https://github.com/jocile/controle-academico/blob/main/cadastro-de-alunos.html](https://jocile.github.io/controle-academico/cadastro-de-alunos.html))
+- [Exemplo de formulário de cadastro de alunos no GitHub](https://github.com/jocile/controle-academico/blob/main/sis_academico_inicial/frontend/cadastro-de-alunos.html)
 - [[Web Designer Senac]]

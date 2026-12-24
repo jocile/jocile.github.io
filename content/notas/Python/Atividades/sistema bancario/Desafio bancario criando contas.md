@@ -206,4 +206,3 @@ Essa abordagem modular facilita a **manutenção do software**, pois permite que
 ## Referências
 
 - [Desafio Sistema Bancário - Google Colab](https://colab.research.google.com/drive/1DFPg5VakbWUVJ1RYquyTBBKTE9MKWSJX?usp=sharing)
-- [[2026.01.21 Aulas de Logica]]

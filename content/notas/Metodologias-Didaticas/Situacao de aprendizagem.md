@@ -95,4 +95,4 @@ Como instrutor de tecnologia, utilize preferencialmente:
 
 - [[Modelo pedagogico Senac]]
 - [[Situacao de aprendizagem|Situações de Aprendizagem Previstas]]
-- [[Tecnico/Didatica/Metodologias Ativas.md|Metodologias Ativas]]
+- [[Metodologias ativas|Metodologias Ativas]]

@@ -159,4 +159,4 @@ calcular_medias(boletim)
 
 ## Referências
 
-[[2026.01.21 Aulas de Logica]] - [[Dicionarios em Python]] - [[Formacao em Logica]]
+[[Dicionarios|Dicionários em Python]] - [[Formacao em Logica]]

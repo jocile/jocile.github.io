@@ -121,7 +121,7 @@ Autores como R. C. Sproul, J.I. Packer defendem método historicamente sólido: 
 
 ### Tradição Católica Romana
 
-Integra **exegese** com [[hermenêutica]]:
+Integra **exegese** com hermenêutica:
 1. Regra de sentido literal
 2. Regras dos sentidos espiritual, alegórico, moral e anagógico (quadrigeésima)
 3. Consideração da Igreja como intérprete oficial via Magistério

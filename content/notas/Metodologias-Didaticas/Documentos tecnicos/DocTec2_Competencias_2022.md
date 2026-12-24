@@ -348,7 +348,7 @@ MELLO, G. N. **Magistério de 1 ° grau** : da competência técnica ao compromi
 
 PORTO, R. C. C. **A contribuição das ideias de Paulo Freire para programas institucionais na universidade** : uma aproximação com a teoria crítica do currículo. Trabalho apresentado na mesa redonda Alfabetização: contribuições de Paulo Freire, durante o II Colóquio Internacional Paulo Freire, Recife, 6 a 8 de outubro de 1999. Disponível em <http://www.paulofreire.ce.ufpb.br/paulofreire/Files/revista/A> contribuição das ideias de Paulo Freire para programas institucionais na universidade.pdf. Acesso em: 20 jan. 2013.
 
-RANGEL, D. P. S. **Competências e sua aplicabilidade na gestão de pessoas** : estudo de caso da Michelin Brasil. Rio de Janeiro: Estácio de Sá, 2006. Disponível em: <<http://portal.estacio.br/media/208376/disserta%C3%A7%C3%A3o%20-%20> denise%20paes%20s.%20rangel.pdf>. Acesso em: 12 mar. 2015.
+RANGEL, D. P. S. **Competências e sua aplicabilidade na gestão de pessoas** : estudo de caso da Michelin Brasil. Rio de Janeiro: Estácio de Sá, 2006. Disponível em: `http://portal.estacio.br/media/208376/disserta%C3%A7%C3%A3o%20-%20denise%20paes%20s.%20rangel.pdf`. Acesso em: 12 mar. 2015.
 
 SAVIANI, D. **Pedagogia histórico-crítica** : primeira aproximação. 10. ed. rev. Campinas: Autores Associados, 2008. p. 36.
 

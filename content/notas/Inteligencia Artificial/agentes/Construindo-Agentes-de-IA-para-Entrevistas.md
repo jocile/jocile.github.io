@@ -130,7 +130,7 @@ docker compose up -d
 
 ### 4. Criando a Skill do Entrevistador (`interview-agent`)
 
-Abaixo está o [código Markdown completo da Skill]((https://gist.github.com/jocile/0a61f048865d806ae39e04f7edfd7eaf)) que deve ser salvo no caminho `./skills/interview-agent/skill.md`. Esta skill instrui o [[OpenClaw]] a se comportar como um entrevistador técnico corporativo de alto nível, gerando saídas estruturadas em JSON para facilitar integrações futuras.
+Abaixo está o [código Markdown completo da Skill](https://gist.github.com/jocile/0a61f048865d806ae39e04f7edfd7eaf) que deve ser salvo no caminho `./skills/interview-agent/skill.md`. Esta skill instrui o [[OpenClaw]] a se comportar como um entrevistador técnico corporativo de alto nível, gerando saídas estruturadas em JSON para facilitar integrações futuras.
 
 ---
 
