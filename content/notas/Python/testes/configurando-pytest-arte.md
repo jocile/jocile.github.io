@@ -225,6 +225,5 @@ Este artigo conceitual cobre os fundamentos para configurar, escrever e executar
 
 ## Referências
 
-- [[Conceitos de Testes Unitários]]
-- [[Integração de Teste e Mocking]]
-- [[Fixture e Dependência no Pytest]]
+- [[testes-conceituais|Conceitos de testes]]
+- [[Testes com mock]]

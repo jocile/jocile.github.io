@@ -140,6 +140,5 @@ Não troque o JSON pelo TOON por "moda". Siga esta lógica:
 
 **Tópicos Relacionados:**
 - [[engenharia de prompt|Engenharia de Prompts]]
-- [[Python para Dados]]
 - [[parametros de LLM|Parâmetros de LLM]]
 - [[json|Formato JSON]]

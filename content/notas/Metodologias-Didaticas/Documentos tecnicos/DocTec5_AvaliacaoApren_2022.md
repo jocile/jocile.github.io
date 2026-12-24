@@ -399,7 +399,7 @@ DEPRESBITERIS, Léa. Competências na educação profissional: é possível aval
 
 DEPRESBÍTERIS, L.; TAVARES, M. R. **Diversificar é preciso** ...: instrumentos e técnicas de avaliação da aprendizagem. São Paulo: Ed. Senac São Paulo, 2009.
 
-GONÇALVES, M. L **. Avaliação das aprendizagens por competências** : instrumentos e práticas. Cidade da Praia: Universidade Jean Piaget de Cabo Verde, 2008. Disponível em: <<http://bdigital.unipiaget.cv:8080/jspui/bitstream/10964/106/1/M%c2%aa%20> de%20Lurdes%20Goncalves.pdf>. Acesso em: 26 jan. 2008.
+GONÇALVES, M. L **. Avaliação das aprendizagens por competências** : instrumentos e práticas. Cidade da Praia: Universidade Jean Piaget de Cabo Verde, 2008. Disponível em: `http://bdigital.unipiaget.cv:8080/jspui/bitstream/10964/106/1/M%c2%aa%20de%20Lurdes%20Goncalves.pdf`. Acesso em: 26 jan. 2008.
 
 INEP. **Encceja** : matriz de competências: documentos. Brasília, DF, 2011. Disponível em: <http://encceja.inep.gov.br/matriz-de-competencias>. Acesso em: 20 jan. 2015.
 

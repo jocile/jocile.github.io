@@ -15,8 +15,8 @@ Criada pelos pais da igreja ([Agostinho](http://en.wikipedia.org/wiki/pt%3AAgost
 
 ## Características
 
-1. Bíblica - simbolismo, interpretação literal e alegórica, necessitando de [[exegese]] e [[hermeneutica]] bíblica.  
-2. Liturgia e [[homiletica]]:  
+1. Bíblica - simbolismo, interpretação literal e alegórica, necessitando de [[exegese]] e hermenêutica bíblica.  
+2. Liturgia e homilética:  
 
 - Liturgo - o que está a serviço, que se doa pelo bem aos outros;  
     
@@ -34,7 +34,7 @@ Escola - universidade
 ### Momentos da Teologia Escolástica
 
 - Gestação - séc. VII a X, Crise do ocidente - invasão dos bárbaros;
-- Início - séc. X a XII: ordens religiosas, universidades, impulso da teologia, descoberta de Aristóteles, [[dialetica]] - conflito entre o tradicional e inovador, Pedro Abelardo com o livro das Sentenças;
+- Início - séc. X a XII: ordens religiosas, universidades, impulso da teologia, descoberta de Aristóteles, dialética - conflito entre o tradicional e inovador, Pedro Abelardo com o livro das Sentenças;
     
 - Esplendor da [pt:Escolástica](http://en.wikipedia.org/wiki/pt%3AEscol%C3%A1stica "WikiPedia") - Tomás de Aquino com a Suma Teológica, teologia como o estatuto científico, escola franciscana e dominicana;
     

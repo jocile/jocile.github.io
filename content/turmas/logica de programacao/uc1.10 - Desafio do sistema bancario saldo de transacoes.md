@@ -178,7 +178,7 @@ Registre cada caso em uma tabela com **o caso**, **o esperado** e **o obtido**. 
 
 ## Pratique no Colab: o saldo da conta
 
-Use o notebook da aula no Google Colab ([[Python com Colab]]). O desafio também está na nota [[Saldo de Transacoes Bancarias]]. Em duplas, comece pelo nível que preferir.
+Use o notebook da aula no Google Colab ([[Python com Colab]]). Em duplas, comece pelo nível que preferir.
 
 > [!todo] Nível 1: completar a regra
 >

@@ -98,7 +98,7 @@ Capacidades modulares que podem ser adicionadas. Exemplo: a [[Skills|Skill]] **R
 - [Google Antigravity Documentation](https://antigravity.google/docs/home)
 - [antigravity-awesome-skills/docs/GETTING\_STARTED.md](https://github.com/sickn33/antigravity-awesome-skills/blob/main/docs/GETTING_STARTED.md)
 - [Como usar o AntiGravity melhor que 99% das pessoas - YouTube](https://www.youtube.com/watch?v=DIqLI5Vgacc)
-- [[Como usar o Google Antigravity melhor que 99% das pessoas]]
+- [Como usar o Google Antigravity melhor que 99% das pessoas! (4 hacks) - YouTube](https://www.youtube.com/watch?v=LnOhoJ6GDqw)
 - [How to Use AntiGravity Better than 99% of People - YouTube](https://www.youtube.com/watch?v=QZCYFJTv8jI)
 - [Como Publicar seus Apps e Automações (Antigravity + Hostinger VPS) - YouTube](https://www.youtube.com/watch?v=2wxI6U-PxEo)
 - [Do Design ao Deploy: Construindo um App 100% com Google + Supabase + Vercel - YouTube](https://www.youtube.com/watch?v=qVHbvibm2kY)

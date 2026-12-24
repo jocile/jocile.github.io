@@ -23,8 +23,6 @@ description: "Versão guiada sobre tabelas, merge, filtro, agrupamento e média 
 >
 > No Google Colab, escreva cada bloco de código em uma célula e rode com `Shift + Enter`.
 
-Quer o desafio completo, com SQL e casos mais difíceis? Veja a [[atividade-analista-dados-educacionais|versão completa]].
-
 ---
 
 ## 🧠 1. A ideia por trás de tudo
@@ -251,7 +249,7 @@ print(ativos.groupby('____').size())
 > É como separar as matrículas em **pilhas**, uma pilha por curso, e depois contar quantas há em cada pilha. `.size()` é o "contador" de cada pilha.
 
 > [!question]- Reparou que falta um curso?
-> **Web Design Moderno** não aparece, porque nenhuma matrícula dele está ativa. Isso é normal no `groupby`: ele só mostra os grupos que existem nos dados filtrados. Se a diretoria quisesse ver "Web Design: 0", seria preciso um tipo de `merge` diferente (o `how='left'`). Isso está na [[atividade-analista-dados-educacionais|versão completa]].
+> **Web Design Moderno** não aparece, porque nenhuma matrícula dele está ativa. Isso é normal no `groupby`: ele só mostra os grupos que existem nos dados filtrados. Se a diretoria quisesse ver "Web Design: 0", seria preciso um tipo de `merge` diferente (o `how='left'`).
 
 ### ❓ Pergunta 3: Qual é o faturamento mensal?
 

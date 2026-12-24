@@ -22,7 +22,7 @@ Verifique e atualize regularmente as dependências do seu projeto para garantir 
 
 Várias extensões da [IDE VScode](IDE%20VScode.md) ajudam a verifica erros, utilizando boas práticas  conforme a [PEP8](https://peps.python.org/pep-0008/), por exemplo a [Flake8](https://marketplace.visualstudio.com/items?itemName=ms-python.flake8), que ajuda a verificar o estilo, identificar erros e sugerir melhorias, para mais exemplos veja:  
 
-![Extensoes do vscode com Python](Extensoes%20do%20vscode%20com%20Python.md) .
+[[IDE VScode#Extensões|Extensões da IDE VScode]].
 
 ### Conclusão
 

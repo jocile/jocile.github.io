@@ -25,8 +25,8 @@ Este guia demonstra como integrar um aplicativo **Flask** hospedado no **PythonA
 
 ### Acesso ao Painel de Projetos
 
-1. Acesse o painel do [Supabase](https://supabase.com/) e entre no seu projeto [[supabase-docs]]
-2. Vá em **Project Settings** (Configurações) > **API** [[supabase-api]]
+1. Acesse o painel do [Supabase](https://supabase.com/) e entre no seu projeto
+2. Vá em **Project Settings** (Configurações) > **API**
 3. Copie duas informações essenciais:
 
    | Item | Descrição | Exemplo |

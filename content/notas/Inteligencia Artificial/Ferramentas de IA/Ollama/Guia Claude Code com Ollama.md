@@ -110,7 +110,7 @@ Dominar o Claude Code com Ollama é garantir sua soberania digital. Você não e
 
 ## Referências
 
-- [[Claude Code GRATIS sem Límites  com Ollama]]
+- [Chao Antigravity! Claude Code ahora es GRATIS y SIN Límites (Ollama) - YouTube](https://www.youtube.com/watch?v=kPjOxHdp3OI)
 - [Claude Code - Ollama](https://docs.ollama.com/integrations/claude-code)
 - [[Ollama e Claude Code]]
 - [Running Claude Code locally with Ollama and open-source models as a free alternative to the Anthropic API · GitHub](https://gist.github.com/AUAggy/ccf6df83c297e76191ff2de8eb6a5168)
