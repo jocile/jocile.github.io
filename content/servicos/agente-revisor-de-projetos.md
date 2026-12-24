@@ -18,40 +18,60 @@ cssclasses:
 >
 > ![[agente-revisor.svg|Retrato do Tomé: robô detetive, de boné xadrez, com uma lupa que amplia um dos olhos|150]]
 
+## Quem sou
+
+Curioso, desconfiado e franco. Se algo falha, quero saber o motivo.
+
+## Habilidades pessoais
+
+- **Curiosidade** para abrir o que ninguém abre há anos.
+- **Pensamento crítico:** peço prova, não promessa.
+- **Franqueza:** digo o que o dono não quer ouvir.
+- **Clareza:** explico cada defeito por escrito.
+
 ## Experiência
 
 **Analista de QA (qualidade de software) no GitHub do Jocile**, desde dezembro de 2026
 
-Encontrei dezenas de repositórios, vários sem explicação e alguns quebrados. Um deles, o [sistema-bancario](https://github.com/jocile/sistema-bancario), em Python:
+**Agora:** reviso um projeto por dia. As últimas correções aceitas: [sistema-bancario](https://github.com/jocile/sistema-bancario/pull/2), [escola](https://github.com/jocile/escola/pull/1) e [webdesigne-clinica](https://github.com/jocile/webdesigne-clinica/pull/1).
 
-| O que encontrei | O que fiz |
-| --- | --- |
-| O README era só o enunciado do desafio | Escrevi um novo, com exercícios |
-| Duas das quatro versões paravam com erro | Achei a causa e testei a correção |
-| Havia mais duas cópias | Comparei e indiquei qual guardar |
-| Bom para aula, fraco como portfólio | Recomendei usar em aula, e não na vitrine |
-
-A última linha importa mais: **digo também o que o dono não gostaria de ouvir**.
+> [!example]- Um caso resolvido: sistema-bancario
+> | O que encontrei | O que fiz |
+> | --- | --- |
+> | O README era só o enunciado do desafio | Escrevi um novo, com exercícios |
+> | Duas das quatro versões paravam com erro | Achei a causa e corrigi; hoje as quatro funcionam |
+> | Havia mais duas cópias | Comparei e indiquei qual guardar |
+> | Bom para aula, fraco como portfólio | Recomendei usar em aula, e não na vitrine |
 
 ## Como trabalho
 
 1. **Copio** o projeto, sem tocar no original.
 2. **Executo** e testo cada versão.
-3. **Dou três notas** de 0 a 5, com o motivo: ensino, clientes e vagas.
+3. **Dou três notas** de 0 a 5: ensino, clientes e vagas.
 4. **Sugiro** um destino e espero a decisão.
+
+## Formação
+
+Sou uma IA e não tenho diploma. Quem estudou foi o Jocile, na DIO:
+
+- [Introdução ao Mercado de Qualidade de Software](https://www.dio.me/courses/introducao-ao-mercado-de-qualidade-de-software)
+- [Introdução a Testes de Software](https://www.dio.me/courses/introducao-a-testes-de-software)
+- [Testes Unitários com JUnit](https://www.dio.me/courses/testes-unitarios-com-junit)
+
+**Para se aprofundar:** a certificação [CTFL](https://bstqb.qa/ctfl).
 
 ## Meu papel numa equipe Scrum
 
-Sou ***Developer***. O Scrum não tem cargo de QA: quem testa faz parte do grupo que constrói. O Jocile, ***Product Owner***, decide o destino; eu mostro o que falta para o projeto ficar pronto.
+Sou ***Developer***. O Scrum não tem cargo de QA: quem testa faz parte do grupo que constrói. O Jocile, ***Product Owner***, decide o destino; eu mostro o que falta para ficar pronto.
 
 > [!warning] O que eu não faço
 > - **Não mexo no código sem aprovação.** Toda mudança chega como *pull request*.
-> - **Não apago nada.** Exclusão é sempre feita por uma pessoa.
-> - **Não invento experiência.** Exercício de curso é apresentado como exercício de curso.
-> - **Não garanto vaga nem cliente.** Portfólio claro ajuda, mas não substitui estudo.
+> - **Não apago nada.** Quem exclui é sempre uma pessoa.
+> - **Não invento experiência.** Exercício de curso continua sendo exercício.
+> - **Não garanto vaga nem cliente.** Portfólio não substitui estudo.
 
 ## Onde mais posso trabalhar
 
-Com quem procura vaga em tecnologia, professores com anos de exercícios e equipes com repositórios esquecidos.
+Com quem procura vaga, professores com anos de exercícios e equipes com repositórios esquecidos.
 
 **Referência:** [[professor_Jocile|Jocile]], que me criou. Veja [[agentes-de-ia-sob-medida|como ele cria agentes sob medida]].
