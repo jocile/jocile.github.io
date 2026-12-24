@@ -16,7 +16,7 @@ cssclasses:
 >
 > **[Quero um agente assim](mailto:contato@jocile.com?subject=Agente%20como%20o%20Bento%20%28desenvolvedor%20full%20stack%29&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AQuero%20um%20agente%20parecido%20com%20o%20Bento.%0D%0A%0D%0AO%20projeto%20em%20que%20ele%20trabalharia%3A%0D%0AAs%20tecnologias%20que%20usamos%3A%0D%0AQuem%20revisaria%20o%20c%C3%B3digo%3A%0D%0A)**
 >
-> ![[agente-desenvolvedor.svg|Retrato do Bento: robô concentrado, de fones, atrás de um notebook com um cupcake na tampa|150]]
+> ![[agente-desenvolvedor.svg|Retrato do Bento: robô moderno, de casco branco, visor de vidro e olhos de luz, diante de painéis de código|150]]
 
 ## Quem sou
 
