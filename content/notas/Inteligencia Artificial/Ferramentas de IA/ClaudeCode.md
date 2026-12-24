@@ -19,7 +19,7 @@ O Claude Code vai muito além da programação tradicional. Ao combinar **MCPs**
 
 ## Antes de Começar (Pré-requisitos Avançados)
 
-- Ter conta Pro da Anthropic para MCPs e recursos completos
+- Ter uma assinatura paga do Claude (Pro ou superior) ou uma conta no [Claude Console](https://platform.claude.com/). O plano gratuito não inclui o Claude Code
 - Conhecimento intermediário do Claude Code básico
 - Familiaridade com terminal e estrutura de projetos
 - Acesso a ferramentas externas que deseja integrar (Google Drive, Notion, Figma, etc.)
@@ -35,44 +35,42 @@ O **[[Model Context Protocol]]** permite conectar o Claude Code a qualquer ferra
 - ☁️ Google Drive/OneDrive
 - 🔗 Microsoft Teams/Office 365
 
->[!important] Sem MCPs, o Claude Code fica limitado a arquivos locais. Com MCPs ativos, ele vira um agente autônomo capaz de acessar e modificar seus dados em plataformas externas.
+>[!important] Sem MCPs, o Claude Code trabalha com os seus arquivos, o terminal e a web. Com MCPs ativos, ele vira um agente autônomo capaz de acessar e modificar seus dados em plataformas externas.
 
 ### Como Configurar um MCP (Passo a Passo)
 
-#### Passo 1: Obter o Connector URL da Ferramenta Externa
+#### Passo 1: Obter o endereço do servidor MCP
 
-Copie o connector URL fornecido pela ferramenta de integração
+Copie o endereço (URL) que a ferramenta informa na documentação dela.
 
 **Exemplos práticos:**
 - **Figma:** Conecte-se para ler/arquivar designs com prompts como *"Me mostre as capas dos projetos anteriores"*
 - **Google Drive:** Acesse documentos e planilhas diretamente no código do agente
 - **Notion/Bases:** Crie ou edite páginas/documents sem sair do terminal
 
-#### Passo 2: Instalar o MCP via Comando do Claude Code
+#### Passo 2: Instalar o MCP no terminal
+
+Este exemplo conecta o Notion:
 
 ```bash
-# No modo planejamento (recomendado para novos projetos):
-/barra model "Sonnet" @ferramentas.md "Instale o Sketchpad MCP usando este connector:" <URL_DO_MCP>
-
-# Ou no modo automático (para usuários experientes):
-/accepts auto mode 1
+claude mcp add --transport http notion https://mcp.notion.com/mcp
+claude mcp list
 ```
 
-**Comando `@` é essencial:** Sempre especifique qual ferramenta deseja instalar:
-- `@ferramentas.md` para listar todos os MCPs disponíveis
-- `<connector_url>` para especificar a conexão exata
+O segundo comando mostra se a conexão funcionou. Se aparecer `Needs authentication`, abra o Claude Code, digite `/mcp` e faça o login.
 
 #### Passo 3: Usar o MCP no Projeto Real
 
-```bash
-# Exemplo completo com Sketchpad + Dashboard de vendas:
-/barra model "Opus" @sketchpad.mcp "@passadeira.md \nAnalise os dados da pasta DT7 e crie um mocap do dashboard usando Asimov Academy Sketchpad."
+Com o MCP conectado, basta pedir em português. Use `@` para apontar um arquivo ou uma pasta:
+
+```text
+Analise os dados da pasta @DT7 e crie uma página no Notion com o resumo das vendas.
 ```
 
 **Fluxo recomendado:**
-1. **Modo Planejamento:** Pedir para o Claude criar o plano + usar MCP de desenho (Sketchpad)
+1. **Modo Planejamento:** Digitar `/plan` ou apertar `Shift+Tab`, e pedir para o Claude criar o plano + usar MCP de desenho (Sketchpad)
 2. **Revisão humana:** Aprovar o design antes da implementação final
-3. **Execução automática:** Usar `/accepts auto mode 2` para gerar sem aprovação repetida
+3. **Execução:** Apertar `Shift+Tab` até o modo `acceptEdits`, que aceita as edições de arquivos sem perguntar a cada uma
 
 ## Parte 2: Skills - Especialização do Agente
 
@@ -84,80 +82,43 @@ Copie o connector URL fornecido pela ferramenta de integração
 
 ### Estrutura de Arquivo Skill Recomendada
 
-````markdown
+```markdown
 ---
-name: "frontend-design-expert"
-trigger-context: ["design", "dashboard", "layout", "ui"]
-description: >-
-  Especialista em design frontend para criar interfaces modernas e funcionais
-  
-permissions_required: ['editor', 'auto_mode']
-dependencies: []
-version: '2.0'
-
+name: frontend-design-expert
+description: Cria interfaces modernas e responsivas. Use ao criar ou revisar dashboards, layouts e telas.
 ---
 
-# Frontend Design Expert Skill
+# Frontend Design Expert
 
-## Instruções Principais
+## Instruções
 
-Quando esta skill estiver ativa, o Claude Code deve:
 - Priorizar designs com animações sutis e micro-interações
-- Utilizar paletas de cores baseadas em design systems fornecidos
-- Criar layouts responsivos primeiro (mobile-first)
-- Incluir sistemas de filtros organizados por categoria
+- Usar a paleta de cores do design system fornecido
+- Criar primeiro o layout do celular (mobile-first)
+- Organizar os filtros por categoria
 
-## Prompts Específicos Recomendados
+## Regras de ouro
 
-### Para criação de dashboards:
-"Analise o design system e dados, crie 3 variações de layout diferentes focando em:"
-- [ ] Clareza de informação crítica
-- [ ] Estética visual impactante  
-- [ ] Navegação intuitiva entre seções
-
-### Para interfaces complexas:
-"Criação da UI seguindo princípios do Design System fornecido:"
-1. Define sistema tipográfico e paleta base
-2. Cria componentes reutilizáveis (cards, botões, grids)
-3. Implementa interações hábeis com transições CSS/JS
-
-## Exemplos de Uso Prático
-
-### Cenário 1: Dashboard de Vendas Completo
-```bash
-/barra model "Opus" @skills.md \nUtilize sua skill front-end para criar variações criativas do dashboard baseado no design system. Suba 3 subagents em paralelo para gerar layouts diferentes."
+1. Revisar o design system antes de criar componentes
+2. Priorizar acessibilidade e usabilidade sobre estética
+3. Explicar as decisões de design importantes
+4. Sugerir variações quando houver mais de uma boa solução
 ```
 
-### Cenário 2: Aplicativo com Identidade Visual Única
-"Crie uma aplicação que combine elementos do sistema de design fornecido, garantindo consistência visual mas permitindo criatividade nas soluções propostas."
-
-## Regras de Ouro desta Skill
-
-1. **Sempre** revisar o Design System antes de criar novos componentes
-2. Priorizar **acessibilidade e usabilidade** sobre estética pura
-3. Incluir **documentação inline** explicando decisões de design importantes
-4. Sugerir variações quando houver múltiplas abordagens válidas
-
-## Tópicos Relacionados
-
-- [[Claude Code Guia Avançado - MCPs, Skills e Sub-Agents]] (MCP setup)
-- [[23-Inteligencia-Artificial/Agentes-de-Ia/Antigravity.md]] (Fluxo de trabalho avançado)
-````
+A `description` é o campo mais importante: é por ela que o Claude decide quando usar a skill. Para chamar a skill direto, digite `/` e o nome dela.
 
 ### Onde Salvar Skills?
 
 Dois locais principais:
-1. **`.claude/skills`** - Globais para todas as sessões do usuário
-2. **`projeto/.claude/skills/`** - Específicos por projeto (recomendado para experimentação)
+1. **`~/.claude/skills/<nome>/SKILL.md`** - Valem para todos os seus projetos
+2. **`.claude/skills/<nome>/SKILL.md`** - Valem só para o projeto (recomendado para experimentação)
 
 ```bash
-# Instalando uma Skill existente da comunidade:
-/barra model "Haiku" @awesome-claude-skills.md \nInstalar skill front-end design v2.3 do repositório público
-
-# Ou criar sua própria manualmente:
-mkdir -p .claude/skills
-nano frontend-design-expert.mdc  # Crie seu arquivo customizado
+mkdir -p .claude/skills/frontend-design-expert
+nano .claude/skills/frontend-design-expert/SKILL.md
 ```
+
+Para ver as skills disponíveis, digite `/skills` no Claude Code.
 
 ## Parte 3: Sub-Agentes - Multiplicando a Produtividade
 
@@ -204,22 +165,18 @@ Criar variações inovadoras do dashboard de vendas baseado no design system for
 
 #### Passo 2: Instalar Skill de Frontend (Pré-requisito)
 
-Antes dos sub-agentes, instale a skill especializada:
-
-```bash
-/barra model "Sonnet" @skills.md \nInstalacao da frontend-design-expert skill para todos os subagents.
-```
+Salve a skill da Parte 2 em `.claude/skills/`. Os sub-agentes também podem usar as skills do projeto.
 
 #### Passo 3: Iniciar Sub-Agents em Paralelo (Exemplo Prático)
 
 **Prompt completo:**
 
-```bash
-/barra model "Opus" -m auto mode 2 @skills.md \nUtilizando sua nova habilidade, quero que suba três instances paralelas de si mesmo para criar novas variações do nosso dashboard. Instrua-os a serem bem criativos em suas propostas e todos devem carregar esta skill no contexto individual.
+```text
+Use a skill frontend-design-expert e suba três sub-agentes em paralelo para criar variações do nosso dashboard. Peça que sejam bem criativos.
 
-**Briefing comum:**
+Briefing comum:
 - Analise o design system fornecido
-- Use os dados da DT7 como base factual
+- Use os dados da pasta @DT7 como base
 - Crie 3 identidades visuais completamente diferentes uma da outra
 ```
 
@@ -229,11 +186,11 @@ Durante a execução, você verá múltiplos agentes trabalhando simultaneamente
 
 **Opções de comando:**
 
-| Comando | Quando usar | Exemplo prático |
-|---------|-------------|-----------------|
-| `/barra model "Haiku"` | Sub-agente está lento ou travando | Reduzir carga com modelo mais leve |
-| `@variacao.md` | Refinar direção específica de 1 sub-agent | Focar em um designer específico |
-| `/clear session` | Resetar todos os paralelos | Começar novo batch completo |
+| Comando | Quando usar |
+|---------|-------------|
+| `/tasks` | Ver os sub-agentes em execução e os que já terminaram |
+| `/model` | Trocar o modelo da sessão por um mais leve ou mais capaz |
+| `/clear` | Começar uma conversa nova, com o contexto vazio |
 
 #### Passo 5: Coletivar e Analisar Resultados
 
@@ -249,8 +206,8 @@ Após ~3-5 minutos (dependendo da complexidade), colete as variações geradas. 
 ```mermaid
 graph TD
     A[Iniciar Projeto] --> B{Precisa integrar MCP?}
-    B -- Sim --> C[Instalar Connector URL]
-    B -- Não --> D[Usar Claude.md padrão]
+    B -- Sim --> C[Instalar com claude mcp add]
+    B -- Não --> D[Usar CLAUDE.md padrão]
     C & D --> E[Modo Planejamento: Criar Plano Detalhado]
     E --> F{Requer Design Visual?}
     F -- Sim --> G[Ativar Skill + 3 Sub-agentes Paralelos]
@@ -261,42 +218,40 @@ graph TD
 
 ### Checklist de Configuração Inicial
 
-- [ ] Conta Pro da Anthropic ativa e verificada
-- [ ] Claude.md configurado com preferências globais (se necessário)
-- [ ] MCPs necessários instalados e testados (`/barra model "Opus" @mcp-list.mdc`)
-- [ ] Skills profissionais baixadas para `.claude/skills` ou projeto específico
+- [ ] Assinatura paga do Claude ou conta no Console ativa
+- [ ] `CLAUDE.md` configurado com preferências globais (se necessário)
+- [ ] MCPs necessários instalados e testados (`claude mcp list`)
+- [ ] Skills salvas em `~/.claude/skills` ou no projeto
 - [ ] Modo de operação escolhido: Planejamento → Aprovação → Auto (recomendado)
 
 ## Solução de Problemas Comuns
 
 ### Sub-Agente não está seguindo a Skill instalada?
 
-**Causa provável:** Contexto da skill não carregou corretamente\
-**Solução rápida:**
-
-```bash
-/barra model "Sonnet" @skills.md \nReinicializar sub-agent com skill re-carregado. Forçar reload de contexto individual para cada instance parrel.
-```
+**Causa provável:** A `description` não deixa claro quando usar a skill\
+**Solução rápida:** Confira com `/skills` se ela aparece na lista e cite o nome dela no pedido.
 
 ### MCP está dando erro de conexão?
 
-**Causa provável:** Connector URL expirou ou requer autenticação adicional\
+**Causa provável:** O login expirou ou o endereço mudou\
 **Solução rápida:**
-- Verificar status na lista oficial: `https://docs.anthropic.com/en/claude-code/mcp`
-- Reautenticar no próprio Claude Code com `/barra model "Haiku" @config.mdc re-login-required=true`
+- Ver a situação com `claude mcp list`
+- Refazer o login no Claude Code com `/mcp`
 
 ### Contexto ficando gigante e lento?
 
 **Sintoma:** Tempo de resposta aumenta >30%, tokens usados por interação crescem exponencialmente\
 **Solução rápida:**
 
-```bash
-/barra compact \nResume conversa, mantendo apenas informações críticas para próxima iteração.
+```text
+/compact mantenha só as decisões e o que falta fazer
 ```
+
+O comando `/context` mostra o que está ocupando espaço.
 
 ## Tópicos Relacionados
 
-- **MCP Ecosystem:** Explorar <https://docs.anthropic.com/en/claude-code/mcp/connectors>
+- **Documentação oficial:** [MCP](https://code.claude.com/docs/en/mcp), [skills](https://code.claude.com/docs/en/skills), [sub-agentes](https://code.claude.com/docs/en/sub-agents) e [comandos](https://code.claude.com/docs/en/commands)
 - **Community Skills Repository:** awesome-claude-skills no GitHub  
 - **Sub-Agent Patterns:** Padrões de paralelismo para complexidade escalável em produção real
 - Este guia é baseado na demonstração prática da [Claude Code MasterClass - Do ZERO ao EXPERT em 30 minutos](https://www.youtube.com/watch?v=CDrPw6vvxwc)
