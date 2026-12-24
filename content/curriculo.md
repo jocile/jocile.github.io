@@ -24,7 +24,7 @@ cssclasses:
 
 ## Quem sou
 
-Cuido de ideias como arquiteto, jardineiro e bibliotecário. [[professor_Jocile|Mais sobre mim]].
+Gosto de resolver problemas e ensinar o caminho. [[professor_Jocile|Mais sobre mim]].
 
 ## Habilidades pessoais
 

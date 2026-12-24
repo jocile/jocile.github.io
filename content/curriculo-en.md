@@ -25,7 +25,7 @@ cssclasses:
 
 ## About me
 
-I look after ideas like an architect, a gardener and a librarian. [[professor_Jocile|More about me]] (in Portuguese).
+I enjoy solving problems and teaching others how. [[professor_Jocile|More about me]] (in Portuguese).
 
 ## Personal skills
 
