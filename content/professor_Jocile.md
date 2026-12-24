@@ -18,7 +18,7 @@ tags:
 
 ## Meus cursos
 
-Agora estudo para ser [[Engenheiro de Agentes de IA|engenheiro de agentes de IA]]. Os cursos pausados estão adiados por um tempo, para eu terminar um de cada vez.
+Agora estudo para ser [[Engenheiro de Agentes de IA|engenheiro de agentes de IA]]. Os cursos pausados estão adiados por um tempo, para eu terminar um de cada vez. A aba **Concluídos** mostra só formações completas; os cursos que terminei na Asimov estão logo abaixo dela.
 
 ```base
 filters:
@@ -74,6 +74,43 @@ views:
       - property: formula.Percentual
         direction: DESC
 ```
+
+> [!check]- Cursos concluídos na Asimov Academy
+> Fazem parte das formações [[Engenheiro de Agentes de IA]], [[Analista de Dados]] e [[Formacao AI Designer|IA Designer]], ainda incompletas.
+>
+> **IA e agentes**
+>
+> - Fundamentos da IA Generativa
+> - Por dentro das LLMs: como funcionam modelos como o ChatGPT?
+> - [[engenharia de prompt|Engenharia de Prompts]]
+> - Seus 3 Primeiros Agentes em 30 Minutos
+> - Abrindo meu Setup Pessoal de Agentes no Claude
+> - Criando agentes com GPT
+> - Dominando o [[OpenClaw]]
+> - Projeto: Jarvis, seu agente pessoal com Claude Code
+>
+> **Ferramentas de IA para desenvolver**
+>
+> - Claude Desktop
+> - Masterclass [[ClaudeCode|Claude Code]]
+> - Claude Avançado: Skills, Conectores, Artefatos e SubAgents
+> - Dominando o Antigravity
+> - Cursor 3: Desenvolvimento Assistido por IA
+> - CursorAI: ganhe 10x mais produtividade com a IDE de IA
+> - Masterclass Criando Interfaces Absurdas com IA
+>
+> **Automação**
+>
+> - Dominando Automações com [[n8n]]
+> - N8N Open-Source: Use a ferramenta de forma gratuita
+>
+> **Programação**
+>
+> - Introdução à Lógica de Programação
+> - Aprendendo Python: Conceitos Básicos
+> - Criando seu Setup para Programação Python
+> - Lendo e Escrevendo Arquivos
+> - Git e GitHub: Controle de Versão e Colaboração
 
 Ver também: [[Formacao/|formações por área]]
 
