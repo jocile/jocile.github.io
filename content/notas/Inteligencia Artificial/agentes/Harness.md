@@ -1,5 +1,7 @@
 ---
 title: Harness Engineering
+aliases:
+  - notas/inteligencia-artificial/harness
 date: '2026-08-27'
 draft: false
 tags:

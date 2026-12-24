@@ -1,5 +1,8 @@
 ---
 title: Linguagem R
+aliases:
+  - notas/inteligencia-artificial/linguagem-r
+date: 2026-08-09
 description: "é uma ferramenta poderosa para análise estatística e visualização de dados."
 tags:
   - Inteligencia-artificial

@@ -1,5 +1,9 @@
 ---
 title: "Engenharia de prompt"
+aliases:
+  - notas/inteligencia-artificial/engenharia-de-prompt
+  - notas/inteligencia-artificial/diagrama-de-engenharia-de-prompts.excalidraw
+date: 2026-08-31
 description: "Como criar prompts eficazes para obter os resultados desejados desses modelos."
 tags:
   - Inteligencia-artificial/Prompt

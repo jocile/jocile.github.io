@@ -1,5 +1,8 @@
 ---
 title: Modelo de IA Ideal para o seu Hardware
+aliases:
+  - notas/inteligencia-artificial/modelo-de-ia-ideal-para-o-seu-hardware
+date: 2026-08-09
 description: "Este guia traduz a engenharia por trás dos parâmetros em decisões práticas"
 tags:
   - Inteligencia-artificial/Ollama

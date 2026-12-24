@@ -1,5 +1,7 @@
 ---
 title: "Exemplos de prompts"
+aliases:
+  - notas/inteligencia-artificial/prompts
 date: '2026-08-09'
 draft: false
 tags:

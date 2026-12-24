@@ -1,5 +1,9 @@
 ---
 title: O mundo da IA
+aliases:
+  - notas/inteligencia-artificial/o-mundo-da-ia
+  - notas/inteligencia-artificial/diagrama-o-mundo-da-ia.excalidraw
+date: 2026-08-10
 description: "Gráfico sobre o mundo da IA"
 tags:
   - excalidraw

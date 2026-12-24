@@ -1,5 +1,8 @@
 ---
 title: Principais Artefatos do SDD
+aliases:
+  - notas/inteligencia-artificial/principais-artefatos-do-sdd
+date: 2026-08-09
 description: "estruturando o planejamento e implementação em uma anatomia de arquivos de texto"
 tags:
   - Inteligencia-artificial

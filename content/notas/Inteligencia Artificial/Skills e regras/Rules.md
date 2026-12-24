@@ -1,5 +1,8 @@
 ---
 title: Rules
+aliases:
+  - notas/inteligencia-artificial/rules
+date: 2026-08-09
 description: "são pacotes de conhecimento sob demanda, as regras funcionam como um código de conduta ou uma placa arquitetônica que o agente consulta antes e durante a escrita de código"
 tags:
   - Inteligencia-artificial

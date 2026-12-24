@@ -1,5 +1,7 @@
 ---
 title: "Cursos de Inteligência Artificial"
+aliases:
+  - notas/inteligencia-artificial/cursos-de-inteligência-artificial
 date: 2026-02-14
 draft: false
 tags:

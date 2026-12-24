@@ -1,5 +1,8 @@
 ---
 title: "Inteligência Artificial"
+aliases:
+  - notas/inteligencia-artificial/inteligência-artificial
+date: 2026-12-24
 description: "Estudos em Inteligência Artificial"
 tags:
 - Inteligencia-artificial
@@ -8,7 +11,7 @@ tags:
 ```base
 filters:
   and:
-    - file.inFolder(this.file.folder)
+    - file.inFolder("notas/Inteligencia Artificial")
     - file.ext == "md"
     - file.path != this.file.path
     - file.name != "index"

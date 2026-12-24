@@ -1,5 +1,8 @@
 ---
 title: TOON
+aliases:
+  - notas/inteligencia-artificial/toon
+date: 2026-08-09
 description: "pode reduzir significativamente os custos de processamento de dados em modelos de linguagem"
 tags:
   - Inteligencia-artificial

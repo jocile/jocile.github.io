@@ -1,7 +1,9 @@
 ---
 title: Skills
+date: 2026-08-09
 aliases:
   - Skill
+  - notas/inteligencia-artificial/skills
 description: "são como playbooks que a IA lê para executar tarefas específicas, tornando-se especialista no seu negócio"
 tags:
   - Inteligencia-artificial/Skill

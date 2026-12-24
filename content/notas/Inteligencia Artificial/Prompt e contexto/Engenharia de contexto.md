@@ -1,5 +1,8 @@
 ---
 title: Engenharia de contexto
+aliases:
+  - notas/inteligencia-artificial/engenharia-de-contexto
+date: 2026-08-09
 description: "é o processo fundamental de fornecer informações estruturadas e diretrizes claras para uma IA"
 tags:
   - Inteligencia-artificial/Skill

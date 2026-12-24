@@ -1,5 +1,8 @@
 ---
 title: code smells
+aliases:
+  - notas/inteligencia-artificial/code-smells
+date: 2026-08-09
 description: "são padrões no código fonte que indicam problemas e melhorias"
 tags:
   - Inteligencia-artificial

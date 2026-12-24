@@ -1,5 +1,8 @@
 ---
 title: Workflows
+aliases:
+  - notas/inteligencia-artificial/workflows
+date: 2026-08-09
 description: "é o processo de transformar checklists mentais e tarefas repetitivas em instruções estruturadas que a IA pode executar com consistência"
 tags:
   - Inteligencia-artificial

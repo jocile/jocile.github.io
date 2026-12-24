@@ -1,8 +1,10 @@
 ---
 title: Product Requirement Document
+date: 2026-08-14
 aliases:
   - PRD
   - documento de requisitos
+  - notas/inteligencia-artificial/product-requirement-document
 description: documentação central que serve para instruir a inteligência artificial sobre como o projeto deve funcionar
 tags:
   - Inteligencia-artificial

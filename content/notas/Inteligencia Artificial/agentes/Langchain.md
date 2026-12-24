@@ -1,5 +1,8 @@
 ---
 title: Langchain
+aliases:
+  - notas/inteligencia-artificial/langchain
+date: 2026-08-09
 description: "é um framework completo para o desenvolvimento de aplicações de IA, aproveitando o poder dos Grandes Modelos de Linguagem"
 tags:
   - Inteligencia-artificial/Ferramentas

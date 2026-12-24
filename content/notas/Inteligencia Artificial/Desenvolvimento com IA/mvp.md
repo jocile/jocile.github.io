@@ -1,7 +1,9 @@
 ---
 title: Minimum Viable Product
+date: 2026-08-09
 aliases:
   - Minimum Viable Product
+  - notas/inteligencia-artificial/mvp
 description: "é uma versão de um produto com o conjunto mínimo de funcionalidades necessário para ser lançado e validar uma ideia de negócio"
 tags:
   - Inteligencia-artificial

@@ -1,5 +1,8 @@
 ---
 title: langchain API
+aliases:
+  - notas/inteligencia-artificial/langchain-api
+date: 2026-08-09
 description: "As APIs permitem que seu agente se conecte ao mundo exterior, acesse informações em tempo real, e execute ações"
 tags:
   - Inteligencia-artificial/Ferramentas

@@ -1,5 +1,8 @@
 ---
 title: RAG - Retrieval Augmented Generation
+aliases:
+  - notas/inteligencia-artificial/rag---retrieval-augmented-generation
+date: 2026-08-09
 description: "Geração Aumentada por Recuperação, é uma abordagem que melhora a qualidade das respostas de um modelo de linguagem (LLM) ao incorporar informações de fontes externas."
 tags: 
   - Inteligencia-artificial/Agentes

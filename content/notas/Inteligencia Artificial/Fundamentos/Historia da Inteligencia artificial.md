@@ -1,5 +1,8 @@
 ---
 title: "História e Evolução da Inteligência Artificial"
+aliases:
+  - notas/inteligencia-artificial/historia-da-inteligencia-artificial
+date: 2026-08-09
 description: "O Desafio de Simular o Ser Humano, o Teste de Turing e o Jogo da Imitação ..."
 tags:
   - Inteligencia-artificial

@@ -1,5 +1,8 @@
 ---
 title: Automação Inteligente de Processos
+aliases:
+  - notas/inteligencia-artificial/automacao-inteligente-de-processos
+date: 2026-08-09
 description: A combinação de Workflow (fluxo de trabalho), Skill (habilidade/capacidade) e Rules (regras) compõe a estratégia
 tags:
   - Inteligencia-artificial/Skill

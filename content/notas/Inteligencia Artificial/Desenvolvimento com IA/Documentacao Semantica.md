@@ -1,5 +1,8 @@
 ---
 title: Documentação Semântica
+aliases:
+  - notas/inteligencia-artificial/documentacao-semantica
+date: 2026-08-09
 description: "Sua função principal é traduzir ativos técnicos complexos em uma linguagem que tanto humanos quanto IAs compreendam"
 tags:
   - Inteligencia-artificial

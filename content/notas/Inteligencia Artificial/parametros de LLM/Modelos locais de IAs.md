@@ -1,5 +1,8 @@
 ---
 title: "Modelos locais de IA"
+aliases:
+  - notas/inteligencia-artificial/modelos-locais-de-ias
+date: 2026-12-23
 tags:
   - inteligencia-artificial/ollama
   - inteligencia-artificial/llm

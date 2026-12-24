@@ -1,5 +1,8 @@
 ---
 title: Repositórios de Skills
+aliases:
+  - notas/inteligencia-artificial/repositorios-de-skills
+date: 2026-08-09
 description: "são como playbooks que a IA lê para executar tarefas específicas, tornando-se especialista na tarefa"
 tags:
   - Inteligencia-artificial/Skill

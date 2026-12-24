@@ -1,7 +1,9 @@
 ---
 title: Spec Driven Development
+date: 2026-08-09
 aliases:
   - SDD
+  - notas/inteligencia-artificial/spec-driven-development
 description: "estruturando o contexto através de fases de pesquisa, planejamento e implementação "
 tags:
   - Inteligencia-artificial

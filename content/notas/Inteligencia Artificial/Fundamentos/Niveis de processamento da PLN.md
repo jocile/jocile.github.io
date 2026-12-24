@@ -1,5 +1,8 @@
 ---
 title: "Níveis de processamento da PLN"
+aliases:
+  - notas/inteligencia-artificial/niveis-de-processamento-da-pln
+date: 2026-08-09
 description: "Gráfico sobre processamento em Linguagem Natural"
 excalidraw-plugin: parsed
 tags:

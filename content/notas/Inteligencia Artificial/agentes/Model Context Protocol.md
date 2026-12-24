@@ -1,7 +1,9 @@
 ---
 title: Model Context Protocol
+date: 2026-08-09
 aliases:
   - MCP
+  - notas/inteligencia-artificial/model-context-protocol
 description: "permite a comunicação direta e padronizada entre diferentes ferramentas de software e agentes de ia"
 tags:
   - Inteligencia-artificial
