@@ -2,46 +2,6 @@
 // @use "themes"; // Usado com instalação manual de temas
 // put your custom CSS here!
 
-/* Força a imagem a preencher a estrutura interna do Quartz */
-.avatar-container {
-  float: left;
-  width: 150px;
-  height: 150px;
-  border-radius: 50%;
-  overflow: hidden;
-  flex-shrink: 0;
-  border: 3px solid #aaa;
-  margin: 0 20px;
-  /* Remove alinhamentos de texto e espaços do contêiner */
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-
-/* No celular o avatar flutuando espremia o callout ao lado numa coluna estreita e alta,
-   empurrando "Para alunos" para fora da primeira tela: lá ele fica centralizado e menor. */
-@media (max-width: 600px) {
-  .avatar-container {
-    float: none;
-    display: flex;
-    width: 110px;
-    height: 110px;
-    margin: 0 auto 0.5rem;
-  }
-}
-
-/* Zera margens/paddings de tags extras geradas pelo Markdown (<p>, <picture>, <img>) */
-.avatar-container p,
-.avatar-container picture,
-.avatar-container img {
-  margin: 0 !important;
-  padding: 0 !important;
-  display: block !important;
-  width: 100% !important;
-  height: 100% !important;
-  object-fit: cover !important;
-}
-
 /* =========== Exibição de tabela em formato de cards =========== */
 
 /* Variáveis que o CSS de cards (vindo do Obsidian) espera e o Quartz não define.
@@ -576,6 +536,45 @@ body:has(.center article:is(.entrada, .trilha)) {
     letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--tijolo);
+  }
+}
+
+/* Início (`cssclasses: [entrada, inicio]`): a foto fica ao lado do topo; no celular, acima dele. */
+article.inicio .callout[data-callout="topo"] {
+  p:has(> .image-embed) img {
+    aspect-ratio: 1;
+    box-sizing: border-box; /* sem isto, o contorno passa da coluna e cria rolagem */
+    object-fit: cover;
+    border: 3px solid var(--lightgray);
+    border-radius: 50%;
+  }
+
+  @media (min-width: 801px) {
+    grid-template-columns: 1fr 150px;
+  }
+
+  @media (max-width: 800px) {
+    display: flex;
+    flex-direction: column;
+
+    .callout-content {
+      display: contents;
+    }
+
+    p {
+      font-size: 1.08rem;
+      margin: 0.9rem 0 0;
+    }
+
+    p:has(> .image-embed) {
+      order: -1;
+      margin: 0 0 0.8rem;
+
+      img {
+        width: 96px;
+        margin: 0;
+      }
+    }
   }
 }
 

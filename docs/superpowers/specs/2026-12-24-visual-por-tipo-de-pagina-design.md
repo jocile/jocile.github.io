@@ -1,6 +1,6 @@
 # Visual por tipo de página
 
-**Situação:** aprovado em 2026-12-24. Etapas 1, 2 e 3 aplicadas; da etapa 4, falta a Início.
+**Situação:** aprovado em 2026-12-24. Etapas 1 a 4 aplicadas.
 
 ## Como fica, em um exemplo
 
@@ -260,7 +260,7 @@ já preenche. Se as visitas forem poucas, isso dá um sinal, não uma prova.
 | Base agrupada com as 15 aulas reais: 15 de 15, na ordem, com acento e data curta | testado num site temporário, fora do repositório                      |
 | A mesma base aberta no Obsidian 1.16.2                                           | testado em 2026-12-24: 15 aulas, quatro blocos, acento e data `dd/MM` |
 | Rolagem lateral das telas do app dentro do topo, no celular                      | **não testada**: no teste, as telas ficaram empilhadas                |
-| Página Início                                                                    | **não testada**                                                       |
+| Página Início                                                                    | testada em 2026-12-24, claro e escuro, em 1360, 1000 e 390 px         |
 
 ## Riscos
 
@@ -270,7 +270,6 @@ já preenche. Se as visitas forem poucas, isso dá um sinal, não uma prova.
 | Uma versão nova mudar o HTML da base                                         | o cartão perde o visual, mas a tabela continua legível; conferir a cada upgrade                            |
 | A marca-texto virar enfeite e perder o efeito                                | a regra de um ou dois por seção                                                                            |
 | Uma turma mudar de datas e os blocos ficarem errados                         | os blocos dependem do número da aula, não da data                                                          |
-| Etapa 4: a classe `entrada` esconder o mapa da nota na Início                | perguntar ao Jocile se ele quer o mapa ali antes de aplicar a classe                                       |
 | A prévia de um link copiar o artigo e aplicar o visual dele à página de trás | as regras no `body` exigem `.center article.<classe>`; corrigido na etapa 3, valia também para a `entrada` |
 
 ## Decisões minhas, para você conferir
@@ -278,7 +277,8 @@ já preenche. Se as visitas forem poucas, isso dá um sinal, não uma prova.
 1. A trilha é um cartão único, e não quatro cartões em duas colunas como no primeiro teste. É o que a
    base gera sem HTML na nota.
 2. O diagrama de "Como trabalho" vira quatro etapas numeradas.
-3. A Início não terá botão: ela atende três públicos, e os cartões "Por onde começar" já encaminham.
+3. A Início não tem botão: ela atende três públicos, e os cartões "Por onde começar" já encaminham. Usa
+   `entrada` mais a classe `inicio`, que só cuida da foto, e o topo reaproveita o texto que já existia.
 4. Os tons de fundo por área (turmas azulado, serviços pêssego, teologia lilás) ficaram de fora. São
    mais seis cores para manter e nenhum dos três objetivos depende deles.
 5. Neste desenho, só a página de Lógica troca o Dataview pela base.

@@ -6,16 +6,18 @@ enableToc: false
 showReadingTime: false
 showComma: false
 cssclasses:
+- entrada
+- inicio
 - cards
 - cards-cols-3
 ---
 
-<span class="avatar-container">![[avatar.jpeg|150x150]]</span>
-
-> [!info] Olá 👋 Sou o [[professor_Jocile|professor Jocilé]]
-> Ensino programação no [Senac Ceará](https://www.fecomercio-ce.com.br/senacce/) e crio **aplicativos e agentes de IA**. Aqui ficam as minhas aulas, notas e projetos.
+> [!topo] Ensino programação *e crio apps e agentes de IA*
+> Olá 👋 Sou o [[professor_Jocile|professor Jocilé]], do [Senac Ceará](https://www.fecomercio-ce.com.br/senacce/). Aqui ficam as minhas aulas, notas e projetos.
 >
 > 📧 [contato@jocile.com](mailto:contato@jocile.com) · 📄 [[curriculo|Currículo]]
+>
+> ![[avatar.jpeg|150]]
 
 ## Por onde começar
 
