@@ -8,7 +8,7 @@ tags:
 - didatica
 ---
 
-O Método Cornell ==é um sistema de anotação estruturado criado na década de 1940 pelo professor Walter Pauk, da Universidade Cornell==. Ele foi desenhado para organizar informações de forma visual e facilitar a revisão sistemática e a memorização. [^1] [^2] [^3] [^4]
+O Método Cornell é um ==sistema de anotação estruturado== criado na década de 1940 pelo professor Walter Pauk, da Universidade Cornell. Ele foi desenhado para organizar informações de forma visual e facilitar a revisão sistemática e a memorização. [^1] [^2] [^3] [^4]
 
 ## Estrutura da Página
 

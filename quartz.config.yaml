@@ -31,7 +31,7 @@ configuration:
         secondary: "#2f5d7c" # Links e nós do gráfico: azul-petróleo (6,5:1)
         tertiary: "#d4a373" # Hover em links
         highlight: "rgba(47, 93, 124, 0.10)" # Fundo de destaques/tags
-        textHighlight: "#d4d4d4"
+        textHighlight: "#ffdf7e" # Marca-texto ==termo==: amarelo (11,0:1 com o texto)
       darkMode:
         light: "#1c1715" # Fundo: marrom quase preto
         lightgray: "#3a312d" # Bordas e divisores
@@ -41,7 +41,7 @@ configuration:
         secondary: "#8fb3cc" # Links: azul-aço clareado (8,0:1)
         tertiary: "#d4a373" # Detalhes, o mesmo do claro (7,9:1)
         highlight: "rgba(143, 179, 204, 0.12)" # Fundo de destaques/tags
-        textHighlight: "#34495a"
+        textHighlight: "#5f4a17" # Marca-texto ==termo==: ocre escuro (6,1:1 com o texto)
   links:
     markdownLinkResolution: shortest
   contentIndex:

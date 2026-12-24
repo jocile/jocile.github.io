@@ -9,7 +9,7 @@ tags:
 
 # MVP
 
-- O MVP (Minimum Viable Product), ou Produto Mínimo Viável, ==é a versão mais simples e funcional de um produto, lançada com o objetivo de testar e validar uma ideia de negócio no mercado real com o menor investimento possível de tempo e dinheiro==. [^1] [^2] [^3]
+- O MVP (Minimum Viable Product), ou Produto Mínimo Viável, é a ==versão mais simples e funcional== de um produto, lançada com o objetivo de testar e validar uma ideia de negócio no mercado real com o menor investimento possível de tempo e dinheiro. [^1] [^2] [^3]
 - O **MVP**  é uma versão de um produto com o **conjunto mínimo de funcionalidades** necessário para ser lançado e **validar uma ideia** de negócio junto a usuários reais. O objetivo principal não é lançar um produto completo, mas sim aprender com o feedback dos clientes com o **menor esforço e custo possível**, evitando desperdiçar tempo desenvolvendo recursos que os usuários podem não desejar.
 - Diferente de um protótipo, que serve apenas para visualização, o MVP deve ser utilizável e entregar o valor central da sua proposta ao cliente. [^4] [^5] [^6]
 
