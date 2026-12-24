@@ -9,7 +9,7 @@ aulas-total: 18
 habilidades:
   - JavaScript
   - Lógica
-  - "[[35-Webdesign/Webdesign]]"
+  - "[[notas/Web designer/index|Webdesign]]"
 link: "[DIO - Formação em JavaScript](https://web.dio.me/track/formacao-javascript-developer)"
 certificado:
 started: 2026-04-02

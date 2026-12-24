@@ -405,7 +405,7 @@ SPRICIGO, C. B. **Estudo de caso como abordagem de ensino** . Curitiba: PUCPR, 2
 
 TIC educação 2011: pesquisa sobre o uso das tecnologias de informação e comunicação nas escolas brasileiras. São Paulo: Núcleo de Informação e Coordenação do Ponto Br: Comitê Gestor da Internet no Brasil, 2012. Disponível em: <http://www.cetic.br/media/docs/publicacoes/2/tic-educacao-2011.pdf>. Acesso em: dez. 2017.
 
-VALDEMARIN. V. T. **Os sentidos e a experiência** : professores, alunos e métodos de ensino. In: CONGRESSO BRASILEIRO DE HISTÓRIA DA EDUCAÇÃO, 3., 2004, Curitiba. Anais... Belo Horizonte: Sociedade Brasileira de História da Educação, 2004. Disponível em: <<http://sbhe.org.br/novo/congressos/cbhe3/Documentos/Coord/> Eixo3/484.pdf>. Acesso em: set. 2017.
+VALDEMARIN. V. T. **Os sentidos e a experiência** : professores, alunos e métodos de ensino. In: CONGRESSO BRASILEIRO DE HISTÓRIA DA EDUCAÇÃO, 3., 2004, Curitiba. Anais... Belo Horizonte: Sociedade Brasileira de História da Educação, 2004. Disponível em: [http://sbhe.org.br/novo/congressos/cbhe3/Documentos/Coord/Eixo3/484.pdf](https://web.archive.org/web/20101108124152/http://sbhe.org.br/novo/congressos/cbhe3/Documentos/Coord/Eixo3/484.pdf). Acesso em: set. 2017.
 
 43
 

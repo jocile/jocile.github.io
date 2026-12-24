@@ -49,7 +49,7 @@ As [[Metodologias]] ativas representam uma mudança significativa na forma como 
 - <https://www.researchgate.net/publication/360969791_Metodologias_ativas_estrategias_de_ensino_aplicadas_no_ensino_profissionalizante>
 - <https://revistas.unisinos.br/index.php/educacao/article/download/19719/60748613/60786476>
 - <https://www.bts.senac.br/bts/article/view/895>
-- [DocTec7_MetodologiasAtivas_2022.pdf](www.extranet.senac.br/modelopedagogicosenac/pcs/doctec/2022/DocTec7_MetodologiasAtivas_2022.pdf)
+- [DocTec7_MetodologiasAtivas_2022.pdf](https://www.extranet.senac.br/modelopedagogicosenac/pcs/doctec/2022/DocTec7_MetodologiasAtivas_2022.pdf)
 - [METODOLOGIAS ATIVAS: TURBINANDO A APRENDIZAGEM EM AULA - YouTube](https://www.youtube.com/watch?v=lgD_G0_5EYE)
 - [ChatGPT - MeraniBot](https://chatgpt.com/g/g-jb5ECrHay-meranibot). Crie um artigo sobre a didática das [[Metodologias]] ativas conforme o documento.
 - [perplexity.ai](https://www.perplexity.ai/). Reescreva o artigo citando as fontes.

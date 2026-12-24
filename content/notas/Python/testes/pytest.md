@@ -12,7 +12,7 @@ tags:
 
 ## Criando testes com o pytest
 
-O `pytest` é um framework de teste unitário popular e poderoso para Python. Ele fornece uma interface simples e intuitiva para escrever e executar testes, além de oferecer recursos avançados para facilitar o desenvolvimento orientado a testes (TDD) [[tdd/postrun]].
+O `pytest` é um framework de teste unitário popular e poderoso para Python. Ele fornece uma interface simples e intuitiva para escrever e executar testes, além de oferecer recursos avançados para facilitar o desenvolvimento orientado a testes (TDD) #tdd/postrun.
 
 ### Benefícios do pytest
 
