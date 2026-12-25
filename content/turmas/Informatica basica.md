@@ -23,6 +23,4 @@ horas-aula:
 
 ## Próximas turmas
 
-![[cursos_senac_sobral#INFORMÁTICA BÁSICA - SOBRAL - TARDE - 2027.12.3]]
-
-![[cursos_senac_sobral#INFORMÁTICA BÁSICA - SOBRAL - NOITE - 2027.12.4]]
+Veja datas, horários e preços em [[cursos_senac_sobral#Cursos pagos|Cursos pagos do Senac em Sobral]].

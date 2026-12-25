@@ -67,4 +67,4 @@ views:
 > - Testes: conceito de testes de mesa, “debugadores” e sua evolução nas várias linguagens, técnicas de identificação de erros, a importância da qualidade do código programado.
 > - Paradigmas de programação: programação estruturada, modularização de sistemas, funções e seu retorno, utilização de procedimentos, parâmetros, conceito de programação OO.
 
-[[cursos_senac_sobral_psg#Lógica de Programação|Lógica de Programação]] 
+[[cursos_senac_sobral#Cursos gratuitos (PSG)|Cursos gratuitos do Senac em Sobral]] 

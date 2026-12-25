@@ -1,0 +1,14 @@
+[
+  {"de": "Assistente de Tecnologias da Informação", "para": "Informática Básica", "frase": "Mais curto:"},
+  {"de": "Assistente de Tecnologias da Informação", "para": "Desenvolvedor Fullstack", "frase": "Mesma área:"},
+  {"de": "Informática Básica", "para": "Assistente de Tecnologias da Informação", "frase": "Mais completo:"},
+  {"de": "Desenvolvedor Fullstack", "para": "Assistente de Tecnologias da Informação", "frase": "Mesma área:"},
+  {"de": "Alfaiataria Feminina (Modelagem Tridimensional e Costura)", "para": "Básico de Corte e Costura", "frase": "Para começar:"},
+  {"de": "Básico de Corte e Costura", "para": "Alfaiataria Feminina (Modelagem Tridimensional e Costura)", "frase": "Próximo passo:"},
+  {"de": "Técnicas de Serviços de Manicure", "para": "Maquiagem Avançada", "frase": "Mesma área:"},
+  {"de": "Técnicas de Serviços de Manicure", "para": "Penteados", "frase": "Mesma área:"},
+  {"de": "Maquiagem Avançada", "para": "Penteados", "frase": "Mesma área:"},
+  {"de": "Maquiagem Avançada", "para": "Técnicas de Serviços de Manicure", "frase": "Mesma área:"},
+  {"de": "Penteados", "para": "Maquiagem Avançada", "frase": "Mesma área:"},
+  {"de": "Penteados", "para": "Técnicas de Serviços de Manicure", "frase": "Mesma área:"}
+]

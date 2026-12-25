@@ -88,7 +88,7 @@ I enjoy solving problems and teaching others how. [[professor_Jocile|More about 
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [[App para confeitaria\|Bakery app]] | Organizes orders, deposits and deadlines | Flask, React, PostgreSQL |
-| [[cursos_senac_sobral\|Senac Sobral courses]] | Gathers courses and [[cursos_senac_sobral_psg\|scholarships]] | Python, Selenium |
+| [[cursos_senac_sobral\|Senac Sobral courses]] | Gathers courses and [[cursos_senac_sobral#Cursos gratuitos (PSG)\|scholarships]] | Python, Beautiful Soup |
 | [Maná das Ruas](https://jocile.com/mana-das-ruas/) | Promotes support for homeless people | Bootstrap |
 | [Bible studies](https://jocile.com/estudos-biblicos/) | Study library with search | Next.js, TypeScript |
 

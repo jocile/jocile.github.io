@@ -87,7 +87,7 @@ Gosto de resolver problemas e ensinar o caminho. [[professor_Jocile|Mais sobre m
 | Projeto | O que faz | Feito com |
 | --- | --- | --- |
 | [[App para confeitaria\|App para confeitaria]] | Organiza encomendas, sinal e prazos | Flask, React, PostgreSQL |
-| [[cursos_senac_sobral\|Cursos do Senac Sobral]] | Reúne cursos e [[cursos_senac_sobral_psg\|bolsas]] | Python, Selenium |
+| [[cursos_senac_sobral\|Cursos do Senac Sobral]] | Reúne cursos e [[cursos_senac_sobral#Cursos gratuitos (PSG)\|bolsas]] | Python, Beautiful Soup |
 | [Maná das Ruas](https://jocile.com/mana-das-ruas/) | Divulga o apoio a pessoas em situação de rua | Bootstrap |
 | [Estudos bíblicos](https://jocile.com/estudos-biblicos/) | Biblioteca de estudos, com busca | Next.js, TypeScript |
 

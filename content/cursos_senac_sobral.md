@@ -1,227 +1,72 @@
 ---
-title: Cursos presenciais no Senac Sobral
-description: Oportunidade de cursos presenciais no Senac Sobral
+title: 🏫 Cursos do Senac em Sobral
+description: Cursos presenciais gratuitos e pagos do Senac em Sobral, com datas, horários e preços.
+aliases:
+  - cursos_senac_sobral_psg
 tags:
   - senac
   - cursos
-unidade: Senac Sobral
-coletado_em: 2026-12-06 13:08
+  - psg
+coletado_em: 2026-12-25 14:18
 cssclasses:
   - cards
   - cards-cols-3
 ---
 
-# Cursos do Senac Sobral
+%% Nota gerada por scripts/cursos_senac/atualizar.py. Não edite à mão. %%
 
-Catálogo consultado em [Senac Ceará](https://cursos.ce.senac.br/unidade/senac-sobral/).
+Consultado em **25/12/2026**. Clique no curso para ver requisitos e vagas na página oficial. As aulas são no Senac Sobral, salvo quando o card indicar outro local.
 
-**Coletado em:** 2026-12-06 13:08
+[[#Cursos gratuitos (PSG)|Gratuitos]] · [[#Cursos pagos|Pagos]] · [[#Trilha em tecnologia|Trilha]]
 
-| Curso | Início | Fim | Dias | Horário | Carga horária | Preço | Idade mín. |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| [BÁSICO DE CORTE E COSTURA - SOBRAL - NOITE - 2027.12.8](https://cursos.ce.senac.br/produto/basico-de-corte-e-costura-sobral-noite-2027-12-8/) | Início: 11/01/2027 | Fim: 17/02/2027 | Dias: SEG TER QUA QUI SEX | 18:30 às 21:30 | 100h | R\$ 423,50 | Idade mín.: 17 |
-| [TÉCNICO EM SEGURANÇA DO TRABALHO - SOBRAL - NOITE - 2027.12.6 - MÓDULO I *](https://cursos.ce.senac.br/produto/tecnico-em-seguranca-do-trabalho-sobral-manha-2027-12-6-modulo-i/) | Início: 08/03/2027 | Fim: 22/08/2028 | Dias: SEG TER QUI SEX | 18:30 às 21:30 | 1200h \| 3 módulos | R\$ 1.270,08 | Idade mín.: 17 |
-| [ALFAIATARIA FEMININA (MODELAGEM TRIDIMENSIONAL E COSTURA) - SOBRAL - 2027.12.5](https://cursos.ce.senac.br/produto/alfaiataria-feminina-modelagem-tridimensional-e-costura-sobral-2027-12-5/) | Início: 18/01/2027 | Fim: 16/02/2027 | Dias: SEG TER QUA QUI | 18:30 às 21:30 | 60h | R\$ 420,00 | Idade mín.: 18 |
-| [INFORMÁTICA BÁSICA - SOBRAL - NOITE - 2027.12.4](https://cursos.ce.senac.br/produto/informatica-basica-sobral-noite-2027-12-4/) | Início: 11/01/2027 | Fim: 22/02/2027 | Dias: SEG QUA SEX | 18:00 às 21:10 | 66h | R\$ 185,50 | Idade mín.: 13 |
-| [INFORMÁTICA BÁSICA - SOBRAL - TARDE - 2027.12.3](https://cursos.ce.senac.br/produto/informatica-basica-sobral-tarde-2027-12-3/) | Início: 11/01/2027 | Fim: 02/02/2027 | Dias: SEG TER QUA QUI SEX | 13:30 às 17:00 | 66h | R\$ 185,50 | Idade mín.: 13 |
-| [CAKE DESIGN - SOBRAL - NOITE - 2027.12.2](https://cursos.ce.senac.br/produto/cake-design-sobral-noite-2027-12-2/) | Início: 18/01/2027 | Fim: 29/01/2027 | Dias: SEG TER QUA QUI SEX | 18:00 às 21:00 | 40h | R\$ 266,00 | Idade mín.: 16 |
-| [TÉCNICO EM ÓPTICA - SOBRAL - NOITE - 2027.12.1 - MÓDULO I*](https://cursos.ce.senac.br/produto/tecnico-em-optica-sobral-noite-2027-12-1-modulo-i/) | Início: 18/01/2027 | Fim: 24/03/2028 | Dias: SEG TER QUA QUI SEX | 18:30 às 21:30 | 1200h \| 3 módulos | R\$ 995,76 | Idade mín.: 16 |
+👨‍🏫 Com o professor Jocilé: turmas comigo. As outras podem ter outro instrutor.
 
-## BÁSICO DE CORTE E COSTURA - SOBRAL - NOITE - 2027.12.8
+## Cursos gratuitos (PSG)
 
-[Abrir página do curso](https://cursos.ce.senac.br/produto/basico-de-corte-e-costura-sobral-noite-2027-12-8/)
+Bolsas do [Programa Senac de Gratuidade](https://psg.ce.senac.br/oportunidades/).
 
-> [!info] 11/01/2027 a 17/02/2027 · 100h
-> **Horário:** SEG TER QUA QUI SEX · 18:30 às 21:30
-> **Preço:** ~~R\$ 605,00~~ **R\$ 423,50** (até 10x de R\$ 42,35)
-> **Requisitos:** Idade mínima: 17 anos e Ensino Fundamental Completo.
->
-> > [!abstract]+ Descrição
-> > Nos nossos cursos de costura, abordamos uma ampla gama de habilidades e conhecimentos essenciais para se destacar no mundo da moda e do vestuário. Matricule-se agora e vem ser Senac!
->
-> > [!example]- Conteúdo programático
-> >
-> > - Raciocínio Espacial e Senso Estético: Enfatizamos a importância de uma abordagem cuidadosa na montagem das peças, com foco no aspecto visual e na qualidade do acabamento.
-> > - Atenção aos Detalhes e Técnicas: Nossos cursos destacam a importância da precisão e do domínio das técnicas de costura, desde a escolha dos aviamentos até a aplicação de diferentes procedimentos.
-> > - Sustentabilidade e Responsabilidade Social: Comprometemo-nos com os princípios de sustentabilidade e promovemos uma cultura de respeito às diferenças individuais e ao meio ambiente.
-> > - Habilidades Técnicas e Gerenciais: Oferecemos treinamento abrangente em manuseio de máquinas, cálculo de preços, gerenciamento de tempo e organização do trabalho.
-> > - Ética Profissional: Valorizamos a ética profissional, incentivando a cordialidade, flexibilidade e confidencialidade no atendimento aos clientes internos e externos.
-> > - Nossos cursos são projetados para capacitar os alunos com as habilidades práticas e conhecimentos teóricos necessários para ter sucesso na indústria da moda, desde a criação até a produção de peças de vestuário de alta qualidade.
->
-> > [!tip]- Formas de pagamento
-> > Cartão de Débito em até 1x de R\$ 605,00
-> > Cartão de Crédito em até 12x de R\$ 50,42
-> > Depósito Bancário em até 1x de R\$ 605,00 (Para essa forma de pagamento entrar em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
->
-> > [!warning]- Mais informações
-> > Informamos que este curso só ocorrerá se for atingido o número mínimo de alunos por turma. Caso precise de maiores informações, ligue para (85) 3270 5400 ou envie mensagem para o WhatsApp (85) 9 9191 3667.
+| Curso | Aulas | Horário | Inscrição | Veja também |
+| --- | --- | --- | --- | --- |
+| [Assistente de Tecnologias da Informação](https://psg.ce.senac.br/oportunidade/assistente-de-tecnologias-da-informacao-8/)<br>👨‍🏫 Com o professor Jocilé | 📅 11/01 a 25/03/2027 · 200h | 🕒 seg a sex · 13:30 às 17:00 | 📝 Inscrição até 11/01/2027 | 💡 Mais curto: [[#Cursos pagos\|Informática Básica]], 66h |
+| [Técnicas de Serviços de Manicure](https://psg.ce.senac.br/oportunidade/2027-12-15-tecnicas-de-servicos-de-manicure/) | 📅 11/01 a 22/01/2027 · 40h | 🕒 08:00 às 12:00 | 📝 Inscrição até 13/01/2027 | 💡 Mesma área: [Maquiagem Avançada](https://psg.ce.senac.br/oportunidade/2027-12-17-maquiagem-avancada/), 40h, gratuito |
+| [Operador de Caixa](https://psg.ce.senac.br/oportunidade/operador-de-caixa-2/) | 📅 13/01 a 30/03/2027 · 160h | 🕒 seg a qui · 08:30 às 11:30<br>📍 Cadeia Criativa de Sobral | 📝 Inscrição até 13/01/2027 |  |
+| [Desenvolvedor Fullstack](https://psg.ce.senac.br/oportunidade/desenvolvedor-fullstack-2/) | 📅 20/01 a 11/06/2027 · 388h | 🕒 seg a sex · 07:30 às 11:00 | 📝 Inscrição até 20/01/2027 | 💡 Mesma área: [Assistente de Tecnologias da Informação](https://psg.ce.senac.br/oportunidade/assistente-de-tecnologias-da-informacao-8/), 200h, gratuito |
+| [Maquiagem Avançada](https://psg.ce.senac.br/oportunidade/2027-12-17-maquiagem-avancada/) | 📅 15/02 a 26/02/2027 · 40h | 🕒 08:00 às 12:00 | 📝 Inscrição até 16/02/2027 | 💡 Mesma área: [Penteados](https://psg.ce.senac.br/oportunidade/2027-12-18-penteados/), 40h, gratuito |
+| [Penteados](https://psg.ce.senac.br/oportunidade/2027-12-18-penteados/) | 📅 25/02 a 26/02/2027 · 40h | 🕒 18:00 às 22:00 | 📝 Inscrição até 17/02/2027 | 💡 Mesma área: [Maquiagem Avançada](https://psg.ce.senac.br/oportunidade/2027-12-17-maquiagem-avancada/), 40h, gratuito |
 
-## TÉCNICO EM SEGURANÇA DO TRABALHO - SOBRAL - NOITE - 2027.12.6 - MÓDULO I *
+## Cursos pagos
 
-[Abrir página do curso](https://cursos.ce.senac.br/produto/tecnico-em-seguranca-do-trabalho-sobral-manha-2027-12-6-modulo-i/)
+Turmas do [catálogo do Senac Sobral](https://cursos.ce.senac.br/unidade/senac-sobral/).
 
-> [!info] 08/03/2027 a 22/08/2028 · 1200h | 3 módulos
-> **Horário:** SEG TER QUI SEX · 18:30 às 21:30
-> **Preço:** **R\$ 1.270,08** (até 12x de R\$ 105,84)
-> **Requisitos:** Idade mínima: 17 anos e cursando o 2º ano do Ensino Médio.
->
-> > [!abstract]+ Descrição
-> > O Técnico em Segurança do Trabalho é responsável pela análise e avaliação do ambiente de trabalho, das instalações e dos processos laborais, visando à prevenção de incidentes, acidentes e doenças ocupacionais. Adota medidas de controle de riscos ocupacionais por meio de ações, programas de saúde e segurança do trabalho. Matricule-se agora e vem ser Senac!
->
-> > [!example]- Conteúdo programático
-> >
-> > - Unidade Curricular 1: Promover Políticas de Saúde e Segurança do Trabalho
-> > - Unidade Curricular 2: Avaliação e Controle de Riscos Físicos, Químicos e Biológicos
-> > - Unidade Curricular 3: Monitoramento de Riscos Ocupacionais
-> > - Unidade Curricular 4: Avaliação e Controle de Riscos Ergonômicos e de Acidentes
-> > - Unidade Curricular 5: Investigação e Controle de Incidentes e Acidentes
-> > - Unidade Curricular 6: Elaboração de Programas de Saúde e Segurança do Trabalho
-> > - Unidade Curricular 7: Implantação de Programas de Saúde e Segurança do Trabalho
-> > - Unidade Curricular 8: Gerenciamento de Primeiros Socorros
-> > - Unidade Curricular 9: Gerenciamento de Emergências e Prevenção de Incêndio
-> > - Unidade Curricular 10: Planejamento de Ações Educativas em Saúde e Segurança do Trabalho
-> > - Unidade Curricular 11: Execução de Ações Educativas em Saúde e Segurança do Trabalho
-> > - Unidade Curricular 12: Execução de Sistema de Gestão Integrada
-> > - Unidade Curricular 13: Projeto Integrador Técnico em Segurança do Trabalho
->
-> > [!tip]- Formas de pagamento
-> > ESTE CURSO É DIVIDIDO EM 3 MÓDULOS
-> > Módulo 1 – R\$ 1.270,08 – Pagamento no site
-> > Cartão de Débito em até 1x de R\$ 1.270,08
-> > Cartão de Crédito em até 12x de R\$ 105,84
-> > Recorrência de Cartão em até 12x de R\$ 105,84 (Para esta forma de pagamento, entre em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
-> > Boleto em até 1x de R\$ 1.270,08 (Para esta forma de pagamento, entre em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
-> > Depósito Bancário em até 1x de R\$ 1.270,08 (Para esta forma de pagamento, entre em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
-> > Módulo 2 – R\$ 999,60 – Pagamento no ato da rematrícula (Para mais informações sobre as formas de pagamento, entre em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
-> > Módulo 3 – R\$ 1.265,32 – Pagamento no ato da rematrícula (Para mais informações sobre as formas de pagamento, entre em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
->
-> > [!warning]- Mais informações
-> > Informamos que este curso só ocorrerá se for atingido o número mínimo de alunos por turma. Caso precise de maiores informações, ligue para (85) 3270 5400 ou envie mensagem para o WhatsApp (85)  9 9191 3667.
+| Curso | Aulas | Horário | Preço | Veja também |
+| --- | --- | --- | --- | --- |
+| [Informática Básica (noite)](https://cursos.ce.senac.br/produto/informatica-basica-sobral-noite-2027-12-4/)<br>👨‍🏫 Com o professor Jocilé | 📅 11/01 a 22/02/2027 · 66h | 🕒 seg, qua e sex · 18:00 às 21:10 | 💰 R\$ 265,00 | 💡 Mais completo: [Assistente de Tecnologias da Informação](https://psg.ce.senac.br/oportunidade/assistente-de-tecnologias-da-informacao-8/), 200h, gratuito |
+| [Informática Básica (tarde)](https://cursos.ce.senac.br/produto/informatica-basica-sobral-tarde-2027-12-3/) | 📅 11/01 a 02/02/2027 · 66h | 🕒 seg a sex · 13:30 às 17:00 | 💰 R\$ 265,00 | 💡 Mais completo: [Assistente de Tecnologias da Informação](https://psg.ce.senac.br/oportunidade/assistente-de-tecnologias-da-informacao-8/), 200h, gratuito |
+| [Alfaiataria Feminina (Modelagem Tridimensional e Costura)](https://cursos.ce.senac.br/produto/alfaiataria-feminina-modelagem-tridimensional-e-costura-sobral-2027-12-5/) | 📅 18/01 a 16/02/2027 · 60h | 🕒 seg a qui · 18:30 às 21:30 | 💰 R\$ 600,00 |  |
+| [Cake Design (noite)](https://cursos.ce.senac.br/produto/cake-design-sobral-noite-2027-12-2/) | 📅 18/01 a 29/01/2027 · 40h | 🕒 seg a sex · 18:00 às 21:00 | 💰 R\$ 380,00 |  |
+| [Técnico em Óptica (noite)](https://cursos.ce.senac.br/produto/tecnico-em-optica-sobral-noite-2027-12-1-modulo-i/) | 📅 18/01/2027 a 24/03/2028 · 1200h | 🕒 seg a sex · 18:30 às 21:30 | 💰 R\$ 1.991,52 (módulo I) |  |
+| [Técnico em Segurança do Trabalho (noite)](https://cursos.ce.senac.br/produto/tecnico-em-seguranca-do-trabalho-sobral-manha-2027-12-6-modulo-i/) | 📅 08/03/2027 a 22/08/2028 · 1200h | 🕒 seg, ter, qui e sex · 18:30 às 21:30 | 💰 R\$ 1.270,08 (módulo I) |  |
 
-## ALFAIATARIA FEMININA (MODELAGEM TRIDIMENSIONAL E COSTURA) - SOBRAL - 2027.12.5
+## Trilha em tecnologia
 
-[Abrir página do curso](https://cursos.ce.senac.br/produto/alfaiataria-feminina-modelagem-tridimensional-e-costura-sobral-2027-12-5/)
+Um mapa para planejar os estudos, com cursos que já ministrei no Senac. A ordem é uma recomendação, não uma exigência.
 
-> [!info] 18/01/2027 a 16/02/2027 · 60h
-> **Horário:** SEG TER QUA QUI · 18:30 às 21:30
-> **Preço:** ~~R\$ 600,00~~ **R\$ 420,00** (até 10x de R\$ 42,00)
-> **Requisitos:** Idade mínima: 18 anos, Ensino Fundamental II (6º ao 9º Ano) Incompleto e Requisito/Conhecimento Específico: Curso de Modelagem e Costura ou conhecimentos práticos.
->
-> > [!abstract]+ Descrição
-> > Este curso tem como objetivo desenvolver técnicas de modelagem, corte e costura para confeccionar roupas sob medida, como blazers, calças e camisas, respeitando normas técnicas, de qualidade e princípios estéticos, buscando estimular os alunos a criar peças personalizadas que atendam às preferências e medidas individuais dos clientes, combinando conforto e requinte. É destinado a profissionais da moda e afins. Matricule-se agora e vem ser Senac!
->
-> > [!example]- Conteúdo programático
-> > Conteúdos abordam fundamentos da alfaiataria feminina, incluindo história, materiais, ferramentas, geometria, medidas e operações matemáticas aplicadas à modelagem.Incluem técnicas de modelagem tridimensional e plana, tomada de medidas, desenvolvimento de moldes, costura, montagem e acabamentos de peças do vestuário.Também desenvolvem competências profissionais como comunicação, trabalho em equipe, organização, proatividade, responsabilidade, postura profissional e respeito à diversidade.
->
-> > [!tip]- Formas de pagamento
-> > Cartão de Débito em até 1x de R\$ 600,00
-> > Cartão de Crédito em até 12x de R\$ 50,00
-> > Depósito Bancário em até 1x de R\$ 600,00 (Para essa forma de pagamento entrar em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
->
-> > [!warning]- Mais informações
-> > Informamos que este curso só ocorrerá se for atingido o número mínimo de alunos por turma. Caso precise de maiores informações, ligue para (85) 3270 5400 ou envie mensagem para o WhatsApp (85) 9 9191 3667.
+> [!trilha] 🚩 Comece aqui
+> 1. **Informática Básica**<br>Windows, internet e Office · 66h · turma da noite com o professor Jocilé **[[#Cursos pagos|Ver turmas]]**
 
-## INFORMÁTICA BÁSICA - SOBRAL - NOITE - 2027.12.4
+> [!trilha]+ 🛠️ Suporte e redes *2 etapas · 1 aberta*
+> 2. **Assistente de TI**<br>Hardware, sistemas e redes · 200h · com o professor Jocilé **[Inscrição](https://psg.ce.senac.br/oportunidade/assistente-de-tecnologias-da-informacao-8/)**
+> 3. **Segurança Digital**<br>sem turma agora
 
-[Abrir página do curso](https://cursos.ce.senac.br/produto/informatica-basica-sobral-noite-2027-12-4/)
+> [!trilha]- 📊 Escritório *1 etapa*
+> 2. **Excel Básico e Avançado**<br>Planilhas, do básico ao avançado · 72h [[turmas/Excel basico e avancado|Ver material]]
 
-> [!info] 11/01/2027 a 22/02/2027 · 66h
-> **Horário:** SEG QUA SEX · 18:00 às 21:10
-> **Preço:** ~~R\$ 265,00~~ **R\$ 185,50** (até 4x de R\$ 46,38)
-> **Requisitos:** Idade mínima: 13 anos e Ensino Fundamental I (1º ao 5º ano) Incompleto.
->
-> > [!abstract]+ Descrição
-> > Dê o primeiro passo para entrar no mundo digital e se diferencie no mercado de trabalho. Neste curso, você aprende a utilizar o sistema operacional Windows e aplicativos de escritório como Word, Excel e navegadores de internet. Matricule-se agora e vem ser Senac!
->
-> > [!example]- Conteúdo programático
-> > Comunicar-se com clareza e objetividade. Flexibilidade nas diversas situações de trabalho. Fundamentos de internet, conceitos básicos, navegação na internet explorer, serviços de pesquisa e download. Correio eletrônico (e-mail), criação de conta, envio e recebimento, respondendo, enviando com anexo. Gerenciador de apresentação power point. Conhecendo o ambiente, os elementos e as ferramentas do gerenciador, criando slides com auto-layouts. Modos de classificação e exibição de slides, trabalhando com marcadores.
->
-> > [!tip]- Formas de pagamento
-> > Cartão de Débito em até 1x de R\$ 265,00
-> > Cartão de Crédito em até 6x de R\$ 44,17
-> > Depósito Bancário em até 1x de R\$ 265,00 (Para essa forma de pagamento entrar em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
->
-> > [!warning]- Mais informações
-> > Informamos que este curso só ocorrerá se for atingido o número mínimo de alunos por turma. Caso precise de maiores informações, ligue para (85) 3270 5400 ou envie mensagem para o WhatsApp (85) 9 9191 3667.
+> [!trilha]+ 💻 Programação *3 etapas · 1 aberta*
+> 2. **Lógica de Programação**<br>Algoritmos do zero · 60h [[turmas/logica de programacao/index|Ver material]]
+> 3. Escolha um:
+>     - **Python**<br>Do algoritmo à web · 156h [[turmas/Programacao em Python|Ver material]]
+>     - **Programador Web**<br>Front-end e back-end · 240h [[turmas/programador web/index|Ver material]]
+>     - **Programador de Sistemas**<br>Sistemas com banco de dados · 200h [[turmas/programador de sistema/index|Ver material]]
+> 4. **Desenvolvedor Fullstack\***<br>Da tela ao servidor · 388h **[Inscrição](https://psg.ce.senac.br/oportunidade/desenvolvedor-fullstack-2/)**
 
-## INFORMÁTICA BÁSICA - SOBRAL - TARDE - 2027.12.3
-
-[Abrir página do curso](https://cursos.ce.senac.br/produto/informatica-basica-sobral-tarde-2027-12-3/)
-
-> [!info] 11/01/2027 a 02/02/2027 · 66h
-> **Horário:** SEG TER QUA QUI SEX · 13:30 às 17:00
-> **Preço:** ~~R\$ 265,00~~ **R\$ 185,50** (até 4x de R\$ 46,38)
-> **Requisitos:** Idade mínima: 13 anos e Ensino Fundamental I (1º ao 5º ano) Incompleto.
->
-> > [!abstract]+ Descrição
-> > Dê o primeiro passo para entrar no mundo digital e se diferencie no mercado de trabalho. Neste curso, você aprende a utilizar o sistema operacional Windows e aplicativos de escritório como Word, Excel e navegadores de internet. Matricule-se agora e vem ser Senac!
->
-> > [!example]- Conteúdo programático
-> > Comunicar-se com clareza e objetividade. Flexibilidade nas diversas situações de trabalho. Fundamentos de internet, conceitos básicos, navegação na internet explorer, serviços de pesquisa e download. Correio eletrônico (e-mail), criação de conta, envio e recebimento, respondendo, enviando com anexo. Gerenciador de apresentação power point. Conhecendo o ambiente, os elementos e as ferramentas do gerenciador, criando slides com auto-layouts. Modos de classificação e exibição de slides, trabalhando com marcadores.
->
-> > [!tip]- Formas de pagamento
-> > Cartão de Débito em até 1x de R\$ 265,00
-> > Cartão de Crédito em até 6x de R\$ 44,17
-> > Depósito Bancário em até 1x de R\$ 265,00 (Para essa forma de pagamento entrar em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
->
-> > [!warning]- Mais informações
-> > Informamos que este curso só ocorrerá se for atingido o número mínimo de alunos por turma. Caso precise de maiores informações, ligue para (85) 3270 5400 ou envie mensagem para o WhatsApp (85) 9 9191 3667.
-
-## CAKE DESIGN - SOBRAL - NOITE - 2027.12.2
-
-[Abrir página do curso](https://cursos.ce.senac.br/produto/cake-design-sobral-noite-2027-12-2/)
-
-> [!info] 18/01/2027 a 29/01/2027 · 40h
-> **Horário:** SEG TER QUA QUI SEX · 18:00 às 21:00
-> **Preço:** ~~R\$ 380,00~~ **R\$ 266,00** (até 6x de R\$ 44,33)
-> **Requisitos:** Idade mínima: 16 anos, Ensino Fundamental Completo e requisito/conhecimento específico: experiência na elaboração de bolos.
->
-> > [!abstract]+ Descrição
-> > Sem bolo, não há comemoração e o  Senac oferta este curso para quem deseja aperfeiçoar seu talento e suas técnicas para confecção e decoração de bolos artísticos. Aprenda com os melhores instrutores a aplicação de métodos clássicos de coberturas de bolos como  glacê  mármore  e  pasta  americana;  montagem  e  estruturação  de  bolos  modulados,  bolos cenários e bolos temáticos; e ainda técnicas de finalização e acabamento -como drapeados, laços, faixas, fitas, dentre outros. Matricule-se agora e vem ser Senac!
->
-> > [!example]- Conteúdo programático
-> > Aplicar técnicas de cake design. bolo base para cake design, tipos de massas (amanteigada e pão de ló), recheios (trufados e brigadeiros), caldas (frias, sucos, leite e para cobertura de bolo). Combinar sabores e estética. Criatividade no design de bolos. Documentos orientadores, ficha técnica de produção, ordem de serviço entre outros. Elaborar proposta de cake design. Etapas de estruturação de bolos, empilhamento, prensagem, blindagem (com chocolates, buttercream, entre outros), nivelamento de bolo, cobertura. Flexibilidade nas diversas situações de trabalho. Insumo do cake design, tipos e características. Interpretar ficha técnica de produção. Legislação e procedimentos, boas práticas para serviço de alimentação quanto a higiene pessoal, ambiental, equipamentos, móveis, utensílios de trabalho e insumos (recebimento, armazenamento, pré-preparo, preparo, resfriamento, envase, embalamento, distribuição e transporte). Riscos de contaminação cruzada (uso de utensílios e equipamentos contaminados), multiplicação de micro-organismos e descarte de resíduos. Mise en place, conceito e aplicabilidade. Otimização de tempo, recursos, produtos e ingredientes. Princípios Sustentabilidade na gestão de recursos, produtos e insumos. Responsabilidade com a segurança dos alimentos e com o local de trabalho. Técnicas de decoração de coberturas para bolos, glacê real, glacê fluído, pasta americana, pastilhagem, massa elástica. Técnicas de finalização e apresentação de produções de cake design, drapeados, laços texturizados, rendas comestíveis, plissados, babados e passa fita, acabamento metalizado e perolado, pintura com o uso do aerógrafo. Técnicas de montagem de bolos falsos com a utilização de isopor. Utilizar as boas práticas para serviços de alimentação. Zelo pela qualidade das preparações culinárias.
->
-> > [!tip]- Formas de pagamento
-> > Cartão de Débito em até 1x de R\$ R\$ 380,00
-> > Cartão de Crédito em até 9x de R\$ 42,22
-> > Depósito Bancário em até 1x de R\$ 380,00 (Para essa forma de pagamento entrar em contato pelo número (85) 3270- 5400 ou WhatsApp (85) 991913667.)
->
-> > [!warning]- Mais informações
-> > Informamos que este curso só ocorrerá se for atingido o número mínimo de alunos por turma. Caso precise de maiores informações, ligue para (85) 3270 5400 ou envie mensagem para o WhatsApp 85 9 9191 3667.
-
-## TÉCNICO EM ÓPTICA - SOBRAL - NOITE - 2027.12.1 - MÓDULO I*
-
-[Abrir página do curso](https://cursos.ce.senac.br/produto/tecnico-em-optica-sobral-noite-2027-12-1-modulo-i/)
-
-> [!info] 18/01/2027 a 24/03/2028 · 1200h | 3 módulos
-> **Horário:** SEG TER QUA QUI SEX · 18:30 às 21:30
-> **Preço:** ~~R\$ 1.991,52~~ **R\$ 995,76** (até 12x de R\$ 82,98)
-> **Requisitos:** Idade mínima: 16 anos e cursando, no mínimo, o 2º ano do Ensino Médio.
->
-> > [!abstract]+ Descrição
-> > O Técnico em Óptica atua em laboratórios, estabelecimentos ópticos e no setor de vendas, exercendo funções como consultor, surfaçagista, montador de lentes e gestor comercial. O curso desenvolve competências em óptica oftálmica e contatologia, preparando o profissional para trabalhar com lentes, armações e equipamentos ópticos. Matricule-se agora e vem ser Senac!
->
-> > [!example]- Conteúdo programático
-> >
-> > - Competências Profissionais: Desenvolvimento de ações profissionais observáveis e criativas, integrando conhecimentos, habilidades e atitudes.
-> > - Prática Pedagógica Contextualizada: Enfrentamento de desafios reais, promovendo a mobilização e articulação de saberes necessários para a ação profissional.
-> > - Planejamento de Carreira: Integração do tema desde o início, incentivando a reflexão sobre trajetória profissional, objetivos a curto, médio e longo prazo, estratégias de carreira, e conexão com as Marcas Formativas.
-> > - Projeto Integrador (UCPI): Estímulo à pesquisa e soluções inovadoras para desafios da ocupação, com fases de problematização, desenvolvimento e síntese.
-> > - Marcas Formativas: Domínio técnico-científico, visão crítica, colaboração, comunicação, criatividade, atitude empreendedora, autonomia digital e atitude sustentável.
-> > - Orientações Específicas:
-> > - UC9 – Adaptar lentes de contato: Pesquisa sobre avanços tecnológicos, socialização de resultados por meio de seminários.
-> > - UC11 – Elaborar laudos técnicos de produtos ópticos: Análise de casos práticos, elaboração de laudos técnicos com soluções justificadas.
-> > - UC7 e UC12 – Verificar acuidade visual e Promover ações de educação e saúde visual: Parcerias com outros cursos, realização de ações educativas e verificação da acuidade visual.
->
-> > [!tip]- Formas de pagamento
-> > ESTE CURSO É DIVIDIDO EM 3 MÓDULOS
-> > Módulo 1 – R\$ 1.991,52 – Pagamento no site
-> > Cartão de Débito em até 1x de R\$ 1.991,52
-> > Cartão de Crédito em até 12x de R\$ 165,96
-> > Depósito Bancário em até 1x de R\$ 1.991,52 (Para esta forma de pagamento, entre em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
-> > Módulo 2 – R\$ 1.567,40 – Pagamento no ato da rematrícula (Para mais informações sobre as formas de pagamento, entre em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
-> > Módulo 3 – R\$ 1.981,08 – Pagamento no ato da rematrícula (Para mais informações sobre as formas de pagamento, entre em contato pelo número (85) 3270 5400 ou WhatsApp (85) 9 9191 3667.)
->
-> > [!warning]- Mais informações
-> > Informamos que este curso só ocorrerá se for atingido o número mínimo de alunos por turma. Caso precise de maiores informações, ligue para (85) 3270 5400 ou envie mensagem para o WhatsApp (85) 9 9191 3667.
+\* Curso que ainda não ministrei.

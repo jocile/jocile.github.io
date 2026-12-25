@@ -1,0 +1,19 @@
+{
+  "inicio": "Informática Básica",
+  "caminhos": [
+    {"titulo": "🛠️ Suporte e redes", "etapas": [["Assistente de TI"], ["Segurança Digital"]]},
+    {"titulo": "📊 Escritório", "etapas": [["Excel Básico e Avançado"]]},
+    {"titulo": "💻 Programação", "etapas": [["Lógica de Programação"], ["Python", "Programador Web", "Programador de Sistemas"], ["Desenvolvedor Fullstack"]]}
+  ],
+  "cursos": {
+    "Informática Básica": {"busca": "informática básica", "descricao": "Windows, internet e Office", "carga": "66h", "nota": "turmas/Informatica basica"},
+    "Assistente de TI": {"busca": "assistente de tecnologia", "descricao": "Hardware, sistemas e redes", "carga": "200h", "nota": "turmas/Assistente de ti"},
+    "Segurança Digital": {"busca": "segurança digital"},
+    "Excel Básico e Avançado": {"busca": "excel", "descricao": "Planilhas, do básico ao avançado", "carga": "72h", "nota": "turmas/Excel basico e avancado"},
+    "Lógica de Programação": {"busca": "lógica de programação", "descricao": "Algoritmos do zero", "carga": "60h", "nota": "turmas/logica de programacao/index"},
+    "Python": {"busca": "python", "descricao": "Do algoritmo à web", "carga": "156h", "nota": "turmas/Programacao em Python"},
+    "Programador Web": {"busca": "programador web", "descricao": "Front-end e back-end", "carga": "240h", "nota": "turmas/programador web/index"},
+    "Programador de Sistemas": {"busca": "programador de sistema", "descricao": "Sistemas com banco de dados", "carga": "200h", "nota": "turmas/programador de sistema/index"},
+    "Desenvolvedor Fullstack": {"busca": "fullstack", "descricao": "Da tela ao servidor", "carga": "388h", "nao_ministrei": true}
+  }
+}

@@ -28,7 +28,7 @@ cssclasses:
 | 🔎 Curioso por tecnologia | Python, IA, web e redes, com exemplos | [[notas/index\|Notas sobre tecnologia]] |
 
 > [!tip] 🗓 Próximas turmas no Senac em Sobral
-> [[cursos_senac_sobral#INFORMÁTICA BÁSICA - SOBRAL - NOITE - 2027.12.4|Informática básica]] · [[cursos_senac_sobral_psg#Assistente de Tecnologias da Informação|Assistente de TI]] · [[cursos_senac_sobral|todos os cursos]] · [[cursos_senac_sobral_psg|gratuitos (PSG)]]
+> [[cursos_senac_sobral#Cursos gratuitos (PSG)|Cursos gratuitos (PSG)]] · [[cursos_senac_sobral#Cursos pagos|Cursos pagos]]
 
 ## Para o seu negócio
 
@@ -54,14 +54,14 @@ cssclasses:
 <!-- QueryToSerialize: TABLE WITHOUT ID link(file.path, default(title, file.name)) AS "✨ Novidade", dateformat(file.mtime, "dd/MM") AS "Data" FROM "notas" OR "turmas" OR "projetos" OR "teologia" WHERE !draft AND file.name != "index" SORT file.mtime DESC LIMIT 6 -->
 <!-- SerializedQuery: TABLE WITHOUT ID link(file.path, default(title, file.name)) AS "✨ Novidade", dateformat(file.mtime, "dd/MM") AS "Data" FROM "notas" OR "turmas" OR "projetos" OR "teologia" WHERE !draft AND file.name != "index" SORT file.mtime DESC LIMIT 6 -->
 
-| ✨ Novidade                                                                              | Data  |
-| --------------------------------------------------------------------------------------- | ----- |
-| [[Ciencia de dados\|💻 Ciência de Dados]]                                   | 24/12 |
-| [[Java\|☕ Java]]                                                            | 24/12 |
-| [[Cadastro de alunos em Java]]             | 24/12 |
-| [[Sistema bancario em Python\|Sistema bancário em Python]] | 24/12 |
-| [[Inteligência Artificial]]   | 24/12 |
-| [[App para confeitaria\|🧁 App para Confeitaria]]                           | 23/12 |
+| ✨ Novidade                                                                                                    | Data  |
+| ------------------------------------------------------------------------------------------------------------- | ----- |
+| [[Informatica basica\|🖥️ Informática Básica]]                                                      | 25/12 |
+| [[Cadastro de alunos em Java]]                                   | 25/12 |
+| [[notas/Python/Django/Votacao com Django.md\|Projeto: sistema de votação com Django]]                         | 25/12 |
+| [[notas/Python/Django/Sistema de Cadastro com Django.md\|Sistema de cadastro com Django]]                     | 25/12 |
+| [[Templates e arquivos estaticos no Django\|Templates e arquivos estáticos no Django]] | 25/12 |
+| [[notas/Python/Django/Login com Django.md\|Login com Django]]                                                 | 25/12 |
 
 <!-- SerializedQuery END -->
 
