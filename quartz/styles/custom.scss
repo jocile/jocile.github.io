@@ -584,6 +584,44 @@ article.retrato .callout[data-callout="topo"] {
   }
 }
 
+/* Retrato em foto que se desfaz no fundo (`cssclasses: [entrada, retrato, retrato-foto]`).
+   A classe própria preserva o círculo do currículo. */
+article.retrato-foto .callout[data-callout="topo"] {
+  p:has(> .image-embed) img {
+    border: 0;
+    border-radius: 0;
+    object-position: 50% 12%;
+    mask-image:
+      linear-gradient(to right, transparent 2%, #000 30%, #000 72%, transparent 98%),
+      linear-gradient(to bottom, transparent 1%, #000 16%, #000 66%, transparent 98%);
+    mask-composite: intersect;
+    mask-repeat: no-repeat;
+    clip-path: inset(1px); /* sem isto, sobra uma linha fina na borda */
+  }
+
+  @media (min-width: 801px) {
+    grid-template-columns: 1fr 320px;
+    grid-template-rows: 1fr auto auto 1fr;
+    column-gap: 1rem;
+
+    .callout-title {
+      grid-row: 2;
+    }
+
+    p:not(:has(> .image-embed)) {
+      grid-row: 3;
+    }
+  }
+
+  @media (max-width: 800px) {
+    p:has(> .image-embed) img {
+      display: block;
+      width: min(100%, 340px);
+      margin: 0 auto;
+    }
+  }
+}
+
 /* Na impressão (ou "Salvar como PDF") não há como clicar: os blocos recolhidos saem abertos.
    As margens dos filhos ficam em zero por causa de `callouts.scss`; o espaço vem da grade. */
 @media print {

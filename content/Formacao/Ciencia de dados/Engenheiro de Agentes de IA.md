@@ -36,7 +36,7 @@ title: Engenheiro de Agentes de IA
 | Aplicações AI com Python | <progress value="7" max="8" aria-label="Aplicações AI com Python: 7 de 8"></progress> | 7 de 8 |
 
 > [!example] O que já faço com isso
-> [[projetos/agentes/index|Agentes de IA que uso]], com três exemplos.
+> [[projetos/agentes/index|Agentes de IA que uso]], com quatro exemplos.
 
 ## Grade atual
 

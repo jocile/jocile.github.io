@@ -18,7 +18,7 @@ tags:
 
 ## Meus cursos
 
-Agora estudo para ser [[Engenheiro de Agentes de IA|engenheiro de agentes de IA]]. Os cursos pausados estão adiados por um tempo, para eu terminar um de cada vez. A aba **Concluídos** mostra só formações completas; os cursos que terminei na Asimov estão logo abaixo dela.
+Agora estudo para ser [[Engenheiro de Agentes de IA|engenheiro de agentes de IA]]. Os cursos pausados estão adiados por um tempo, para eu terminar um de cada vez. A aba **Concluídos** mostra só formações completas; os cursos que terminei na Asimov estão logo abaixo dela. As horas são a carga informada por cada escola; na Asimov, contam só o vídeo, sem o tempo de prática.
 
 ```base
 filters:
@@ -30,7 +30,7 @@ formulas:
   Escola: if(link.toString().contains("devsuperior"), "DevSuperior", if(link.toString().contains("asimov"), "Asimov", if(link.toString().contains("dio.me"), "DIO", if(link.toString().contains("senac"), "Senac", if(link.toString().contains("uninta"), "UNINTA", if(link.toString().contains("centec"), "Centec", "UVA"))))))
   Progresso: if(note["aulas-total"], html("<progress value='" + note["aulas-feitas"] + "' max='" + note["aulas-total"] + "'></progress> " + note["aulas-feitas"] + " de " + note["aulas-total"]), "")
   Percentual: if(note["aulas-total"], note["aulas-feitas"] / note["aulas-total"], 0)
-  Horas: note["horas-aula"].toString().split(":")[0] + "h"
+  Horas: note["horas-aula"].toString().split(":")[0] + "h" + if(link.toString().contains("asimov"), " de vídeo", "")
   Conclusão: if(finished, date(finished).format("YYYY"), "")
 views:
   - type: table
