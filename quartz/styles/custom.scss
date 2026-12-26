@@ -1016,3 +1016,25 @@ article.trilha {
 .excalidraw-container text[font-family^="Virgil"] {
   font-family: "Virgil do site", "Segoe UI Emoji", sans-serif;
 }
+
+/* =========== Linhas do tempo do Mermaid (motor Pele) ===========
+   O texto das faixas e etapas herdava a cor do tema e sumia no fundo colorido: de 1,2:1 a
+   3,3:1 no escuro. As oito cores do motor ficam mais claras e o texto, sempre escuro
+   (mínimo de 7,5:1 nos dois temas). */
+.pele-timeline {
+  --pele-series-1: #8fb3d9;
+  --pele-series-2: #e9b872;
+  --pele-series-3: #9cc995;
+  --pele-series-4: #e9a09e;
+  --pele-series-5: #9fcfcb;
+  --pele-series-6: #ecd98a;
+  --pele-series-7: #cfadc7;
+  --pele-series-8: #c9ac98;
+
+  .pele-section > text,
+  .pele-section > text tspan,
+  .pele-period > text,
+  .pele-period > text tspan {
+    fill: #1f1f1f !important; /* vence a cor geral dos textos do SVG */
+  }
+}
