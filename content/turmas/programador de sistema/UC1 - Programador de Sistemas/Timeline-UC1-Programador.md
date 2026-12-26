@@ -33,7 +33,7 @@ tags:
 ### Primeira semana (Aulas 1-5)
 
 ```mermaid
-timeline
+timeline TD
     title Cronograma UC1 - Programador de Sistemas
     Aula 1 : Introdução : Ambientação, Git e GitHub
     Aula 2 : Sistemas de Informação : Conceitos e Documentação Markdown
@@ -45,7 +45,7 @@ timeline
 ### Segunda semana (Aulas 6-10)
 
 ```mermaid
-timeline
+timeline TD
     title Cronograma UC1 - Programador de Sistemas
     Aula 6 : Estrutura de dados : Listas, Tuplas e Conjuntos
     Aula 7 : Estrutura com dicionários : Organização com chave e valor
@@ -57,7 +57,7 @@ timeline
 ### Terceira semana (Aulas 11-15)
 
 ```mermaid
-timeline
+timeline TD
     title Cronograma UC1 - Programador de Sistemas
     Aula 11 : Resolução de Exercícios : Algoritmos e sistema bancário
     Aula 12 : Interfaces Gráficas : Introdução ao Tkinter para interfaces
@@ -69,7 +69,7 @@ timeline
 ### Quarta semana (Aulas 16-18)
 
 ```mermaid
-timeline
+timeline TD
     title Cronograma UC1 - Programador de Sistemas
     Aula 16 : Manipulando arquivos : Caminhos com pathlib e leitura de arquivos
     Aula 17 : Exercícios com arquivos : Prática avançada de operações de arquivos

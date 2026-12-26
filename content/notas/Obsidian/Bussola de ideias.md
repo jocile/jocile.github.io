@@ -5,7 +5,7 @@ draft: false
 tags:
   - metodo
   - metodo/mapa-mental
-description: "Quatro perguntas para examinar uma ideia: de onde vem, aonde leva, o que a apoia e o que a contesta."
+description: "Quatro perguntas para examinar uma ideia: de onde vem, aonde leva, o que a apoia e o que a contesta ou falta nela."
 ---
 
 > [!abstract] Resumo
@@ -19,7 +19,7 @@ A ideia no centro é "a aula expositiva funciona". Cada lado responde a uma perg
 block-beta
     columns 3
     space norte["DE ONDE VEM?<br><br>Ensinar muito em pouco tempo"] space
-    oeste["O QUE APOIA?<br><br>Organiza conteúdo complexo"] ideia(["A aula expositiva funciona"]) leste["O QUE CONTESTA?<br><br>Pode limitar a participação"]
+    oeste["O QUE APOIA?<br><br>Organiza conteúdo complexo"] ideia(["A aula expositiva funciona"]) leste["O QUE CONTESTA OU FALTA?<br><br>Pode limitar a participação"]
     space sul["AONDE LEVA?<br><br>Expor em blocos curtos, com perguntas"] space
     norte --> ideia
     ideia --> sul
@@ -39,12 +39,12 @@ O lado direito mudou a conclusão. Sem ele, a resposta seria "dar aula expositiv
 
 ## As quatro perguntas
 
-| Lado         | Pergunta                      | Ajuda a achar                                   |
-| ------------ | ----------------------------- | ----------------------------------------------- |
-| ⬆️ **Norte** | De onde vem?                  | Origem, causa, assunto maior                    |
-| ⬇️ **Sul**   | Aonde leva?                   | Consequência, exemplo, próximo passo            |
-| ⬅️ **Oeste** | O que apoia ou se parece?     | Evidência, ideia vizinha                        |
-| ➡️ **Leste** | O que contesta ou transforma? | Objeção, alternativa, o que falta para melhorar |
+| Lado         | Pergunta                  | Ajuda a achar                                   |
+| ------------ | ------------------------- | ----------------------------------------------- |
+| ⬆️ **Norte** | De onde vem?              | Origem, causa, assunto maior                    |
+| ⬇️ **Sul**   | Aonde leva?               | Consequência, exemplo, próximo passo            |
+| ⬅️ **Oeste** | O que apoia ou se parece? | Evidência, ideia vizinha                        |
+| ➡️ **Leste** | O que contesta ou falta?  | Objeção, alternativa, o que falta para melhorar |
 
 > [!info] A diferença para o mapa mental
 > No **mapa mental**, o ramo diz só que uma coisa faz parte da outra. Na bússola, **a posição já tem sentido**: o que está à direita sempre desafia a ideia.

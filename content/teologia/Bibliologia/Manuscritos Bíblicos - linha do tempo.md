@@ -1,48 +1,52 @@
 ---
 title: Manuscritos Bíblicos - linha do tempo
-description: Gráfico sobre a linha do tempo dos manuscritos bíblicos
+description: "Os principais manuscritos e traduções da Bíblia em uma linha do tempo, da Septuaginta às edições modernas."
 tags:
-- Teologia/bibliologia
-- diagrama
+  - Teologia/bibliologia
+  - diagrama
 ---
 
-```mermaid
-timeline
-   
-    section Antiguidade
-    
-    1200-100 AC: Escrita em materiais duráveis como tabletes de argila com escrita cuneiforme na Mesopotâmia e hieróglifos no Egito.
-        
-    Século I AC: Os judeus helenistas em Alexandria traduzem o Antigo Testamento para o grego, criando a Septuaginta (LXX).
-        
-    Século I DC: Desenvolvimento de manuscritos protom massoréticos, os quais os escribas preservam os textos bíblicos em hebraico e aramaico.
+O desenho mostra os oito marcos principais; a tabela logo abaixo traz todos, com os detalhes.
 
-    
-    section Período Interbíblico e Idade Média
-         
-    Séculos V-X: Desenvolvimento da tradição dos Massoretas, que preservam e organizam o texto bíblico, incluindo a criação do Códice de São Petersburgo.
-        
-    827 DC: Criação do Códice Cairense, um manuscrito antigo do Antigo Testamento.
-        
-    930 DC: Criação do Códice de Aleppo, um importante manuscrito da comunidade judaica de Aleppo, Síria.
-        
-    1008-1010 DC: Criação do Códice de São Petersburgo, um texto completo do Antigo Testamento, e base do texto massorético.
-    
-    section Idade Moderna e Contemporânea
-    
-    Século IV: Jerônimo cria a Vulgata Latina, traduzindo a Bíblia para o latim.
-        
-    1521 DC: Lutero traduz o Novo Testamento para o alemão.
-    
-    1534 DC: Lutero, com ajuda de especialistas, traduz o Antigo Testamento para o alemão.
-    
-    Século XX: Desenvolvimento da Bíblia Hebraica Stuttgart (BHS), baseada no Códice de São Petersburgo e incluindo anotações massoréticas e críticas.
-   
-    1947-1956: Descoberta dos Manuscritos do Mar Morto em Qumran, que incluem textos bíblicos e não bíblicos, fornecendo manuscritos mais antigos do que os textos disponíveis anteriormente.
-   
-    Século XXI: As traduções modernas da Bíblia consideram os manuscritos do Mar Morto e as variantes textuais para obter uma tradução mais precisa.
+## Linha do tempo
+
+```mermaid
+timeline TD
+    section Antiguidade
+        séc. III a II a.C. : Septuaginta, o Antigo Testamento em grego
+        séc. IV : Jerônimo traduz a Bíblia para o latim, a Vulgata
+    section Idade Média
+        séc. V a X : Massoretas preservam e padronizam o texto hebraico
+        930 : Códice de Aleppo
+        1008 : Códice de São Petersburgo, o mais antigo completo
+    section Era moderna
+        1534 : Lutero completa a Bíblia em alemão
+        1947 a 1956 : Mar Morto revela cópias bem mais antigas
+        1977 : Bíblia Hebraica Stuttgartensia, a edição crítica
 ```
 
-## Manuscritos Bíblicos
+## Todos os marcos
 
-Fonte: [Aula 1 - Manuscritos - Luiz Sayão - IBNU - YouTube](https://www.youtube.com/watch?v=RDCQombCuGw&list=PLl90RweiCeJyH1CCf8Hy2rLfQ_MhUUIjP&index=1)
+| Data                 | Marco                                    | Detalhe                                                                                                                 |
+| -------------------- | ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| 1200 a 100 a.C.      | Escrita em materiais duráveis            | Tabletes de argila com escrita cuneiforme, na Mesopotâmia, e hieróglifos, no Egito                                      |
+| séc. III a II a.C.   | **Septuaginta (LXX)**                    | Judeus helenistas traduzem o Antigo Testamento para o grego, provavelmente em Alexandria; a Torá veio primeiro          |
+| séc. I d.C.          | Textos proto-massoréticos                | Escribas preservam os textos bíblicos em hebraico e aramaico                                                            |
+| séc. IV              | **Vulgata**                              | Jerônimo traduz a Bíblia para o latim                                                                                   |
+| séc. V a X           | **Massoretas**                           | Preservam e organizam o texto hebraico                                                                                  |
+| 895 (data discutida) | Códice Cairense                          | Contém os livros dos Profetas; estudos recentes o situam no século XI                                                   |
+| 930                  | **Códice de Aleppo**                     | Manuscrito da comunidade judaica de Aleppo, na Síria; hoje está incompleto                                              |
+| 1008                 | **Códice de São Petersburgo**            | O manuscrito completo mais antigo da Bíblia Hebraica, também chamado de Códice de Leningrado; base das edições modernas |
+| 1522                 | Novo Testamento de Lutero                | Traduzido para o alemão a partir do grego, entre 1521 e 1522                                                            |
+| 1534                 | **Bíblia de Lutero**                     | Com ajuda de especialistas, Lutero conclui o Antigo Testamento e publica a Bíblia completa                              |
+| 1947 a 1956          | **Manuscritos do Mar Morto**             | Achados em Qumran, com textos bíblicos e não bíblicos, mais antigos do que os conhecidos até então                      |
+| 1977                 | **Bíblia Hebraica Stuttgartensia (BHS)** | Edição crítica baseada no Códice de São Petersburgo, com notas massoréticas e variantes                                 |
+| séc. XXI             | Traduções modernas                       | Consideram os manuscritos do Mar Morto e as variantes para uma tradução mais precisa                                    |
+
+## Conexões
+
+- [[Traducoes da Biblia]]: como as traduções se relacionam
+
+## Fonte
+
+[Aula 1 - Manuscritos - Luiz Sayão - IBNU - YouTube](https://www.youtube.com/watch?v=RDCQombCuGw&list=PLl90RweiCeJyH1CCf8Hy2rLfQ_MhUUIjP&index=1). Datas conferidas também na Wikipédia: [Septuaginta](https://en.wikipedia.org/wiki/Septuagint), [Códice de Leningrado](https://en.wikipedia.org/wiki/Leningrad_Codex) e [Bíblia de Lutero](https://en.wikipedia.org/wiki/Luther_Bible).

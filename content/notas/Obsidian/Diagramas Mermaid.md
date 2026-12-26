@@ -427,7 +427,7 @@ journey
 Código:
 ````
 ```mermaid
-timeline
+timeline TD
     title Roteiro do Produto
     section 2023
         Q1 2023 : Lançamento do MVP
@@ -440,7 +440,7 @@ timeline
 
 Renderizado:
 ```mermaid
-timeline
+timeline TD
     title Roteiro do Produto
     section 2023
         Q1 2023 : Lançamento do MVP
@@ -451,6 +451,7 @@ timeline
 ```
 
 **Sintaxe principal:**
+- Direção: `timeline TD` desenha de cima para baixo e fica legível no celular; só `timeline` desenha na horizontal
 - Períodos de tempo: `período : evento`
 - Seções: Agrupar períodos relacionados
 - Múltiplos eventos: `período : evento1 : evento2`

@@ -21,7 +21,7 @@ Agora, olhe em volta dela com a [[Bussola de ideias|bússola de ideias]]:
 block-beta
     columns 3
     space norte["DE ONDE VEM?<br><br>Lemos o que queríamos ter escrito"] space
-    oeste["O QUE SE PARECE?<br><br>Ensinar a matéria a um colega"] ideia(["Explicar o código<br>revela o erro"]) leste["O QUE CONTESTA?<br><br>O depurador mostra o erro sem conversa"]
+    oeste["O QUE SE PARECE?<br><br>Ensinar a matéria a um colega"] ideia(["Explicar o código<br>revela o erro"]) leste["O QUE CONTESTA OU FALTA?<br><br>O depurador mostra o erro sem conversa"]
     space sul["AONDE LEVA?<br><br>Explicar por 5 minutos antes de pedir ajuda"] space
     norte --> ideia
     ideia --> sul

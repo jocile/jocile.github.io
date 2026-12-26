@@ -8,7 +8,7 @@ tags:
 ## Cabeçalho editorial
 
 - **Tema:** Evolução histórica do debate teológico sobre livre-arbítrio e salvação  ·  **Audiência:** Geral/Teológica
-- **Período:** Século IV — Século XX  ·  **7 marcos selecionados**
+- **Período:** Século V — Século XX  ·  **7 marcos selecionados**
 
 >[!abstract]  O debate, que se estende dos Pais da Igreja até a atualidade, reflete a tensão contínua entre a soberania divina e a responsabilidade humana na soteriologia.
 
@@ -16,7 +16,7 @@ tags:
 
 | # | 🏷️ | Data | Título | Descrição | Fase |
 |--:|-----|------|--------|-----------|------|
-| 1 | 📜 | Séc. IV | Pelágio e Agostinho | Embate inicial sobre o pecado original e livre-arbítrio. | Origem |
+| 1 | 📜 | Séc. V | Pelágio e Agostinho | Embate inicial sobre o pecado original e livre-arbítrio. | Origem |
 | 2 | ⛪ | Idade Média | Semipelagianismo | Tentativa católica de conciliar as visões sem sucesso. | Desenvolvimento |
 | 3 | 🖋️ | Séc. XVI | Lutero e Erasmo | Debate intenso na Reforma sobre o arbítrio escravo. | Desenvolvimento |
 | 4 | 💡 | Séc. XVI | Liderança de Calvino | Consolidação da ênfase na soberania divina na salvação. | Desenvolvimento |
@@ -27,10 +27,10 @@ tags:
 ### Diagrama
 
 ```mermaid
-timeline
+timeline TD
     title Evolução do Debate: Calvinismo vs Arminianismo
     section Origem e Desenvolvimento
-        Séc. IV : Pelágio e Agostinho
+        Séc. V : Pelágio e Agostinho
                 : Debate sobre o pecado original
         Idade Média : Semipelagianismo
                     : Tentativa de conciliação
@@ -41,7 +41,7 @@ timeline
     section Conflito e Definição
         Séc. XVII : A Remonstrância
                   : Armínio questiona a teologia oficial
-        1618-1619 : Sínodo de Dort
+        1618 a 1619 : Sínodo de Dort
                   : Estabelecimento do TULIP
     section Ressurgência
         Séc. XX : Surgimento do Pentecostalismo

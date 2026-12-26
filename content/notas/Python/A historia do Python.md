@@ -9,11 +9,11 @@ tags:
 description: "Breve trajetória da linguagem Python, desde sua criação por Guido van Rossum até sua popularidade atual."
 ---
 
-A linguagem de programação [[Linguagem Python]] foi criada por Guido van Rossum, um desenvolvedor de software neerlandês, em meados da década de 1990. Na época, Van Rossum era um engenheiro de sistemas do Laboratório Nacional Holandês (Netherlands National Laboratory) e estava procurando uma linguagem de programação mais fácil de aprender e mais flexível para uso em seus projetos.
+A linguagem de programação [[Linguagem Python]] foi criada por **Guido van Rossum**, um programador neerlandês. Ele trabalhava no CWI, um instituto de pesquisa em matemática e computação de Amsterdã, e queria uma linguagem de script mais prática do que programas em C para tarefas de administração do sistema.
 
-Em 1989, Van Rossum começou a trabalhar no projeto de uma linguagem de programação que seria "engraçada" e "fácil de aprender", inspirado pelas linguagens de programação ABC (ABC: A Better Card Game) e Modula-2. Ele escolheu o nome "Python" porque era um animal exótico e agradável, que ele achava adequado para uma linguagem de programação "amigável".
+Van Rossum começou o projeto nas férias de Natal de 1989. A maior inspiração foi a **ABC**, uma linguagem de ensino do próprio CWI, de onde veio o uso da indentação para marcar os blocos. O tratamento de exceções foi inspirado na Modula-3. O nome não vem da cobra: é uma homenagem ao grupo de humor britânico **Monty Python**. ([FAQ oficial](https://docs.python.org/3/faq/general.html))
 
-A versão 0.9.1 do Python foi lançada em fevereiro de 1991, seguida pela versão 1.0 em janeiro de 1994. Na época, o Python era apenas uma linguagem de programação para desenvolvedores e não havia muito uso empresarial ou acadêmico.
+A primeira versão pública do Python, da série 0.9, foi lançada em fevereiro de 1991, seguida pela versão 1.0 em janeiro de 1994. Na época, o Python era apenas uma linguagem de programação para desenvolvedores e não havia muito uso empresarial ou acadêmico.
 
 No entanto, a partir da versão 2.0 (lançada em 2000), o Python começou a ganhar popularidade graças ao seu poder de crescimento rápido e sua facilidade de aprendizado. A comunidade do Python começou a crescer rapidamente e a linguagem se tornou uma das mais usadas no mundo.
 
@@ -29,20 +29,18 @@ O Python é também uma linguagem muito popular em cursos universitários e esco
 
 Em resumo, a história do Python é um exemplo de como uma ideia simples e inspirada pode evoluir e se tornar uma linguagem de programação poderosa e versátil, utilizada em uma ampla variedade de áreas.
 
-## Timeline
+## Linha do tempo
 
 ```mermaid
-timeline
-    title História do Python (Expandida)
-    1989 : Guido van Rossum começa a trabalhar no projeto do Python
-    1991 : Versão 0.9.1 do Python é lançada
-    1994 : Versão 1.0 do Python é lançada
-    2000 : Versão 2.0 do Python é lançada, marcando um ponto de inflexão na popularidade da linguagem
-    2008 : Django, um framework web popular, é lançado com o Python como base
-    2010s : O Python se torna uma das linguagens mais populares em cursos universitários e escolares
-    2015 : Versão 3.x do Python é lançada, trazendo melhorias significativas na performance e segurança
-    2020s : O Python continua a ser amplamente utilizado em áreas como ciência de dados, automação, desenvolvimento web e mais
-    1989-1994 : O Python começa a ganhar popularidade entre desenvolvedores
-    2000-2010 : A linguagem se torna mais conhecida e utilizada em projetos de código aberto
-    2015-presente : O Python se estabelece como uma das linguagens mais populares e versáteis do mundo
+timeline TD
+    title História do Python
+    section Origem
+        1989 : Guido van Rossum começa o projeto nas férias de Natal
+        1991 : Primeira versão pública sai do CWI para o mundo
+    section Crescimento
+        2000 : Python 2.0 abre a fase de grande popularidade
+        2005 : Django leva o Python para a web
+    section Python 3
+        2008 : Python 3.0 quebra a compatibilidade com o 2
+        2020 : Python 2 é aposentado
 ```

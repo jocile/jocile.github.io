@@ -1,76 +1,69 @@
 ---
 title: Linha do tempo das 7 igrejas do Apocalipse
-description: '![](Linha%20do%20tempo%20das%207%20igrejas%20do%20Apocalipse.svg)'
+date: 2026-08-14
+draft: false
+description: "As sete cartas do Apocalipse lidas como sete períodos da história da igreja, em uma linha do tempo."
 tags:
-- excalidraw
-- Teologia/Escatologia
-- Bíblia/Apocalipse
-excalidraw-plugin: parsed
-excalidraw-export-dark: false
-excalidraw-export-transparent: true
-excalidraw-open-md: true
+  - Teologia/Escatologia
+  - Bíblia/Apocalipse
 ---
 
-![[Linha do tempo das 7 igrejas do Apocalipse.excalidraw]]
+> [!abstract] Resumo
+> Uma das leituras de Apocalipse 2 e 3 vê em cada carta um **período da história da igreja**. A linha do tempo mostra essa leitura, de Éfeso a Laodiceia. Ela não é a única: veja os contrapontos no fim.
 
-%%
+## A linha do tempo
 
-```excalidraw
-timeline
-    
+```mermaid
+timeline TD
     section Éfeso
-      Pentecostes a 100 d.C. : Igreja apostólica: Época de semeadura,: organização e evangelização.: A igreja é elogiada pelo trabalho,: paciência e intolerância contra os pseudo-apóstolos,: mas repreendida por perder o primeiro amor.: Era a maior cidade da Ásia e centro da administração romana.
-    
+        até 100 d.C. : Igreja apostólica, que semeia e se organiza a partir de Pentecostes
     section Esmirna
-       Séc. II - III :  Perseguição.: Inimigo revelado.: Jesus se apresenta como o primeiro e o último, que esteve morto e tornou a viver.
-   
+        séc. II a III : Igreja perseguida
     section Pérgamo
-        312 - 500 : Aliança mundana.: União da igreja com o poder imperial sob Constantino.: Era um centro de idolatria com um grande altar de Zeus e também um centro do culto ao imperador,: sendo chamada de onde está o trono de Satanás.
-    
+        312 a 500 : Aliança com o mundo e união com o poder imperial
     section Tiatira
-        500 - Séc. XVI : Grande crescimento externo,: domínio papal,: corrupção doutrinária,: profissão vazia.: Jesus se apresenta como o Filho de Deus, com olhos como chama de fogo e pés semelhantes ao bronze polido.
-    
+        500 ao séc. XVI : Cresce por fora, com domínio papal e corrupção doutrinária
     section Sardes
-        Séc. XVI - XVIII: Reforma : Crescimento da igreja estatal.: Jesus se apresenta como aquele que tem os sete espíritos de Deus e as sete estrelas.: A igreja tinha um nome de progresso espiritual, mas estava sem vida.
-    
+        séc. XVI a XVIII : Reforma e igrejas estatais
     section Filadélfia
-        Séc. XIX - XX : Igreja verdadeira dos últimos dias.: Igreja do Reavivamento: Jesus se apresenta como o santo, o verdadeiro, aquele que tem a chave de Davi.: A igreja tinha pouca força mas guardou a palavra e não negou o nome do Senhor.
-        
-    section Laodicéia
-        Séc. XX - vinda de Jesus : Apostasia. A mensagem para esta igreja é emoldurada pela proclamação dos grandes feitos de Deus.: Rica mas morna e indiferente.
+        séc. XIX a XX : Igreja do reavivamento
+    section Laodiceia
+        desde o séc. XX : Apostasia, rica mas morna, até a volta de Jesus
 ```
 
+## O que diz cada carta
 
-# Excalidraw Data
+| Igreja                              | Como Jesus se apresenta                                         | O que a carta aponta                                                        |
+| ----------------------------------- | --------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| [[Efeso\|Éfeso]] (2:1-7)            | O que tem as sete estrelas e anda entre os candelabros          | Trabalho, paciência e rigor com os falsos apóstolos; perdeu o primeiro amor |
+| [[Esmirna]] (2:8-11)                | O primeiro e o último, que esteve morto e tornou a viver        | Sofre e é pobre, mas é rica; deve ser fiel até a morte                      |
+| [[Pergamo\|Pérgamo]] (2:12-17)      | O que tem a espada afiada de dois gumes                         | Guarda a fé onde está o trono de Satanás; tolera falsas doutrinas           |
+| [[Tiatira]] (2:18-29)               | O Filho de Deus, com olhos como chama de fogo e pés como bronze | Amor, fé e serviço; tolera Jezabel                                          |
+| [[Sardes]] (3:1-6)                  | O que tem os sete espíritos de Deus e as sete estrelas          | Tem nome de que vive, mas está morta                                        |
+| [[Filadelfia\|Filadélfia]] (3:7-13) | O santo, o verdadeiro, que tem a chave de Davi                  | Pouca força, mas guardou a palavra e não negou o nome                       |
+| [[Laodiceia]] (3:14-22)             | O Amém, a testemunha fiel e verdadeira                          | Nem fria nem quente; julga-se rica                                          |
 
-## Text Elements
-%%
-## Drawing
-```compressed-json
-N4KAkARALgngDgUwgLgAQQQDwMYEMA2AlgCYBOuA7hADTgQBuCpAzoQPYB2KqATLZMzYBXUtiRoIACyhQ4zZAHoFAc0JRJQgEYA6bGwC2CgF7N6hbEcK4OCtptbErHALRY8RMpWdx8Q1TdIEfARcZgRmBShcZQUebR4ANm0AFho6IIR9BA4oZm4AbXAwUDBSiBJuCBgABQBJUgA1ADEARSaAZgAlADMAIQBRADkABn0AKwApelwmtNLIWERKwn1o
+> [!info]- As cidades na época de João
+>
+> - **Éfeso:** a maior cidade da Ásia romana e centro da administração.
+> - **Pérgamo:** centro de idolatria, com um grande altar de Zeus, e do culto ao imperador. Alguns ligam isso ao "trono de Satanás" (2:13).
 
-pH4yzG5nBIBOAFZ43YThgA595MTL/Y3IGG399oB2FOTdnh594eSARg/hn63CAUEjqbg/BI/ZIpJ67do/AH7fY/fanQFFSCSBCEZTSbhwn7aAEJZLDHg/U67ZJPZI3DEQazKYLcYZA5hQUhsADWCAAwmx8GxSJUOdZmHBcIEcnMyppcNgucpOUIOMR+YLhRJRRxxZLslAZZBuoR8PgAMqwZkSQQeQ0QdmcnkAdVBkm4fHpDu5CAtMCt6BtFSBytxH
+## Contrapontos
 
-HCeTQ6PmEDYEuwanukeGrPpSuEcFqxAjqHyAF0gd1yFlM9wOEJTUDCKqsJVcPs7crVWHmNmyxXPQgEMRwbsKSSKfsEkDGCx2FxIwk6dGR6xOINOGIewcnt8nkP6YRmAARDJQLvcboEMJAzTCVX9YJZHLZvNAoRwYi4PfdyNPU4JFenYaD4Z7IFEDguVLct8H/NgFX3NBD3wY96WwIR2QMLcn1wbgSmjLJSFWEgABUsANLUViCKsEAAHQ4VBKNQci
+> [!warning] É uma interpretação, não um dado do texto
+>
+> - **O texto não fala em períodos.** João escreve a sete igrejas que existiam na Ásia (1:4, 11).
+> - **As datas variam** de um autor para outro, e os períodos se sobrepõem.
+> - **O recorte é ocidental.** Ele conta sobretudo a história da igreja na Europa.
+> - **Outras leituras:** cartas às igrejas da época de João, ou sete tipos de igreja que existem em qualquer tempo.
 
-qNQMJsCgMdUAASe6cI2Bo2jUGqfUED0dlwlQXBUARYZUGIbReW0VA0FqJUEDGYTcDgNh2QAZ6IPA0GYlS8HEhA6MyEJiBEXBqDQIVlGsQgjFwABzgBjthUAMhBpg4ZRiNsxy2G0NAAEFUBxQJFNQABLlzBVUXBH1QRBBVQUU5XwSQ2HMuL5UIAArjh42EgyqygAUmAAI9yqxUD0HJyFQVS4rCIRiDYZxlLUxDBWYdLVmYVBAjgQJskcWKVNIOKmG
+## Para refletir
 
-IJhari0giMITkhP0IU/NQfoauE7ChUqkgYoM2KAEHWHyyr9Xm2KYv0KtN1FHzeoMaxcG0TjKKewyGKY/pmAu0gOFwF6qLNMLsGk2palQZxUBB0G0G4pgwmUIRCB85bag4FYcWcwJGHwGLfLQCZwgQwyhP68J9WEvRFqm/rZvmgznIAL/wRjFuoVAAEchFcgTGFQRbSCKlzEqFDhhCE1AzBHR6KOe6XKPoxjOG4sLSCsxa/qo+EeDB1AvjEgKiGsO
+- [ ] Leia uma das cartas inteira, sem pensar em datas.
+- [ ] O que ela diria à sua igreja hoje?
 
-z1pVR8fuWgBVVGnPE4TgoU8mDCptgJtGlZEBmgg6LsVB+R1KIcirXGVpqoR9GO6rnImoKmuxjkKop1BQ9QJVrCjggolGqOAC0EEJgyon0TQwrDpOxAj8TnPgpnnNwZy3aYHHSHSsJVUryRcFWWKo84KPwigABDqaOU4SODLNFCOH75gpdol75aYnCrEY8h1co3XtYBoHUAADQaKHUAAcXIatKsCZh4yvAX8KYEX0qa/QAFvUeciUJVAtA9FIUh7x
+## Conexões
 
-upqhDjyeHt0r9TYMaFs1tpiWAenjAmPUwjEzPmTSqBhnLOSaCaVK+lUA7gQqzBOApUo9Qpm3Duwko7dDYMoZyBk4BhTgUZFK1g9w9VrqgTQnIOBGBoQKEgvkXpzz4grCi49SATWYKvVAm9pK71BuDGRIM0CdAQBQrCwk0C8jPhffUkdbbyVCn3FC+Blr42YITeBylEE5AdpTXAHMMjs05olTItV6F7hcuKB+M0io9SjjgnqBlQiGTcX3QI2Np4BS
-
-Cno4SjEODt0TmHEWWQsEgPki2ah4o5pqCEAQVm3V3FRGmIZMOZhHwzyogIt6it0HY2IGFfAxpfqyy4lInetRt7a23u02SUTxbjR2nNMhdVGbMzqo4UIyMelNVQEo3AEsO7aJgaY+hCDSZWOQZTZyzAmFpSmiOR8E05o7NsZzYIDj87OPJu3HmvjZmEGWoFO2oUYlxJUkIPSKija80CfDSUf8xZv1mTVAyHBrZhioUIKaiTdrOTNNkVKpAylcWok0
-
-+eisAAytdHDYDClYCRLTOnazMKqMhBkTGEwCipdkoQrDSUCleLZnkw4SiBVSyJIVhIRUyAKEy5BhpBGEiA7A2NVi/zqinasPU2JqFGQZPxy1OjmHWoEvmP1BZVkcGxKUe5tAQAxAAXzZFEKACFKhbMYN2AsJoEAlgkKQNFaKACyRhJAAGknQtB+FuAA+t0AA8vofyXqACa28EjVDtOfAg4gcwYjAFGeYPwMT5jgpyOAwF2zRnbswPCmAoBoqrEBK
-
-CR4EBFD1eAZNkBlJwAtE+aN6FoBYiyJUIguIDQbAYIQBAFBejykVI2NUAohSVAAMTdDHeOmUEB4Jf31LUPc+gLSOj5IOzU6Bh0/AQBujdk7p1arnZkHtCo0wm3VEOrUx9dRap3SIPd87qnmktNG+0PCLVFCnTe2d87F3ehdMQdQLqECJnQKefAr6yi7s/Zkb9PIGiSisJoE0CZKhVSpdKdtEGcj7oXcPHkvp/TPttOhj9mH52dGEKGcM4IiMzpI5
-
-kX1cYkNJhTOB4jUAsNNE4FAJoHcTRAfje+mjbG72cbNDZaNPBmOQAw0JzIOaoD+RbeOdAwRuhtrfdJrDNb+b+S/mwCgWIYrptAup1jWH+iqh05yfTxlay6aoNR29mRLN6ZwvAJ9/br2CfY0WBAZH/RtmM2Uc+nJTTb24B+do2gEinGSG8WLCRovnHXEF7AIX8BBvC7sYYRIPj7B4O0VE+wVxnHbUYNgBg0L0mmL4aN2WaRQlpKWhzkH9BkZNs2bM
-
-EAPPtqVCQUTXD3SSYgL14gFoEBprQFOSAI2HXOwQOZ3AmhggvlQNBWCZQRuntXehSAvRuWVBVnKAAFOSJ4rNTvnZ+Gd1A2X9gAEo7RKPhtjVdXXlDHfy6yXg7QvufdZrdh7TWTOCegwgejQjWwgXbYWeZSjqwzQ8pV6M2RFvLe4ByTmQIhWEAm4lb+CAgQ/SbWgDHBP6TCCgABaNpOgSrFIDyUggx5no/x7TyUDOFtLcgnjzmQOyh2DGII5gZofp
-
-wFmxNTnaOi0wTJ2UeUjFGA4XK/gJHZRFhPrCMESpXAscISKvoVzSw0ABbAhBFba3ZdlELAYWFWuhEHmLf+UI8m3qK+V0ZvnkBHBbK577PcuaHXZCEA7mX7aEOqirMoaogRNXZEXBIFHXOwOQE3L0dVkfJfc5p2+zcDqSAqUKiLqtGefpJ5Z5jt9p5MC28EWOcXT6qpRCrLqsABq6DGmCNmYAZa9VAA==
-```
-%%
+- [[As sete igrejas]]: as interpretações, com elogios, repreensões e promessas
+- [[7 tipos de crentes]]: as cartas aplicadas à vida cristã
+- [[Igrejas em Mateus 13]]: outra leitura por períodos

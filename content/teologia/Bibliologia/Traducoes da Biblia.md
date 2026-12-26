@@ -32,7 +32,7 @@ Essa tabela resume as principais traduções da Bíblia para o português ao lon
 
 ### Imagens sobre a linha do tempo da Bíblia
 
-![[Manuscritos Bíblicos - linha do tempo]]
+![[Manuscritos Bíblicos - linha do tempo#Linha do tempo]]
 
 ![[History_of_BT.png|800]]
 

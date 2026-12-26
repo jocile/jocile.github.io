@@ -8,6 +8,23 @@ tags:
   - Inteligencia-artificial/Agentes
 ---
 
+## Veja funcionando
+
+Um aluno pergunta algo que só o manual da escola sabe. O RAG busca o trecho certo e o entrega ao modelo junto com a pergunta. A linha do tempo mostra o caminho, da preparação do manual até a conferência da resposta:
+
+```mermaid
+timeline TD
+    title Como o RAG responde
+    section Antes, uma vez só
+        📚 Preparar : O manual da escola é dividido em trechos e guardado
+    section A cada pergunta
+        💬 Perguntar : "Faltei à prova. Posso fazer outra?"
+        🔎 Buscar : O sistema acha os trechos com sentido parecido
+        📎 Juntar : A pergunta e os trechos vão no mesmo prompt
+        🤖 Responder : O modelo escreve a resposta com base nos trechos
+        ✅ Conferir : A resposta mostra a fonte, e o aluno confere no manual
+```
+
 ## **Retrieval Augmented Generation**
 
 A técnica **Retrieval Augmented Generation (RAG)**, ou Geração Aumentada por Recuperação, é uma abordagem que melhora a qualidade das respostas de um modelo de linguagem (LLM) ao incorporar informações de fontes externas. Em vez de depender apenas do conhecimento pré-treinado, o RAG permite que o modelo acesse dados relevantes de um banco de dados ou documentos e use essas informações adicionais para gerar respostas mais precisas e contextuais.
@@ -20,7 +37,7 @@ A técnica **Retrieval Augmented Generation (RAG)**, ou Geração Aumentada por 
 
 ### **Componentes Principais do RAG:**
 
-- **Retriever:** Responsável por buscar as informações relevantes em um banco de dados vetorial ou outras fontes de conhecimento. O método de busca do Defy parece ser muito avançado e eficiente.
+- **Retriever:** Responsável por buscar as informações relevantes em um banco de dados vetorial ou outras fontes de conhecimento.
 - **Banco de Dados Vetorial (Vector Database):** Um tipo de banco de dados que armazena informações como vetores numéricos, permitindo buscas eficientes por similaridade semântica. A incorporação (embeddings) transforma dados em vetores que representam seu significado, facilitando o cálculo da relevância entre eles.
     - O **Chroma** é um exemplo de banco de dados vetorial que pode ser utilizado com o [[Langchain]].
     - Os dados podem ser transformados em _chunks_ (pedaços) menores, para facilitar o processo de indexação e recuperação.
