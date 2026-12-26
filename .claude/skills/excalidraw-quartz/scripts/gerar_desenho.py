@@ -3,6 +3,7 @@
 Uso:
     python gerar_desenho.py arvore    topico.md "content/notas/X/Mapa de X.excalidraw.md"
     python gerar_desenho.py conceitos topico.md "content/notas/X/Mapa de X.excalidraw.md"
+    python gerar_desenho.py bussola   topico.md "content/notas/X/Bussola de X.excalidraw.md"
 
 O tópico é uma lista aninhada com um único item na raiz. O script calcula todas as
 posições e nunca troca um desenho que já existe, a não ser com --sobrescrever.
@@ -22,6 +23,8 @@ from pathlib import Path
 # Largura fixa: a escala no celular depende só dela. Com 480 (+ 40 de margem do plugin),
 # a fonte 18 aparece com uns 11 px numa tela de 375 px.
 LARGURA = 480
+# A bússola precisa de três colunas. No celular ela encolhe, e o leitor usa o zoom.
+LARGURA_BUSSOLA = 740
 ALTURA_LINHA = 1.25
 NIVEIS_ARVORE = 5
 MUITOS_ITENS = 25
@@ -326,6 +329,39 @@ def desenhar_arvore(raiz: No) -> list[dict]:
     return tela.elementos
 
 
+# ---------- blocos com título e linhas ----------
+
+
+@dataclass
+class Bloco:
+    titulo: list[str]
+    corpo: list[str]
+    altura: float
+
+
+def itens_do(no: No) -> list[str]:
+    return ([no.complemento] if no.complemento else []) + [f.texto for f in no.filhos]
+
+
+def preparar_bloco(titulo: str, itens: list[str], largura: float, margem=12) -> Bloco:
+    util = largura - 2 * margem
+    linhas = quebrar(titulo, util, 22)
+    marca = "• " if len(itens) > 1 else ""
+    corpo = [linha for item in itens for linha in quebrar(marca + item, util, 18)]
+    altura = altura_texto(linhas, 22) + (6 + altura_texto(corpo, 18) if corpo else 0) + 2 * margem
+    return Bloco(linhas, corpo, altura)
+
+
+def desenhar_bloco(tela: Tela, nome: str, bloco: Bloco, x, y, largura, altura, cor, margem=12) -> dict:
+    util = largura - 2 * margem
+    forma = tela.forma(nome, "rectangle", x, y, largura, altura, cor[0], cor[1], nome)
+    tela.texto(f"{nome} titulo", x + margem, y + margem, util, bloco.titulo, 22, grupo=nome)
+    if bloco.corpo:
+        topo = y + margem + altura_texto(bloco.titulo, 22) + 6
+        tela.texto(f"{nome} corpo", x + margem, topo, util, bloco.corpo, 18, grupo=nome)
+    return forma
+
+
 # ---------- mapa de conceitos ----------
 
 
@@ -338,19 +374,9 @@ def desenhar_conceitos(raiz: No) -> list[dict]:
         raise ErroTopico("O mapa de conceitos tem 3 níveis: centro, blocos e linhas dos blocos.")
 
     tela = Tela()
-    margem, vao = 12, 30
+    vao = 30
     larg = (LARGURA - vao) / 2
-    util = larg - 2 * margem
-
-    def preparar(bloco):
-        titulo = quebrar(bloco.titulo, util, 22)
-        itens = ([bloco.complemento] if bloco.complemento else []) + [f.texto for f in bloco.filhos]
-        marca = "• " if len(itens) > 1 else ""
-        corpo = [linha for item in itens for linha in quebrar(marca + item, util, 18)]
-        altura = altura_texto(titulo, 22) + (6 + altura_texto(corpo, 18) if corpo else 0) + 2 * margem
-        return titulo, corpo, altura
-
-    prontos = [preparar(b) for b in blocos]
+    prontos = [preparar_bloco(b.titulo, itens_do(b), larg) for b in blocos]
     # linhas do desenho, de cima para baixo; None é o centro
     linhas = [[0, 1], None, [2, 3]]
     if len(blocos) >= 5:
@@ -378,17 +404,10 @@ def desenhar_conceitos(raiz: No) -> list[dict]:
                 tela.texto("centro texto", tx, ty, larg_texto, c_centro, 18, "center", "centro")
             y += alt_c + 24 + vao
             continue
-        altura = max(prontos[i][2] for i in linha)
+        altura = max(prontos[i].altura for i in linha)
         for coluna, i in enumerate(linha):
-            titulo, corpo, _ = prontos[i]
-            contorno, fundo, _ = CORES[i]
             x = coluna * (larg + vao) if len(linha) == 2 else (LARGURA - larg) / 2
-            grupo = f"bloco {i}"
-            formas[i] = tela.forma(grupo, "rectangle", x, y, larg, altura, contorno, fundo, grupo)
-            tela.texto(f"{grupo} titulo", x + margem, y + margem, util, titulo, 22, grupo=grupo)
-            if corpo:
-                topo = y + margem + altura_texto(titulo, 22) + 6
-                tela.texto(f"{grupo} corpo", x + margem, topo, util, corpo, 18, grupo=grupo)
+            formas[i] = desenhar_bloco(tela, f"bloco {i}", prontos[i], x, y, larg, altura, CORES[i])
         y += altura + vao
 
     cx, cy = centro["x"] + centro["width"] / 2, centro["y"] + centro["height"] / 2
@@ -405,7 +424,74 @@ def desenhar_conceitos(raiz: No) -> list[dict]:
     return tela.elementos
 
 
-TIPOS = {"arvore": desenhar_arvore, "conceitos": desenhar_conceitos}
+# ---------- bússola de ideias ----------
+
+# lado: (pergunta, cor). A posição tem sentido fixo, por isso o tópico cita o lado pelo nome.
+LADOS = {
+    "norte": ("De onde vem?", CORES[0]),
+    "oeste": ("O que apoia?", CORES[1]),
+    "leste": ("O que contesta?", CORES[3]),
+    "sul": ("Aonde leva?", CORES[2]),
+}
+VAZIO_BUSSOLA = 125  # altura mínima do bloco, para o aluno escrever no lado em branco
+
+
+def desenhar_bussola(raiz: No) -> list[dict]:
+    """A ideia no centro e as quatro perguntas em cruz. Lado sem itens sai em branco."""
+    lados = {no.titulo.lower(): no for no in raiz.filhos}
+    if len(raiz.filhos) != 4 or set(lados) != set(LADOS):
+        raise ErroTopico("A bússola pede quatro itens, um para cada lado: Norte, Sul, Oeste e Leste.")
+    if profundidade(raiz) > 3:
+        raise ErroTopico("A bússola tem 3 níveis: a ideia, os lados e as linhas de cada lado.")
+
+    tela = Tela()
+    larg, vao, margem = 222, 32, 12
+    larg_c = LARGURA_BUSSOLA - 2 * (larg + vao)
+    # norte e sul têm espaço livre dos lados, então podem ser mais largos
+    larg_v = larg_c + 2 * vao
+    larguras = {"norte": larg_v, "sul": larg_v, "oeste": larg, "leste": larg}
+    prontos = {lado: preparar_bloco(LADOS[lado][0], itens_do(no), larguras[lado]) for lado, no in lados.items()}
+    alturas = {lado: b.altura if b.corpo else max(b.altura, VAZIO_BUSSOLA) for lado, b in prontos.items()}
+
+    ideia = quebrar(raiz.texto, larg_c - 2 * margem, 24)
+    alt_c = altura_texto(ideia, 24) + 2 * margem + 8
+    lateral = max(alturas["oeste"], alturas["leste"])
+    meio = max(lateral, alt_c)
+    # o centro não chega perto do norte e do sul quando os lados são altos
+    y_meio = alturas["norte"] + vao
+    y_centro = y_meio + (meio - alt_c) / 2
+    x_centro, x_v = larg + vao, (LARGURA_BUSSOLA - larg_v) / 2
+
+    centro = tela.forma("centro", "rectangle", x_centro, y_centro, larg_c, alt_c, PRETO, CINZA)
+    centro["strokeWidth"] = 4
+    topo = y_centro + (alt_c - altura_texto(ideia, 24)) / 2
+    tela.texto("centro texto", x_centro + margem, topo, larg_c - 2 * margem, ideia, 24, "center", dono=centro, original=raiz.texto)
+
+    posicoes = {
+        "norte": (x_v, 0),
+        "oeste": (0, y_meio + (meio - lateral) / 2),
+        "leste": (LARGURA_BUSSOLA - larg, y_meio + (meio - lateral) / 2),
+        "sul": (x_v, y_meio + meio + vao),
+    }
+    formas = {}
+    for lado, (x, y) in posicoes.items():
+        altura = alturas[lado] if lado in ("norte", "sul") else lateral
+        formas[lado] = desenhar_bloco(tela, lado, prontos[lado], x, y, larguras[lado], altura, LADOS[lado][1])
+
+    cx, cy, folga = LARGURA_BUSSOLA / 2, y_centro + alt_c / 2, 4
+    setas = {
+        "norte": ((cx, alturas["norte"] + folga), (cx, y_centro - folga)),
+        "oeste": ((larg + folga, cy), (x_centro - folga, cy)),
+        "leste": ((LARGURA_BUSSOLA - larg - folga, cy), (x_centro + larg_c + folga, cy)),
+        "sul": ((cx, y_centro + alt_c + folga), (cx, posicoes["sul"][1] - folga)),
+    }
+    for lado, (inicio, fim) in setas.items():
+        de, para = (centro, formas[lado]) if lado == "sul" else (formas[lado], centro)
+        tela.seta(f"seta {lado}", inicio, fim, LADOS[lado][1][0], de=de, para=para)
+    return tela.elementos
+
+
+TIPOS = {"arvore": desenhar_arvore, "conceitos": desenhar_conceitos, "bussola": desenhar_bussola}
 
 
 def montar_desenho(raiz: No, tipo: str) -> list[dict]:
@@ -466,7 +552,8 @@ def main(argumentos=None) -> int:
         return 1
     if contar(raiz) > MUITOS_ITENS:
         print(f"Aviso: {contar(raiz)} itens; o desenho fica alto. Considere dividir.", file=sys.stderr)
-    print(f"Gerado: {args.saida}\nNa nota: ![[{args.saida.name.removesuffix('.md')}|static]]")
+    opcao = "" if args.tipo == "bussola" else "|static"  # a bússola é larga e precisa do zoom
+    print(f"Gerado: {args.saida}\nNa nota: ![[{args.saida.name.removesuffix('.md')}{opcao}]]")
     return 0
 
 

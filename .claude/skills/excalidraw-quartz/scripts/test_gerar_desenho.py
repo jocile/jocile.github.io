@@ -31,6 +31,18 @@ def conceitos(n):
     return "- **create_agent** junta as peças\n" + blocos
 
 
+BUSSOLA = """- A aula expositiva funciona
+  - Leste
+    - Pode limitar a participação dos alunos
+    - Pode ficar monótona
+  - Norte
+    - Ensinar muito em pouco tempo
+  - Sul
+  - Oeste
+    - Organiza conteúdo complexo
+"""
+
+
 def gerar(texto, tipo):
     return gd.montar_desenho(gd.ler_topico(texto), tipo)
 
@@ -102,7 +114,7 @@ class QuebraDeLinha(unittest.TestCase):
 
 
 class RegrasDeQualquerDesenho(unittest.TestCase):
-    casos = [(ARVORE, "arvore")] + [(conceitos(n), "conceitos") for n in (4, 5, 6)]
+    casos = [(ARVORE, "arvore")] + [(conceitos(n), "conceitos") for n in (4, 5, 6)] + [(BUSSOLA, "bussola")]
 
     def cada(self):
         return [gerar(texto, tipo) for texto, tipo in self.casos]
@@ -121,10 +133,10 @@ class RegrasDeQualquerDesenho(unittest.TestCase):
                     self.assertFalse(cruzam(a, b), (a["id"], b["id"]))
 
     def test_largura_constante(self):
-        for els in self.cada():
+        for els, (_, tipo) in zip(self.cada(), self.casos):
             esquerda = min(e["x"] for e in formas(els))
             direita = max(e["x"] + e["width"] for e in formas(els))
-            self.assertEqual((esquerda, direita), (0, gd.LARGURA))
+            self.assertEqual((esquerda, direita), (0, gd.LARGURA_BUSSOLA if tipo == "bussola" else gd.LARGURA))
 
     def test_texto_cabe_na_forma(self):
         for els in self.cada():
@@ -180,6 +192,33 @@ class Tipos(unittest.TestCase):
         for texto in (conceitos(3), conceitos(7), fundo):
             with self.assertRaises(gd.ErroTopico):
                 gerar(texto, "conceitos")
+
+    def test_bussola_poe_cada_lado_na_sua_posicao(self):
+        els = gerar(BUSSOLA, "bussola")
+        titulos = {e["text"].replace("\n", " "): e for e in els if e["type"] == "text"}
+        dono = {f["groupIds"][0]: f for f in formas(els) if f["groupIds"]}
+        n, s, o, l = (
+            dono[titulos[t]["groupIds"][0]] for t in ("De onde vem?", "Aonde leva?", "O que apoia?", "O que contesta?")
+        )
+        centro = next(f for f in formas(els) if not f["groupIds"])
+        self.assertLess(n["y"] + n["height"], centro["y"])
+        self.assertGreater(s["y"], centro["y"] + centro["height"])
+        self.assertLess(o["x"] + o["width"], centro["x"])
+        self.assertGreater(l["x"], centro["x"] + centro["width"])
+        self.assertEqual(s["height"], gd.VAZIO_BUSSOLA)  # lado sem itens fica em branco para preencher
+        setas = [(e["startBinding"]["elementId"], e["endBinding"]["elementId"]) for e in els if e["type"] == "arrow"]
+        c = centro["id"]
+        self.assertCountEqual(setas, [(n["id"], c), (o["id"], c), (l["id"], c), (c, s["id"])])
+
+    def test_bussola_recusa_lado_faltando_repetido_ou_nivel_a_mais(self):
+        for texto in (
+            BUSSOLA.replace("  - Sul\n", ""),
+            BUSSOLA.replace("Sul", "Norte"),
+            BUSSOLA.replace("Sul", "Centro"),
+            BUSSOLA + "      - quarto nível\n",
+        ):
+            with self.assertRaises(gd.ErroTopico):
+                gerar(texto, "bussola")
 
     def test_arvore_recusa_niveis_demais(self):
         texto = "".join("  " * i + f"- n{i}\n" for i in range(gd.NIVEIS_ARVORE + 1))
