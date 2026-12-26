@@ -999,3 +999,20 @@ article.trilha {
   color: var(--tertiary);
   box-shadow: -3px 0 0 var(--tertiary);
 }
+
+/* =========== Desenhos do Excalidraw: fonte manuscrita ===========
+   O plugin embute em cada SVG um @font-face "Virgil" que aponta para um arquivo
+   inexistente no unpkg (404, ainda assim na versão 1.2.3). Como esse bloco vem depois
+   deste CSS, repetir o nome "Virgil" deixaria o endereço quebrado ser tentado primeiro.
+   Por isso a cópia do site tem nome próprio. Se o plugin corrigir, apague esta seção.
+   Fonte de Ellinor Rapp, licença OFL 1.1 em quartz/static/fonts/virgil-OFL.txt. */
+@font-face {
+  font-family: "Virgil do site";
+  font-display: swap;
+  size-adjust: 97%; /* sem isso, 3 textos do mapa de prompts passam da caixa */
+  src: url("static/fonts/virgil.woff2") format("woff2");
+}
+
+.excalidraw-container text[font-family^="Virgil"] {
+  font-family: "Virgil do site", "Segoe UI Emoji", sans-serif;
+}
