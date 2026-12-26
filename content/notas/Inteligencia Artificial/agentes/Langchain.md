@@ -1,112 +1,189 @@
 ---
-title: Langchain
+title: LangChain
 aliases:
   - notas/inteligencia-artificial/langchain
 date: 2026-08-09
-description: "é um framework completo para o desenvolvimento de aplicações de IA, aproveitando o poder dos Grandes Modelos de Linguagem"
+description: "O que é o LangChain 1.0 e como criar um agente em Python com ferramentas, memória, middleware e RAG."
 tags:
   - Inteligencia-artificial/Ferramentas
 ---
 
-## Construindo Aplicações Inteligentes com LangChain: Um Guia Passo a Passo
+> [!abstract] Resumo
+> O **LangChain** é um framework para criar aplicações com modelos de linguagem (LLMs). Um **agente** é um modelo que escolhe ferramentas até conseguir responder. No LangChain 1.0, quase tudo se encaixa em uma função: `create_agent`.
 
-O Langchain não é apenas uma biblioteca, mas sim um framework completo para o desenvolvimento de aplicações de IA, aproveitando o poder dos Grandes Modelos de Linguagem (LLMs), e integrando-os com seus próprios dados e uma variedade de ferramentas.
+O mapa mostra as peças que você combina em volta do agente.
 
-LangChain permite que você vá além das capacidades básicas do ChatGPT, criando agentes inteligentes que podem realizar tarefas complexas, acessar informações personalizadas e interagir com o mundo exterior através de APIs e scripts.
+![[Mapa do LangChain.excalidraw]]
 
-### **Conceitos básicos:**
+## Um agente funcionando
 
-- **LLMs:** Os LLMs, como o ChatGPT, são a base das aplicações LangChain. Eles fornecem a capacidade de processamento de linguagem natural, permitindo que os usuários interajam com os sistemas usando linguagem comum.
-- **Prompt Engineering:** A arte de criar prompts eficazes é crucial para obter resultados precisos e confiáveis dos LLMs. A [[engenharia de prompt]] envolve a elaboração cuidadosa de instruções e exemplos para guiar o modelo na direção desejada.
-- **Chaves de API:** Para acessar e utilizar LLMs como o ChatGPT, é necessário obter uma chave de API da OpenAI. Essa chave é usada para autenticar suas solicitações e controlar o uso dos serviços.
-- **Variáveis de ambiente:** Armazenar sua chave de API em variáveis de ambiente, como em um arquivo .env, é uma prática recomendada para segurança e organização do código.
-- **Pacotes LangChain:** O LangChain oferece pacotes específicos para integrar com diferentes provedores de LLMs, como o `langchain-openai` para o ChatGPT.
-- **Tipos de mensagens:** LangChain define tipos de mensagens para estruturar a comunicação entre o usuário e o LLM, incluindo `SystemMessage` para diretrizes, `HumanMessage` para entrada do usuário e `AIMessage` para respostas do modelo.
-- **Streaming de resposta:** A opção de streaming permite que a resposta do LLM seja exibida gradualmente, em vez de esperar pelo resultado completo. Isso melhora a experiência do usuário, especialmente para respostas longas.
+Instale com `pip install langchain langchain-openai` e guarde a chave na variável de ambiente `OPENAI_API_KEY`.
 
-### **Funcionalidades avançadas:**
+> [!warning] Cuide da chave e do custo
+> Nunca escreva a chave no código nem a envie ao GitHub. Cada pergunta ao modelo pode ser cobrada.
 
-- **Chains:** As chains encadeiam várias etapas de processamento, permitindo que os LLMs interajam com diferentes componentes e realizem tarefas complexas. Elas podem incluir prompts, modelos, ferramentas e até mesmo outras chains.
-- **Memória:** O LangChain fornece mecanismos de memória para manter o contexto da conversa, permitindo que o LLM "lembre" de interações anteriores. Isso é crucial para chatbots e [[agentes de ia]] que precisam de um histórico da conversa.
-- **Retrieval Augmented Generation (RAG):** O RAG permite integrar informações de fontes externas, como documentos, bancos de dados ou APIs, ao conhecimento do LLM. Isso amplia as capacidades do modelo, permitindo que ele responda a perguntas com base em um conjunto de dados específico.
-- **[[agentes de ia]]:** Os [[agentes de ia]] são entidades autônomas que utilizam LLMs para executar tarefas, tomar decisões e interagir com o mundo. Eles podem usar ferramentas, como APIs e scripts, para realizar ações no mundo real.
-- **Ferramentas (Tools):** As ferramentas são funções ou scripts que os [[agentes de ia]] podem usar para realizar tarefas específicas. Elas podem incluir acesso a bancos de dados, pesquisa na web, processamento de imagens e muito mais.
-- **LangServe:** O LangServe permite criar APIs para expor as funcionalidades do LangChain, permitindo que outros aplicativos interajam com seus [[agentes de ia]].
+Este agente consulta o saldo no nosso **mini-banco**. As peças do mapa aparecem como parâmetros.
 
-**Aplicações práticas:**
+```python
+from langchain.agents import create_agent
+from langchain.tools import tool
+from langgraph.checkpoint.memory import InMemorySaver
 
-- **Chatbots:** O LangChain facilita a criação de chatbots que podem manter o contexto da conversa, acessar informações externas e executar ações, proporcionando uma experiência mais rica para os usuários.
-- **Tradutores:** Um exemplo simples de aplicação LangChain é a criação de tradutores que podem converter texto entre diferentes idiomas.
-- **Geração de conteúdo:** O LangChain pode ser usado para gerar conteúdo personalizado, como textos de marketing, roteiros de vídeo ou até mesmo código de programação.
-- **Análise de dados:** Os [[agentes de ia]] do LangChain podem ser usados para analisar dados de diversas fontes, como planilhas, bancos de dados e APIs, extraindo insights e gerando relatórios.
-- **Automação de tarefas:** O LangChain pode automatizar tarefas complexas que exigem processamento de linguagem natural, como agendamento de compromissos, gerenciamento de e-mails ou pesquisa de informações.
 
-### **Considerações importantes:**
+@tool
+def consultar_saldo(conta: str) -> str:
+    """Consulta o saldo de uma conta do mini-banco pelo número."""
+    saldos = {"101": 250.0, "102": 80.5}
+    return f"Saldo da conta {conta}: R$ {saldos[conta]:.2f}"
 
-- **Custos:** O uso de LLMs como o ChatGPT pode incorrer em custos, dependendo do provedor e do volume de uso.
-- **Fine-tuning:** O ajuste fino de LLMs pode melhorar seu desempenho para tarefas específicas, mas requer cuidado para evitar a degradação do desempenho em outras áreas.
-- **Segurança:** A proteção de prompts e segredos de API é crucial para a segurança de suas aplicações LangChain.
-- **Documentação:** O LangChain possui uma documentação abrangente que serve como um recurso valioso para aprender e explorar suas funcionalidades.
 
->[!summary] Em resumo, o LangChain é uma ferramenta poderosa para construir aplicações de IA sofisticadas. Os tutoriais fornecem um ponto de partida para aprender e explorar as possibilidades dessa biblioteca, permitindo que os usuários criem soluções personalizadas para uma variedade de problemas do mundo real.
+agente = create_agent(
+    model="openai:gpt-4o-mini",       # troque pelo modelo que você usa
+    tools=[consultar_saldo],
+    system_prompt="Você atende clientes do mini-banco.",
+    checkpointer=InMemorySaver(),
+)
 
-### Passo a passo
+conversa = {"configurable": {"thread_id": "ana"}}
+pergunta = {"messages": [{"role": "user", "content": "Qual o saldo da conta 101?"}]}
+resposta = agente.invoke(pergunta, conversa)
+print(resposta["messages"][-1].content)
+```
 
->[!note] O LangChain simplifica o desenvolvimento de aplicações de IA avançadas usando LLMs como o ChatGPT. Imagine-o como um maestro que orquestra diferentes componentes para criar um sistema inteligente. Aqui está um guia passo a passo para entender seu funcionamento:
+**Preveja antes de rodar:** o que acontece se a pergunta for sobre a conta 999?
 
-#### **1. Definindo o Objetivo:**
+> [!success]- Resposta
+> A função gera um `KeyError`, porque a conta não existe, e o programa para. Quem resolve isso é o **middleware**, mais abaixo.
 
-- Comece com uma pergunta clara: **O que você quer que sua aplicação de IA faça?**
-    - Exemplos: responder perguntas com base em documentos, traduzir textos, gerar conteúdo criativo, analisar dados ou automatizar tarefas.
+## O ciclo do agente
 
-#### **2. Escolhendo o LLM:**
+O modelo não executa a ferramenta: ele **pede**, o LangChain executa e devolve o resultado.
 
-- **Selecione o modelo de linguagem** mais adequado para sua tarefa.
-    - **ChatGPT:** Ideal para conversação, geração de texto e tarefas criativas.
-    - **Outros LLMs:** Explore opções no Hugging Face, como o modelo "bart-large-cnn" para resumo de textos.
-- **Considere os custos:** Modelos mais avançados, como o GPT-4, podem gerar custos mais altos.
+```mermaid
+flowchart LR
+    P[Pergunta] --> M{Modelo decide}
+    M -->|precisa de dados| F[Ferramenta]
+    F -->|resultado| M
+    M -->|já sabe| R[Resposta]
+```
 
-#### **3. Criando Prompts Eficazes:**
+O modelo escolhe a ferramenta lendo o **nome**, a **docstring** e os **tipos** dos parâmetros. Uma docstring vaga leva a escolhas erradas.
 
-- **Prompts:** Instruções que guiam o LLM, fornecendo contexto e exemplos para a tarefa.
-- **[[engenharia de prompt]]:** Utilize técnicas avançadas para otimizar seus prompts:
-    - **Persona:** Defina o papel do LLM (ex: "Você é um especialista em marketing").
-    - **Roteiro:** Descreva a tarefa passo a passo.
-    - **Objetivo:** Especifique o resultado desejado (ex: "Crie um resumo em 5 frases").
-    - **Formato:** Defina o formato da saída (ex: lista, parágrafos, código).
+## Chain ou agente?
 
-#### **4. Integrando Dados e Ferramentas (Opcional):**
+| | Chain (LCEL) | Agente |
+| --- | --- | --- |
+| **Caminho** | fixo, definido por você | o modelo decide |
+| **Código** | passos ligados pelo operador pipe | `create_agent(...)` |
+| **Use para** | traduzir, resumir, classificar | consultar, comparar, agir |
+| **Risco** | pouca flexibilidade | custo e passos imprevisíveis |
 
-- **Retrieval Augmented Generation (RAG):**
-    - **Conecte o LLM a fontes de dados externas**, como documentos, bancos de dados ou APIs.
-    - **Permite respostas personalizadas e precisas** com base em informações específicas.
-- **Ferramentas:**
-    - Utilize **ferramentas pré-construídas** ou crie suas próprias.
-    - Exemplos: acesso a banco de dados, pesquisa na web, processamento de imagens, execução de código.
-    - **Agentes autônomos:** Agentes que tomam decisões e executam ações com base nas ferramentas disponíveis.
+## Memória
 
-#### **5. Encadeando Ações com Chains:**
+O **checkpointer** guarda as mensagens, e o **`thread_id`** diz de qual conversa elas são.
 
-- **Chains:** Sequências de passos que conectam diferentes componentes, permitindo fluxos de trabalho complexos.
-- **Tipos de Chains:**
-    - **Simple Sequential Chain:** Executa os passos em ordem linear.
-    - **Sequential Chain:** Permite ramificações e processamento paralelo.
-    - **Router Chain:** Direciona o fluxo com base em condições pré-definidas.
-    - **Transformer Chain:** Integra código personalizado para processamento.
+```mermaid
+flowchart LR
+    A["thread_id: ana"] --> C[(Checkpointer)]
+    B["thread_id: beto"] --> C
+    C --> H1["Histórico da Ana"]
+    C --> H2["Histórico do Beto"]
+```
 
-#### **6. Criando uma API (Opcional):**
+| Você quer | Use |
+| --- | --- |
+| Testar no computador | `InMemorySaver` (some ao fechar o programa) |
+| Manter depois de fechar | `SqliteSaver` ou outro banco |
+| Encurtar conversa longa | `SummarizationMiddleware` |
 
-- **LangServe:** Facilita a criação de APIs para expor as funcionalidades do LangChain.
-- **Permite a integração** com outros aplicativos e sistemas.
+## Middleware
 
-#### **7. Testando e Refinando:**
+É o código que roda **entre** os passos do agente. Aqui, ele transforma o erro em uma mensagem que o modelo consegue entender:
 
-- **Teste sua aplicação de IA** com diferentes entradas e cenários.
-- **Ajuste os prompts, as ferramentas e as chains** para otimizar o desempenho.
-- **Monitore o uso de tokens** para controlar os custos.
+```python
+from langchain.agents.middleware import wrap_tool_call
+from langchain.messages import ToolMessage
 
-**Lembre-se:** LangChain é uma ferramenta poderosa em constante evolução. Explore a documentação, participe da comunidade e experimente para dominar suas funcionalidades e construir aplicações de IA inteligentes e inovadoras.
 
-### Referências
+@wrap_tool_call
+def tratar_erro(request, handler):
+    try:
+        return handler(request)
+    except Exception as erro:
+        return ToolMessage(
+            content=f"Erro na ferramenta: {erro!r}. Confira os dados.",
+            tool_call_id=request.tool_call["id"],
+        )
+```
 
-- [Langchain - Crie sua Inteligência Artificial LLM - YouTube](https://www.youtube.com/watch?v=7L0MnVu1KEo)
+Para usar, acrescente `middleware=[tratar_erro]` ao `create_agent`.
+
+## RAG
+
+O [[RAG - Retrieval Augmented Generation|RAG]] tem dois momentos: preparar os documentos uma vez e buscar neles a cada pergunta.
+
+```mermaid
+flowchart TD
+    subgraph preparo[Preparar, uma vez]
+        D[Documentos] --> S[Dividir em trechos] --> E[Gerar embeddings] --> V[(Banco vetorial)]
+    end
+    subgraph uso[Responder, a cada pergunta]
+        Q[Pergunta] --> B[Buscar trechos parecidos] --> L[Modelo responde com os trechos]
+    end
+    V --> B
+```
+
+> [!warning] RAG não garante resposta certa
+> Se a busca trouxer o trecho errado, o modelo responde errado com a mesma segurança. Teste com perguntas de resposta conhecida, inclusive algumas **sem** resposta nos documentos.
+
+## LangChain, CrewAI e Agno
+
+| | [LangChain](https://docs.langchain.com/oss/python/langchain/overview) | [CrewAI](https://docs.crewai.com/en/introduction) | [Agno](https://docs.agno.com/) |
+| --- | --- | --- | --- |
+| **Ideia central** | um agente e suas peças | uma equipe com papéis e tarefas | agentes, times e fluxos |
+| **Peças** | modelo, ferramentas, middleware | Agent, Task, Crew, Flow | Agent, Team, Workflow |
+| **Para ir além** | LangGraph controla cada passo | Flows organizam as equipes | AgentOS publica como API |
+
+Os três fazem agentes com ferramentas e memória. Aprenda bem o ciclo em um deles; nos outros, mudam mais os nomes do que a ideia. Veja também [[Crewia]].
+
+## Antes e depois da versão 1.0
+
+Muitos tutoriais ainda ensinam a versão antiga. Se encontrar um destes nomes, procure o equivalente atual:
+
+| Nome antigo | Hoje |
+| --- | --- |
+| `LLMChain`, `SequentialChain`, `RouterChain` | chain com pipe ou `create_agent`; as antigas foram para o pacote `langchain-classic` |
+| `create_react_agent` | `create_agent` |
+| LangServe | descontinuado desde 2024; para publicar, use uma API sua, como FastAPI, ou a plataforma do LangGraph |
+
+> [!note]- Vocabulário
+> - **LLM:** o modelo de linguagem que entende a pergunta e escreve a resposta.
+> - **Prompt:** as instruções para o modelo; veja [[engenharia de prompt]].
+> - **Mensagens:** `SystemMessage` (instruções), `HumanMessage` (usuário), `AIMessage` (modelo) e `ToolMessage` (resultado da ferramenta).
+> - **Streaming:** mostrar a resposta aos poucos, enquanto ela é gerada.
+> - **Embeddings:** números que representam o significado de um texto e permitem buscar por semelhança.
+
+> [!tip]- Como planejar a sua aplicação
+> 1. **Objetivo:** o que ela deve fazer, em uma frase?
+> 2. **Caminho:** os passos são sempre os mesmos? Use uma chain. Dependem da pergunta? Use um agente.
+> 3. **Modelo:** comece por um barato e só troque se os testes pedirem.
+> 4. **Prompt:** defina papel, tarefa, resultado esperado e formato.
+> 5. **Dados e ferramentas:** o que o modelo não sabe e precisa consultar?
+> 6. **Testes:** perguntas com resposta conhecida, acompanhando os tokens gastos.
+
+> [!example]- O que dá para fazer
+> Chatbots com memória, perguntas sobre documentos, consulta a bancos e planilhas, geração e tradução de textos e automação de tarefas. Veja também [[agentes de ia]] e [[langchain API]].
+
+## Pratique
+
+- [ ] Rode o exemplo e pergunte o saldo da conta 101
+- [ ] Pergunte "qual conta eu consultei?" com o mesmo `thread_id` e depois com outro
+- [ ] Pergunte pela conta 999, antes e depois de incluir o middleware
+
+> [!note]- Referências
+> - [Agentes](https://docs.langchain.com/oss/python/langchain/agents), [ferramentas](https://docs.langchain.com/oss/python/langchain/tools), [memória](https://docs.langchain.com/oss/python/langchain/short-term-memory) e [middleware](https://docs.langchain.com/oss/python/langchain/middleware/built-in), na documentação oficial
+> - [O que mudou no LangChain 1.0](https://docs.langchain.com/oss/python/releases/langchain-v1)
+> - [Agno](https://hub.asimov.academy/blog/agno-agente-de-ia/) e [LangGraph](https://hub.asimov.academy/blog/langgraph/), em português, no blog da Asimov
+> - [Guia de migração para a versão 1.0](https://docs.langchain.com/oss/python/migrate/langchain-v1) e [aviso do LangServe](https://github.com/langchain-ai/langserve)
+> - [LangChain: crie sua inteligência artificial](https://www.youtube.com/watch?v=7L0MnVu1KEo), em vídeo
+> - Estrutura do código conferida em 26/12/2026 com `langchain` 1.7.1 e um modelo simulado, sem chamar uma API paga
