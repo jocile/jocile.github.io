@@ -33,7 +33,8 @@ Um diagrama com erro **não quebra o build**: o site mostra a mensagem `Parse er
 
 | Para mostrar...                            | Tipo           | Palavra-chave       | Referência          |
 | ------------------------------------------ | -------------- | ------------------- | ------------------- |
-| Algoritmo, decisão, processo               | Fluxograma     | `flowchart`         | `flowchart.md`      |
+| Etapas em sequência, sem decisão           | Linha do tempo | `timeline TD`       | `timeline.md`       |
+| Algoritmo, processo com decisão ou volta   | Fluxograma     | `flowchart`         | `flowchart.md`      |
 | Troca de mensagens (cliente/servidor, API) | Sequência      | `sequenceDiagram`   | `sequence.md`       |
 | Classes e herança (POO)                    | Classes        | `classDiagram`      | `class-diagram.md`  |
 | Tabelas e relacionamentos de banco         | ER             | `erDiagram`         | `er-diagram.md`     |
@@ -43,7 +44,7 @@ Um diagrama com erro **não quebra o build**: o site mostra a mensagem `Parse er
 | Mapa mental de um tema                     | Mindmap        | `mindmap`           | `mindmap.md`        |
 | Proporções                                 | Pizza          | `pie`               | `pie.md`            |
 | Experiência do usuário por etapa           | Jornada        | `journey`           | `journey.md`        |
-| Marcos históricos                          | Linha do tempo | `timeline`          | `timeline.md`       |
+| Marcos históricos                          | Linha do tempo | `timeline TD`       | `timeline.md`       |
 | Matriz 2×2 (urgência × importância)        | Quadrante      | `quadrantChart`     | `quadrant-chart.md` |
 | Fluxos com volume (ex.: evasão da turma)   | Sankey         | `sankey-beta`       | `sankey.md`         |
 | Séries numéricas (notas por mês)           | XY             | `xychart-beta`      | `xychart.md`        |

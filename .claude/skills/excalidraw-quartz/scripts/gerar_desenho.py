@@ -4,6 +4,7 @@ Uso:
     python gerar_desenho.py arvore    topico.md "content/notas/X/Mapa de X.excalidraw.md"
     python gerar_desenho.py conceitos topico.md "content/notas/X/Mapa de X.excalidraw.md"
     python gerar_desenho.py bussola   topico.md "content/notas/X/Bussola de X.excalidraw.md"
+    python gerar_desenho.py quadros   topico.md "content/notas/X/Como funciona X.excalidraw.md"
 
 O tópico é uma lista aninhada com um único item na raiz. O script calcula todas as
 posições e nunca troca um desenho que já existe, a não ser com --sobrescrever.
@@ -352,12 +353,13 @@ def preparar_bloco(titulo: str, itens: list[str], largura: float, margem=12) -> 
     return Bloco(linhas, corpo, altura)
 
 
-def desenhar_bloco(tela: Tela, nome: str, bloco: Bloco, x, y, largura, altura, cor, margem=12) -> dict:
+def desenhar_bloco(tela: Tela, nome: str, bloco: Bloco, x, y, largura, altura, cor, margem=12, recuo_topo=0) -> dict:
     util = largura - 2 * margem
     forma = tela.forma(nome, "rectangle", x, y, largura, altura, cor[0], cor[1], nome)
-    tela.texto(f"{nome} titulo", x + margem, y + margem, util, bloco.titulo, 22, grupo=nome)
+    topo = y + margem + recuo_topo
+    tela.texto(f"{nome} titulo", x + margem, topo, util, bloco.titulo, 22, grupo=nome)
     if bloco.corpo:
-        topo = y + margem + altura_texto(bloco.titulo, 22) + 6
+        topo += altura_texto(bloco.titulo, 22) + 6
         tela.texto(f"{nome} corpo", x + margem, topo, util, bloco.corpo, 18, grupo=nome)
     return forma
 
@@ -430,7 +432,7 @@ def desenhar_conceitos(raiz: No) -> list[dict]:
 LADOS = {
     "norte": ("De onde vem?", CORES[0]),
     "oeste": ("O que apoia?", CORES[1]),
-    "leste": ("O que contesta?", CORES[3]),
+    "leste": ("O que contesta ou falta?", CORES[3]),
     "sul": ("Aonde leva?", CORES[2]),
 }
 VAZIO_BUSSOLA = 125  # altura mínima do bloco, para o aluno escrever no lado em branco
@@ -491,7 +493,77 @@ def desenhar_bussola(raiz: No) -> list[dict]:
     return tela.elementos
 
 
-TIPOS = {"arvore": desenhar_arvore, "conceitos": desenhar_conceitos, "bussola": desenhar_bussola}
+# ---------- quadros em sequência ----------
+
+QUADROS = (3, 8)
+ANTES = "(antes)"  # no fim do título: etapa que acontece uma vez só, antes da sequência
+
+
+def separar_emoji(titulo: str) -> tuple[str, str]:
+    primeiro, _, resto = titulo.partition(" ")
+    if resto and not any(letra.isalnum() for letra in primeiro):
+        return primeiro, resto.strip()
+    return "", titulo
+
+
+def desenhar_quadros(raiz: No) -> list[dict]:
+    """Quadros numerados em duas colunas, lidos como uma história em quadrinhos."""
+    quadros = raiz.filhos
+    if not QUADROS[0] <= len(quadros) <= QUADROS[1]:
+        raise ErroTopico(f"A sequência pede de {QUADROS[0]} a {QUADROS[1]} quadros; há {len(quadros)}.")
+    if profundidade(raiz) > 3:
+        raise ErroTopico("A sequência tem 3 níveis: título, quadros e a frase de cada quadro.")
+
+    tela = Tela()
+    margem, vao_x, vao_y, tam_emoji = 12, 36, 44, 44
+    larg = (LARGURA - vao_x) / 2
+
+    titulo = quebrar(raiz.texto, LARGURA - 2 * margem, 24)
+    alt_titulo = altura_texto(titulo, 24) + 2 * margem
+    topo = tela.forma("titulo", "rectangle", 0, 0, LARGURA, alt_titulo, PRETO, CINZA)
+    tela.texto(
+        "titulo texto", margem, margem, LARGURA - 2 * margem, titulo, 24, "center", dono=topo, original=raiz.texto
+    )
+
+    separados = [separar_emoji(q.titulo) for q in quadros]
+    # se um quadro tem emoji, todos reservam o espaço, para os títulos ficarem alinhados
+    alt_emoji = tam_emoji * ALTURA_LINHA + 4 if any(emoji for emoji, _ in separados) else 0
+    prontos = [
+        preparar_bloco(f"{i}. {nome}", itens_do(q), larg) for i, (q, (_, nome)) in enumerate(zip(quadros, separados), 1)
+    ]
+
+    formas, y = [], alt_titulo + 24
+    for inicio in range(0, len(quadros), 2):
+        linha = range(inicio, min(inicio + 2, len(quadros)))
+        altura = max(prontos[i].altura for i in linha) + alt_emoji
+        for i in linha:
+            x, nome, emoji = (i - inicio) * (larg + vao_x), f"quadro {i}", separados[i][0]
+            antes = separados[i][1].lower().endswith(ANTES)
+            cor = (PRETO, CINZA) if antes else (CORES[0][0], CORES[0][2])
+            forma = desenhar_bloco(tela, nome, prontos[i], x, y, larg, altura, cor, recuo_topo=alt_emoji)
+            if antes:
+                forma["strokeStyle"] = "dashed"
+            if emoji:
+                tela.texto(f"{nome} emoji", x + margem, y + margem, larg - 2 * margem, [emoji], tam_emoji, grupo=nome)
+            formas.append(forma)
+        y += altura + vao_y
+
+    for i, (de, para) in enumerate(zip(formas, formas[1:])):
+        if i % 2 == 0:  # mesma linha: atravessa o vão entre as colunas
+            meio = de["y"] + de["height"] / 2
+            pontos = (de["x"] + larg + 4, meio), (para["x"] - 4, meio)
+        else:  # próxima linha: desce em diagonal pelo vão entre as linhas
+            pontos = (de["x"] + larg / 2, de["y"] + de["height"] + 4), (para["x"] + larg / 2, para["y"] - 4)
+        tela.seta(f"seta {i}", *pontos, CORES[0][0], de=de, para=para)
+    return tela.elementos
+
+
+TIPOS = {
+    "arvore": desenhar_arvore,
+    "conceitos": desenhar_conceitos,
+    "bussola": desenhar_bussola,
+    "quadros": desenhar_quadros,
+}
 
 
 def montar_desenho(raiz: No, tipo: str) -> list[dict]:

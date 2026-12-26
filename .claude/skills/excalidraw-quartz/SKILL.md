@@ -1,6 +1,6 @@
 ---
 name: excalidraw-quartz
-description: Use quando o usuário pedir um desenho do Excalidraw para uma nota do jocile.com (Quartz v5), um visual mais elaborado que o Mermaid ou um desenho que ele possa ajustar à mão no Obsidian. Também para trocar texto ou cor em um desenho do Excalidraw que já existe. Gera mapa em árvore (tópico que se divide em subtópicos), mapa de conceitos (um centro com 4 a 6 blocos em volta) e bússola de ideias (uma afirmação e quatro perguntas: de onde vem, aonde leva, o que apoia, o que contesta). Também quando um .excalidraw.md gerado sai cortado, pequeno no celular ou com cor errada no modo escuro. Pedido genérico de diagrama, mapa mental ou visual, sem citar Excalidraw nem algo mais elaborado, começa na mermaid-quartz, que é o padrão do site.
+description: Use quando o usuário pedir um desenho do Excalidraw para uma nota do jocile.com (Quartz v5), um visual mais elaborado que o Mermaid ou um desenho que ele possa ajustar à mão no Obsidian. Também para trocar texto ou cor em um desenho do Excalidraw que já existe. Gera mapa em árvore (tópico que se divide em subtópicos), mapa de conceitos (um centro com 4 a 6 blocos em volta), bússola de ideias (uma afirmação e quatro perguntas: de onde vem, aonde leva, o que apoia, o que contesta ou falta) e quadros em sequência (3 a 8 etapas com emoji e uma frase, como história em quadrinhos ou storyboard). Também quando um .excalidraw.md gerado sai cortado, pequeno no celular ou com cor errada no modo escuro. Pedido genérico de diagrama, mapa mental ou visual, sem citar Excalidraw nem algo mais elaborado, começa na mermaid-quartz, que é o padrão do site.
 ---
 
 # Desenhos do Excalidraw publicáveis no Quartz
@@ -16,6 +16,8 @@ O padrão do site é Mermaid, por escolha do usuário: fica dentro da nota e se 
 | Mapa mental elaborado, com um assunto e suas divisões            | Excalidraw, `arvore`             |
 | Mapa de conceitos elaborado, com uma ideia e 4 a 6 partes        | Excalidraw, `conceitos`          |
 | Examinar uma ideia que se discute, com apoios e contrapontos     | Excalidraw, `bussola`            |
+| Etapas, história ou cronologia em sequência                      | Mermaid, `timeline TD`           |
+| O usuário pede quadrinhos ou storyboard, com 3 a 8 cenas         | Excalidraw, `quadros`            |
 | Mapa mental ou diagrama simples                                  | Mermaid (skill `mermaid-quartz`) |
 | O usuário quer ajustar à mão no Obsidian                         | Excalidraw                       |
 | Processo com decisões, sequência, classes, ER, estados, Gantt    | Mermaid (skill `mermaid-quartz`) |
@@ -47,7 +49,7 @@ Não use o desenho para repetir a navegação do site: o sumário já mostra os 
    python .claude/skills/excalidraw-quartz/scripts/gerar_desenho.py conceitos topico.md "content/notas/Pasta/Mapa de Agentes.excalidraw.md"
    ```
 
-   Troque `conceitos` por `arvore` ou `bussola` para os outros tipos.
+   Troque `conceitos` por `arvore`, `bussola` ou `quadros` para os outros tipos.
 
 3. Cole na nota a linha que o script mostra, com um parágrafo antes dizendo o que o desenho mostra (ajuda o aluno e quem usa leitor de tela):
 
@@ -60,7 +62,7 @@ O nome do arquivo vira o título acima do desenho no site, então escolha um nom
 O usuário gosta do zoom no celular, então não empilhe nem simplifique um desenho só para a letra ficar grande. O script já escolhe a linha certa:
 
 - **`bussola` sai sem `|static`:** ela é larga, e os botões de zoom ficam no canto vazio. Em troca, arrastar o dedo ou girar a roda do mouse sobre o desenho mexe nele, e não na página.
-- **`arvore` e `conceitos` saem com `|static`:** neles, os botões cobrem o último bloco. Tire se o leitor precisar do zoom.
+- **`arvore`, `conceitos` e `quadros` saem com `|static`:** neles, os botões cobrem o último bloco. Tire se o leitor precisar do zoom.
 
 ## O tópico
 
@@ -69,6 +71,7 @@ O usuário gosta do zoom no celular, então não empilhe nem simplifique um dese
 | `arvore`    | Até 5                     | Até uns 15 itens; acima de 25 o script avisa  |
 | `conceitos` | 3: centro, blocos, linhas | 4 a 6 blocos, com 1 a 3 linhas curtas em cada |
 | `bussola`   | 3: ideia, lados, linhas   | Os 4 lados, com 1 a 3 linhas curtas em cada   |
+| `quadros`   | 3: título, quadros, frase | 3 a 8 quadros, com uma frase em cada          |
 
 ### Bússola
 
@@ -86,17 +89,39 @@ Quatro itens com o nome do lado, em qualquer ordem. O script escreve as pergunta
     - Expor em blocos curtos, com perguntas
 ```
 
-| Lado  | Pergunta        |
-| ----- | --------------- |
-| Norte | De onde vem?    |
-| Sul   | Aonde leva?     |
-| Oeste | O que apoia?    |
-| Leste | O que contesta? |
+| Lado  | Pergunta                 |
+| ----- | ------------------------ |
+| Norte | De onde vem?             |
+| Sul   | Aonde leva?              |
+| Oeste | O que apoia?             |
+| Leste | O que contesta ou falta? |
 
 - No centro vai uma **afirmação** ("a aula expositiva funciona"), não um tópico ("aula expositiva"): só afirmação tem contraponto.
+- No leste cabem a objeção, a alternativa e o que deixaria a ideia muito melhor ("falta um momento de prática").
 - Lado sem subitens sai em branco, para o aluno preencher.
 - Assunto sem controvérsia não pede bússola. Use `arvore`.
 - O conceito está na nota pública `content/notas/Obsidian/Bussola de ideias.md`.
+
+### Quadros
+
+Antes de desenhar, mostre o roteiro ao usuário em uma tabela (quadro, emoji, título, frase) e espere a aprovação: mudar uma linha da tabela é mais fácil que refazer o desenho.
+
+```markdown
+- Como o RAG responde
+  - 📚 Preparar (antes)
+    - O manual da escola é dividido em trechos e guardado.
+  - 🙋 Perguntar
+    - "Faltei à prova. Posso fazer outra?"
+  - 🔎 Buscar
+    - O sistema acha os trechos com sentido parecido.
+```
+
+- Conte **um caso** do começo ao fim, com alguém fazendo algo, em vez de definir cada etapa.
+- O script numera os quadros e põe as setas. Não escreva o número no título.
+- O emoji vem primeiro, separado por espaço. Use um simples, que já diga a etapa.
+- `(antes)` no fim do título deixa o quadro cinza e tracejado: é a etapa que acontece uma vez só, antes da sequência.
+- Título de uma ou duas palavras, e frase de até uns 60 caracteres.
+- Processo com "se sim, se não" fica no fluxograma do Mermaid.
 
 ### Regras do texto
 
@@ -169,7 +194,7 @@ python -m unittest discover -s .claude/skills/excalidraw-quartz/scripts
 
 O que veio de teste no site e no Obsidian, e por isso não deve mudar sem repetir o teste:
 
-- **Largura fixa: 480 em `arvore` e `conceitos`, 740 em `bussola`.** Com 480, a fonte 18 aparece com 11 px no celular, e dá para ler sem zoom. A bússola precisa de três colunas, então a letra encolhe e o leitor amplia.
+- **Largura fixa: 480 em `arvore`, `conceitos` e `quadros`, 740 em `bussola`.** Com 480, a fonte 18 aparece com 11 px no celular, e dá para ler sem zoom. A bússola precisa de três colunas, então a letra encolhe e o leitor amplia.
 - **Só cores da paleta do Excalidraw.** O plugin converte essas para o modo escuro; as outras ficam iguais.
 - **Setas com 2 pontos.** Com 3 ou mais, o site desenha curva.
 - **Largura das letras medida em três fontes.** O Obsidian usa a Virgil. O site também, com a cópia em `quartz/static/fonts/virgil.woff2` aplicada no `custom.scss`, porque o endereço que o plugin usa dá 404 (visto em 26/12/2026). Se a cópia não carregar, entra a fonte do sistema, e o texto precisa caber do mesmo jeito.

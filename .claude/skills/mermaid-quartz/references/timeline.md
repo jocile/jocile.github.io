@@ -10,6 +10,55 @@ Timeline diagrams visualize events or milestones in chronological order. They're
 
 ---
 
+## Do texto à linha do tempo (jocile.com)
+
+Leia esta seção antes de criar uma linha do tempo para o site. O resto do arquivo é a referência geral da sintaxe.
+
+### 1. Escolha os marcos
+
+De 5 a 9 marcos; um processo curto pode ter 3 ou 4. Para cada evento do texto, pergunte:
+
+1. **É um ponto de virada?** Entra. Se for detalhe, vai para a tabela ou para o texto da nota.
+2. **Sem ele, a história quebra?** Se não quebra, fica fora do diagrama.
+3. **Há outro evento próximo sobre o mesmo tema?** Junte os dois.
+
+O que sair do diagrama continua na nota: diga ao usuário o que ficou de fora. Não invente data para completar a sequência.
+
+### 2. Escreva cada marco
+
+- **Impacto, não só o fato:** "Python 3 quebra a compatibilidade" ensina mais que "lançamento do Python 3".
+- **Até umas 10 palavras** por caixa.
+- **Datas no mesmo formato** do começo ao fim (`séc. XVI`, `2008`, `jan. 2024`).
+- **Sem `:` dentro do texto**, porque ele separa os eventos.
+
+### 3. Desenhe na vertical
+
+Use `timeline TD`. Sem o `TD`, o desenho sai na horizontal e a letra fica miúda no celular a partir de umas 5 caixas.
+
+```mermaid
+timeline TD
+    title Da ideia ao aplicativo
+    section Descoberta
+        jan. 2024 : Entrevistas mostram o problema real
+    section Construção
+        mar. 2024 : Primeiro protótipo muda o rumo do projeto
+        jun. 2024 : Versão de teste chega a dez clientes
+    section Uso
+        set. 2024 : Lançamento abre o app ao público
+        dez. 2024 : Retorno dos clientes define a próxima versão
+```
+
+- **Sequência sem data** (como algo funciona, passo a passo) usa o mesmo desenho: o nome da etapa entra no lugar da data, como em `🔎 Buscar : O sistema acha os trechos parecidos`. Use no lugar de cartões lado a lado. Se houver decisão ou volta, faça um `flowchart TD`.
+- **Nome longo vai em `section`**, que ocupa a largura toda. A caixa da data comporta cerca de 9 letras por linha no celular e corta a palavra ao meio ("Filadélfi/a"). Pelo mesmo motivo, escreva período com espaço: `1618 a 1619`, não `1618-1619`.
+- **`<br>` funciona** nas caixas; `\n` não.
+- **Emoji** no início da etapa ajuda, mas confira se ele aparece sobre a cor da caixa: 🧩 some no tom de areia.
+
+### 4. Tabela, só se acrescentar algo
+
+Ponha uma tabela abaixo do diagrama quando houver detalhe a mais (referências, causas, links para notas). Se ela só repetir as caixas, deixe de fora.
+
+---
+
 ## Basic Structure
 
 ### Simple Timeline
@@ -313,42 +362,9 @@ timeline
 
 ## Styling
 
-### Custom Themes
+O site (motor Pele) **ignora** `theme` e `themeVariables`, em `%%{init}%%` ou no frontmatter. As oito cores e o texto escuro das faixas vêm da seção "Linhas do tempo do Mermaid" de `quartz/styles/custom.scss` e valem nos dois temas. Não defina cores no diagrama. No Obsidian, as cores são as do tema do aplicativo.
 
-Use YAML frontmatter to configure themes:
-
-```mermaid
----
-config:
-  theme: 'dark'
----
-timeline
-    title Dark Theme Timeline
-    2020 : Event 1
-    2021 : Event 2
-    2022 : Event 3
-```
-
-### Color Scheme
-
-Timeline sections automatically get different colors. Customize using theme variables:
-
-```mermaid
----
-config:
-  theme: 'default'
-  themeVariables:
-    cScale0: '#ff0000'
-    cScaleLabel0: '#ffffff'
-    cScale1: '#00ff00'
-    cScale2: '#0000ff'
----
-timeline
-    title Custom Colors Timeline
-    2020 : Event 1
-    2021 : Event 2
-    2022 : Event 3
-```
+Cada `section` usa uma cor; sem `section`, cada período usa a sua.
 
 ---
 
@@ -443,17 +459,16 @@ timeline
 
 ## Quick Reference Table
 
-| Element            | Syntax                     | Example                              |
-| ------------------ | -------------------------- | ------------------------------------ |
-| Diagram start      | `timeline`                 | `timeline`                           |
-| Title              | `title text`               | `title Company History`              |
-| Time period        | `period : event`           | `2020 : Founded`                     |
-| Multiple events    | `period : event1 : event2` | `2020 : Founded : v1.0`              |
-| Alternative format | Indented under period      | `: Event` on next lines              |
-| Section            | `section name`             | `section Growth`                     |
-| Comment            | `%% text`                  | `%% Founding era`                    |
-| Line break         | `<br>`                     | `Founded<br>v1.0`                    |
-| Year format        | Text label                 | `2020`, `Q1 2024`                    |
-| Month format       | Full or abbreviated        | `January 2024`, `Jan 2024`           |
-| Custom period      | Any text                   | `Ancient`, `Phase 1`                 |
-| Theme              | YAML frontmatter           | `---\nconfig:\n  theme: 'dark'\n---` |
+| Element            | Syntax                     | Example                    |
+| ------------------ | -------------------------- | -------------------------- |
+| Diagram start      | `timeline`                 | `timeline`                 |
+| Title              | `title text`               | `title Company History`    |
+| Time period        | `period : event`           | `2020 : Founded`           |
+| Multiple events    | `period : event1 : event2` | `2020 : Founded : v1.0`    |
+| Alternative format | Indented under period      | `: Event` on next lines    |
+| Section            | `section name`             | `section Growth`           |
+| Comment            | `%% text`                  | `%% Founding era`          |
+| Line break         | `<br>`                     | `Founded<br>v1.0`          |
+| Year format        | Text label                 | `2020`, `Q1 2024`          |
+| Month format       | Full or abbreviated        | `January 2024`, `Jan 2024` |
+| Custom period      | Any text                   | `Ancient`, `Phase 1`       |

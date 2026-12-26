@@ -43,6 +43,12 @@ BUSSOLA = """- A aula expositiva funciona
 """
 
 
+def quadros(n):
+    return "- Como funciona\n  - 📚 Preparar (antes)\n    - Uma frase curta sobre a etapa.\n" + "".join(
+        f"  - 🔎 Etapa {i}\n    - Uma frase curta sobre a etapa {i}.\n" for i in range(2, n + 1)
+    )
+
+
 def gerar(texto, tipo):
     return gd.montar_desenho(gd.ler_topico(texto), tipo)
 
@@ -115,6 +121,7 @@ class QuebraDeLinha(unittest.TestCase):
 
 class RegrasDeQualquerDesenho(unittest.TestCase):
     casos = [(ARVORE, "arvore")] + [(conceitos(n), "conceitos") for n in (4, 5, 6)] + [(BUSSOLA, "bussola")]
+    casos += [(quadros(n), "quadros") for n in (3, 6, 8)]
 
     def cada(self):
         return [gerar(texto, tipo) for texto, tipo in self.casos]
@@ -198,7 +205,7 @@ class Tipos(unittest.TestCase):
         titulos = {e["text"].replace("\n", " "): e for e in els if e["type"] == "text"}
         dono = {f["groupIds"][0]: f for f in formas(els) if f["groupIds"]}
         n, s, o, l = (
-            dono[titulos[t]["groupIds"][0]] for t in ("De onde vem?", "Aonde leva?", "O que apoia?", "O que contesta?")
+            dono[titulos[t]["groupIds"][0]] for t in ("De onde vem?", "Aonde leva?", "O que apoia?", "O que contesta ou falta?")
         )
         centro = next(f for f in formas(els) if not f["groupIds"])
         self.assertLess(n["y"] + n["height"], centro["y"])
@@ -219,6 +226,36 @@ class Tipos(unittest.TestCase):
         ):
             with self.assertRaises(gd.ErroTopico):
                 gerar(texto, "bussola")
+
+    def test_quadros_seguem_a_ordem_de_leitura(self):
+        els = gerar(quadros(5), "quadros")
+        f = [e for e in formas(els) if e["groupIds"]]
+        self.assertEqual([(e["x"] > 0) for e in f], [False, True, False, True, False])
+        self.assertEqual([e["y"] for e in f], sorted(e["y"] for e in f))
+        setas = [(e["startBinding"]["elementId"], e["endBinding"]["elementId"]) for e in els if e["type"] == "arrow"]
+        self.assertEqual(setas, [(a["id"], b["id"]) for a, b in zip(f, f[1:])])
+        textos = [e["text"].replace("\n", " ") for e in els if e["type"] == "text"]
+        self.assertIn("1. Preparar (antes)", textos)
+        self.assertIn("5. Etapa 5", textos)
+        self.assertEqual(textos.count("🔎"), 4)
+        self.assertEqual([e["strokeStyle"] for e in f], ["dashed"] + ["solid"] * 4)
+
+    def test_quadros_setas_nao_atravessam_quadro(self):
+        els = gerar(quadros(8), "quadros")
+        for s in (e for e in els if e["type"] == "arrow"):
+            (x, y), (dx, dy) = (s["x"], s["y"]), s["points"][1]
+            for q in formas(els):
+                for p in range(11):
+                    px, py = x + dx * p / 10, y + dy * p / 10
+                    dentro = q["x"] < px < q["x"] + q["width"] and q["y"] < py < q["y"] + q["height"]
+                    self.assertFalse(dentro)
+
+    def test_quadros_sem_emoji_e_quantidade_errada(self):
+        els = gerar("- A\n  - B\n  - C\n  - 2 de abril\n", "quadros")
+        self.assertIn("3. 2 de abril", [e["text"] for e in els if e["type"] == "text"])
+        for texto in (quadros(2), quadros(9), quadros(3) + "      - quarto nível\n"):
+            with self.assertRaises(gd.ErroTopico):
+                gerar(texto, "quadros")
 
     def test_arvore_recusa_niveis_demais(self):
         texto = "".join("  " * i + f"- n{i}\n" for i in range(gd.NIVEIS_ARVORE + 1))
