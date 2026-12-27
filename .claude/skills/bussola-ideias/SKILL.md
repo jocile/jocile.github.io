@@ -1,6 +1,6 @@
 ---
 name: bussola-ideias
-description: Use sempre que criar ou revisar uma nota do jocile.com, mesmo sem pedido de ligações, e ao escrever a seção "Conexões" de uma nota do jocile.com, ao ligar notas entre si ou ao preencher as propriedades do K-Plex (Parent, Friend, Challenger, Child). Também quando o usuário pedir "bússola", "conexões com a bússola", "ligar estas notas", "de onde vem esta ideia" ou "qual é o contraponto desta nota".
+description: Use sempre que criar ou revisar uma nota do jocile.com ou de `content/private/claude`, mesmo sem pedido de ligações, e ao escrever a seção "Conexões" de uma nota do jocile.com, ao ligar notas entre si ou ao preencher as propriedades do K-Plex (Parent, Friend, Challenger, Child). Também quando o usuário pedir "bússola", "conexões com a bússola", "ligar estas notas", "de onde vem esta ideia" ou "qual é o contraponto desta nota".
 ---
 
 # Bússola de ideias
@@ -62,5 +62,32 @@ A ideia no centro da [[Bussola de ideias|bússola]]: **organize pelo uso, não p
 | É `index.md` | sem bússola | só por onde começar | não |
 
 Em nota sem controvérsia, o leste costuma ficar vazio. Não invente objeção. Nota pronta que ninguém pediu para revisar fica como está: a bússola entra na próxima revisão dela.
+
+## Na pasta privada `content/private/claude`
+
+| A nota | Ligações |
+| --- | --- |
+| Plano, projeto ou proposta | bússola completa, com "Conexões" e o script |
+| Registro: relatório, Daily, sprint, sessão | só a propriedade `Parent`, com a área; sem "Conexões" |
+| Outra nota fixa | só `Parent`, com a área ou a nota de que ela depende |
+| Gerada por script (os quadros `Kanban*.md`) ou sem frontmatter | nada nela: quem aponta é a outra nota, com `Child` |
+| Instruções de agente e README de outro repositório | nada |
+
+O `Parent` de cada área:
+
+| Área | `Parent` da nota nova |
+| --- | --- |
+| `curadoria/diario`, `curadoria-dev/diario` | `[[Kanban]]` |
+| `desenvolvimento/diario` | `[[Kanban <projeto>]]` |
+| `scrum/daily`, `scrum/sprints` | `[[Scrum]]` |
+| `sessoes` | `[[Sessoes]]` |
+| `carreira` e `carreira/diario` | `[[Plano de carreira]]` |
+| `aulas` | `[[Projeto - Agente de preparação de aulas]]` |
+| `desenhos` | a nota que o desenho ilustra |
+| Área nova ou nota sem área | `[[private/claude/index]]` |
+
+**Nota pública nunca cita nota privada**, nem no texto nem nas propriedades: o nome e o motivo apareceriam no site ou no repositório, que é público. Declare a ligação na nota privada; o K-Plex deve mostrar os dois lados. Para conferir o vault inteiro: `python -X utf8 scripts/curadoria/bussola.py --vazamento`.
+
+## Desenho
 
 O desenho é em Mermaid: copie o modelo de `.claude/skills/mermaid-quartz/references/bussola.md`. Excalidraw (skill `excalidraw-quartz`, tipo `bussola`) só quando o usuário pedir.

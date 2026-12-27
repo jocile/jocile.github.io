@@ -6,6 +6,7 @@ from pathlib import Path
 
 import bussola
 
+VAULT = Path(__file__).resolve().parents[2] / "content"
 NOTA = """---
 title: PARA
 Friend: "[[Velha]]"
@@ -91,6 +92,35 @@ class Bussola(unittest.TestCase):
         texto = NOTA.replace("[[Um]]", "[[Irmã]]")
         self.assertEqual(self.rodar(self.criar("PARA", texto.replace("title: PARA", "title: PARA\ndraft: true")))[0], 0)
         self.assertEqual(self.rodar(self.criar("PARA", texto))[0], 1)
+
+    def test_publica_nao_cita_privada_mas_privada_cita_publica(self):
+        privada = self.pasta / "private" / "claude"
+        privada.mkdir(parents=True)
+        (privada / "Plano.md").write_text(NOTA.replace("[[Um]]", "[[Agenda]]"), encoding="utf-8", newline="\n")
+        (privada / "Agenda.md").write_text("---\ndraft: true\n---\n", encoding="utf-8")
+        self.assertEqual(self.rodar(privada / "Plano.md", "--gravar")[0], 0)
+        self.assertEqual(self.rodar("--vazamento")[0], 0)
+        codigo, saida = self.rodar(self.criar("PARA", NOTA.replace("[[Um]]", "[[Agenda]]")), "--gravar")
+        self.assertEqual(codigo, 1)
+        self.assertIn("nota privada", saida)
+
+    def test_vazamento_no_texto_nas_propriedades_e_no_rascunho(self):
+        lote = self.pasta / bussola.RASCUNHOS
+        lote.mkdir(parents=True)
+        (self.pasta / "private" / "Agenda.md").write_text("x", encoding="utf-8")
+        (self.pasta / "private" / "Um.md").write_text("x", encoding="utf-8")
+        (lote / "Nova.md").write_text("ver [[Agenda]]", encoding="utf-8")
+        self.criar("Texto", "| [[Agenda\\|a]] | ![[Agenda#x]] | [b](private/Agenda.md) |")
+        self.criar("Propriedade", '---\nParent: "[[private/Um]]"\n---\n')
+        self.criar("Limpa", "[[Um]] existe dos dois lados e abre a pública; [[Sumiu]] não existe")
+        codigo, saida = self.rodar("--vazamento")
+        self.assertEqual(codigo, 1)
+        self.assertEqual(saida.count("ERRO"), 5, saida)
+        self.assertNotIn("Limpa", saida)
+
+    @unittest.skipUnless((VAULT / "private").is_dir(), "sem a pasta privada, como no CI")
+    def test_o_vault_de_verdade_nao_vaza(self):
+        self.assertEqual(bussola.vazamentos(VAULT, bussola.indice(VAULT)), [])
 
     def test_modelo_sem_preencher_nao_da_erro(self):
         nota = self.criar("PARA", "---\ntitle: x\n---\n\n## Conexões\n\n%% modelo\n- ⬆️ **De onde vem:** [[ ]], porque\n%%\n")

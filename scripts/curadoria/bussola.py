@@ -1,9 +1,13 @@
 """Bússola das notas: confere a seção "Conexões" e copia as ligações para as propriedades do K-Plex.
 
 Uso: python -X utf8 scripts/curadoria/bussola.py NOTA_OU_PASTA... [--gravar] [--conteudo content]
+     python -X utf8 scripts/curadoria/bussola.py --vazamento
 O texto manda: ⬆️ vira Parent, ⬅️ Friend, ➡️ Challenger e ⬇️ Child. Sem --gravar, só mostra o que mudaria.
 Saída 1 se houver link sem nota, link para rascunho em nota publicada ou ligação sem motivo.
 Nota sem seta em "Conexões" é só avisada: as propriedades dela não mudam.
+
+--vazamento lê as notas públicas e os rascunhos que vão para o site, inteiros, com as propriedades: link para
+nota privada mostra o nome dela no site ou no repositório, que é público. O caminho inverso é seguro.
 """
 
 from __future__ import annotations
@@ -15,9 +19,11 @@ from pathlib import Path
 
 LADOS = {"⬆": "Parent", "⬅": "Friend", "➡": "Challenger", "⬇": "Child"}
 FORA = {"private", "gemini-scribe", ".obsidian", ".trash"}
+PRIVADAS = {"private", "gemini-scribe"}
 RASCUNHOS = "private/claude/curadoria/rascunhos"
 FRONTMATTER = re.compile(r"\A---\n(.*?\n)---\n", re.S)
 LINK = re.compile(r"\[\[([^\]|#]+)[^\]]*\]\]")
+LINK_MD = re.compile(r"\]\(<?((?:\.{0,2}/)*(?:content/)?(?:private|gemini-scribe)/[^)>]*)")
 PROPRIEDADES = re.compile(rf"^(?:{'|'.join(LADOS.values())}):[^\n]*\n(?:[ \t]+[^\n]*\n|- [^\n]*\n)*", re.M)
 
 
@@ -74,27 +80,58 @@ def ler(p: Path) -> str:
     return p.read_bytes().decode("utf-8").replace("\r\n", "\n")
 
 
+def privada(p: Path, conteudo: Path) -> bool:
+    """Nota que nunca vai para o site. Os rascunhos da curadoria vão, então contam como públicos."""
+    if not p.is_relative_to(conteudo) or p.is_relative_to(conteudo / RASCUNHOS):
+        return False
+    return bool(PRIVADAS & set(p.relative_to(conteudo).parts))
+
+
 def indice(conteudo: Path) -> dict[str, list[Path]]:
     notas: dict[str, list[Path]] = {}
     for p in conteudo.rglob("*.md"):
-        if not FORA & set(p.relative_to(conteudo).parts):
+        if not (FORA - PRIVADAS) & set(p.relative_to(conteudo).parts):
             notas.setdefault(p.stem.lower(), []).append(p)
-    for p in (conteudo / RASCUNHOS).rglob("*.md"):  # notas do mesmo lote se citam antes de ir para o site
-        notas.setdefault(p.stem.lower(), []).append(p)
     return notas
 
 
-def conferir(nota: Path, notas: dict[str, list[Path]], gravar: bool) -> tuple[str, bool]:
+def destinos(alvo: str, notas: dict[str, list[Path]], conteudo: Path, de_privada: bool) -> list[Path]:
+    """Notas que o link pode abrir. Em nota pública, um caminho que começa em private nunca vale."""
+    achadas = notas.get(nome(alvo), [])
+    if de_privada:
+        return achadas
+    if alvo.strip().split("/")[0] in PRIVADAS:
+        return []
+    return [p for p in achadas if not privada(p, conteudo)]
+
+
+def vazamentos(conteudo: Path, notas: dict[str, list[Path]]) -> list[str]:
+    achados = []
+    for p in sorted(p for ps in notas.values() for p in ps if not privada(p, conteudo)):
+        texto = ler(p)
+        for alvo in LINK.findall(texto):
+            alvo = alvo.rstrip("\\")
+            existe = notas.get(nome(alvo)) or alvo.strip().split("/")[0] in PRIVADAS
+            if existe and not destinos(alvo, notas, conteudo, False):
+                achados.append(f"{p.relative_to(conteudo).as_posix()}: [[{alvo}]]")
+        achados += [f"{p.relative_to(conteudo).as_posix()}: ({alvo})" for alvo in LINK_MD.findall(texto)]
+    return achados
+
+
+def conferir(nota: Path, notas: dict[str, list[Path]], gravar: bool, conteudo: Path) -> tuple[str, bool]:
     texto = ler(nota)
     lados = ligacoes(texto)
     if not lados:
         return "sem bússola", False
+    de_privada = privada(nota.resolve(), conteudo)
     problemas = [f"sem motivo: {linha}" for linha in sem_motivo(texto)]
     for alvo in (a for alvos in lados.values() for a in alvos):
-        destinos = notas.get(nome(alvo), [])
-        if not destinos:
+        achadas = destinos(alvo, notas, conteudo, de_privada)
+        if not achadas and notas.get(nome(alvo)):
+            problemas.append(f"nota privada, declare a ligação do lado dela: {alvo}")
+        elif not achadas:
             problemas.append(f"nota não encontrada: {alvo}")
-        elif not rascunho(texto) and all(rascunho(ler(d)) for d in destinos):
+        elif not de_privada and not rascunho(texto) and all(rascunho(ler(d)) for d in achadas):
             problemas.append(f"aponta para rascunho: {alvo}")
     if problemas:
         return "ERRO: " + "; ".join(problemas), True
@@ -110,19 +147,27 @@ def conferir(nota: Path, notas: dict[str, list[Path]], gravar: bool) -> tuple[st
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("alvos", nargs="+", type=Path)
+    ap.add_argument("alvos", nargs="*", type=Path)
+    ap.add_argument("--vazamento", action="store_true", help="procura link de nota pública para nota privada")
     ap.add_argument("--gravar", action="store_true")
     ap.add_argument("--conteudo", type=Path, default=Path(__file__).resolve().parents[2] / "content")
     a = ap.parse_args(argv)
-    notas = indice(a.conteudo)
+    if not a.alvos and not a.vazamento:
+        ap.error("informe uma nota, uma pasta ou --vazamento")
+    conteudo = a.conteudo.resolve()
+    notas = indice(conteudo)
     falhou = False
+    if a.vazamento:
+        achados = vazamentos(conteudo, notas)
+        print("\n".join(f"ERRO: nota pública cita nota privada: {x}" for x in achados) or "Nenhuma nota pública cita nota privada.")
+        falhou = bool(achados)
     for alvo in a.alvos:
         if not alvo.exists():
             print(f"ERRO: não existe: {alvo}")
             falhou = True
             continue
         for nota in sorted(alvo.rglob("*.md")) if alvo.is_dir() else [alvo]:
-            situacao, erro = conferir(nota, notas, a.gravar)
+            situacao, erro = conferir(nota, notas, a.gravar, conteudo)
             falhou |= erro
             print(f"{nota.name}: {situacao}")
     return int(falhou)
