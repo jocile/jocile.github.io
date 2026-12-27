@@ -27,7 +27,7 @@ Deus é um espírito infinito e perfeito em quem todas as coisas tem sua origem,
 
 ### Definições Bíblicas
 
-As expressões "Deus é Espírito" (João 4:24) e "Deus é Luz " (I João 1:5), são expressões da natureza essencial de Deus, enquanto que a expressão "Deus é amor" (I João 4:7) é expressão de Sua personalidade. (I Tim:16)
+As expressões "Deus é Espírito" (João 4:24) e "Deus é Luz " (I João 1:5), são expressões da natureza essencial de Deus, enquanto que a expressão "Deus é amor" (I João 4:8) é expressão de Sua personalidade.
 
 - Esses atributos de Deus poderiam ser admitidos por todas as religiões e aceitos — ainda que para negar a existência divina — pelos ateus. “A derivação da palavra portuguesa é do latim Deo, Dii. Quanto ao conceito cristão sobre Deus, a Bíblia é nossa única fonte de informação. Em suas páginas encontramos a auto-revelação de Deus”.
 
@@ -48,8 +48,8 @@ Deus, o ser supremo, princípio gerador do mundo nas religiões.
 - O [cristianismo](http://pt.wikipedia.org/wiki/cristianismo "w") - assumiu o Deus hebraico e, com o tempo, as escrituras judaicas se tornaram no Antigo Testamento para os cristãos.
     - No Novo testamento, Jesus foi enaltecido como pastor divino, criando-se, assim, tensão com a tradição monoteísta do judaísmo. A solução para o problema foi o surgimento da doutrina - existente em outras crenças anteriores - de Deus trino, a Trindade. O Espírito Santo — a igreja cristã ocidental afirma que o Espírito Santo provém do Pai e do Filho enquanto a oriental garante proceder só do Pai, controvérsia do filioque que deu origem ao cisma entre as igrejas cristã romana e cristã ortodoxa. O Espírito Santo é a Graça e é sobrenatural e transcendente. Aliás, quem encarna é o Filho, o que revela sua imanência.
 - Para o [Islã](http://pt.wikipedia.org/wiki/Isl%C3%A3 "w") - Deus é Alá, pessoal, transcendente e único. Sua representação é proibida em qualquer forma de ser vivo.    
-    - A principal crença islâmica é a proclamação “Não há outro Deus senão Alá, e Maomé é seu único profeta”.
-- No [hinduísmo](http://pt.wikipedia.org/wiki/hindu%C3%ADsmo "w") - o Ser sagrado é Brahma, realidade única, eterna e absoluta. São reconhecidos muitos deuses, mas todos são manifestações de Brahma.    
+    - A principal crença islâmica é a proclamação “Não há outro Deus senão Alá, e Maomé é o mensageiro de Deus”.
+- No [hinduísmo](http://pt.wikipedia.org/wiki/hindu%C3%ADsmo "w") - o Ser sagrado é Brahman, realidade única, eterna e absoluta. São reconhecidos muitos deuses, mas todos são manifestações de Brahman.    
     - Os três deuses principais, encarregados da criação, preservação e destruição, unem-se em Trimurti, ou os três poderes, antecedente da Trindade cristã. A Realidade Última, ou Ser Sagrado, constitui a ordem cósmica impessoal.
 - No [budismo](http://pt.wikipedia.org/wiki/budismo "w") - mahayana da China e do Japão, o próprio Buda foi transformado em ser divino. 
 

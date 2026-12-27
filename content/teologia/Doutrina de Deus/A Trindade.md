@@ -32,7 +32,7 @@ Para evitar os extremos de dividir a divindade (triteísmo) ou de anular as dist
 #### 1.2. Hipóstase: As Distinções Pessoais
 
 - _**Hipóstase**_ (Ὑπόστασις): A história deste termo é mais complexa. Na época de Niceia, reinava uma certa confusão terminológica, pois _hipóstase_ era frequentemente usado como sinônimo de _ousia_ (essência), gerando grande perplexidade. Foram os **Padres Capadócios** (Basílio de Cesareia, Gregório de Nazianzo e Gregório de Nissa) que, na segunda metade do século IV, ofereceram a solução para esse impasse ao refinarem seu significado.
-- Eles passaram a usar _hipóstase_ para se referir às três **"Pessoas"** ou **"existências distintas"** dentro da única essência divina. Essa distinção linguística permitiu à igreja articular sua fé com uma clareza sem precedentes, resultando na fórmula clássica que resume a doutrina trinitária:
+- Eles passaram a usar _hipóstase_ para se referir às três **"Pessoas"** ou **"existências distintas"** dentro da única essência divina. Essa distinção linguística permitiu à igreja articular sua fé com uma clareza sem precedentes, resultando na fórmula clássica que resume a doutrina trinitária: **uma _ousia_ (essência) em três _hypostases_ (pessoas)**.
 
 #### 1.3. Tabela Comparativa de Termos
 

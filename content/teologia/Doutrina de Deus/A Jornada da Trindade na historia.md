@@ -25,7 +25,7 @@ O fundamento do Antigo Testamento é o monoteísmo estrito – a crença em um �
 
 - **O Conselho Divino:** Em momentos cruciais da criação, Deus fala no plural. A passagem mais famosa é Gênesis 1.26, onde Deus diz: **"Façamos o homem à nossa imagem, conforme a nossa semelhança"**. Isso sugere uma comunicação ou comunhão inerente ao ser de Deus.
 - **O Anjo do Senhor:** Em várias passagens, uma figura misteriosa chamada "Anjo do Senhor" aparece. Ele é ao mesmo tempo distinto de Deus e, ainda assim, fala e age _como_ o próprio Deus. Em Gênesis 16.7-13, por exemplo, o Anjo fala com Hagar, que responde chamando-o de "um Deus que vê". O Anjo é identificado com Deus, mas também distinto d'Ele.
-- **A Sabedoria e a Palavra:** Em textos poéticos, como Provérbios 8, a Sabedoria é personificada. Ela existe ao lado de Deus antes da criação, sendo retratada como **arquiteta** de Deus e uma **"emanação da glória divina"**. A Sabedoria é distinta de Deus, mas também identificada com Ele, servindo como Seu agente na criação, assim como a "Palavra do Senhor".
+- **A Sabedoria e a Palavra:** Em textos poéticos, como Provérbios 8, a Sabedoria é personificada. Ela existe ao lado de Deus antes da criação, sendo retratada como **arquiteta** de Deus. A Sabedoria é distinta de Deus, mas também identificada com Ele, servindo como Seu agente na criação, assim como a "Palavra do Senhor".
 
 O Antigo Testamento estabeleceu a crença inabalável em um Deus único, mas deixou indicações de uma complexidade interna que o Novo Testamento iria iluminar de forma decisiva.
 
@@ -73,7 +73,7 @@ Embora esses primeiros esforços fossem cruciais, uma crise de proporções impe
 
 ## 3. Os Grandes Concílios: Forjando a Ortodoxia
 
-O século IV foi o período decisivo no desenvolvimento da doutrina da Trindade. Debates intensos sobre a natureza de Cristo abalaram a igreja, levando o Imperador Constantino a convocar os primeiros concílios ecumênicos – reuniões de bispos de todo o império para estabelecer a doutrina "ortodoxa" (correta).
+O século IV foi o período decisivo no desenvolvimento da doutrina da Trindade. Debates intensos sobre a natureza de Cristo abalaram a igreja, levando os imperadores a convocar os primeiros concílios ecumênicos (Constantino, o de Niceia, e Teodósio, o de Constantinopla) – reuniões de bispos de todo o império para estabelecer a doutrina "ortodoxa" (correta).
 
 ### 3.1. A Crise Ariana e o Concílio de Niceia (325 d.C.)
 

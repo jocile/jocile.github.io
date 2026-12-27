@@ -26,16 +26,16 @@ Juntando esses dois elementos, temos a Teologia como o estudo sobre Deus! É iss
 
 #### Deus Não Pode Ser Estudado?
 
-Isso aqui é um ponto crucial que eu quero deixar claro: **não existe teontologia (deontologia) perfeita**!
+Isso aqui é um ponto crucial que eu quero deixar claro: **não existe teontologia perfeita**!
 
-- Porque nenhum homem pode esgotar a mente de Deus. Jesus mesmo disse isso, não é? Vamos ver...
+- Porque nenhum homem pode esgotar a mente de Deus. A Bíblia diz que Deus é Espírito:
 - **João 4:24**: "Deus é Espírito, e importa que os verdadeiros adoradores o adorem em espírito e em verdade."
 
 #### Nossa Limitação Humana
 
 Nossas mentes são pequenas demais para compreender plenamente a glória de Deus. A Bíblia já nos alerta sobre isso!
 
-- **Isaías 55:8-9**: "Os meus pensamentos não são os vossos, nem os vossos caminhos os meus caminhos... Porque o que tem um pé se inclina para a direita e para a esquerda; mas os meus pensamentos estão em alto lugar."
+- **Isaías 55:8-9**: "Porque, assim como os céus são mais altos do que a terra, assim os meus caminhos são mais altos do que os seus caminhos" (NAA).
 
 Então, vamos lá: precisamos entender que **a Teologia é uma jornada**, não um destino. Ela nos capacita *para* adorar, mas nunca finaliza completamente o conhecimento sobre Deus.
 
@@ -49,16 +49,8 @@ Em nosso curso, estamos usando a **Teologia Sistemática** como base principal. 
 
 1. **Antropologia**: O estudo da humanidade
 2. **Angelologia**: O estudo dos Anjos
-3. **Hamachológica (Teológica)**: O estudo do Deus Espírito
-4. **Pecado Logia (Teológica)**: O estudo do pecado
-
-#### Por Que Dizer "Hamachológica"?
-
-Isso é interessante! A palavra completa seria:
-
-**Sistemática**
-
-Mas, para simplificar e focar em uma das áreas mais importantes da Teologia Sistemática, vamos usar **"Hamachológica"** (corrigindo mentalmente - provavelmente se refere a Cristologia). Porque o estudo sobre a pessoa de Jesus é fundamental!
+3. **Teontologia**: O estudo de Deus
+4. **Hamartiologia**: O estudo do pecado
 
 ---
 
@@ -106,15 +98,13 @@ Então é fundamental equilibrar:
 
 #### O desafio do cristão
 
-Você pode até pensar: "Se eu só posso entender Deus através de analogias, como posso confiar nisso?" Mas a Bíblia diz que isso não importa. Por exemplo:
-
-> "...nem todos os homens crentes entendem o mesmo nível espiritual..." (Paulo)
+Você pode até pensar: "Se eu só posso entender Deus através de analogias, como posso confiar nisso?" Mas a Bíblia diz que isso não importa.
 
 Isso significa que precisamos crescer no conhecimento e na graça para realmente compreendermos.
 
 ### Exemplos práticos
 
-#### Antropopatismo: O pecado "chegou às narinas" de Deus
+#### Antropomorfismo: O pecado "chegou às narinas" de Deus
 
 Quando a Bíblia fala sobre o pecado chegar às narinas do Senhor, isso é antropomorfismo. Mas o significado real é:
 - **Deus não tem nariz**, mas Ele quer que estejamos cientes da gravidade do pecado.
@@ -133,7 +123,7 @@ O primeiro princípio para se conhecer a Deus é o louvor. Este conceito transce
 
 #### **Exemplo Prático**
 
-O Salmo 22 é um terrilyn. Ele não fala de uma história humana, mas sim do louvor direto a Deus: *"Com tudo tu és o Santo"* (Salmo 22:3).
+O Salmo 22 faz parte dos *tehillim*, o nome hebraico dos Salmos, que significa "louvores". Ele começa como lamento e passa ao louvor: *"Contudo, tu és santo"* (Salmo 22:3).
 
 ### **Entendendo os Termos**
 
@@ -152,20 +142,20 @@ Exemplo no Salmo 91: *"aquele que habita"*. A chave está em entender que, embor
 Refere-se à manifestação da presença de Deus.\
 Exemplo no Salmo 91: *"sombra do Onipotente"* — aqui se fala na Sombra que protege, atributo divino (justamente o contrário da limitação humana).
 
-### **O Significado Profundo do Terrilyn**
+### **O Significado Profundo de Tehillim**
 
-#### **Terrilyn vs. Cântico**
+#### **Tehillim vs. Cântico**
 
-- **Terrilyn**: Louvor direto a Deus, sem elementos humanos de história ou propósito artístico. É uma forma de comunicação com Deus por Ele mesmo (como no Antigo Testamento).
+- **Tehillim**: Louvor direto a Deus, sem elementos humanos de história ou propósito artístico. É uma forma de comunicação com Deus por Ele mesmo (como no Antigo Testamento).
 
-Exemplo: *"Tu és Santo"* (Salmo 22) — terrilyn puro.
+Exemplo: *"Tu és Santo"* (Salmo 22) — louvor puro.
 
 #### **Por que o Salmo é Diferente**
 
 Os salmos são louvores *cristocêntricos*. Eles devem nos introduzir na Glória de Deus, não ser meramente técnicas musicais.  
-- O terrilyn deve focar no *Ser* e *Glória* de Deus (onipotência etc.), não em sentimentos humanos.
+- O louvor deve focar no *Ser* e *Glória* de Deus (onipotência etc.), não em sentimentos humanos.
 
->[!note] Um "terrilyn", denominado nos Salmos como parte da Bíblia, implica que a adoração não é algo superficial ou casual, mas sim uma experiência profunda e total.
+>[!note] O nome *tehillim*, "louvores", implica que a adoração não é algo superficial ou casual, mas sim uma experiência profunda e total.
 
 ---
 
@@ -191,12 +181,12 @@ Quando um adorador de Deus experimenta mudanças substanciais em sua vida:
 
 Cuidado com a superficialidade da adoração moderna. Por exemplo quando pessoas entusiastas por um cantor famoso, contrasta isso com a busca pela Deus:
 
-*   A entrega aos "terlins" (Salmos) é para alguém que ultrapassa as limitações humanas.
+*   A entrega aos *tehillim* (Salmos) é para alguém que ultrapassa as limitações humanas.
 *   Um verdadeiro adorador não se contenta em elogiar ou louvar de forma genérica; ele se entrega.
 
 ## Conclusão
 
-A mensagem central é que a **adoração** aqui descrita é uma experiência transformadora e profunda, acessível apenas através da Bíblia (o "terralim"). Para realmente conhecer Deus, é necessário ir além do simples elogio ou interesse, entregando-se de corpo, alma e espírito. Isso implica um compromisso total que não deve ser confundido com a forma como nos dedicamos a outros interesses menores da vida.
+A mensagem central é que a **adoração** aqui descrita é uma experiência transformadora e profunda, acessível apenas através da Bíblia, como nos Salmos (*tehillim*). Para realmente conhecer Deus, é necessário ir além do simples elogio ou interesse, entregando-se de corpo, alma e espírito. Isso implica um compromisso total que não deve ser confundido com a forma como nos dedicamos a outros interesses menores da vida.
 
 A Teologia é a Doutrina de Deus — um estudo que deve nos conduzir à Cristologia, ao louvor e adoração.  
 - **Não confundir**: Cantar ≠ Louvar; Técnica vocal ≠ Presença Divina.
