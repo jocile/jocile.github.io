@@ -4,7 +4,7 @@ date: 2026-12-23
 draft: false
 aliases:
   - servicos/agentes-de-ia-sob-medida
-description: "Os quatro agentes de inteligência artificial que criei e uso nos meus projetos e estudos, com limites claros e a minha aprovação nas decisões importantes."
+description: "Os agentes de inteligência artificial que criei e uso nos meus projetos e estudos, com limites claros e a minha aprovação nas decisões importantes."
 tags:
   - projetos
   - inteligencia-artificial/agentes
@@ -14,7 +14,7 @@ cssclasses:
   - cards-cols-3
 ---
 
-> [!topo] Quatro agentes que *trabalham comigo*
+> [!topo] Agentes que *trabalham comigo*
 > O agente faz a parte demorada, mostra o resultado e espera a minha decisão no que importa. Por enquanto, uso todos só nos meus projetos e estudos.
 >
 > **[[proposta-confeitaria|Veja o app que um deles programa]]**
