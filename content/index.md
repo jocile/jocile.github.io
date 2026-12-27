@@ -51,18 +51,90 @@ cssclasses:
 
 ## Novidades
 
-<!-- QueryToSerialize: TABLE WITHOUT ID link(file.path, default(title, file.name)) AS "✨ Novidade", dateformat(file.mtime, "dd/MM") AS "Data" FROM "notas" OR "turmas" OR "projetos" OR "teologia" WHERE !draft AND file.name != "index" SORT file.mtime DESC LIMIT 6 -->
-<!-- SerializedQuery: TABLE WITHOUT ID link(file.path, default(title, file.name)) AS "✨ Novidade", dateformat(file.mtime, "dd/MM") AS "Data" FROM "notas" OR "turmas" OR "projetos" OR "teologia" WHERE !draft AND file.name != "index" SORT file.mtime DESC LIMIT 6 -->
+> [!novidades] Novidades
+>
+> > [!area] 🧑‍💼 Aulas
+> > ```base
+> > filters:
+> >   and:
+> >     - file.inFolder("turmas")
+> >     - file.name != "index"
+> >     - draft != true
+> >     - date || updated
+> >     - formula.Quando <= today()
+> > formulas:
+> >   Revisada: if(updated, if(date, date(updated) > date(date), true), false)
+> >   Quando: if(formula.Revisada, date(updated), date(date))
+> >   Data: formula.Quando.format("DD/MM")
+> >   Nota: link(file, title)
+> >   Selo: if(formula.Revisada, "revisada", if(formula.Quando > today() - "7d", "nova", ""))
+> > views:
+> >   - type: table
+> >     name: Aulas
+> >     limit: 3
+> >     order:
+> >       - formula.Data
+> >       - formula.Nota
+> >       - formula.Selo
+> >     sort:
+> >       - property: formula.Quando
+> >         direction: DESC
+> > ```
+>
+> > [!area] 💻 Notas técnicas
+> > ```base
+> > filters:
+> >   and:
+> >     - file.inFolder("notas")
+> >     - file.name != "index"
+> >     - draft != true
+> >     - date || updated
+> >     - formula.Quando <= today()
+> > formulas:
+> >   Revisada: if(updated, if(date, date(updated) > date(date), true), false)
+> >   Quando: if(formula.Revisada, date(updated), date(date))
+> >   Data: formula.Quando.format("DD/MM")
+> >   Nota: link(file, title)
+> >   Selo: if(formula.Revisada, "revisada", if(formula.Quando > today() - "7d", "nova", ""))
+> > views:
+> >   - type: table
+> >     name: Notas técnicas
+> >     limit: 3
+> >     order:
+> >       - formula.Data
+> >       - formula.Nota
+> >       - formula.Selo
+> >     sort:
+> >       - property: formula.Quando
+> >         direction: DESC
+> > ```
+>
+> > [!area] 📖 Teologia
+> > ```base
+> > filters:
+> >   and:
+> >     - file.inFolder("teologia")
+> >     - file.name != "index"
+> >     - draft != true
+> >     - date || updated
+> >     - formula.Quando <= today()
+> > formulas:
+> >   Revisada: if(updated, if(date, date(updated) > date(date), true), false)
+> >   Quando: if(formula.Revisada, date(updated), date(date))
+> >   Data: formula.Quando.format("DD/MM")
+> >   Nota: link(file, title)
+> >   Selo: if(formula.Revisada, "revisada", if(formula.Quando > today() - "7d", "nova", ""))
+> > views:
+> >   - type: table
+> >     name: Teologia
+> >     limit: 3
+> >     order:
+> >       - formula.Data
+> >       - formula.Nota
+> >       - formula.Selo
+> >     sort:
+> >       - property: formula.Quando
+> >         direction: DESC
+> > ```
 
-| ✨ Novidade                                                                                                    | Data  |
-| ------------------------------------------------------------------------------------------------------------- | ----- |
-| [[Informatica basica\|🖥️ Informática Básica]]                                                      | 25/12 |
-| [[Cadastro de alunos em Java]]                                   | 25/12 |
-| [[notas/Python/Django/Votacao com Django.md\|Projeto: sistema de votação com Django]]                         | 25/12 |
-| [[notas/Python/Django/Sistema de Cadastro com Django.md\|Sistema de cadastro com Django]]                     | 25/12 |
-| [[Templates e arquivos estaticos no Django\|Templates e arquivos estáticos no Django]] | 25/12 |
-| [[notas/Python/Django/Login com Django.md\|Login com Django]]                                                 | 25/12 |
-
-<!-- SerializedQuery END -->
-
-[📚 Blog de aulas passadas](https://jocile.github.io/site/blog/)
+[[novidades|Ver todas as novidades]]

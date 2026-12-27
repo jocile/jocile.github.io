@@ -1038,3 +1038,163 @@ article.trilha {
     fill: #1f1f1f !important; /* vence a cor geral dos textos do SVG */
   }
 }
+
+/* =========== Novidades ===========
+   Uso: na Início, `> [!novidades]` com um `> > [!area] Nome` por área e uma base dentro;
+   na página Novidades, `cssclasses: [trilha, novidades]` e uma base com uma aba por área.
+   As fórmulas da base escrevem "nova" (7 dias antes da publicação) ou "revisada" (campo updated). */
+.bases-table td {
+  &[data-value="nova"] .bases-text,
+  &[data-value="revisada"] .bases-text {
+    display: inline-block;
+    padding: 0.1rem 0.5rem;
+    border: 1px solid var(--tijolo);
+    border-radius: 99px;
+    font: 600 0.75rem / 1.3 var(--bodyFont);
+    white-space: nowrap;
+  }
+
+  &[data-value="nova"] .bases-text {
+    background-color: var(--tijolo);
+    color: var(--light);
+  }
+
+  &[data-value="revisada"] .bases-text {
+    color: var(--tijolo);
+  }
+}
+
+/* na lista longa, dezenas de selos cheios em sequência não destacam nada */
+article.novidades .bases-table td[data-value="nova"] .bases-text {
+  border-color: transparent;
+  background-color: color-mix(in srgb, var(--tijolo) 12%, transparent);
+  color: var(--tijolo);
+}
+
+article.novidades .bases-table {
+  td:first-child:not([colspan]) {
+    white-space: nowrap;
+  }
+
+  /* na trilha da turma, o contador diz "aulas" */
+  .bases-table-group-count::after {
+    content: none;
+  }
+}
+
+.callout[data-callout="novidades"] {
+  margin: 0.5rem 0;
+  padding: 0;
+  border: none;
+  background: none;
+
+  > .callout-title {
+    display: none; /* o título da seção já diz Novidades */
+  }
+
+  > .callout-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+    gap: 1rem;
+    padding: 0;
+  }
+}
+
+/* a classe repetida (.area) vence o `.cards` da Início, que transforma toda tabela em cartões */
+.callout.area[data-callout="area"] {
+  --color: var(--dark);
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  border-radius: 12px;
+  background-color: var(--cartao);
+
+  .callout-icon,
+  .bases-view-meta,
+  .bases-table thead,
+  td[data-value=""] {
+    display: none;
+  }
+
+  .callout-title {
+    padding: 0.7rem 0.9rem;
+    background-color: var(--highlight);
+  }
+
+  .callout-content {
+    padding: 0;
+  }
+
+  .table-container {
+    margin: 0;
+    border: none;
+    overflow: visible;
+  }
+
+  /* cada linha da base vira um item: data e selo em cima, título embaixo */
+  .bases-table,
+  .bases-table tbody {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+  }
+
+  .bases-table tr {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    column-gap: 0.6rem;
+    margin: 0;
+    padding: 0.6rem 0.9rem;
+    border: none;
+    border-top: 1px solid var(--lightgray);
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  .bases-table tr:first-child {
+    border-top: none;
+  }
+
+  .bases-table td {
+    display: block;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: none;
+
+    &[data-value=""] {
+      display: none;
+    }
+
+    > .bases-text {
+      padding: 0;
+    }
+
+    &[data-value="nova"] > .bases-text,
+    &[data-value="revisada"] > .bases-text {
+      padding: 0.1rem 0.5rem;
+    }
+
+    &:first-child {
+      font: italic 500 1rem / 1.5 var(--serifada);
+      color: var(--gray);
+    }
+
+    /* o título desce para a segunda linha, na largura toda */
+    &:nth-child(2) {
+      grid-row: 2;
+      grid-column: 1 / -1;
+      width: auto;
+      margin: 0;
+      padding: 0;
+      border: none;
+      font-size: 1rem;
+      line-height: 1.35;
+    }
+  }
+}

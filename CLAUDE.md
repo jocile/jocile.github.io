@@ -43,6 +43,7 @@ Para qualquer operação da CLI do Quartz (preview, plugins, upgrade, deploy que
 - `draft: true` esconde a nota. Aulas com data futura e `draft: false` já ficam visíveis no site.
 - As tabelas nos `index.md` das turmas são geradas pelo plugin **Dataview Serializer** do Obsidian (blocos `<!-- QueryToSerialize -->` / `<!-- SerializedQuery -->`). A tabela abaixo deles é saída gerada: atualize-a no Obsidian ou mantenha o mesmo formato à mão, sem apagar os comentários.
 - **Exceção: `turmas/logica de programacao/index.md`** lista as aulas com uma **base** (bloco `base`) e `cssclasses: [trilha]`. Quem monta a lista é o Quartz, a cada build, a partir de `uc`, `aula`, `date`, `title` e `draft` de cada aula; não escreva a tabela à mão. Os blocos saem do número da aula, na fórmula `Bloco`. O total de aulas, as horas e as datas do topo são texto: atualize-os se a turma mudar.
+- **Novidades** (`novidades.md` e a seção da página inicial) são bases montadas a cada build; não escreva a lista à mão. A área é a pasta e a data vem só do frontmatter: `date` para nota nova e `updated: AAAA-MM-DD` quando o **conteúdo** de uma nota publicada mudar de verdade (correção, trecho novo). Não preencha `updated` em formatação, tags, links ou mudança de pasta. Nota sem nenhuma das duas não aparece.
 - `note-properties` só exibe as propriedades listadas em `includedProperties` no YAML (ex.: `Carga-horária`, `Período`, `status`); propriedades novas precisam ser adicionadas lá para aparecer.
 
 ### Convenções do vault (de `content/gemini-scribe/AGENTS.md`)

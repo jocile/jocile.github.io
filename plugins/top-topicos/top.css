@@ -1,0 +1,71 @@
+.top-topicos {
+  margin: 1rem 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--lightgray);
+  border-radius: 12px;
+  background-color: var(--cartao);
+  list-style: none;
+  counter-reset: posicao;
+}
+
+.top-topicos > li {
+  display: grid;
+  grid-template-columns: 2.2rem 1fr auto;
+  align-items: baseline;
+  column-gap: 0.6rem;
+  margin: 0;
+  padding: 0.7rem 1rem;
+  counter-increment: posicao;
+}
+
+.top-topicos > li + li {
+  border-top: 1px solid var(--lightgray);
+}
+
+.top-topicos > li::before {
+  content: counter(posicao);
+  font: italic 500 1.5rem / 1.2 var(--serifada);
+  text-align: right;
+  color: var(--tijolo);
+}
+
+.top-topicos a.internal {
+  padding: 0;
+  background: none;
+}
+
+.top-topicos .top-nome > a {
+  font-weight: 600;
+}
+
+.top-topicos small {
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
+.top-topicos .top-total {
+  font-size: 0.9rem;
+  white-space: nowrap;
+  color: var(--gray);
+}
+
+.top-topicos .top-barra {
+  grid-column: 2 / -1;
+  height: 0.5rem;
+  margin-top: 0.4rem;
+  overflow: hidden;
+  border-radius: 4px;
+  background-color: var(--lightgray);
+}
+
+.top-topicos .top-barra > span {
+  display: block;
+  height: 100%;
+  background-color: var(--secondary);
+}
+
+/* a linha separa o texto do que vem depois; aqui o ranking é o próprio conteúdo */
+body:has(.top-topicos) .center > hr {
+  display: none;
+}

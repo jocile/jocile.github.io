@@ -169,6 +169,37 @@ plugins:
     layout:
       position: beforeBody
       priority: 32
+  # Plugin local, com o mesmo cuidado do mapa-da-nota: fora do quartz.lock.json.
+  # Conta os assuntos a cada build. O assunto é o primeiro segmento da tag, sem acento.
+  - source: "./plugins/top-topicos"
+    enabled: true
+    options:
+      pagina: top-10-topicos
+      limite: 10
+      # Formatos, origem e tipo de atividade não são assuntos.
+      ignorar:
+        - excalidraw
+        - diagrama
+        - senac
+        - formacao
+        - exercicios
+        - projetos
+        - projeto
+        - programador-sistemas
+      juntar:
+        programador/python: python
+        programador: programacao
+      nomes:
+        inteligencia-artificial: Inteligência artificial
+        webdesign: Web design
+        biblia: Bíblia
+        didatica: Didática
+        logica: Lógica
+        programacao: Programação
+        sqlite: SQLite
+    layout:
+      position: afterBody
+      priority: 10
   - source: "@quartz-community/search"
     enabled: true
     layout:

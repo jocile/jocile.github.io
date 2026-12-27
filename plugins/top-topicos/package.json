@@ -1,0 +1,32 @@
+{
+  "name": "top-topicos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ranking dos assuntos com mais notas, contado a cada build",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "import": "./index.js"
+    },
+    "./components": {
+      "import": "./componentes.js"
+    }
+  },
+  "quartz": {
+    "name": "top-topicos",
+    "displayName": "Top tópicos",
+    "category": [
+      "component"
+    ],
+    "quartzVersion": ">=5.1.0",
+    "components": {
+      "TopTopicos": {
+        "displayName": "Top tópicos",
+        "description": "Ranking dos assuntos com mais notas",
+        "defaultPosition": "afterBody",
+        "defaultPriority": 10
+      }
+    }
+  }
+}
