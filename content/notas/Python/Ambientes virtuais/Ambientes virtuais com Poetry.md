@@ -4,6 +4,8 @@ description: Poetry é outra ferramenta de gerenciamento de dependências para P
   Ela permite declarar as bibliotecas de que seu projeto depende e gerencia essas…
 date: '2026-09-17'
 draft: false
+tags:
+  - python
 ---
 
 Poetry é outra ferramenta de gerenciamento de dependências para Python. Ela permite declarar as bibliotecas de que seu projeto depende e gerencia essas bibliotecas para você. Poetry também suporta o empacotamento e a publicação de projetos no PyPI.

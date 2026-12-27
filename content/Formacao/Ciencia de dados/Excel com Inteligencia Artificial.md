@@ -18,12 +18,12 @@ certificado:
 started: 2026-04-02
 finished:
 tags:
-  - Formação
-  - Agentes
-  - Inteligencia-artificial
-  - Excel
-  - Powerbi
-  - Dashboard
+  - formacao
+  - agentes
+  - inteligencia-artificial
+  - excel
+  - powerbi
+  - dashboard
 title: Excel com IA
 ---
 

@@ -2,8 +2,8 @@
 title: Padrões de nomenclatura CSS
 description: como nomear bloco, elemento e modificador no CSS
 tags:
-- Webdesign/css
-- padrão
+- webdesign/css
+- padrao
 ---
 
 ## Padrões de nomenclatura CSS

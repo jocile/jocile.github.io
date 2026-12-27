@@ -6,8 +6,8 @@ description: Na Programação Orientada a Objetos (POO), entender a diferença e
 date: '2026-09-17'
 draft: false
 tags:
-- programador/Python/POO
-- Python/Funcoes 
+- python/poo
+- python/funcoes
 ---
 
 Na Programação Orientada a Objetos (POO), entender a diferença entre métodos de classe e métodos estáti cos é fundamental para utilizar as classes de maneira eficiente. Vamos explorar esses conceitos em detalhes com exemplos práticos em Python.

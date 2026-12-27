@@ -2,8 +2,8 @@
 title: Cores com css
 description: Exemplo de uso de cores com CSS
 tags:
-- cores
-- Webdesign/css
+- webdesign/cores
+- webdesign/css
 - editor
 ---
 

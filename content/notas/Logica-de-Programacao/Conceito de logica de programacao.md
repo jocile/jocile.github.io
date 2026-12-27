@@ -4,7 +4,7 @@ description: É o conjunto de métodos utilizados para organizar pensamentos, ra
 date: 2026-09-14
 draft: false
 tags:
-  - Lógica
+  - logica
 ---
 
 ## Introdução à Lógica de Programação

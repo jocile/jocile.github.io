@@ -5,8 +5,8 @@ description: Funções utilitárias são funções auxiliares que realizam taref
 date: '2026-09-17'
 draft: false
 tags:
-- programador/Python/POO
-- Python/Funcoes
+- python/poo
+- python/funcoes
 ---
 
 Funções utilitárias são funções auxiliares que realizam tarefas comuns e podem ser usadas em várias partes do código. Elas geralmente não pertencem a uma classe específica, mas podem ser organizadas dentro de uma classe ou módulo para melhor estruturação e organização do código.

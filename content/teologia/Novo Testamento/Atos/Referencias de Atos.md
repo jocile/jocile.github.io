@@ -4,7 +4,8 @@ description: 'Texto gerado e revisado usando Notebooklm com as seguintes fontes:
 date: '2026-08-16'
 draft: false
 tags:
-- Bíblia/Atos
+- teologia
+- biblia/atos
 ---
 
 Texto gerado e revisado usando [[Notebooklm]] com as seguintes fontes:

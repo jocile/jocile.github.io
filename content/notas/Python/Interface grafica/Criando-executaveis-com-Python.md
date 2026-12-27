@@ -4,8 +4,8 @@ date: 2026-09-27
 draft: false
 tags:
   - python
-  - tkinter
-  - pyinstaller
+  - python/tkinter
+  - python/pyinstaller
 description: "Aprenda a criar arquivos executáveis (.exe) a partir de aplicações Python utilizando a biblioteca PyInstaller para facilitar o compartilhamento."
 ---
 

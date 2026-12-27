@@ -4,8 +4,8 @@ description: criando algoritmos para programas de computador resolvendo problema
 date: '2026-09-14'
 draft: false
 tags:
-- exercícios
-- Lógica 
+- exercicios
+- logica
 ---
 
 ```js

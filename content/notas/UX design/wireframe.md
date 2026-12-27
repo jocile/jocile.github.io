@@ -5,8 +5,8 @@ description: são representações visuais de baixa fidelidade, preocupando apen
 date: '2026-10-01'
 draft: false
 tags:
-- projeto
-- Webdesign 
+- projetos
+- webdesign
 ---
 
 - Eles são representações visuais de baixa fidelidade, preocupando apenas em descrever todos os elementos presentes da maneira mais simples possível do projeto.

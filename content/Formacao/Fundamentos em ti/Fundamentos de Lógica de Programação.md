@@ -13,9 +13,9 @@ certificado: "![[Formacao em Logica-1771037486531.png]]"
 started:
 finished: 2026-02-13
 tags:
-  - Formação
-  - JavaScript
-  - Lógica
+  - formacao
+  - javascript
+  - logica
 ---
 # Santander 2025 - Fundamentos de Lógica de Programação
 

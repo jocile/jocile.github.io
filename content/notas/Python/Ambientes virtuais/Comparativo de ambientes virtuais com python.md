@@ -4,6 +4,8 @@ description: Os ambientes virtuais em Python são ferramentas essenciais para ge
   dependências e versões de pacotes. Os principais tipos de ambientes virtuais em…
 date: '2026-09-17'
 draft: false
+tags:
+  - python
 ---
 
 ## Comparativo de ambientes virtuais com python

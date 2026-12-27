@@ -3,7 +3,7 @@ title: "Atos dos Apóstolos, comentário de William Barclay"
 date: 2026-02-14
 draft: false
 tags:
-  - Bíblia/Atos
+  - biblia/atos
   - teologia/bibliografia
 description: "As ideias centrais de William Barclay sobre Atos dos Apóstolos, com textos para conferir cada uma e um limite do argumento sobre Lucas."
 ---

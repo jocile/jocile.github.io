@@ -3,8 +3,8 @@ title: "dataclasses"
 date: 2026-09-23
 draft: false
 tags:
-  - Python/POO
-  - dataclasses
+  - python/poo
+  - python/dataclasses
 description: "contêineres de dados, com atributos e métodos padrão gerados automaticamente."
 ---
 

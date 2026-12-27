@@ -2,8 +2,8 @@
 title: solução dos exercícios da uc2 de Programador
 description: Repositórios de exercícios
 tags:
-  - exercícios
-  - Python
+  - exercicios
+  - python
 ---
 
 [[solucao dos exercicios da uc1]]

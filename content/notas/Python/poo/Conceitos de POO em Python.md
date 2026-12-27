@@ -5,7 +5,7 @@ description: A Programação Orientada a Objetos (POO) é um dos paradigmas de p
 date: '2026-09-17'
 draft: false
 tags:
-  - programador/Python/POO
+  - python/poo
 ---
 
 ## Conceitos de POO em Python

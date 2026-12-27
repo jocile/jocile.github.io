@@ -5,8 +5,8 @@ description: conjunto de padrões de componentes de design, elaborados a fim de 
 date: '2026-10-01'
 draft: false
 tags:
-- projeto
-- Webdesign 
+- projetos
+- webdesign
 ---
 
 - Design System trata-se de um conjunto de padrões de componentes de design, elaborados a fim de manter a consistência visual e funcional de um produto, sistema ou organização.

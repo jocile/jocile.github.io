@@ -14,9 +14,9 @@ certificado: ""
 finished:
 started: 2026-05-23
 tags:
-  - Formação
-  - Python
-  - Dashboard
+  - formacao
+  - python
+  - dashboard
 title: Analista de Dados
 ---
 

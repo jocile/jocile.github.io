@@ -3,7 +3,7 @@ title: "Atividade Analista de Dados Educacionais"
 date: 2026-10-26
 draft: false
 tags:
-  - pandas
+  - python/pandas
   - python
   - analise-de-dados
   - iniciante

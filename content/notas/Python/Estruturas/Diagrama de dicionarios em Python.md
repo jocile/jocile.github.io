@@ -3,7 +3,7 @@ title: Diagrama de dicionários em Python
 description: diagrama Mermaid com as descrições das principais funções de dicionários em Python
 tags:
   - diagrama
-  - programador/Python/estruturas
+  - python/estruturas
 ---
 
 Aqui está um diagrama Mermaid com as descrições das principais funções de dicionários em Python:

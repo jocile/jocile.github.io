@@ -5,8 +5,8 @@ description: O Bootstrap é um framework de front-end que utiliza a abordagem mo
 date: '2026-08-12'
 draft: false
 tags:
-- Webdesign
-- Bootstrap
+- webdesign
+- webdesign/bootstrap
 ---
 
 ## Site Responsivo com o Conceito Mobile First do Bootstrap

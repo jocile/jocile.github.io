@@ -4,8 +4,8 @@ description: O formulário de contato que manda email
 date: '2026-08-12'
 draft: false
 tags:
-- html
-- Webdesign 
+- webdesign/html
+- webdesign
 ---
 
 # Habilitar Formulário de Contato com Web3Forms

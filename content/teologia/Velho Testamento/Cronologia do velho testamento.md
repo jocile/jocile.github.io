@@ -5,7 +5,7 @@ date: '2026-08-25'
 draft: false
 tags:
 - teologia/velho-testamento
-- Teologia/História
+- teologia/historia
 ---
 
 Os livros do Velho Testamento foram reunidos e traduzidos para o grego por 70 sábios judeus, a septuaginta, em Alexandria em 250 AC.

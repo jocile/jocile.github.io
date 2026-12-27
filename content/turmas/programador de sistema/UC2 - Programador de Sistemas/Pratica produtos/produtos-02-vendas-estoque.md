@@ -5,8 +5,8 @@ draft: false
 tags:
   - banco-de-dados
   - python/bd
-  - sqlite
-  - pandas
+  - banco-de-dados/sqlite
+  - python/pandas
   - atividade-pratica/produtos
 description: "Desafio com SQLite: criar a tabela Vendas com chave estrangeira, registrar vendas com baixa de estoque em transação e descobrir o produto mais vendido."
 ---

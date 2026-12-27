@@ -2,7 +2,7 @@
 title: "Python e TDD com Flask"
 date: 2026-11-08
 draft: false
-tags: ["python", "tdd", "testing", "flask", "pytest"]
+tags: [python, tdd, testing, python/flask, python/pytest]
 description: "Guia prático de Test-Driven Development em Flask com Pytest, focado em fixtures e aplicação Factory pattern."
 ---
 

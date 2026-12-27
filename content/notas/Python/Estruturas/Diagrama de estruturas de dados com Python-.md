@@ -10,7 +10,7 @@ title: Diagrama de estruturas de dados com Python-
 description: diagrama Mermaid com as descrições das principais funções de dicionários em Python
 tags:
   - diagrama
-  - programador/Python/estruturas
+  - python/estruturas
   - excalidraw
 ---
 
@@ -42,7 +42,7 @@ Este mapa mental expandido fornece uma visão mais detalhada e organizada das ca
 
 ## Referências
 
-#programador/projetos/diagramas #programador/Python 
+#programacao/projetos/diagramas #python 
 
 [[Tabela de estrutura de dados]] | [[Tabela de funcoes de estrutura de dados]]
 

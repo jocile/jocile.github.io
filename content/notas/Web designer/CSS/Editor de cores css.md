@@ -2,8 +2,8 @@
 title: Editor de cores CSS
 description: editor interativo de cores com CSS
 tags:
-- cores
-- Webdesign/css
+- webdesign/cores
+- webdesign/css
 - editor
 ---
 

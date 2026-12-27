@@ -4,8 +4,8 @@ description: fazer uma barra lateral
 date: '2026-08-12'
 draft: false
 tags:
-- Webdesign
-- Bootstrap
+- webdesign
+- webdesign/bootstrap
 ---
 
 Para fazer uma barra lateral (sidebar) com Bootstrap, você pode usar uma combinação do ==componente de Grade== (para dividir a página em colunas) e do ==componente de Colapso== para criar a interatividade de abrir e fechar a barra. Outra opção é o componente Offcanvas, que cria uma barra lateral que surge por sobre o conteúdo, sendo ideal para dispositivos móveis ou para um efeito de overlay. 

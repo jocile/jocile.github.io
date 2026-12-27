@@ -3,9 +3,9 @@ title: Laodicéia
 description: A carta a Laodicéia, em Apocalipse, pode ser vista como um aviso sobre
   o perigo do materialismo e da riqueza. A igreja estava em risco de perder a sua…
 tags:
-- Teologia/Escatologia
-- Teologia/tipologia
-- Bíblia/Apocalipse
+- teologia/escatologia
+- teologia/tipologia
+- biblia/apocalipse
 ---
 
 ## **Laodicéia: A Igreja morna

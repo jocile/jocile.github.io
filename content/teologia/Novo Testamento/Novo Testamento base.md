@@ -3,6 +3,8 @@ title: Novo Testamento
 description: 'Evangelhos, Atos, cartas e Apocalipse '
 date: '2026-08-16'
 draft: false
+tags:
+  - teologia
 ---
 
 ```base

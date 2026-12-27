@@ -3,7 +3,7 @@ title: "Quatro perguntas a Jesus (Marcos 2)"
 date: 2026-11-23
 draft: false
 tags:
-  - Bíblia/novo-testamento
+  - biblia/novo-testamento
   - teologia/bibliografia
 description: "As ideias centrais de William Barclay sobre Marcos 2, em resumo próprio: o paralítico, a mesa de Levi, o jejum e o sábado, com textos para conferir."
 ---

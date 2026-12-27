@@ -5,7 +5,7 @@ draft: false
 tags:
   - banco-de-dados
   - python/bd
-  - sqlite
+  - banco-de-dados/sqlite
   - atividade-pratica/produtos
 description: "Roteiro de cinco práticas que levam um banco SQLite de produtos do CRUD até uma aplicação web com login, usando Python, Pandas e Bottle."
 ---

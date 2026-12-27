@@ -14,9 +14,9 @@ link: "[Centec - Eletroeletrônica](https://www.centec.org.br/cursos/eletroeletr
 started:
 finished: 2008-12-01
 tags:
-  - Formação
-  - Eletrônica
-  - Elétrica
+  - formacao
+  - eletronica
+  - eletrica
 ---
 # Técnico em Eletroeletrônica
 

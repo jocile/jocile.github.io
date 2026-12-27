@@ -3,8 +3,7 @@ title: Teologia dataview
 description: Estudos teológicos da Bíblia
 tags:
 - dataview
-- querytoserialize
-- Teologia
+- teologia
 draft: true
 ---
 

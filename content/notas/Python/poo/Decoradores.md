@@ -5,8 +5,8 @@ description: Os decoradores em Python são uma maneira poderosa e conveniente de
 date: '2026-09-17'
 draft: false
 tags:
-- programador/Python/POO
-- programador/padroes
+- python/poo
+- programacao/padroes
 ---
 
 ## Padrão Decorador em Python

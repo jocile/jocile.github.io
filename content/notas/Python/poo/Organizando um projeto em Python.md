@@ -5,8 +5,8 @@ description: Quando você trabalha com projetos em Programação Orientada a Obj
 date: '2026-09-17'
 draft: false
 tags:
-- programador/Python
-- Python/POO
+- python
+- python/poo
 ---
 
 Quando você trabalha com projetos em Programação Orientada a Objetos (POO) em Python, é fundamental organizar seus arquivos e diretórios de forma lógica e coerente. Aqui estão algumas dicas para ajudá-lo a organizar seu projeto:

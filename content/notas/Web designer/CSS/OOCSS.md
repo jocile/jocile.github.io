@@ -3,8 +3,8 @@ title: CSS Orientado a Objetos
 description: é uma abordagem que promove a encapsulação de estilos em classes específicos,
   permitindo maior reutilização e manutenibilidade.
 tags:
-- Webdesign/css
-- padrão
+- webdesign/css
+- padrao
 ---
 
 ## CSS Orientado a Objetos

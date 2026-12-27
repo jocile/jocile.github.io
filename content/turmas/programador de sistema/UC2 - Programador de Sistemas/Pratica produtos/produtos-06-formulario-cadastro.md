@@ -4,8 +4,8 @@ date: 2026-11-04
 draft: false
 tags:
   - python/web
-  - bottle
-  - sqlite
+  - python/bottle
+  - banco-de-dados/sqlite
   - formulario
   - seguranca
   - atividade-pratica/produtos

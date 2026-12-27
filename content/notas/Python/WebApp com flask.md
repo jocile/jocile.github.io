@@ -4,8 +4,8 @@ aliases:
 - Flask
 description: "como colocar uma aplicação ou um site no PythonAnywhere"
 tags:
-  - Python
-  - flask
+  - python
+  - python/flask
 ---
 ## Como Colocar um App no PythonAnywhere
 

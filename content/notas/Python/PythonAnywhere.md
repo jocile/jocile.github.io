@@ -4,8 +4,8 @@ date: 2026-10-06
 draft: false
 tags:
   - python
-  - flask
-  - pythonanywhere
+  - python/flask
+  - python/pythonanywhere
   - deploy
 description: "O PythonAnywhere é uma plataforma de hospedagem na nuvem que permite executar e hospedar aplicações Python de forma fácil e rápida, com suporte a frameworks WSGI como Flask."
 ---

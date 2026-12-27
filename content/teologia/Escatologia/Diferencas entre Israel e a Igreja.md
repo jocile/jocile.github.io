@@ -2,9 +2,9 @@
 title: Diferencas Entre Israel E A Igreja
 description: o plano de Deus para Israel e o seu plano para a Igreja.
 tags:
-- Teologia/Escatologia
-- Teologia/tipologia
-- Bíblia/Apocalipse
+- teologia/escatologia
+- teologia/tipologia
+- biblia/apocalipse
 ---
 
 A escatologia bíblica, o estudo das últimas coisas, apresenta distinções significativas entre o plano de Deus para Israel e o seu plano para a Igreja, embora haja diferentes pontos de vista teológicos sobre a extensão dessas distinções e a forma como se relacionam. A compreensão clara dessas diferenças é crucial para a interpretação das profecias bíblicas.

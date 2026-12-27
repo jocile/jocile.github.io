@@ -15,10 +15,10 @@ certificado:
 started: 2026-04-02
 finished:
 tags:
-  - Formação
-  - JavaScript
-  - Lógica
-  - Webdesign
+  - formacao
+  - javascript
+  - logica
+  - webdesign
 ---
 
 ## 10 de 18 atividades concluídas

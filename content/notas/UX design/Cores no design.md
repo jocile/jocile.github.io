@@ -4,7 +4,7 @@ description: características psicológicas associadas a algumas das principais 
 date: '2026-10-01'
 draft: false
 tags:
-- cores
+- webdesign/cores
 - webdesign
 ---
 

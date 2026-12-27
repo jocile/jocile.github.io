@@ -4,7 +4,7 @@ date: 2026-09-29
 draft: false
 tags:
   - python
-  - programação
+  - programacao
   - biblioteca-padrao
 description: "Guia sobre a Biblioteca Padrão de Python, incluindo formas de importação e exemplos de módulos comuns."
 ---

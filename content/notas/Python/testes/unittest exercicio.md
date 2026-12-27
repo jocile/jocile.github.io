@@ -4,6 +4,8 @@ description: Neste artigo, vamos abordar a importância dos testes em desenvolvi
   de software e como criar testes em Python utilizando a biblioteca unittest. Faremos…
 date: '2026-09-17'
 draft: false
+tags:
+  - python
 ---
 
 ## Criando Testes com `unittest` em Python para um Sistema de Cadastro de Alunos

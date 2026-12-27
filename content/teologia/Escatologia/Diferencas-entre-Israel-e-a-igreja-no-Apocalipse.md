@@ -2,9 +2,9 @@
 title: Diferencas Entre Israel E A Igreja No Apocalipse
 description: o plano de Deus para Israel e o seu plano para a Igreja.
 tags:
-- Teologia/Escatologia
-- Teologia/tipologia
-- Bíblia/Apocalipse
+- teologia/escatologia
+- teologia/tipologia
+- biblia/apocalipse
 ---
 
 ## Diferenças entre Israel e a Igreja no Apocalipse

@@ -4,8 +4,8 @@ description: É um esboço ou rascunho que mostra a estrutura física
 date: '2026-10-01'
 draft: false
 tags:
-- projeto
-- Webdesign 
+- projetos
+- webdesign
 ---
 
 - É um esboço ou rascunho que mostra a estrutura física de uma página de jornal, revista ou página de website.

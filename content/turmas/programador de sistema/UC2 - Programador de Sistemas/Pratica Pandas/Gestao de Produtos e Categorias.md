@@ -4,8 +4,8 @@ draft: true
 description: "Exemplo prático de manipulação de tabelas CSV com Python e Pandas."
 tags:
   - banco-de-dados
-  - Python/bd
-  - Pandas
+  - python/bd
+  - python/pandas
 ---
 
 Esta é uma **atividade prática guiada em Python e SQLite**, projetada para ensinar o ciclo completo do **CRUD** (Create, Read, Update, Delete) e integrar técnicas de **análise de dados** com SQL e Pandas. 

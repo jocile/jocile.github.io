@@ -4,8 +4,8 @@ description: 'As parábolas usadas por Jesus em Marcos 4 descritas em Marcos sã
 date: '2026-08-16'
 draft: false
 tags:
-- Teologia/tipologia
-- parábolas
+- teologia/tipologia
+- parabolas
 ---
 
 As parábolas usadas por Jesus em Marcos 4 descritas em Marcos são:

@@ -4,7 +4,8 @@ description: 'uma crônica divinamente inspirada, redigida para fundamentar a f�
 date: '2026-08-25'
 draft: false
 tags:
-- Bíblia/Pentateuco
+- teologia
+- biblia/pentateuco
 ---
 
 Este compêndio visa equipar o estudante para uma leitura madura e histórico-salvífica do livro das origens. Gênesis não é uma coleção de especulações metafísicas, mas uma crônica divinamente inspirada, redigida para fundamentar a fé e a identidade do povo de Deus diante dos desafios da história.

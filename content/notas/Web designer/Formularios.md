@@ -4,8 +4,8 @@ description: possui campos para coletar informações dos usuários
 date: '2026-08-12'
 draft: false
 tags:
-- html
-- Webdesign 
+- webdesign/html
+- webdesign
 ---
 
 ## Curso de HTML e Desenvolvimento Web 

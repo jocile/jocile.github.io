@@ -12,9 +12,9 @@ certificado: "![[Formação React Developer-1765988454655.png]]"
 started:
 finished: 2025-12-17
 tags:
-  - Formação
-  - React
-  - Webdesign
+  - formacao
+  - react
+  - webdesign
 title: Formação React Developer
 ---
 # Formação React Developer

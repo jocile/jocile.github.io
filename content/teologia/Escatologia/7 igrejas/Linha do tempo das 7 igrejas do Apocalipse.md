@@ -4,8 +4,8 @@ date: 2026-08-14
 draft: false
 description: "As sete cartas do Apocalipse lidas como sete períodos da história da igreja, em uma linha do tempo."
 tags:
-  - Teologia/Escatologia
-  - Bíblia/Apocalipse
+  - teologia/escatologia
+  - biblia/apocalipse
 ---
 
 > [!abstract] Resumo

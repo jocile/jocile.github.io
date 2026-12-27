@@ -3,8 +3,8 @@ title: Alianças De Deus Com Os Hebreus
 description: tema central na história do povo hebreu, demonstrando o relacionamento
   de Deus com a humanidade e Seu plano de salvação
 tags:
-- Teologia/alianças
-- Teologia/Historia/Hebreus
+- teologia/aliancas
+- teologia/historia/hebreus
 ---
 
 As alianças de Deus são um tema central na história do povo hebreu, demonstrando o relacionamento de Deus com a humanidade e Seu plano de salvação. As fontes fornecidas abordam diversas dessas alianças, desde Noé até a Lei Mosaica e sua interpretação no Novo Testamento.

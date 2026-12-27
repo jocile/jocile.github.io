@@ -6,7 +6,7 @@ tags:
   - python
   - tdd
   - testing
-  - qualidade-do-código
+  - qualidade-do-codigo
 description: "Guia prático de Test-Driven Development em Python utilizando unittest, com ciclo Red-Green-Refactor."
 ---
 

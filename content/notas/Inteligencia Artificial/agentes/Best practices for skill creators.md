@@ -4,8 +4,7 @@ source: "https://agentskills.io/skill-creation/best-practices"
 created: 2026-06-13
 description: "How to write skills that are well-scoped and calibrated to the task."
 tags:
-  - clippings
-  - Inteligencia-artificial/Skill
+  - inteligencia-artificial/skill
 ---
 ## Start from real expertise
 

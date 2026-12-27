@@ -3,7 +3,7 @@ title: Janelas com frames
 description: "São uteis para organizar interfaces grandes, dividindo a janela "
 tags:
   - python
-  - tkinter
+  - python/tkinter
   - gui
 ---
 Janelas com frames são uteis para organizar interfaces grandes, dividindo a janela com **`tk.Frame`** (sub-containers). Você pode criar um frame para o topo (menu), um para o meio (conteúdo) e um para o rodapé, aplicando o `pack()` para empilhar esses frames e o `grid()` dentro de cada um deles de forma isolada.

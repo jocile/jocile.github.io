@@ -4,6 +4,8 @@ description: Pipenv é uma ferramenta que combina a gestão de dependências com
   de ambiente virtual para seus projetos. Ele adiciona ou remove pacotes…
 date: '2026-09-17'
 draft: false
+tags:
+  - python
 ---
 
 ## Introdução ao Pipenv

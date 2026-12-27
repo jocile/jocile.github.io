@@ -4,7 +4,7 @@ date: 2026-09-29
 draft: false
 tags:
   - python
-  - programação
+  - programacao
   - biblioteca-padrao
 description: "Transformar um código Python em uma biblioteca reutilizável e disponibilizá-la no PyPI."
 ---

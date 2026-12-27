@@ -19,10 +19,10 @@ certificado:
 started: 2026-04-02
 finished:
 tags:
-  - Formação
-  - Excel
-  - Powerbi
-  - Dashboard
+  - formacao
+  - excel
+  - powerbi
+  - dashboard
 title: Excel e power BI
 ---
 

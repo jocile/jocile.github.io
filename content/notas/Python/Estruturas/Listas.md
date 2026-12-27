@@ -4,7 +4,7 @@ date: 2026-09-17
 draft: false
 tags:
   - diagrama
-  - programador/Python/estruturas
+  - python/estruturas
 description: "Guia completo sobre a estrutura de dados lista em Python, incluindo criação, acesso, fatiamento, iteração, compreensão de listas e métodos da classe list."
 ---
 

@@ -5,8 +5,8 @@ description: Na Programação Orientada a Objetos (POO), o uso de propriedades �
 date: '2026-09-17'
 draft: false
 tags:
-- programador/Python/POO /
-- Python/variáveis
+- python/poo
+- python/variaveis
 ---
 
 Na Programação Orientada a Objetos (POO), o uso de propriedades é uma técnica poderosa que permite controlar o acesso e a modificação de variáveis de instância. Propriedades ajudam a **encapsular dados**e a aplicar lógica adicional ao acessar ou modificar esses dados, sem alterar a interface pública da classe.

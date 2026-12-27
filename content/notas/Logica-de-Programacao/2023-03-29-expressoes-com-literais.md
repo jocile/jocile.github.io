@@ -5,11 +5,10 @@ description: São expressões com constantes e/ou variáveis literais que têm c
 date: '2026-09-14'
 draft: false
 tags:
-- exercícios
-- lógica
-- portugol
-- programador
-- programação
+- exercicios
+- logica
+- logica/portugol
+- programacao
 - senac
 ---
 

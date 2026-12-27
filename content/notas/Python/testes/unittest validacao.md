@@ -4,6 +4,8 @@ description: Testar entradas de formulário é crucial para garantir que seu apl
   aceite apenas dados válidos e forneça feedback adequado aos usuários. Aqui estão…
 date: '2026-09-17'
 draft: false
+tags:
+  - python
 ---
 
 ## Como Testar Entradas de Formulário com unittest

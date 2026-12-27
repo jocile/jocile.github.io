@@ -5,10 +5,9 @@ description: 'Chamamos de operadores matemáticos ou aritméticos o conjunto de 
 date: '2026-09-14'
 draft: false
 tags:
-- exercícios
-- lógica
-- programador
-- programação
+- exercicios
+- logica
+- programacao
 - senac
 ---
 

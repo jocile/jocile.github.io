@@ -2,7 +2,7 @@
 title: Momentos Marcantes Na História
 description: Desde Abraão até os mártires das ditaduras Latino-Americanas
 tags:
-- Teologia/História
+- teologia/historia
 ---
 
 ## Alguns pressupostos importantes

@@ -14,9 +14,9 @@ certificado: ""
 finished:
 started: 2026-05-05
 tags:
-  - Formação
-  - Inteligencia-artificial
-  - Agentes
+  - formacao
+  - inteligencia-artificial
+  - agentes
 title: Engenheiro de Agentes de IA
 ---
 

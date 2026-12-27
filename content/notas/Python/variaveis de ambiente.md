@@ -1,3 +1,7 @@
+---
+tags:
+  - python
+---
 ## A Importância das Variáveis de Ambiente em Aplicações de IA
 
 As variáveis de ambiente desempenham um papel crucial no desenvolvimento de aplicações, especialmente quando se trata de gerenciar informações sensíveis e configurações dinâmicas. Destacando a importância do uso da biblioteca `python-dotenv` para lidar com variáveis de ambiente no código Python, como por exemplo para guardar senhas, que não devem ser misturadas ao código.

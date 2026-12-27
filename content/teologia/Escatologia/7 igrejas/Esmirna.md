@@ -3,9 +3,9 @@ title: Esmirna
 description: A carta a Esmirna, em Apocalipse, pode ser interpretada como um testemunho
   da resistência e perseverança diante do sofrimento. A igreja estava sendo…
 tags:
-- Teologia/Escatologia
-- Teologia/tipologia
-- Bíblia/Apocalipse
+- teologia/escatologia
+- teologia/tipologia
+- biblia/apocalipse
 ---
 
 ### **Esmirna: A Igreja Perseguida**

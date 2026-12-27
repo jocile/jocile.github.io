@@ -3,8 +3,8 @@ title: SMACSS
 description: uma metodologia para organizar o CSS e facilitar a manutenção de projetos
   web.
 tags:
-- Webdesign/css
-- padrão
+- webdesign/css
+- padrao
 ---
 
 Olá! Hoje vamos explorar o SMACSS (Scalable and Modular Architecture for CSS), uma metodologia para organizar o CSS e facilitar a manutenção de projetos web.

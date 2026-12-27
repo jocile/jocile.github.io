@@ -1,8 +1,8 @@
 ---
 description: Tabela Comparativa de Características das Estruturas de Dados em Python
 tags:
-- programador/Python/Funcoes
-- programador/Python/estruturas
+- python/funcoes
+- python/estruturas
 ---
 
 ## Tabela Comparativa de Funções em Estruturas de Dados em Python (com Exemplos em Código)

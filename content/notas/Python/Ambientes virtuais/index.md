@@ -5,7 +5,7 @@ draft: false
 description: "Como isolar as dependências de cada projeto Python com venv, Poetry e Pipenv."
 tags:
   - python
-  - ambiente-virtual
+  - python/ambiente-virtual
 ---
 
 > [!abstract] Sobre esta pasta

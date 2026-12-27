@@ -2,9 +2,9 @@
 title: Flexbox
 description: permite a criação de layouts flexíveis de forma dinâmica e responsiva
 tags:
-- Webdesign/css
+- webdesign/css
 - editor
-- flexbox
+- webdesign/flexbox
 ---
 
 # Layouts Flexbox com CSS

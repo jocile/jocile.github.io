@@ -4,9 +4,9 @@ description: "Os conceitos centrais da Programação Orientada a Objetos, com ex
 date: '2026-09-14'
 draft: false
 tags:
-- lógica
+- logica
 - poo
-- Python 
+- python
 ---
 
 ## Lógica da Programação Orientada a Objetos

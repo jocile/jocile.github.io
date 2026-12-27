@@ -2,9 +2,9 @@
 title: Tiatira
 description: Características da Igreja em Tiatira
 tags:
-- Teologia/Escatologia
-- Teologia/tipologia
-- Bíblia/Apocalipse
+- teologia/escatologia
+- teologia/tipologia
+- biblia/apocalipse
 ---
 
 ## **Tiatira: A Igreja que Buscava Poder**

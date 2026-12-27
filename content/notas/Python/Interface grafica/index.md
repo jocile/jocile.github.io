@@ -5,7 +5,7 @@ draft: false
 description: "Janelas, formulários e executáveis com Python e Tkinter."
 tags:
   - python
-  - tkinter
+  - python/tkinter
 ---
 
 > [!abstract] Sobre esta pasta

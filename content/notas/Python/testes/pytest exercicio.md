@@ -4,6 +4,8 @@ description: Neste artigo, vamos aplicar a metodologia de Desenvolvimento Orient
   a Testes (TDD) utilizando pytest. No TDD, escrevemos os testes primeiro e depois…
 date: '2026-09-17'
 draft: false
+tags:
+  - python
 ---
 
 ## Criando Testes com TDD e `pytest` em Python para um Sistema de Cadastro de Usuários de um Banco

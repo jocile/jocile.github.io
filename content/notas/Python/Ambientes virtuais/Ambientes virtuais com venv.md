@@ -4,6 +4,8 @@ description: Ambientes virtuais são uma ferramenta essencial para desenvolvedor
   Python, pois permitem isolar as dependências de projetos diferentes, evitando conflitos…
 date: '2026-09-17'
 draft: false
+tags:
+  - python
 ---
 
 ## Ambientes virtuais com venv

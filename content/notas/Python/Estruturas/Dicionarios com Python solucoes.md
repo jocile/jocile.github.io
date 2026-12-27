@@ -4,7 +4,7 @@ date: 2026-09-21
 draft: false
 tags:
   - python
-  - programador/Python/estruturas
+  - python/estruturas
 description: "Soluções dos exercícios de dicionários em Python."
 ---
 

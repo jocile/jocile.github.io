@@ -4,7 +4,7 @@ date: 2026-09-27
 draft: false
 tags:
   - python
-  - tkinter
+  - python/tkinter
   - gui
 description: "Guia detalhado sobre como construir formulários de entrada de dados utilizando a biblioteca Tkinter do Python, abordando criação de interface e processamento de dados."
 ---

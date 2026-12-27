@@ -4,6 +4,8 @@ description: O unittestgui é uma interface gráfica (GUI) para o framework de t
   unitários unittest do Python. Ele facilita a execução e visualização dos testes,…
 date: '2026-09-17'
 draft: false
+tags:
+  - python
 ---
 
 O `unittestgui` é uma interface gráfica (GUI) para o framework de testes unitários `unittest` do Python. Ele facilita a execução e visualização dos testes, tornando o processo mais intuitivo e fácil de usar. Aqui estão os principais passos para utilizar o `unittestgui`:

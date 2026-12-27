@@ -5,7 +5,7 @@ draft: false
 tags:
   - python
   - colab
-  - programador
+  - programacao
 description: "Exercícios de lógica de programação utilizando Python e Google Colab."
 ---
 

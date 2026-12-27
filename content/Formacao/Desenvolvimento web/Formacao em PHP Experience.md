@@ -14,10 +14,10 @@ certificado: "![[Formacao em PHP-1758579358036.png]]"
 started:
 finished: 2025-09-22
 tags:
-  - Formação
-  - PHP
-  - Webdesign
-  - Lógica
+  - formacao
+  - php
+  - webdesign
+  - logica
 ---
 # Formação PHP Experience
 

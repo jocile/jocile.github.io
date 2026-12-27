@@ -6,10 +6,9 @@ description: Conhecidas pelo nome de sub-rotina, as funções possuem um nome e,
 date: '2026-09-14'
 draft: false
 tags:
-- exercícios
-- lógica
-- programador
-- programação
+- exercicios
+- logica
+- programacao
 - python
 - senac
 ---

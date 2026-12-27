@@ -6,6 +6,8 @@ cssclasses:
 topics: 
 dg-metatags:
  description: "Bibliotecas de módulos para desenvolvimento rápido com Python"
+tags:
+  - python
 ---
 
 ## Bibliotecas e frameworks em Python

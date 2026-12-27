@@ -5,7 +5,8 @@ description: Implemente um sistema que gerencie várias contas bancárias. Cada 
 date: '2026-09-26'
 draft: false
 tags:
-- programador/desafios
+- python
+- programacao/desafios
 ---
 
 ## Descrição

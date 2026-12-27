@@ -4,7 +4,7 @@ description: como elaborar a proposta usando o Canva
 date: '2026-10-01'
 draft: false
 tags:
-- Projeto 
+- projetos
 ---
 
 Como criar uma proposta comercial eficiente, especialmente se você trabalha com conteúdo digital. A ideia aqui é ajudar você a transformar sua forma de vender, mostrando exatamente o que os clientes precisam e como você pode suprir esse desejo.

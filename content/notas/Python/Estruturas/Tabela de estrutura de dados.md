@@ -1,7 +1,7 @@
 ---
 description: "Tabela Comparativa de Características das Estruturas de Dados em Python"
 tags:
-- programador/Python/estruturas
+- python/estruturas
 ---
 ## Tabela Comparativa de Características das Estruturas de Dados em Python
 

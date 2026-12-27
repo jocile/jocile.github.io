@@ -13,8 +13,8 @@ certificado: "![[BootCamp React.png]]"
 started: 2021-11-15
 finished: 2024-03-27
 tags:
-  - Formação
-  - Webdesign
+  - formacao
+  - webdesign
 title: BootCamp React
 ---
 # BootCamp React

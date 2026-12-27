@@ -2,6 +2,8 @@
 title: Desafio Cadastro De Alunos
 date: '2026-09-26'
 draft: false
+tags:
+  - python
 ---
 
 

@@ -4,7 +4,8 @@ description: criação de contas bancárias utilizando funções e um menu inter
 date: '2026-09-26'
 draft: false
 tags:
-- programador/desafios
+- python
+- programacao/desafios
 ---
 
 Com base nos fundamentos de organização, **modularização** e controle de fluxo apresentados nas fontes, aqui está uma proposta de atividade prática voltada para a **criação de contas bancárias** utilizando **funções** e um **menu interativo**.

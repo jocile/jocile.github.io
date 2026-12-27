@@ -3,9 +3,8 @@ source: 2026_279_EDITAL.pdf
 converted: 2026-11-28
 converter: markitdown
 tags:
-  - Markitdown-converted
   - edital-publico
-  - ISGH
+  - isgh
   - analista-sistema
   - formatado
 ---

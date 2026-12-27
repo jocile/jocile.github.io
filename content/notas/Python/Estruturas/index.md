@@ -5,7 +5,7 @@ draft: false
 description: "Listas, tuplas, dicionários, conjuntos e strings em Python, com diagramas, tabelas e exercícios."
 tags:
   - python
-  - estrutura-de-dados
+  - estruturas-de-dados
 ---
 
 > [!abstract] Sobre esta pasta

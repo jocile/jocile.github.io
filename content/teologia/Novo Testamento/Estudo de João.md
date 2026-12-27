@@ -5,7 +5,8 @@ description: esclarece os sinais que demonstram a autoridade de Jesus como o fil
 date: '2026-08-16'
 draft: false
 tags:
-- Bíblia/novo-testamento
+- teologia
+- biblia/novo-testamento
 ---
 
 O Evangelho segundo João, o discípulo ancião, foi escrito no final do primeiro século para os cristãos gregos, para esclarecer os sinais que demonstram a autoridade de Jesus como o filho de Deus ([Jo 20.31](https://www.bibliaonline.com.br/acf/jo/20/31)).

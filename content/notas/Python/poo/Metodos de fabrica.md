@@ -5,8 +5,8 @@ description: Métodos de fábrica são métodos de classe que encapsulam a lógi
 date: '2026-09-17'
 draft: false
 tags:
-- programador/Python/POO
-- Python/Funcoes 
+- python/poo
+- python/funcoes
 ---
 
 Métodos de fábrica são métodos de classe que encapsulam a lógica de criação de objetos e retornam instâncias da própria classe. Eles são úteis para criar objetos de maneira mais flexível, controlada e encapsulada, permitindo a personalização do processo de criação sem a necessidade de expor a complexidade ao usuário final.

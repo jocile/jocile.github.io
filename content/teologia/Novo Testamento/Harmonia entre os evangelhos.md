@@ -4,8 +4,8 @@ description: referências que se complementamn nos Evangelhos
 date: 2026-08-16
 draft: false
 tags:
-  - Bíblia/novo-testamento
-  - Teologia/Cristologia
+  - biblia/novo-testamento
+  - teologia/cristologia
 ---
 
 | **Assunto**                                                 | **Mt.**  | **Mc.** | **Lc.**  | **Jo.**     |

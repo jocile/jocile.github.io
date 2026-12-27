@@ -4,7 +4,7 @@ date: 2026-10-12
 description: "guia completo sobre como utilizar SQLite - banco de dados SQL em combinação com Python e Bottle."
 tags:
   - python
-  - programação
+  - programacao
   - banco-de-dados
 ---
 

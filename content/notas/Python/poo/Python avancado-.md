@@ -4,6 +4,7 @@ description: Diagrama der Python avançado
 date: 2026-09-17
 draft: false
 tags:
+  - python
   - excalidraw
   - diagrama
 excalidraw-plugin: parsed

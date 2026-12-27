@@ -5,8 +5,8 @@ description: é um paradigma de programação que utiliza objetos – estruturas
 date: '2026-09-17'
 draft: false
 tags:
-- programador/Python
-- Python/POO
+- python
+- python/poo
 ---
 
 A Programação Orientada a Objetos (POO) é um paradigma de programação que utiliza "objetos" – estruturas que combinam dados e comportamentos. Esse paradigma é amplamente utilizado em várias linguagens de programação, incluindo Python. Vamos explorar os conceitos fundamentais da POO em Python de forma estruturada.

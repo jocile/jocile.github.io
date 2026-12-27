@@ -13,10 +13,10 @@ certificado: "![[formacao python fundamentals.png]]"
 started:
 finished: 2024-09-05
 tags:
-  - Formação
-  - Python
-  - Inteligencia-artificial
-  - Copilot
+  - formacao
+  - python
+  - inteligencia-artificial
+  - copilot
 ---
 
 # Fundamentos de Python.

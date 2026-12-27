@@ -3,9 +3,9 @@ title: Atividade com Python e Pandas com Sqlite
 description: "Atividade prática: cruze alunos, cursos e matrículas com Pandas e SQLite para calcular matrículas ativas, faturamento e perfil dos alunos."
 tags:
   - banco-de-dados
-  - Python/bd
-  - Pandas
-  - CSV
+  - python/bd
+  - python/pandas
+  - csv
 ---
 
 >[!note] ⬅️ [[atividade_pandas]]

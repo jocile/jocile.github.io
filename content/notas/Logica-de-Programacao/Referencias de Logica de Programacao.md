@@ -4,7 +4,8 @@ description: Referências De Lógica De Programação
 date: 2026-09-14
 draft: false
 tags:
-  - programador/algoritmos
+  - logica
+  - programacao/algoritmos
 ---
 
 - [Desenvolvimento de sistemas Allen Oberleitner](https://jocile.notion.site/Desenvolvimento-de-sistemas-Allen-Oberleitner-7f43c99c571d43ecafd026cda967461e)

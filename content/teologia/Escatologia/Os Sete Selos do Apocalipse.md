@@ -4,8 +4,8 @@ description: O livro do Apocalipse é considerado uma das mais importantes revel
   da Bíblia, contando desde a Ascensão de Cristo até o seu Triunfo Final. No Capítulo
   6,…
 tags:
-- Teologia/Escatologia
-- Bíblia/Apocalipse
+- teologia/escatologia
+- biblia/apocalipse
 ---
 
 ## A Abertura dos Sete Selos do Apocalipse: Entendendo a Mensagem de Jesus Cristo 

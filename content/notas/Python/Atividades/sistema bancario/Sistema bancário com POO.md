@@ -5,8 +5,8 @@ description: plataforma gratuita baseada em nuvem que permite aos usuários escr
 date: '2026-09-26'
 draft: false
 tags:
-- Python/POO
-- programador/desafios
+- python/poo
+- programacao/desafios
 ---
 
 Criar o sistema bancário com orientação a objetos

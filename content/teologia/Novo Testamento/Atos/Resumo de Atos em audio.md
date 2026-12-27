@@ -4,7 +4,8 @@ description: Áudio podcast com o resumo do livro de Atos dos Apóstolos.
 date: '2026-08-16'
 draft: false
 tags:
-- Bíblia/Atos
+- teologia
+- biblia/atos
 - podcast
 ---
 

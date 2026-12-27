@@ -4,9 +4,9 @@ description: A carta a Pérgamo pode ser vista como um alerta sobre a tendência
   se adaptar demais às normas do mundo. A igreja estava em risco de perder a sua pureza
   e…
 tags:
-- Teologia/Escatologia
-- Teologia/tipologia
-- Bíblia/Apocalipse
+- teologia/escatologia
+- teologia/tipologia
+- biblia/apocalipse
 ---
 
 ## **Pérgamo: A Igreja que Abraçou o Mundo**

@@ -5,7 +5,7 @@ date: '2026-10-03'
 draft: false
 tags:
 - arquivos
-- pathlib
+- python/pathlib
 - python
 ---
 

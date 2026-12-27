@@ -5,7 +5,7 @@ description: Suponha que você tivesse de criar um jogo de Bicho Virtual (també
 date: '2026-09-17'
 draft: false
 tags:
-- programador/Python/POO
+- python/poo
 ---
 
 Suponha que você tivesse de criar um jogo de Bicho Virtual (também chamado de Virtual PET ou Tamagotchi). Neste jogo, o jogador terá um animal e deverá fazer com ele várias ações com o objetivo de criá-lo por um determinado tempo. O objetivo é não deixá-lo morrer de fome, cansaço ou sede.

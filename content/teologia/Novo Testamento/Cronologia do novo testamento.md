@@ -4,8 +4,8 @@ description: estabelecer um contexto histórico no surgimento dos livros do Novo
 date: '2026-08-16'
 draft: false
 tags:
-- Teologia/História/cronologia
-- Bíblia/novo-testamento
+- teologia/historia/cronologia
+- biblia/novo-testamento
 ---
 
 O Novo Testamento é composto de 27 livros escritos em grego, classificados em: biografia da vida Jesus (Evangelhos), história (Atos), doutrina (cartas) e revelação (Apocalipse). O objetivo deste artigo é estabelecer um contexto histórico no surgimento dos livros do Novo Testamento.

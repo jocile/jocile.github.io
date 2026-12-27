@@ -4,7 +4,7 @@ description: A manipulação de arquivos é crucial para a programação, pois p
 date: '2026-09-17'
 draft: false
 tags:
-  - programador/Python/arquivos
+  - python/arquivos
 ---
 
 A manipulação de arquivos é crucial para a programação, pois permite armazenar e recuperar dados, tornando-os persistentes além da vida útil de um programa específico.
@@ -154,4 +154,4 @@ for linha in linhas:
 
 Este exemplo ilustra como podemos criar e manipular arquivos de texto em Python para armazenar e recuperar dados. Essa técnica é fundamental para diversas aplicações, desde a simples persistência de dados até a manipulação de grandes volumes de informações em projetos mais complexos. Experimente adaptar este exemplo às suas necessidades específicas e explore outras funcionalidades da manipulação de arquivos em Python.
 
-#programador/Python/arquivos
+#python/arquivos

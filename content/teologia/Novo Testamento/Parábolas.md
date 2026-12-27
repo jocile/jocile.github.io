@@ -5,8 +5,8 @@ date: '2026-08-16'
 draft: false
 tags:
 - diagrama
-- parábolas
-- Teologia/tipologia
+- parabolas
+- teologia/tipologia
 ---
 
 **Na parábola, a imagem do mundo visível é emprestada e se faz acompanhar de uma verdade do mundo invisível ou espiritual. As parábolas são os Portadores, os canais da doutrina e da verdade espiritual.**

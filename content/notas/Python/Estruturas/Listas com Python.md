@@ -4,7 +4,7 @@ date: 2026-09-17
 draft: false
 tags:
   - python
-  - programador/Python/estruturas
+  - python/estruturas
 description: "Guia completo sobre a estrutura de dados lista em Python, incluindo criação, acesso, fatiamento, iteração, compreensão de listas e métodos da classe list."
 ---
 
@@ -87,7 +87,7 @@ print(lista) # imprime [1, 2, 3, 6, 8, 10]
 
 ## Referências
 
-#programador/Python 
+#python 
 
 - [Coleções no Python: Listas, Tuplas e Dicionários](https://www.devmedia.com.br/colecoes-no-python-listas-tuplas-e-dicionarios/40678)
 - [Python Lists](https://www.w3schools.com/python/python_lists.asp)

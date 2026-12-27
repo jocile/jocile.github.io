@@ -1,6 +1,6 @@
 ---
-tags: 
-- programador/Python/atividades
+tags:
+- python/atividades
 description: exercícios para praticar o uso de estruturas de dados
 ---
 

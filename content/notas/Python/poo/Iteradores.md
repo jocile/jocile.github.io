@@ -5,7 +5,7 @@ description: Em Python, um iterador é um objeto que implementa os métodos iter
 date: '2026-09-17'
 draft: false
 tags:
-- programador/Python/padroes
+- python/padroes
 ---
 
 ## Iteradores em Python

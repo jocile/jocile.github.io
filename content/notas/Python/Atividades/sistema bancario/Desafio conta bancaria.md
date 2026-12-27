@@ -5,7 +5,8 @@ description: Criar um aplicativo em Python que represente um sistema de controle
 date: '2026-09-26'
 draft: false
 tags:
-- programador/desafios
+- python
+- programacao/desafios
 ---
 
 Criar um aplicativo em Python que represente um sistema de controle de contas correntes bancárias de um correntista.

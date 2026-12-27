@@ -4,6 +4,8 @@ description: Criar um aplicativo em Python que represente um sistema de cadastro
   alunos.
 date: '2026-09-26'
 draft: false
+tags:
+  - python
 ---
 
 ## Fase 1 Cap. 2

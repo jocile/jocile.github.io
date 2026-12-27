@@ -5,7 +5,7 @@ description: Os módulos são uma das características mais poderosas de Python,
 date: '2026-09-17'
 draft: false
 tags:
-- programador/Python/POO
+- python/poo
 ---
 
 Os módulos são uma das características mais poderosas de Python, permitindo a organização e a reutilização de código. Eles ajudam a dividir grandes programas em pequenos componentes gerenciáveis e reutilizáveis. Vamos explorar o conceito de módulos em Python, como criá-los, utilizá-los e alguns exemplos práticos.

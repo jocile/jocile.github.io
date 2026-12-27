@@ -4,8 +4,8 @@ description: Uma análise das quatro formas de pregação na Igreja primitiva (K
   Didaquê, Paraklesis e Homilia) e sua correlação com a inspiração das Escrituras
   em 2 Timóteo 3:16.
 tags:
-- Teologia/hermeneutica
-- didática
+- teologia/hermeneutica
+- didatica
 aliases:
 - pregação
 - homilética

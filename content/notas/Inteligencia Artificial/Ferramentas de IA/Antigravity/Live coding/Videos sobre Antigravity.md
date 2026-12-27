@@ -1,8 +1,8 @@
 ---
 title: Vídeos sobre Antigravity
 tags:
-  - Inteligencia-artificial/Ferramentas
-  - Inteligencia-artificial/Vídeo
+  - inteligencia-artificial/ferramentas
+  - inteligencia-artificial/video
 description: "Vídeos sobre Antigravity"
 ---
 

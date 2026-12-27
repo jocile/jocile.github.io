@@ -2,8 +2,8 @@
 title: Comparativo ferramentas gratuitas versus pagas
 description: "como criar um aplicativo do zero usando ferramentas gratuitas versus ferramentas pagas"
 tags:
-  - Inteligencia-artificial/Ferramentas
-  - Inteligencia-artificial/Vídeo
+  - inteligencia-artificial/ferramentas
+  - inteligencia-artificial/video
 ---
 
 ![Dá Pra Criar um App Profissional Só com Ferramentas Free? - YouTube](https://www.youtube.com/watch?v=FbS2uEw9GIk)

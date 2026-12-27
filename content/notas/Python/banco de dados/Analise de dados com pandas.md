@@ -6,8 +6,8 @@ date: '2026-09-17'
 draft: false
 tags:
   - banco-de-dados
-  - Python
-  - Pandas
+  - python
+  - python/pandas
 ---
 
 O [[Pandas]] é uma biblioteca poderosa para a manipulação e análise de dados em Python. Ele fornece estruturas de dados rápidas, flexíveis e expressivas, projetadas para tornar o trabalho com "dados relacionais" ou "etiquetados" fácil e intuitivo. Aqui estão algumas razões pelas quais é útil instalar o `pandas`:

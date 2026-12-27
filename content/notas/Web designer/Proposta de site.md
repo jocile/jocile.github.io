@@ -4,8 +4,8 @@ description: como personalizar elementos da sua página web
 date: '2026-08-12'
 draft: false
 tags:
-- css
-- Webdesign
+- webdesign/css
+- webdesign
 ---
 
 Este guia detalha a prática de desenvolvimento de um website de página única (one-page), baseada no projeto prático "O que eu mais gosto em São Paulo..." apresentado no livro html5 e css3 domine a web do futuro.

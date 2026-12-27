@@ -3,9 +3,9 @@ title: As Sete Igrejas
 description: As cartas às sete igrejas no livro do Apocalipse podem ser interpretadas
   de várias maneiras, incluindo como representações de diferentes estágios da história…
 tags:
-- Teologia/Escatologia
-- Teologia/tipologia
-- Bíblia/Apocalipse
+- teologia/escatologia
+- teologia/tipologia
+- biblia/apocalipse
 ---
 
 ## As Sete igrejas do Apocalipse

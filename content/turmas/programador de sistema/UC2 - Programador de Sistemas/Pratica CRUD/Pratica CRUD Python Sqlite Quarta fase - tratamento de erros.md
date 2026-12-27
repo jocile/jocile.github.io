@@ -3,7 +3,7 @@ description: "Exemplo prático de um tratamento de erros com Python e banco de d
 tags:
   - pratica
   - python
-  - sqlite
+  - banco-de-dados/sqlite
   - crud
   - didatica
 date: 2026-10-15

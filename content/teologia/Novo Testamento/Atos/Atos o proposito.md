@@ -5,8 +5,8 @@ description: mostra como o Evangelho foi difundido e consolidado após a morte, 
 date: '2026-08-16'
 draft: false
 tags:
-- Bíblia/Atos
-- Teologia/História
+- biblia/atos
+- teologia/historia
 ---
 
 ## Atos o proposito

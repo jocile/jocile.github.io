@@ -5,7 +5,8 @@ description: escrito para os cristãos romanos, como um registro das pregações
 date: '2026-08-16'
 draft: false
 tags:
-- Bíblia/novo-testamento
+- teologia
+- biblia/novo-testamento
 ---
 
 O Evangelho segundo Marcos foi escrito originalmente para os cristãos romanos, como um registro das pregações do apóstolo Pedro, de quem era intérprete, em suas pregações em Roma. É constituído de relatos curtos, como notas sobre uma série de episódios da vida de Jesus, apresentando-o como um servo que supre as necessidades, estas o objetivo dos milagres relatados.

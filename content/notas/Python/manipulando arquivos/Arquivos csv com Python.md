@@ -4,7 +4,7 @@ description: Arquivos CSV são amplamente utilizados para armazenar dados tabula
 date: '2026-09-17'
 draft: false
 tags:
-  - programador/Python/arquivos
+  - python/arquivos
 ---
 
 Arquivos CSV são amplamente utilizados para armazenar dados tabulares. Python fornece o módulo `csv` para facilitar a leitura e escrita desses arquivos.

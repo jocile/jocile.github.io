@@ -55,5 +55,5 @@ Para avaliar o progresso no aprendizado e aplicação dos testes automatizados, 
 
 Entender e aplicar os fundamentos dos testes automatizados é crucial para qualquer desenvolvedor que deseje entregar software de alta qualidade e manter sua competitividade no mercado de trabalho. A prática contínua e o desenvolvimento de competências em testes são investimentos que trarão grandes benefícios ao longo da carreira profissional.
 
-#programador/testes
+#programacao/testes
 

@@ -3,7 +3,7 @@ title: Diagrama de sets em Python
 description: diagrama Mermaid com os principais conjuntos em Python
 tags:
   - diagrama
-  - programador/Python/estruturas
+  - python/estruturas
 ---
 
 ```mermaid

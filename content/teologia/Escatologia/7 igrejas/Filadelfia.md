@@ -3,9 +3,9 @@ title: Filadelfia
 description: A carta a Filadélfia, em Apocalipse, pode ser interpretada como um testemunho
   da importância do amor e da compaixão. A igreja estava sendo elogiada por sua…
 tags:
-- Teologia/Escatologia
-- Teologia/tipologia
-- Bíblia/Apocalipse
+- teologia/escatologia
+- teologia/tipologia
+- biblia/apocalipse
 ---
 
 ## **Filadélfia: A Igreja que Amava**

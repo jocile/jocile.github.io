@@ -5,7 +5,8 @@ description: foi escrito originalmente para os judeus, para declarar que Jesus e
 date: '2026-08-16'
 draft: false
 tags:
-- Bíblia/novo-testamento
+- teologia
+- biblia/novo-testamento
 ---
 
 O Evangelho segundo Mateus foi escrito originalmente para os judeus, para declarar que Jesus era o tão esperado messias prometido no Velho Testamento. Ele reconhece que as bençãos do reino messianico não são limitados somente à nação Israel, embora estes fossem seu primeiro objetivo.

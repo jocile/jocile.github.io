@@ -10,7 +10,7 @@ tags:
   - python
   - poo
   - orientacao-a-objetos
-  - exercicio
+  - exercicios
 ---
 
 > [!info] Objetivo

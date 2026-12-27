@@ -2,9 +2,9 @@
 title: Gênesis X Apocalipse
 description: Tabela comparativa
 tags:
-- Teologia/Escatologia
-- Bíblia/Apocalipse
-- Teologia/tipologia
+- teologia/escatologia
+- biblia/apocalipse
+- teologia/tipologia
 ---
 
 ## Comparativo de Gênesis e Apocalipse

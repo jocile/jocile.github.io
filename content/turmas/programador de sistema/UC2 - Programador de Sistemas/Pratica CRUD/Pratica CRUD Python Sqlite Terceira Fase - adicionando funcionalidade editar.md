@@ -3,7 +3,7 @@ description: "Exemplo prático de um cadastro com Python e banco de dados Sqlite
 tags:
   - pratica
   - python
-  - sqlite
+  - banco-de-dados/sqlite
   - crud
   - didatica
   - programacao

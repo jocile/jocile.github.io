@@ -6,8 +6,8 @@ date: '2026-08-12'
 draft: false
 tags:
 - framework
-- Webdesign
-- Bootstrap
+- webdesign
+- webdesign/bootstrap
 ---
 
 ## Framework Bootstrap

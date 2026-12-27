@@ -4,6 +4,8 @@ description: 'Objetivo: Criar e usar um ambiente virtual Python para gerenciar d
   de projetos.'
 date: '2026-09-17'
 draft: false
+tags:
+  - python
 ---
 
 ## Praticando com Ambiente Virtual no Python

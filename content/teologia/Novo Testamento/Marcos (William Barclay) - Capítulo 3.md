@@ -3,7 +3,7 @@ title: "Quem Jesus é para cada grupo (Marcos 3)"
 date: 2026-11-23
 draft: false
 tags:
-  - Bíblia/novo-testamento
+  - biblia/novo-testamento
   - teologia/bibliografia
 description: "As ideias centrais de William Barclay sobre Marcos 3, em resumo próprio: a cura no sábado, os doze, o pecado sem perdão e a família de Jesus."
 ---

@@ -14,8 +14,8 @@ certificado: ""
 started: 2007-01-20
 finished: 2022-02-01
 tags:
-  - Formação
-  - Computação
+  - formacao
+  - computacao
 ---
 # Especialização em Redes e Segurança de Sistemas
 

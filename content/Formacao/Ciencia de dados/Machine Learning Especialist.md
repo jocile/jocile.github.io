@@ -4,8 +4,8 @@ title: Machine Learning Especialist
 description: Progresso e grade da formação de especialista em Machine Learning
 tags:
   - excalidraw
-  - Inteligencia-artificial/Machine-Learning
-  - Formação
+  - inteligencia-artificial/machine-learning
+  - formacao
 status: ⏸️ Pausado
 horas-aula: 92
 aulas-feitas: 25

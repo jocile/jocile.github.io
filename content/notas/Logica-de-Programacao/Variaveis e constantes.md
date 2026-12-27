@@ -2,7 +2,7 @@
 title: Variáveis e constantes
 description: Conceitos fundamentais sobre variáveis e constantes em programação.
 tags:
-  - Lógica
+  - logica
 ---
 
 ## 1. O que são Variáveis?

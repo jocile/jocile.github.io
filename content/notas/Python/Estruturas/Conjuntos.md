@@ -4,7 +4,7 @@ date: 2026-09-20
 draft: false
 tags:
   - diagrama
-  - programador/Python/estruturas
+  - python/estruturas
 description: Guia sobre o funcionamento da estrutura de dados set (conjunto) em Python, incluindo criação, manipulação, métodos matemáticos e iteração.
 aliases:
   - Sets

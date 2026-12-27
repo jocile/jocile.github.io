@@ -3,9 +3,9 @@ title: 7 Tipos De Crentes
 description: Aqui está uma tabela comparativa das sete igrejas do Apocalipse, agora
   focada em como elas podem representar sete tipos de crentes, com suas características…
 tags:
-- Teologia/Escatologia
-- Teologia/tipologia
-- Bíblia/Apocalipse
+- teologia/escatologia
+- teologia/tipologia
+- biblia/apocalipse
 ---
 
 ### Os sete tipos de crentes

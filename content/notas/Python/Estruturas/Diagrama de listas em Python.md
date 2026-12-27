@@ -3,7 +3,7 @@ title: Diagrama de listas em Python
 description: diagrama Mermaid com as descrições das principais listas em Python
 tags:
   - diagrama
-  - programador/Python/estruturas
+  - python/estruturas
 ---
 
 ```mermaid
@@ -68,4 +68,4 @@ O diagrama Mermaid acima ilustra as principais funções das listas em Python. C
 
 O diagrama também inclui exemplos de como usar cada função. Por exemplo, o exemplo para a função `append` mostra como adicionar o elemento `novo_elemento` ao final da lista `minha_lista`.
 
-#programador/projetos/diagramas #programador/Python/estruturas
+#programacao/projetos/diagramas #python/estruturas

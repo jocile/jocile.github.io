@@ -5,9 +5,9 @@ description: é uma analogia, ou seja uma comparação usando algo conhecido e c
 date: '2026-08-16'
 draft: false
 tags:
-- parábolas
-- provérbios
-- Teologia/tipologia
+- parabolas
+- proverbios
+- teologia/tipologia
 - diagrama
 ---
 

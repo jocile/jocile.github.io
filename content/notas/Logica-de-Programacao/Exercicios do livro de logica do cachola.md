@@ -4,8 +4,8 @@ description: 'Exercícios do livro de logica do cachola'
 date: '2026-09-14'
 draft: false
 tags:
-- exercícios
-- Lógica 
+- exercicios
+- logica
 ---
 
 ## Exercícios do livro de logica do cachola

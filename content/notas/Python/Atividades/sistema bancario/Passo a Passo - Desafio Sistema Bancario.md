@@ -9,7 +9,7 @@ aliases:
 tags:
   - python
   - funcoes
-  - exercicio
+  - exercicios
 ---
 
 ![[Desafio sistema bancario#Desafio]]

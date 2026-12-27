@@ -14,9 +14,9 @@ certificado: "![[Formacao Webdesigner.png]]"
 started: 2024-07-08
 finished: 2024-09-04
 tags:
-  - Formação
-  - Webdesign
-  - CSS
+  - formacao
+  - webdesign
+  - webdesign/css
 ---
 # Web Designer Senac
 

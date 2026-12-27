@@ -4,8 +4,8 @@ description: Representação visual média para alta
 date: '2026-10-01'
 draft: false
 tags:
-- projeto
-- Webdesign 
+- projetos
+- webdesign
 ---
 
 - Interativo

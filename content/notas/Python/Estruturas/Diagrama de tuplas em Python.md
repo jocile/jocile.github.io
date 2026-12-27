@@ -3,7 +3,7 @@ title: Diagrama de tuplas em Python
 description: diagrama Mermaid com as descrições das principais funções de tuplas em Python
 tags:
   - diagrama
-  - programador/Python/estruturas
+  - python/estruturas
 ---
 
 ```mermaid

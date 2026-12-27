@@ -4,7 +4,7 @@ date: 2026-09-27
 draft: false
 tags:
   - python
-  - tkinter
+  - python/tkinter
   - gui
   - login
 description: "Aprenda a criar um formulário de login utilizando a biblioteca Tkinter do Python, abordando desde a criação da interface gráfica até a implementação da funcionalidade de validação."

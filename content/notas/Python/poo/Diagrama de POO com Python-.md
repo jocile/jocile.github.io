@@ -4,8 +4,9 @@ description: programação Orientada a objetos em diagrama
 date: 2026-09-17
 draft: false
 tags:
+  - python
   - excalidraw
-  - programador
+  - programacao
   - diagrama
 excalidraw-plugin: parsed
 excalidraw-export-dark: false

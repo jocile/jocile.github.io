@@ -3,9 +3,9 @@ title: Atividade com Python e Pandas
 description: "Exemplo prático de manipulação de tabelas CSV com Python e Pandas."
 tags:
   - banco-de-dados
-  - Python/bd
-  - Pandas
-  - CSV
+  - python/bd
+  - python/pandas
+  - csv
 ---
 
 ## 🎓 Atividade Prática: Analista de Dados Educacionais

@@ -4,7 +4,7 @@ date: 2026-09-27
 draft: false
 tags:
   - python
-  - tkinter
+  - python/tkinter
   - gui
 description: "Introdução à biblioteca Tkinter, a ferramenta padrão do Python para criar interfaces gráficas, abordando criação de janelas, widgets e gerenciamento de layouts."
 ---

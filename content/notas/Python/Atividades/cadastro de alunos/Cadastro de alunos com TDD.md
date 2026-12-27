@@ -4,6 +4,8 @@ description: 'Desafio: Definir os requisitos iniciais e casos de uso para os sis
   de cadastro de alunos.'
 date: '2026-09-26'
 draft: false
+tags:
+  - python
 ---
 
 **Desafio**: Definir os requisitos iniciais e casos de uso para os sistemas de cadastro de alunos.

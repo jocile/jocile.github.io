@@ -2,8 +2,8 @@
 title: Estruturando projeto BookTalk
 description: "como criar um aplicativo do zero usando ferramentas gratuitas versus ferramentas pagas"
 tags:
-  - Inteligencia-artificial/Ferramentas
-  - Inteligencia-artificial/Vídeo
+  - inteligencia-artificial/ferramentas
+  - inteligencia-artificial/video
 ---
 
 ![Duas IAs Criaram Esse App SOZINHAS: Eu só assisti (Google Stitch + Antigravity é INSANO) - YouTube](https://www.youtube.com/watch?v=Mt4dH9MqYEw)

@@ -4,7 +4,8 @@ description: mostra Jesus como o salvador que cuida dos enfermos.
 date: '2026-08-16'
 draft: false
 tags:
-- Bíblia/novo-testamento
+- teologia
+- biblia/novo-testamento
 ---
 
 O Evangelho segundo Lucas, o médico grego, foi escrito originalmente para os gregos, identificados como "teófilo" - aquele que ama a Deus, é um registro histórico dos fatos, a partir de testemunhas oculares ([Lc 1.2](https://www.bibliaonline.com.br/acf/lc/1/2)), e que continua em Atos dos Apóstolos. Lucas foi companheiro de viagens de Paulo e declarou por em ordem suas notas ([1.3](https://www.bibliaonline.com.br/acf/lc/1/3)), e mostra Jesus como o salvador que cuida dos enfermos.

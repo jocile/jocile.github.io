@@ -4,7 +4,8 @@ description: "Exemplo de cadastro de alunos com janelas em Python, usando Tkinte
 date: '2026-09-26'
 draft: false
 tags:
-- programador
+- python
+- programacao
 publish: false
 ---
 

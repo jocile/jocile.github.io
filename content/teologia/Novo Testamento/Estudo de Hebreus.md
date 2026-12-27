@@ -5,8 +5,8 @@ description: destinada aos hebreus de cultura grega que se converteram ao evange
 date: '2026-08-16'
 draft: false
 tags:
-- Teologia/cartas
-- Bíblia/novo-testamento
+- teologia/cartas
+- biblia/novo-testamento
 ---
 
 A carta aos Hebreus foi escrita em grego, entre o ano de 60 a 70 - antes da destruição de Jerusalém, sendo um dos primeiros livros do Novo Testamento, foi escrita por um escritor desconhecido, provavelmente Paulo, e destinada aos hebreus de cultura grega que se converteram ao evangelho, com o objetivo de fortalecimento da fé, apresentando Jesus como mediador de uma nova aliança.

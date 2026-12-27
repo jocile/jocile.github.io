@@ -17,8 +17,8 @@ certificado: ""
 started: 2007-01-20
 finished: 2013-12-01
 tags:
-  - Formação
-  - Computação
+  - formacao
+  - computacao
 ---
 # Bacharel em Ciências da Computação
 

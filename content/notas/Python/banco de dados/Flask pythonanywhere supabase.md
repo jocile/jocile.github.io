@@ -1,5 +1,5 @@
 ---
-tags: [python, flask, supabase, pythonanywhere, banco-de-dados]
+tags: [python, python/flask, banco-de-dados/supabase, python/pythonanywhere, banco-de-dados]
 aliases: ["Conectar Flask ao Supabase", "API Supabase PythonAnywhere"]
 status: "completa"
 updated: 2026-11-08

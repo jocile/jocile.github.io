@@ -8,6 +8,8 @@ aliases:
 - turmas/programador-de-sistema/uc1---programador-de-sistemas/03-introdução-aos-algoritmos
 - Algoritmos
 - Lógica
+tags:
+  - logica
 ---
 
 Algoritmos são conjuntos de instruções precisas e ordenadas que definem como realizar uma tarefa ou resolver um problema. 
@@ -143,6 +145,6 @@ Podemos representar os algoritmos de forma gráfica com [fluxogramas](Fluxograma
 
 ## Referências
 
-#programador/algoritmos 
+#programacao/algoritmos 
 
 ![Referencias de Logica de Programacao](Referencias%20de%20Logica%20de%20Programacao.md)

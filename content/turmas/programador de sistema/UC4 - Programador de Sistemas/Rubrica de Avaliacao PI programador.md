@@ -2,8 +2,8 @@
 title: Rubrica de Avaliação PI programador
 description: "Avaliação de projeto integrador."
 tags:
-  - Projeto-integrador
-  - avaliação
+  - projeto-integrador
+  - avaliacao
 ---
 
 ### Rubrica de Avaliação — Fase 3: Desenvolvimento Web, TDD e Versionamento (Projeto Integrador)

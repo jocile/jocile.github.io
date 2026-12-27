@@ -4,7 +4,7 @@ date: 2026-11-08
 draft: false
 tags:
   - python
-  - pytest
+  - python/pytest
   - testes-unitarios
   - desenvolvimento-de-software
 description: Guia prático sobre configuração, convenções e conceitos fundamentais de testes unitários com pytest no Python.

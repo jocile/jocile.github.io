@@ -5,7 +5,7 @@ date: 2026-10-12
 draft: false
 tags:
   - didatica
-  - metodologia-ativa
+  - metodologias-ativas
   - programacao
 source: https://cubus.oitcinterfor.org/dojo/#title-single
 created: 2026-03-14

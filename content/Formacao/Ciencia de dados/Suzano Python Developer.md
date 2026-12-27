@@ -13,10 +13,10 @@ certificado: "![[formacao python Suzano.png]]"
 started:
 finished: 2025-07-17
 tags:
-  - Formação
-  - Python
-  - Inteligencia-artificial
-  - Copilot
+  - formacao
+  - python
+  - inteligencia-artificial
+  - copilot
 ---
 
 # Suzano Python Developer

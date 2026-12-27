@@ -4,8 +4,8 @@ description: 'Pratique os exercícios seguintes com o editor: Portugol Webstudio
 date: '2026-09-14'
 draft: false
 tags:
-- exercícios
-- Lógica 
+- exercicios
+- logica
 ---
 
 

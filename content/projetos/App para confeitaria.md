@@ -5,10 +5,10 @@ draft: false
 description: "PWA para uma confeitaria artesanal gerenciar encomendas, sinal e prazos, feito com Spec-Driven Development, Flask, React e PostgreSQL."
 tags:
   - projetos
-  - flask
+  - python/flask
   - react
   - typescript
-  - postgresql
+  - banco-de-dados/postgresql
   - spec-driven-development
   - tdd
 quantidade: 1

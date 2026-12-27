@@ -14,9 +14,9 @@ certificado: "![[Formacao html.png]]"
 started:
 finished: 2024-08-26
 tags:
-  - Formação
-  - Webdesign
-  - CSS
+  - formacao
+  - webdesign
+  - webdesign/css
 ---
 # Formação HTML Web Developer
 

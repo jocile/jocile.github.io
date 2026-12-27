@@ -4,8 +4,8 @@ date: 2026-10-27
 draft: false
 tags:
   - python/web
-  - bottle
-  - sqlite
+  - python/bottle
+  - banco-de-dados/sqlite
   - api-rest
   - atividade-pratica/produtos
 description: "Publique o ranking de vendas em uma API JSON e em uma página HTML com o micro-framework Bottle, rodando localmente com VS Code e terminal."

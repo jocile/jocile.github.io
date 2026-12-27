@@ -4,8 +4,8 @@ description: Os Salmos estão organizados em cinco livros, refletindo a estrutur
 date: '2026-08-25'
 draft: false
 tags:
-- Bíblia/Salmos
-- Teologia/velho-testamento
+- biblia/salmos
+- teologia/velho-testamento
 ---
 
 Os Salmos estão organizados em cinco livros, refletindo a estrutura do Pentateuco, que consiste nos cinco livros de Moisés. Essa divisão é uma prática tradicional que visa estabelecer uma conexão entre os Salmos e os temas centrais da Lei, conforme expresso nas Escrituras.

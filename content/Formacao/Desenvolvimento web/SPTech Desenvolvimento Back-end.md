@@ -17,10 +17,10 @@ certificado:
 started:
 finished:
 tags:
-  - Formação
-  - PHP
-  - Webdesign
-  - Lógica
+  - formacao
+  - php
+  - webdesign
+  - logica
 title: SPTech Desenvolvimento Back-end
 ---
 # SPTech Desenvolvimento Back-end

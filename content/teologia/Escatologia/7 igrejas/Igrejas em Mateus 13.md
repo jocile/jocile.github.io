@@ -3,9 +3,9 @@ title: Igrejas Em Mateus 13
 description: Ainda que a forma misteriosa do reino não seja sinônimo da igreja visível,
   já que o período de tempo é essencialmente o mesmo nas duas passagens, podemos…
 tags:
-- Teologia/Escatologia
-- Teologia/tipologia
-- Bíblia/Mateus
+- teologia/escatologia
+- teologia/tipologia
+- biblia/mateus
 ---
 
 ## O paralelismo entre Mateus 13 e Apocalipse 2 e 3

@@ -4,7 +4,7 @@ description: '#programador/Python/POO /Python'
 date: '2026-09-17'
 draft: false
 tags:
-- programador/Python/POO
+- python/poo
 ---
 
 | Conceito | Descrição | Exemplo |

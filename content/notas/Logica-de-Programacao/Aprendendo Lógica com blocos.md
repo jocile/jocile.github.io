@@ -5,8 +5,8 @@ description: é uma maneira intuitiva e divertida de aprender e criar programas 
 date: '2026-09-14'
 draft: false
 tags:
-- exercícios
-- Lógica 
+- exercicios
+- logica
 aliases:
 - turmas/programador-de-sistema/uc1---programador-de-sistemas/02-logica-com-blocos
 ---
@@ -106,4 +106,4 @@ O [code.org](https://studio.code.org/) é um excelente recurso para quem deseja 
 > [!nota]
 > Embora o Godot não seja uma plataforma de programação em blocos pura, seus recursos de script visual e linguagem amigável para iniciantes o tornam uma boa opção para quem se interessa pelo desenvolvimento de jogos sem ter muita experiência em codificação.
 
-#programador/algoritmos 
+#programacao/algoritmos 

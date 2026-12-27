@@ -4,8 +4,8 @@ date: 2026-10-27
 draft: false
 tags:
   - python/bd
-  - pandas
-  - seaborn
+  - python/pandas
+  - python/seaborn
   - visualizacao-de-dados
   - atividade-pratica/produtos
 description: "Gere um gráfico de barras horizontal do ranking de vendas com Seaborn e Matplotlib, salve o arquivo PNG e prepare os arquivos para a aplicação web."

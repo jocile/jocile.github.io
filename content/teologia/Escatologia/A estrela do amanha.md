@@ -3,8 +3,8 @@ title: A estrela do amanhã
 description: Nesta visão, Jesus está prometendo à igreja que ela será uma luz para
   o mundo e guiará os outros em seu caminho.
 tags:
-- Teologia/Escatologia
-- Bíblia/Apocalipse
+- teologia/escatologia
+- biblia/apocalipse
 ---
 
 ## A estrela do amanhã

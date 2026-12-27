@@ -3,8 +3,8 @@ title: A segunda morte
 description: como um evento distinto da morte física, representando uma separação
   eterna de Deus e um estado de condenação.
 tags:
-- Bíblia/Apocalipse
-- Teologia/Escatologia
+- biblia/apocalipse
+- teologia/escatologia
 ---
 
 ## A segunda morte

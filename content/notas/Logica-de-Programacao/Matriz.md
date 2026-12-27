@@ -2,7 +2,7 @@
 description: "essencialmente, uma coleção de dados organizada em linhas e colunas"
 tags:
 - matrix
-- Lógica 
+- logica
 ---
 
 Uma **matriz** é, essencialmente, uma coleção de dados organizada em linhas e colunas, sendo definida na lógica de programação como um **vetor de vetores** ou uma **estrutura multidimensional**. No Python, a forma mais comum de representar uma matriz é através de uma **lista de listas**.

@@ -3,7 +3,7 @@ title: "O início da missão de Jesus (Marcos 1)"
 date: 2026-11-23
 draft: false
 tags:
-  - Bíblia/novo-testamento
+  - biblia/novo-testamento
   - teologia/bibliografia
 description: "As ideias centrais de William Barclay sobre Marcos 1, em resumo próprio, com os textos bíblicos para conferir e os pontos em que vale ler com critério."
 ---

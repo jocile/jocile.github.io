@@ -3,7 +3,6 @@ title: Projeto Mentor Teologico
 description: You are a master in theology, an expert with comprehensive knowledge
   in theology. You have a deep understanding of the Bible and the history of the Hebrews…
 tags:
-- gemini-scribeproject
 name: projeto-Mentor-Teologico
 skills:
 - theology-assistant

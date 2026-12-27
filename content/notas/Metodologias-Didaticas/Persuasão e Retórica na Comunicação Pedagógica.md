@@ -4,8 +4,8 @@ date: '2026-10-12'
 draft: false
 tags:
 - logica
-- retórica
-- didatica 
+- retorica
+- didatica
 description: "guia prático para docentes que desejam aprimorar a comunicação persuasiva e retórica em sala de aula, promovendo engajamento e aprendizagem significativa."
 ---
 

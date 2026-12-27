@@ -5,9 +5,9 @@ draft: false
 tags:
   - python
   - banco-de-dados
-  - sqlite
+  - banco-de-dados/sqlite
   - quartz
-  - sql
+  - banco-de-dados/sql
 description: "Tutorial prático sobre desenvolvimento com SQLite em Python, cobrindo conexões seguras, DDL, proteção contra SQL Injection e recuperação de dados."
 ---
 

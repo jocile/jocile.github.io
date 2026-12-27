@@ -5,8 +5,8 @@ description: É uma representação visual de elementos e referências que ajuda
 date: '2026-10-01'
 draft: false
 tags:
-- projeto
-- Webdesign 
+- projetos
+- webdesign
 ---
 
 - É uma ferramenta de geração de ideias, pegando modelos para inspiração;

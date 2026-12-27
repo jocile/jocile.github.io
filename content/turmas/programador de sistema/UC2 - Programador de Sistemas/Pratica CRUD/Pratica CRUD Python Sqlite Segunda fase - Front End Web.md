@@ -2,8 +2,8 @@
 description: "Exemplo prático de uma interface web no navegador, utilizando o Bottle."
 tags:
   - pratica
-  - Python/Bottle
-  - sqlite
+  - python/bottle
+  - banco-de-dados/sqlite
   - crud
   - didatica
 date: 2026-10-15

@@ -6,10 +6,10 @@ draft: false
 tags:
   - login
   - python
-  - bottle
+  - python/bottle
   - autenticacao
   - seguranca
-  - sqlite
+  - banco-de-dados/sqlite
 ---
 
 Imagine uma aplicação com uma página de relatórios que só pode ser vista por quem fez login. Basta o usuário digitar `/relatorio/corporativo` na barra de endereços para chegar lá. Como o servidor sabe quem está pedindo a página? E como evitar que alguém simplesmente finja ser outra pessoa?

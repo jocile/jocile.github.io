@@ -5,7 +5,7 @@ description: Vamos explorar os conceitos de gerenciamento de pacotes e boas prá
 date: '2026-09-17'
 draft: false
 tags:
-- fff88f
+  - python
 ---
 
 ## Gerenciamento de Pacotes em ambientes virtuais

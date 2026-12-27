@@ -4,8 +4,8 @@ description: Salmos na Bíblia referentes a Jesus
 date: '2026-08-25'
 draft: false
 tags:
-- Teologia/Cristologia
-- Bíblia/Salmos
+- teologia/cristologia
+- biblia/salmos
 ---
 
 ## **Salmos na Bíblia referentes a Jesus**

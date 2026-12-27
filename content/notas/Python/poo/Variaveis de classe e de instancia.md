@@ -6,8 +6,8 @@ description: Na Programação Orientada a Objetos (POO), entender a diferença e
 date: '2026-09-17'
 draft: false
 tags:
-- programador/Python/POO
-- Python/variáveis
+- python/poo
+- python/variaveis
 ---
 
 Na Programação Orientada a Objetos (POO), entender a diferença entre variáveis de classe e variáveis de instância é fundamental para manipular dados de maneira eficaz e evitar erros comuns. Vamos explorar esses conceitos em detalhes com exemplos práticos em Python.

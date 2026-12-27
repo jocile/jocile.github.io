@@ -5,7 +5,7 @@ date: '2026-10-12'
 draft: true
 tags:
   - didatica
-  - metodologia-ativa
+  - metodologias-ativas
   - senac
 ---
 

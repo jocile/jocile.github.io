@@ -3,8 +3,8 @@ title: Variáveis CSS
 description: permitem armazenar valores específicos que podem ser reutilizados ao
   longo do seu código.
 tags:
-- Webdesign/css
-- padrão
+- webdesign/css
+- padrao
 ---
 
 Olá! Hoje vamos explorar um recurso poderoso do CSS que ajuda a manter o código organizado e fácil de manter: as variáveis CSS.

@@ -6,8 +6,8 @@ draft: false
 tags:
 - diagrama
 - excalidraw
-- Teologia/História/cronologia
-- Bíblia/novo-testamento
+- teologia/historia/cronologia
+- biblia/novo-testamento
 excalidraw-plugin: parsed
 excalidraw-export-dark: false
 excalidraw-export-transparent: true

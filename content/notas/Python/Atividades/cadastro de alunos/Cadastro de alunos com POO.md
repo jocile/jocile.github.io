@@ -5,7 +5,8 @@ description: Vamos organizar o código em classes para torná-lo mais modular e 
 date: '2026-09-26'
 draft: false
 tags:
-- programador
+- python
+- programacao
 publish: false
 ---
 
@@ -126,4 +127,4 @@ if __name__ == "__main__":
 4. **Execução do Aplicativo**:
  - Criamos uma instância da classe `StudentApp` e iniciamos o loop principal do Tkinter com `janela.mainloop()`.
 
-#programador/desafios /Python 
+#programacao/desafios /Python 

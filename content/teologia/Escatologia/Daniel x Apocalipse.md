@@ -2,9 +2,9 @@
 title: Daniel X Apocalipse
 description: '#Teologia/tipologia'
 tags:
-- Teologia/Escatologia
-- Bíblia/Apocalipse
-- Teologia/tipologia
+- teologia/escatologia
+- biblia/apocalipse
+- teologia/tipologia
 ---
 
 ## Profecias de Daniel e o livro do Apocalipse têm semelhanças e complementaridades

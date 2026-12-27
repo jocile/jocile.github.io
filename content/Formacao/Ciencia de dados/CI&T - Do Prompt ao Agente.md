@@ -14,9 +14,9 @@ certificado:
 started: 2026-04-02
 finished:
 tags:
-  - Formação
-  - Agentes
-  - Inteligencia-artificial
+  - formacao
+  - agentes
+  - inteligencia-artificial
 title: Do Prompt ao agente
 ---
 

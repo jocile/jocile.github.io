@@ -5,6 +5,8 @@ description: Vamos implementar testes automatizados para a funcionalidade de cad
   as…
 date: '2026-09-17'
 draft: false
+tags:
+  - python
 ---
 
 ### Implementando Testes Automatizados com Python

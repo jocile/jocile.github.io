@@ -4,9 +4,9 @@ description: A carta dirigida à igreja de Éfeso, escrita pelo apóstolo João 
   do Apocalipse (2:1-7), é um alerta profético sobre a perda do entusiasmo inicial
   e da…
 tags:
-- Teologia/Escatologia
-- Teologia/tipologia
-- Bíblia/Apocalipse
+- teologia/escatologia
+- teologia/tipologia
+- biblia/apocalipse
 ---
 
 ## **Éfeso: A Igreja que Perdeu o Fogo**

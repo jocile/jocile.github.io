@@ -4,7 +4,7 @@ tags:
   - python
   - listas
   - programacao
-  - exercícios
+  - exercicios
 ---
 
 Em Python, listas e vetores são tipos de dados que permitem armazenar uma coleção de elementos, como números, strings, objetos, entre outros.

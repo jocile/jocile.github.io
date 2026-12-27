@@ -171,6 +171,8 @@ plugins:
       priority: 32
   # Plugin local, com o mesmo cuidado do mapa-da-nota: fora do quartz.lock.json.
   # Conta os assuntos a cada build. O assunto é o primeiro segmento da tag, sem acento.
+  # Para somar um assunto em outro sem mudar as notas: `juntar: { tag-antiga: assunto }`.
+  # Tags fora do padrão: python -X utf8 scripts/curadoria/padronizar_tags.py
   - source: "./plugins/top-topicos"
     enabled: true
     options:
@@ -183,12 +185,11 @@ plugins:
         - senac
         - formacao
         - exercicios
+        - atividade
+        - atividade-pratica
+        - pratica
         - projetos
-        - projeto
         - programador-sistemas
-      juntar:
-        programador/python: python
-        programador: programacao
       nomes:
         inteligencia-artificial: Inteligência artificial
         webdesign: Web design
@@ -196,7 +197,7 @@ plugins:
         didatica: Didática
         logica: Lógica
         programacao: Programação
-        sqlite: SQLite
+        crud: CRUD
     layout:
       position: afterBody
       priority: 10

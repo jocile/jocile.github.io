@@ -4,7 +4,8 @@ description: 'Para ler e escrever dados em Python, utilizamos as seguintes funç
 date: '2026-10-05'
 draft: false
 tags:
-- programador/desafios
+- python
+- programacao/desafios
 ---
 
 Para ler e escrever dados em Python, utilizamos as seguintes funções:

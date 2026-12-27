@@ -14,11 +14,11 @@ certificado:
 started: 2026-04-02
 finished:
 tags:
-  - Formação
-  - Agentes
-  - Inteligencia-artificial
-  - Webdesign
-  - Projeto
+  - formacao
+  - agentes
+  - inteligencia-artificial
+  - webdesign
+  - projetos
 ---
 
 ## 5 de 16 atividades concluídas

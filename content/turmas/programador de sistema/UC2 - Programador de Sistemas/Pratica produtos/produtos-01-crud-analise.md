@@ -5,8 +5,8 @@ draft: false
 tags:
   - banco-de-dados
   - python/bd
-  - sqlite
-  - pandas
+  - banco-de-dados/sqlite
+  - python/pandas
   - atividade-pratica/produtos
 description: "Atividade guiada de CRUD com Python e SQLite: criar tabelas, inserir, consultar, atualizar, excluir e analisar o estoque com SQL e Pandas."
 ---

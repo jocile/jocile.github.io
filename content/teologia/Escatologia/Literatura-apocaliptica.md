@@ -4,8 +4,8 @@ description: usa simbolismo extensivamente, incluindo números e imagens retirad
   principalmente do Antigo Testamento como produto de uma esperança invencível e indestrutível
   face à opressão e escravidão.
 tags:
-- Teologia/Escatologia
-- Bíblia/Apocalipse
+- teologia/escatologia
+- biblia/apocalipse
 ---
 
 A literatura apocalíptica floresceu entre o Antigo e o Novo Testamento como produto de uma esperança invencível e indestrutível face à opressão e escravidão. A palavra “apocalipse” vem do grego _apokálypsis_ que significa “revelação”. Esse tipo de literatura descreve o pecado da era presente, os terrores do momento de transição e as bênçãos do tempo vindouro.

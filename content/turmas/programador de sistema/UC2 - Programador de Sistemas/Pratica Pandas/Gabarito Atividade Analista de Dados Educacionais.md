@@ -2,9 +2,9 @@
 title: "Gabarito: Atividade Analista de Dados Educacionais"
 date: 2026-10-26
 tags:
-  - pandas
-  - sqlite
-  - sql
+  - python/pandas
+  - banco-de-dados/sqlite
+  - banco-de-dados/sql
   - python
   - gabarito
   - atividade-pratica

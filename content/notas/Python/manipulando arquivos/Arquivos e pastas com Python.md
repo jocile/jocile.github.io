@@ -4,7 +4,7 @@ description: Python oferece funções para criar, renomear e excluir arquivos e 
 date: '2026-09-17'
 draft: false
 tags:
-  - programador/Python/arquivos
+  - python/arquivos
 ---
 
 Python oferece funções para criar, renomear e excluir arquivos e diretórios usando os módulos `os` e `shutil`.
@@ -178,4 +178,4 @@ for linha in linhas:
 
 Este exemplo demonstra como criar e organizar arquivos dentro de diretórios utilizando Python. A criação de pastas e a manipulação de arquivos dentro dessas pastas é uma técnica essencial para organizar dados e manter uma estrutura de armazenamento limpa e eficiente. Experimente adaptar este exemplo para criar estruturas de diretórios mais complexas e manipular diferentes tipos de arquivos conforme suas necessidades.
 
-#programador/Python/arquivos
+#python/arquivos

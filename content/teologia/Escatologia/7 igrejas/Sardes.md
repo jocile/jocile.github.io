@@ -3,9 +3,9 @@ title: Sardes
 description: A Carta à Sardes, escrita pelo Apóstolo João no início do século II d.C.,
   pode ser vista como um alerta urgente sobre a perda da vigilância e do compromisso…
 tags:
-- Teologia/Escatologia
-- Teologia/tipologia
-- Bíblia/Apocalipse
+- teologia/escatologia
+- teologia/tipologia
+- biblia/apocalipse
 ---
 
 ## **Sardes: A Igreja que Perdeu a Vigilância**

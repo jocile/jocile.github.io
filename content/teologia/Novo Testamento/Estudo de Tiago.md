@@ -5,8 +5,8 @@ description: foi escrita por um judeu e destinada à igreja primitiva, constitu�
 date: '2026-08-16'
 draft: false
 tags:
-- Bíblia/novo-testamento
-- Teologia/cartas
+- biblia/novo-testamento
+- teologia/cartas
 ---
 
 A carta de Tiago foi escrita em grego, entre o ano de 46 a 49, sendo um dos primeiros livros do Novo Testamento, foi escrita por um judeu e destinada à igreja primitiva, constituída de judeus dispersos, com o objetivo de fortalecer a fé de forma prática e com uma ética verdadeira (Tg 1.22)[^2].

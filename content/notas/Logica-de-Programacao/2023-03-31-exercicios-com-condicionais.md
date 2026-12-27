@@ -4,11 +4,10 @@ description: Exercícios com condicionais
 date: '2026-09-14'
 draft: false
 tags:
-- exercícios
-- lógica
-- portugol
-- programador
-- programação
+- exercicios
+- logica
+- logica/portugol
+- programacao
 - senac
 ---
 

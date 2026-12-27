@@ -4,7 +4,7 @@ date: 2026-10-27
 draft: false
 tags:
   - python/web
-  - bottle
+  - python/bottle
   - seguranca
   - autenticacao
   - atividade-pratica/produtos

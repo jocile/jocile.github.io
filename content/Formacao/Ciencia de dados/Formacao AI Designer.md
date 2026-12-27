@@ -13,9 +13,9 @@ certificado: ""
 finished:
 started: 2026-05-23
 tags:
-  - Formação
-  - Inteligencia-artificial
-  - Webdesign
+  - formacao
+  - inteligencia-artificial
+  - webdesign
 title: Formação IA Designer
 ---
 

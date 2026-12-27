@@ -4,8 +4,8 @@ description: uma biblioteca de código aberto em Python, usada principalmente pa
 date: '2026-09-17'
 draft: false
 tags:
-  - programador/Python/arquivos
-  - Pandas
+  - python/arquivos
+  - python/pandas
 ---
 
 ## Manipulando arquivos com Pandas

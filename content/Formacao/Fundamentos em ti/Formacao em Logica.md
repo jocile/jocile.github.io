@@ -13,9 +13,9 @@ certificado: "![[Formacao Logica-1753015437047.png]]"
 started:
 finished: 2023-11-15
 tags:
-  - Formação
-  - JavaScript
-  - Lógica
+  - formacao
+  - javascript
+  - logica
 ---
 ## Formação em Lógica de programação
 

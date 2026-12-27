@@ -1,5 +1,5 @@
 ---
-tags: ["conceitual", "testes", "python", "unidades", "integração"]
+tags: [conceitual, testes, python, unidades, integracao]
 title: Conceitos de testes
 description: "permitem validar se o código funciona conforme esperado, garantindo qualidade e confiabilidade das aplicações"
 ---

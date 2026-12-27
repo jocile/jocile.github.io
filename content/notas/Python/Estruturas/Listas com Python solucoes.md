@@ -4,7 +4,7 @@ date: 2026-09-17
 draft: false
 tags:
   - python
-  - programador/Python/estruturas
+  - python/estruturas
 description: "Soluções dos exercícios de listas e métodos da classe list."
 ---
 

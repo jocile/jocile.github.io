@@ -4,6 +4,8 @@ description: Nesta atividade, você aprenderá a criar um programa de cadastro d
 date: 2026-09-26
 draft: false
 publish: false
+tags:
+  - python
 ---
 
 ## Atividade de Programação em Python: Cadastro de Alunos

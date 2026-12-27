@@ -15,8 +15,8 @@ certificado:
 started:
 finished:
 tags:
-  - Formação
-  - Python
+  - formacao
+  - python
 ---
 
 ## 12 de 29 atividades concluídas

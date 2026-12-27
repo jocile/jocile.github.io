@@ -3,8 +3,8 @@ title: Linguagem Figurada
 description: Através de comparações com elementos do mundo físico e experiências do
   cotidiano, a Bíblia utiliza o conhecido para explicar o desconhecido
 tags:
-- Teologia/homilética
-- Teologia/tipologia
+- teologia/homiletica
+- teologia/tipologia
 ---
 
 ## Uma Análise Detalhada da Linguagem Figurada na Bíblia

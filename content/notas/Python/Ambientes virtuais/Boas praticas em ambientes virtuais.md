@@ -4,6 +4,8 @@ description: Sempre crie um novo ambiente virtual para cada projeto. Isso evita 
   de versão e facilita a gestão das dependências específicas de cada projeto.
 date: '2026-09-17'
 draft: false
+tags:
+  - python
 ---
 
 ## Boas praticas em ambientes virtuais
