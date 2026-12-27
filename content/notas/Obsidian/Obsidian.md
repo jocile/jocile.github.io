@@ -57,10 +57,6 @@ Imaginemos que você está trabalhando em um projeto de pesquisa. Veja como voc�
 4. **Instalar Plugins**: Vá para a configuração do Obsidian, selecione "Community Plugins" e procure os plugins mencionados. Instale-os e configure-os.
 5. **Explorar o Gráfico de Conhecimento**: Vá para o gráfico para ver como suas notas estão conectadas.
 
-### Feedback
-
-Como foi a sua experiência com este exercício? Quais plugins você achou mais úteis para o seu fluxo de trabalho? Existe algum outro aspecto do Obsidian que você gostaria de explorar mais a fundo? Deixe-me saber para que eu possa te ajudar melhor!
-
 Lembre-se, a chave está em experimentar e encontrar as ferramentas que melhor se adaptam ao seu estilo de trabalho!
 
 Em resumo, o Obsidian se destaca como uma ferramenta poderosa para a organização de conhecimento, permitindo aos usuários, especialmente programadores, criar uma base de conhecimento pessoal altamente estruturada, interconectada e de fácil acesso.

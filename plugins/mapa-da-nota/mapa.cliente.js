@@ -2,7 +2,11 @@
 // Roda no navegador, junto com relacoes.js (veja componentes.js).
 
 const SVG = "http://www.w3.org/2000/svg"
-const ETIQUETAS = { anterior: "Aula anterior", proxima: "Próxima aula" }
+const ETIQUETAS = {
+  anterior: "Aula anterior",
+  proxima: "Próxima aula",
+  contestada: "Esta nota contesta",
+}
 
 let mapa // montado na primeira abertura e reaproveitado entre as páginas
 
@@ -13,11 +17,16 @@ const enderecoDe = (slug) => {
   return encodeURI(`${document.body.dataset.basepath ?? ""}/${caminho}`)
 }
 
-const legendas = (slug) => ({
+/** As laterais mudam de nome quando a bússola diz o que a ligação significa. */
+const legendas = (slug, zonas) => ({
   acima: "De onde vem",
   abaixo: "Para onde leva",
-  esquerda: "Relacionadas",
-  direita: /^turmas\/.+(?<!\/index)$/.test(slug) ? "Na mesma turma" : "Na mesma pasta",
+  esquerda: mapa.temBussola(zonas.esquerda) ? "Apoia ou se parece" : "Relacionadas",
+  direita: mapa.temBussola(zonas.direita)
+    ? "Contraponto"
+    : /^turmas\/.+(?<!\/index)$/.test(slug)
+      ? "Na mesma turma"
+      : "Na mesma pasta",
 })
 
 /**
@@ -65,11 +74,12 @@ function prepararMapa() {
   let ativa
   let visitadas = []
 
-  const criarNota = ({ slug, papel }) => {
+  const criarNota = ({ slug, papel, motivo }) => {
     const item = document.createElement("li")
     const link = document.createElement("a")
     link.href = enderecoDe(slug)
     link.dataset.slug = slug
+    link.dataset.papel = papel
     link.dataset.noPopover = "true"
     link.dataset.noPrefetch = ""
     if (ETIQUETAS[papel]) {
@@ -78,6 +88,12 @@ function prepararMapa() {
       link.append(etiqueta)
     }
     link.append(mapa.titulo(slug))
+    if (motivo) {
+      const porque = document.createElement("span")
+      porque.className = "mapa-motivo"
+      porque.textContent = motivo
+      link.append(porque)
+    }
     // Como as portas do TheBrain: um ponto embaixo quando a nota leva a outras.
     const adiante = mapa.vizinhanca(slug).abaixo.length
     if (adiante > 0) link.append(document.createElement("i"))
@@ -128,6 +144,7 @@ function prepararMapa() {
             : `${(ax + bx) / 2} ${ay} ${(ax + bx) / 2} ${by}`
         caminho.setAttribute("d", `M${ax} ${ay} C${curva} ${bx} ${by}`)
         caminho.dataset.zona = nome
+        caminho.dataset.papel = nota.dataset.papel
         caminho.dataset.slug = nota.dataset.slug
         linhas.append(caminho)
       }
@@ -170,8 +187,9 @@ function prepararMapa() {
     ler.href = enderecoDe(slug)
     ler.textContent = slug === slugDaPagina ? "Continuar lendo" : "Ler esta nota"
 
-    const nomes = legendas(slug)
-    for (const [nome, notas] of Object.entries(mapa.vizinhanca(slug))) {
+    const zonas = mapa.vizinhanca(slug)
+    const nomes = legendas(slug, zonas)
+    for (const [nome, notas] of Object.entries(zonas)) {
       const zona = zonaDe(nome)
       zona.hidden = notas.length === 0
       zona.querySelector("h3").textContent = nomes[nome]

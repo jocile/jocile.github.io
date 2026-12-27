@@ -50,6 +50,7 @@ Um diagrama com erro **não quebra o build**: o site mostra a mensagem `Parse er
 | Séries numéricas (notas por mês)           | XY             | `xychart-beta`      | `xychart.md`        |
 | Blocos em grade (camadas de sistema)       | Block          | `block-beta`        | `block.md`          |
 | Serviços de nuvem e conexões               | Architecture   | `architecture-beta` | `architecture.md`   |
+| Ideia que se discute, com contraponto      | Bússola        | `block-beta`        | `bussola.md`        |
 
 Mais de ~50 nós: divida em vários diagramas. O site tem um botão de ampliar com zoom, mas um diagrama pequeno ainda se lê melhor.
 

@@ -15,7 +15,8 @@ O padrão do site é Mermaid, por escolha do usuário: fica dentro da nota e se 
 | ---------------------------------------------------------------- | -------------------------------- |
 | Mapa mental elaborado, com um assunto e suas divisões            | Excalidraw, `arvore`             |
 | Mapa de conceitos elaborado, com uma ideia e 4 a 6 partes        | Excalidraw, `conceitos`          |
-| Examinar uma ideia que se discute, com apoios e contrapontos     | Excalidraw, `bussola`            |
+| Examinar uma ideia que se discute, com apoios e contrapontos     | Mermaid (skill `bussola-ideias`) |
+| O usuário pede a bússola no Excalidraw, ou em branco para a turma | Excalidraw, `bussola`            |
 | Etapas, história ou cronologia em sequência                      | Mermaid, `timeline TD`           |
 | O usuário pede quadrinhos ou storyboard, com 3 a 8 cenas         | Excalidraw, `quadros`            |
 | Mapa mental ou diagrama simples                                  | Mermaid (skill `mermaid-quartz`) |
@@ -100,7 +101,7 @@ Quatro itens com o nome do lado, em qualquer ordem. O script escreve as pergunta
 - No leste cabem a objeção, a alternativa e o que deixaria a ideia muito melhor ("falta um momento de prática").
 - Lado sem subitens sai em branco, para o aluno preencher.
 - Assunto sem controvérsia não pede bússola. Use `arvore`.
-- O conceito está na nota pública `content/notas/Obsidian/Bussola de ideias.md`.
+- O conceito está na nota pública `content/notas/Obsidian/Organizacao/Bussola de ideias.md`.
 
 ### Quadros
 

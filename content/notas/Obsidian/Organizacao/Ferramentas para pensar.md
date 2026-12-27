@@ -5,6 +5,13 @@ draft: false
 tags:
   - metodo
   - metodo/anotacoes
+aliases:
+  - notas/obsidian/ferramentas-para-pensar
+Friend: "[[Método Cornell]]"
+Challenger: "[[Obsidian]]"
+Child:
+  - "[[Ligar ideias]]"
+  - "[[Metodologias de organizacao]]"
 description: "A diferença entre a técnica que ajuda a pensar e o aplicativo onde ela acontece."
 ---
 
@@ -56,9 +63,11 @@ Um desenho com os passos da salsa não ensina a dançar. Com método de estudo �
 
 ## Conexões
 
-- [[Ligar ideias|Como ligar ideias]]: a técnica passo a passo
-- [[Método Cornell]]: outra técnica que cabe em uma folha
-- [[Obsidian]]: o lugar onde escrevo estas notas
+A ideia no centro da [[Bussola de ideias|bússola]]: **a técnica importa mais que o aplicativo.**
+
+- ⬅️ **Apoia:** [[Método Cornell]], uma técnica que funciona só com uma folha
+- ➡️ **Contesta:** [[Obsidian]], porque a busca e os links mostram o que o papel esconde
+- ⬇️ **Leva a:** [[Ligar ideias|Como ligar ideias]], a técnica passo a passo, e [[Metodologias de organizacao|Metodologias de organização]], para escolher um método
 
 ## Referências
 

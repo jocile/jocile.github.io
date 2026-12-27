@@ -5,6 +5,12 @@ draft: false
 tags:
   - metodo
   - metodo/anotacoes
+aliases:
+  - notas/obsidian/ligar-ideias
+Parent: "[[Zettelkasten]]"
+Friend: "[[Ferramentas para pensar]]"
+Challenger: "[[Sistema Johnny.Decimal.md]]"
+Child: "[[Bussola de ideias]]"
 description: "Como transformar uma anotação solta em uma ideia ligada a outras e, depois, em um texto."
 ---
 
@@ -83,9 +89,12 @@ Para decorar comandos ou definições, a rede de ideias ajuda pouco. Exercício 
 
 ## Conexões
 
-- [[Bussola de ideias|Bússola de ideias]]: as quatro perguntas usadas no exemplo
-- [[Ferramentas para pensar]]: por que o método importa mais que o aplicativo
-- [[Zettelkasten|O método Zettelkasten]]: de onde vem a nota com uma ideia só
+A ideia no centro da bússola: **ligar ensina mais do que guardar.**
+
+- ⬆️ **De onde vem:** [[Zettelkasten|O método Zettelkasten]], que propõe a nota com uma ideia só
+- ⬅️ **Apoia:** [[Ferramentas para pensar]], que mostra por que o método importa mais que o aplicativo
+- ➡️ **Contesta:** [[Sistema Johnny.Decimal.md|Johnny.Decimal]], porque um documento que você só consulta precisa de endereço, não de ligação
+- ⬇️ **Leva a:** [[Bussola de ideias|Bússola de ideias]], com as quatro perguntas usadas no exemplo
 
 ## Referências
 

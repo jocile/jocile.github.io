@@ -17,8 +17,10 @@
     "name": "mapa-da-nota",
     "displayName": "Mapa da nota",
     "category": [
+      "transformer",
       "component"
     ],
+    "defaultOrder": 70,
     "quartzVersion": ">=5.1.0",
     "components": {
       "MapaDaNota": {

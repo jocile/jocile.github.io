@@ -49,5 +49,6 @@ Para qualquer operação da CLI do Quartz (preview, plugins, upgrade, deploy que
 
 - Sintaxe Obsidian: `[[WikiLinks]]` (resolução `shortest`), callouts (`> [!nota]`, `[!info]`, `[!tip]`…), Mermaid e diagramas **Excalidraw** (plugin `obsidian-plugin-excalidraw`). Ao criar ou atualizar notas de estudo, procure um `.excalidraw` relacionado para referenciar.
 - Conecte conceitos de `notas/` aos planos de aula em `turmas/` com wikilinks.
+- **Conexões pela bússola, em toda nota criada ou revisada** (menos `index.md`): siga a skill `bussola-ideias` e, no fim, rode `python -X utf8 scripts/curadoria/bussola.py "<nota>" --gravar`, que copia as ligações do texto para as propriedades do K-Plex.
 - Conteúdo de ensino deve seguir a estrutura de Unidades Curriculares (UCs). Em Python/IA, prefira exemplos de código práticos e ferramentas de automação.
 - Estilo de escrita: técnico, mas didático (o autor é professor).

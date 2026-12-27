@@ -73,6 +73,45 @@ test("links quebrados, para si mesma e páginas de tag ficam de fora", () => {
   assert.equal(mapa.existe("tags/python"), false)
 })
 
+const comBussola = criarMapa({
+  ...indice,
+  "notas/para": {
+    ...nota("PARA", ["notas/metodos", "notas/zettel", "notas/jd", "notas/python"]),
+    bussola: {
+      acima: [{ slug: "notas/metodos", motivo: "que compara os métodos" }],
+      esquerda: [{ slug: "notas/jd", motivo: "que também limita" }],
+      direita: [
+        { slug: "notas/zettel", motivo: "porque uma ideia não cabe em pasta" },
+        { slug: "nao-existe", motivo: "rascunho" },
+      ],
+    },
+  },
+  "notas/metodos": nota("Métodos", ["notas/para"]),
+  "notas/zettel": nota("Zettel", ["notas/para"]),
+  "notas/jd": nota("JD", ["notas/para"]),
+  "notas/python": nota("Python", ["notas/para"]),
+})
+const lado = (slug, nome) =>
+  comBussola.vizinhanca(slug)[nome].map((v) => `${v.papel}:${v.slug}${v.motivo ? "!" : ""}`)
+
+test("a bússola separa apoio e contraponto, e a lateral só mostra o que foi declarado", () => {
+  assert.deepEqual(lado("notas/para", "acima"), ["pasta:index", "bussola:notas/metodos!"])
+  assert.deepEqual(lado("notas/para", "esquerda"), ["bussola:notas/jd!"])
+  assert.deepEqual(lado("notas/para", "direita"), ["bussola:notas/zettel!"])
+  assert.deepEqual(lado("notas/para", "abaixo"), ["citada:notas/python"])
+})
+
+test("a ligação vale na volta, sem o motivo, que foi escrito na outra nota", () => {
+  assert.deepEqual(lado("notas/metodos", "abaixo"), ["bussola:notas/para"])
+  assert.deepEqual(lado("notas/jd", "esquerda"), ["bussola:notas/para"])
+  assert.deepEqual(lado("notas/zettel", "direita"), ["contestada:notas/para"])
+})
+
+test("sem bússola, as laterais continuam com as mútuas e as irmãs", () => {
+  assert.deepEqual(lado("notas/python", "esquerda"), ["mutua:notas/para"])
+  assert.ok(lado("notas/python", "direita").includes("irma:notas/sozinha"))
+})
+
 test("nenhuma nota aparece em duas posições", () => {
   for (const slug of Object.keys(indice)) {
     const todas = Object.values(mapa.vizinhanca(slug))

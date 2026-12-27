@@ -5,6 +5,12 @@ draft: false
 tags:
   - metodo
   - metodo/mapa-mental
+aliases:
+  - notas/obsidian/bussola-de-ideias
+Parent: "[[Zettelkasten]]"
+Friend: "[[Ligar ideias]]"
+Challenger: "[[Diagramas Mermaid]]"
+Child: "[[K-Plex]]"
 description: "Quatro perguntas para examinar uma ideia: de onde vem, aonde leva, o que a apoia e o que a contesta ou falta nela."
 ---
 
@@ -91,11 +97,14 @@ Em grupo, a bússola rende mais, porque cada pessoa lembra de algo diferente.
 
 ## Conexões
 
-- [[Ligar ideias|Como ligar ideias]]: da anotação solta ao texto
-- [[Ferramentas para pensar]]
-- [[K-Plex|K-Plex: a bússola dentro do Obsidian]]
-- [[Zettelkasten|O método Zettelkasten]], de onde a bússola nasceu
-- [[Aula expositiva]] e [[Metodologias ativas]], as ideias do exemplo
+A ideia no centro desta nota: **a posição de uma ligação deve dizer o que ela significa.**
+
+- ⬆️ **De onde vem:** [[Zettelkasten|O método Zettelkasten]], em que toda ligação precisa de um motivo
+- ⬅️ **Apoia:** [[Ligar ideias|Como ligar ideias]], que usa a bússola para ir da anotação ao texto
+- ➡️ **Contesta:** [[Diagramas Mermaid]], porque um mapa mental ou uma árvore explica melhor o que não se discute
+- ⬇️ **Leva a:** [[K-Plex|K-Plex]], que põe as quatro posições nas notas do Obsidian
+
+As ideias do exemplo estão em [[Aula expositiva]] e [[Metodologias ativas]].
 
 ## Referências
 

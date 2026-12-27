@@ -180,11 +180,17 @@ body:not(:has(.sidebar.right > .graph)) .page-header .mapa-atalho {
   stroke-width: 1.6;
   opacity: 0.55;
 }
-.mapa-linhas path[data-zona="direita"] {
+.mapa-linhas path[data-papel="irma"] {
   stroke: var(--gray);
   stroke-width: 1.2;
   stroke-dasharray: 3 4;
   opacity: 0.35;
+}
+/* O contraponto tem a cor de destaque, na linha e no cartão. */
+.mapa-linhas path[data-zona="direita"]:not([data-papel="irma"], [data-destaque]) {
+  stroke: var(--tertiary);
+  stroke-width: 2;
+  opacity: 0.9;
 }
 .mapa-linhas path[data-destaque] {
   stroke: var(--secondary);
@@ -291,9 +297,20 @@ body:not(:has(.sidebar.right > .graph)) .page-header .mapa-atalho {
   font-weight: 600;
   color: var(--secondary);
 }
-.mapa-zona[data-zona="direita"] a {
+.mapa-zona a[data-papel="irma"] {
   font-size: 0.82rem;
   font-weight: 400;
+}
+
+.mapa-zona[data-zona="direita"] a:not([data-papel="irma"]) {
+  border-color: var(--tertiary);
+}
+.mapa-motivo {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--gray);
 }
 
 /* Porta: a nota leva a outras. */
