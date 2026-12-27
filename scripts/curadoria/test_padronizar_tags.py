@@ -1,7 +1,9 @@
 """Testes do padronizar_tags.py. Rodar: python -m unittest discover -s scripts/curadoria"""
+import tempfile
 import unittest
+from pathlib import Path
 
-from padronizar_tags import nova_tag, padronizar
+from padronizar_tags import assunto_que_falta, listar, nova_tag, padronizar, pode_gravar
 
 
 class NovaTag(unittest.TestCase):
@@ -58,6 +60,40 @@ class Padronizar(unittest.TestCase):
     def test_sem_frontmatter_ou_sem_tags(self):
         for texto in ("# Título\n", "---\ntitle: A\n---\n", "---\ntags:\n---\n", "---\ntags:\n  -\n---\n"):
             self.assertEqual(padronizar(texto), (texto, []))
+
+
+class AssuntoQueFalta(unittest.TestCase):
+    COM = "---\ntags:\n  - Python/POO\n---\n"
+    SEM = "---\ntags: [excalidraw]\n---\n"
+
+    def test_avisa_na_nota_e_no_rascunho(self):
+        for base in ("content", "content/private/claude/curadoria/rascunhos"):
+            self.assertEqual(assunto_que_falta(f"{base}/notas/Python/poo/A.md", self.SEM), "python")
+            self.assertIsNone(assunto_que_falta(f"{base}/notas/Python/poo/A.md", self.COM))
+
+    def test_nota_sem_tags(self):
+        self.assertEqual(assunto_que_falta("content/teologia/A.md", "Texto\n"), "teologia")
+
+    def test_ficam_de_fora(self):
+        for nome in ("notas/Python/index.md", "notas/Python/A.excalidraw.md", "notas/git/A.md",
+                     "notas/Python/banco de dados/Consultas SQL.md"):
+            self.assertIsNone(assunto_que_falta(f"content/{nome}", self.SEM))
+
+
+class Pastas(unittest.TestCase):
+    def test_le_private_e_pula_gemini_scribe(self):
+        with tempfile.TemporaryDirectory() as t:
+            for nome in ("notas/A.md", "private/B.md", "gemini-scribe/C.md", ".trash/D.md"):
+                (Path(t) / nome).parent.mkdir()
+                (Path(t) / nome).write_text("x", encoding="utf8")
+            self.assertEqual([n.name for n in listar([Path(t)])], ["A.md", "B.md"])
+
+    def test_so_grava_em_private_a_pedido(self):
+        nota = Path("content/private/claude/A.md")
+        self.assertFalse(pode_gravar(nota, []))
+        self.assertFalse(pode_gravar(nota, [Path("content")]))
+        self.assertTrue(pode_gravar(nota, [Path("content/private/claude")]))
+        self.assertTrue(pode_gravar(Path("content/notas/A.md"), []))
 
 
 if __name__ == "__main__":

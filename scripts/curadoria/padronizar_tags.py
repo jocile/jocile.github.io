@@ -1,14 +1,17 @@
-"""Padroniza as tags das notas públicas: minúsculas, sem acento e em area/subarea.
+"""Padroniza as tags das notas de content/ (menos gemini-scribe): minúsculas, sem acento e em area/subarea.
 
     python -X utf8 scripts/curadoria/padronizar_tags.py            # mostra, sem gravar
-    python -X utf8 scripts/curadoria/padronizar_tags.py --gravar   # grava nas notas
+    python -X utf8 scripts/curadoria/padronizar_tags.py --gravar   # grava nas públicas
+    python -X utf8 scripts/curadoria/padronizar_tags.py <nota ou pasta> --notas   # só o rascunho
+
+Também avisa, sem corrigir, a nota sem a tag do assunto da pasta (ver ASSUNTOS): o ranking da
+página "Top 10 tópicos" conta pelo primeiro segmento da tag.
 
 Muda só as linhas das tags. Nota que difere apenas em maiúsculas fica como está: o Quartz e o
 Obsidian já tratam "Python" e "python" como a mesma tag.
 """
 import argparse
 import re
-import subprocess
 import sys
 import unicodedata
 from collections import Counter
@@ -36,6 +39,18 @@ TROCAS = {
 }
 # Restos de conversão, que não dizem o assunto da nota.
 LIXO = {"fff88f", "querytoserialize", "markitdown-converted", "gemini-scribeproject", "clippings"}
+
+# A pasta é indício do assunto. Vale também para rascunhos, que repetem o caminho da nota.
+ASSUNTOS = {
+    "notas/Python/": "python",
+    "teologia/": "teologia",
+    "notas/Inteligencia Artificial/": "inteligencia-artificial",
+    "notas/Logica-de-Programacao/": "logica",
+    "notas/Web designer/": "webdesign",
+    "notas/Metodologias-Didaticas/": "didatica",
+}
+# Decididas pelo autor: estão na pasta, mas são só de banco de dados.
+SEM_ASSUNTO_DA_PASTA = {"Consultas SQL.md", "Editores de Banco de Dados online.md"}
 
 FRONTMATTER = re.compile(r"\A\ufeff?---\r?\n(.*?)^---[ \t]*\r?$", re.S | re.M)
 TAGS = re.compile(r"^tags:[ \t]*(?:\[(?P<linha>[^\]\n]*)\][ \t]*\r?\n|\r?\n(?P<lista>(?:[ \t]*-[^\n]*\n)*))", re.M)
@@ -107,19 +122,62 @@ def padronizar(texto: str) -> tuple[str, list[tuple[str, str | None]]]:
     return cabeca + "".join(linhas), trocas
 
 
+def ler_tags(texto: str) -> list[str]:
+    fm = FRONTMATTER.match(texto)
+    bloco = TAGS.search(fm[0]) if fm else None
+    if not bloco:
+        return []
+    if bloco["linha"] is not None:
+        crus = bloco["linha"].split(",")
+    else:
+        crus = [l.strip()[1:] for l in bloco["lista"].splitlines()]
+    return [t for t in (c.strip().strip("'\"") for c in crus) if t]
+
+
+def assunto_que_falta(caminho: str, texto: str) -> str | None:
+    """A tag do assunto da pasta, se a nota não a tiver."""
+    nome = caminho.rsplit("/", 1)[-1]
+    if nome == "index.md" or nome.endswith(".excalidraw.md") or nome in SEM_ASSUNTO_DA_PASTA:
+        return None
+    assunto = next((a for pasta, a in ASSUNTOS.items() if f"/{pasta}" in f"/{caminho}"), None)
+    raizes = {(nova_tag(t) or "").split("/")[0] for t in ler_tags(texto)}
+    return assunto if assunto and assunto not in raizes else None
+
+
+def listar(caminhos: list[Path]) -> list[Path]:
+    """Notas dos caminhos pedidos; sem nenhum, content/ inteira, incluindo private/."""
+    notas = set()
+    for c in caminhos or [Path("content")]:
+        if not c.is_dir():
+            notas.add(c)
+            continue
+        for n in c.rglob("*.md"):
+            dentro = n.relative_to(c).parts
+            # gemini-scribe é só arquivo; pastas com ponto (.trash, .obsidian) não têm notas
+            if "gemini-scribe" not in dentro and not any(p.startswith(".") for p in dentro):
+                notas.add(n)
+    return sorted(notas)
+
+
+def pode_gravar(nota: Path, caminhos: list[Path]) -> bool:
+    """A conferência lê private/, mas só grava lá quando o caminho pedido já está dentro dela."""
+    return "private" not in nota.parts or any("private" in c.resolve().parts for c in caminhos)
+
+
 def main() -> int:
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    a.add_argument("caminhos", nargs="*", type=Path, help="notas ou pastas; sem nada, content/ inteira")
     a.add_argument("--gravar", action="store_true")
     a.add_argument("--notas", action="store_true", help="lista também cada nota")
     args = a.parse_args()
-    # só o que está no git do site: private/ e gemini-scribe/ ficam de fora
-    arquivos = subprocess.run(["git", "-c", "core.quotepath=off", "ls-files", "content"],
-                              capture_output=True, encoding="utf8", check=True).stdout.splitlines()
-    total, conta = 0, Counter()
-    for arquivo in (Path(f) for f in arquivos if f.endswith(".md")):
-        if not arquivo.exists():
-            continue
+    for c in args.caminhos:
+        if not c.exists():
+            a.error(f"não encontrei {c}")
+    total, gravadas, conta, faltam = 0, 0, Counter(), []
+    for arquivo in listar(args.caminhos):
         velho = arquivo.read_bytes().decode("utf8")
+        if falta := assunto_que_falta(arquivo.as_posix(), velho):
+            faltam.append(f"FALTA {falta}: {arquivo.as_posix()}")
         novo, trocas = padronizar(velho)
         if not trocas:
             continue
@@ -127,11 +185,15 @@ def main() -> int:
         conta.update((v.lower(), n) for v, n in trocas)
         if args.notas:
             print(arquivo.as_posix(), "|", ", ".join(f"{v} → {n or '(sai)'}" for v, n in trocas))
-        if args.gravar:
+        if args.gravar and pode_gravar(arquivo, args.caminhos):
             arquivo.write_bytes(novo.encode("utf8"))
+            gravadas += 1
     for (v, n), q in sorted(conta.items()):
         print(f"{q:4}  {v} → {n or '(sai)'}")
-    print(f"{total} notas {'gravadas' if args.gravar else 'a mudar (use --gravar)'}")
+    print(f"{gravadas} de {total} notas gravadas" if args.gravar else f"{total} notas a mudar (use --gravar)")
+    if args.gravar and gravadas < total:
+        print("as de private/ não foram gravadas: indique a nota ou a pasta de lá para gravar")
+    print("\n".join(faltam) if faltam else "nenhuma nota sem a tag do assunto da pasta")
     return 0
 
 
