@@ -12,8 +12,8 @@ Blocos de código não são alterados. Liquid que sobrar aparece no relatório.
 
 Uso:
   python scripts/curadoria/jekyll_para_quartz.py --raiz C:/Users/jocil/github/aulas \
-      --origem "_posts/2022-08-05-Tipos-de-redes.md" --destino content/private/curadoria/rascunhos/notas/Redes \
-      --imagens content/private/curadoria/rascunhos/assets [--dry-run]
+      --origem "_posts/2022-08-05-Tipos-de-redes.md" --destino content/private/claude/curadoria/rascunhos/notas/Redes \
+      --imagens content/private/claude/curadoria/rascunhos/assets [--dry-run]
 Imprime um JSON com o relatório da conversão.
 """
 
@@ -143,7 +143,7 @@ def main() -> int:
     }
 
     existentes = {p.stem.lower() for p in a.conteudo.rglob("*.md") if "private" not in p.parts}
-    existentes |= {p.stem.lower() for p in (a.conteudo / "private/curadoria/rascunhos").rglob("*.md")}
+    existentes |= {p.stem.lower() for p in (a.conteudo / "private/claude/curadoria/rascunhos").rglob("*.md")}
     links = sorted({l.strip() for l in WIKI.findall(fora_de_codigo)})
 
     saida = a.destino / f"{nome_arquivo(titulo)}.md"

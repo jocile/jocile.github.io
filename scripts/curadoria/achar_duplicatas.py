@@ -2,7 +2,7 @@
 
 Uso (a partir da raiz do site):
   python -X utf8 scripts/curadoria/achar_duplicatas.py --novo content \
-      --antigo <vault> --fila content/private/curadoria/fila.json
+      --antigo <vault> --fila content/private/claude/curadoria/fila.json
 
 Mostra (1) itens pendentes do vault cujo texto já está em uma nota do site e
 (2) pares de notas do site muito parecidos. Só lê: nunca altera nem apaga nada.

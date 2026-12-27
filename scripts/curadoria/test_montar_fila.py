@@ -17,15 +17,9 @@ class Sortear(unittest.TestCase):
         arq.write_text("---\ntitle: X\ndraft: false\n---\nTexto.\n", encoding="utf-8")
         return {"id": f"site:{origem}", "fase": "revisar-existente", "origem": origem, "status": "pendente", **campos}
 
-    def test_teologia_sem_origem_conhecida_nao_e_sorteada(self):
-        self.assertIsNone(sortear([self.item("teologia/A.md")], self.novo, "2026-12-26"))
-
-    def test_teologia_do_autor_entra_no_sorteio(self):
-        item = self.item("teologia/A.md", origem_texto="minha")
-        self.assertEqual(sortear([item], self.novo, "2026-12-26"), item)
-
-    def test_teologia_copiada_fica_para_a_reescrita_por_pasta(self):
-        self.assertIsNone(sortear([self.item("teologia/A.md", origem_texto="copia")], self.novo, "2026-12-26"))
+    def test_teologia_nunca_e_sorteada_porque_e_do_esdras(self):
+        for campos in ({}, {"origem_texto": "minha"}, {"origem_texto": "copia"}):
+            self.assertIsNone(sortear([self.item("teologia/A.md", **campos)], self.novo, "2026-12-26"))
 
     def test_nota_de_outra_pasta_em_triagem_ou_copiada_nao_e_sorteada(self):
         for campos in ({"origem_texto": "copia"}, {"origem_perguntada": "2026-12-26"}):

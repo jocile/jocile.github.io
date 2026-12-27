@@ -38,8 +38,8 @@ class QuadroCursosTest(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.site = Path(tmp.name)
-        self.privado = self.site / "content" / "private"
-        self.escrever("content/private/carreira/Plano de carreira.md", PLANO)
+        self.privado = self.site / "content" / "private" / "claude"
+        self.escrever("content/private/claude/carreira/Plano de carreira.md", PLANO)
         self.escrever("content/Formacao/a/Designer.md", nota("🏗️ em progresso", "Formação IA Designer", "1", "9"))
         self.escrever("content/Formacao/a/JS.md", nota("⏸️ Pausado", "JavaScript", "10", "18"))
         self.escrever("content/Formacao/a/Power.md", nota("⏸️ Pausado", "Power BI", "7", "45"))
@@ -86,7 +86,7 @@ class QuadroCursosTest(unittest.TestCase):
         self.assertIn("7 no total", p)
 
     def test_decisao_sem_marca_vai_para_decidir(self):
-        self.escrever("content/private/carreira/diario/2026-12-23.md",
+        self.escrever("content/private/claude/carreira/diario/2026-12-23.md",
                       "### 1. Reduzir\n\n- [x] sim · [ ] não\n\n### 2. Um inglês só\n\ntexto\n\n- [ ] este · [ ] aquele\n")
         d = self.colunas()["Decidir (3)"]
         self.assertIn("**Um inglês só** · [[carreira/diario/2026-12-23|relatório]]", d)

@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from freio import dias_abertos, lotes_abertos, main
+from freio import dias_abertos, eh_teologia, lotes_abertos, main
 
 
 class Freio(unittest.TestCase):
@@ -54,6 +54,33 @@ class Freio(unittest.TestCase):
         saida = self.rodar(cheia, quase)[1]
         self.assertEqual(saida["itens"], {"cheia": 5, "quase": 4})
         self.assertEqual((saida["cheios"], saida["parar"]), (["cheia"], False))
+
+    def teologia(self, *lotes, tecnicas=()):
+        arq = self.tmp / "mista" / "fila.json"
+        arq.parent.mkdir()
+        itens = [{"origem": "teologia/Deus/A.md", "status": "aguardando-voce", "lote": d} for d in lotes]
+        itens += [{"origem": "notas/B.md", "status": "aguardando-voce", "lote": d} for d in tecnicas]
+        arq.write_text(json.dumps({"itens": itens}), encoding="utf-8")
+        return self.rodar(arq)[1]
+
+    def test_teologia_conta_a_parte_e_nao_enche_o_curador(self):
+        saida = self.teologia(*["2026-12-26-teologia"] * 5, tecnicas=["2026-12-26"] * 4)
+        self.assertEqual(saida["itens"], {"mista": 4, "teologia": 5})
+        self.assertEqual((saida["cheios"], saida["parar"], saida["parar_teologia"]), (["teologia"], False, False))
+        self.assertEqual(saida["lotes"], [["mista", "2026-12-26"], ["teologia", "2026-12-26-teologia"]])
+
+    def test_dois_dias_de_teologia_param_so_o_esdras(self):
+        saida = self.teologia("2026-12-26-teologia", "2026-12-27-teologia", tecnicas=["2026-12-26"])
+        self.assertEqual((saida["dias"], saida["parar"], saida["parar_teologia"]), (["2026-12-26"], False, True))
+
+    def test_dois_dias_dos_curadores_nao_param_o_esdras(self):
+        saida = self.teologia("2026-12-26-teologia", tecnicas=["2026-12-26", "2026-12-27"])
+        self.assertEqual((saida["parar"], saida["parar_teologia"]), (True, False))
+
+    def test_teologia_do_vault_antigo_tambem_e_do_esdras(self):
+        self.assertTrue(eh_teologia({"origem": "22-Teologia/A.md"}))
+        self.assertFalse(eh_teologia({"origem": "notas/teologia.md"}))
+        self.assertFalse(eh_teologia({"id": "repo:x"}))
 
 
 if __name__ == "__main__":

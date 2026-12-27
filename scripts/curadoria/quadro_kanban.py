@@ -1,6 +1,6 @@
 """Gera o quadro Kanban das filas dos curadores, para o plugin Kanban do Obsidian.
 
-Uso: python -X utf8 scripts/curadoria/quadro_kanban.py [--privado content/private] [--site .]
+Uso: python -X utf8 scripts/curadoria/quadro_kanban.py [--privado content/private/claude] [--site .]
 O quadro é só para ver: a fonte da verdade são os fila.json, e a próxima execução escreve por cima.
 """
 
@@ -13,7 +13,7 @@ import subprocess
 import sys
 from pathlib import Path, PurePosixPath
 
-from freio import LIMITE_DE_ITENS
+from freio import LIMITE_DE_ITENS, eh_teologia
 
 RAIZ = Path(__file__).resolve().parents[2]
 PROJETOS_A_FAZER, NOTAS_A_FAZER, ULTIMOS_PRONTOS = 2, 3, 5
@@ -47,12 +47,14 @@ def montar(notas: list[dict], projetos: list[dict], publicar: list[str]) -> str:
     p_proximos = [i for i in p_fila if i.get("fase") == "analisar"][:PROJETOS_A_FAZER]
     # Mesma ordem do curador-notas: primeiro as que o usuário propôs, depois as que já eram publicadas.
     n_proximos = sorted((i for i in n_fila if i.get("proposta")), key=lambda i: i["proposta"])
-    n_proximos += [i for i in n_fila if not i.get("proposta") and i.get("fase") == "migrar-publicada"]
+    n_proximos += [i for i in n_fila if not i.get("proposta") and i.get("fase") == "migrar-publicada" and not eh_teologia(i)]
     a_fazer = [f"**{nome(i)}** · projeto" for i in p_proximos] + [f"**{nome(i)}** · nota" for i in n_proximos[:NOTAS_A_FAZER]]
     if p_fila or n_fila:
         a_fazer.append(f"Na fila: {plural(len(p_fila), 'projeto', 'projetos')} e {plural(len(n_fila), 'nota', 'notas')}")
 
-    revisar_notas = [cartao(i, site) for i in com(notas, "aguardando-voce")]
+    esperando = com(notas, "aguardando-voce")
+    revisar_notas = [cartao(i, site) for i in esperando if not eh_teologia(i)]
+    revisar_teologia = [cartao(i, site) for i in esperando if eh_teologia(i)]
     if triagem := com(notas, "em-triagem"):
         ultimo = max(triagem, key=lambda i: i.get("lote") or "")
         link = f" · [[{site}/diario/{ultimo['lote']}|relatório]]" if ultimo.get("lote") else ""
@@ -70,7 +72,8 @@ def montar(notas: list[dict], projetos: list[dict], publicar: list[str]) -> str:
         pronto.append(f"{len(feitos)} no total")
 
     colunas = [("A fazer", a_fazer), (f"Revisar projetos ({LIMITE_DE_ITENS})", [cartao(i, dev) for i in com(projetos, "aguardando-voce")]),
-               (f"Revisar notas ({LIMITE_DE_ITENS})", revisar_notas), ("Publicar", a_publicar), ("Pronto", pronto)]
+               (f"Revisar notas ({LIMITE_DE_ITENS})", revisar_notas), (f"Revisar teologia ({LIMITE_DE_ITENS})", revisar_teologia),
+               ("Publicar", a_publicar), ("Pronto", pronto)]
     return quadro("Kanban das notas e projetos", colunas)
 
 
@@ -93,7 +96,7 @@ def sem_push(site: Path) -> list[str]:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--privado", type=Path, default=RAIZ / "content" / "private")
+    ap.add_argument("--privado", type=Path, default=RAIZ / "content" / "private" / "claude")
     ap.add_argument("--site", type=Path, default=RAIZ)
     a = ap.parse_args(argv)
     try:

@@ -1,6 +1,6 @@
 """Gera o quadro Kanban dos cursos, para o plugin Kanban do Obsidian.
 
-Uso: python -X utf8 scripts/curadoria/quadro_cursos.py [--privado content/private] [--site .]
+Uso: python -X utf8 scripts/curadoria/quadro_cursos.py [--privado content/private/claude] [--site .]
 O quadro é só para ver. Fontes: a tabela "Prioridades" do plano de carreira, as notas de content/Formacao
 e as decisões sem marca nos relatórios do mentor. O quadro_kanban.py também chama este script.
 """
@@ -97,7 +97,7 @@ def gravar(privado: Path, site: Path) -> bool:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--privado", type=Path, default=RAIZ / "content" / "private")
+    ap.add_argument("--privado", type=Path, default=RAIZ / "content" / "private" / "claude")
     ap.add_argument("--site", type=Path, default=RAIZ)
     a = ap.parse_args(argv)
     return 0 if gravar(a.privado, a.site) else 1

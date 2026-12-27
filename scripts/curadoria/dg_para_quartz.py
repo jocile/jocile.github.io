@@ -110,7 +110,7 @@ def main() -> int:
             shutil.copy2(achados[0], alvo)
 
     existentes = {p.stem.lower() for p in a.conteudo.rglob("*.md") if "private" not in p.parts}
-    existentes |= {p.stem.lower() for p in (a.conteudo / "private" / "curadoria" / "rascunhos").rglob("*.md")}
+    existentes |= {p.stem.lower() for p in (a.conteudo / "private" / "claude" / "curadoria" / "rascunhos").rglob("*.md")}
     links = sorted(set(l.strip() for l in WIKI.findall(corpo)))
     links_rel = [{"link": l, "existe_no_site": Path(l).stem.lower() in existentes} for l in links]
 

@@ -1,15 +1,19 @@
 """Triagem de origem das notas, uma pasta por vez.
 
 Para pastas em que a maioria é cópia de textos que o autor estava lendo: a pasta inteira é tratada como cópia, e ele marca só o que é dele.
-teologia/ entra sozinha; as outras, só com --pasta, porque nelas a maioria é do autor (medição de 24/12/2026).
+Em teologia/, desde 26/12/2026, nem isso: tudo é cópia (assumir-copias). As outras pastas, só com --pasta, porque nelas a maioria é do autor (medição de 24/12/2026).
 Os sinais (ortografia anterior a 2009, parágrafos muito longos, restos de IA) só ordenam a lista.
 
-Uso, sempre com --fila content/private/curadoria/fila.json --novo content:
-  triagem_origem.py aplicar --diario content/private/curadoria/diario    lê a pasta conferida no relatório e grava a resposta na fila
+Uso, sempre com --fila content/private/claude/curadoria/fila.json --novo content:
+  triagem_origem.py aplicar --diario content/private/claude/curadoria/diario    lê a pasta conferida no relatório e grava a resposta na fila
   triagem_origem.py proximas                                            as cópias da pasta em andamento, para reescrever (sai com 1 se não houver)
   triagem_origem.py perguntar [--pasta "notas/X"] [--dry-run]            imprime a seção do relatório com a próxima pasta
+  triagem_origem.py assumir-copias --pasta "Doutrina de Deus" --dia DIA   só teologia/: a pasta toda é cópia, sem perguntar (decisão de 26/12/2026)
   triagem_origem.py sinais NOTA.md                                      os sinais de uma nota só, antes de revisá-la
   triagem_origem.py comparar ANTIGA.md NOVA.md                          trechos de 6 palavras ou mais iguais nas duas (sai com 1 se houver)
+
+Com --area teologia (o Esdras) ou --area notas (o curador-notas), perguntar, aplicar e proximas só veem as pastas daquele agente.
+O relatório do Esdras é AAAA-MM-DD-teologia.md; por isso, ele usa perguntar --dia AAAA-MM-DD-teologia.
 
 Campos gravados no item da fila (o status não muda, então a triagem não aciona o freio):
   origem_perguntada: data do relatório · origem_texto: copia ou minha · fonte_informada
@@ -25,6 +29,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
+from freio import eh_teologia
 from montar_fila import FRONTMATTER, frontmatter, ler
 
 PASTA_DE_COPIAS = "teologia/"
@@ -185,6 +190,17 @@ def copias(itens: list[dict], novo: Path) -> list[dict]:
     return sorted((i for i in pendentes(itens, novo) if i.get("origem_texto") == "copia"), key=lambda i: (i.get("origem_perguntada", ""), pasta(i)))
 
 
+def assumir_copias(itens: list[dict], novo: Path, dia: str, escolhida: str) -> list[str]:
+    """Marca como cópia toda a pasta de teologia; o que o autor já marcou não muda."""
+    pedida = escolhida.strip("/").lower()
+    notas = [i for i in pendentes(itens, novo) if eh_teologia(i) and not i.get("origem_texto")
+             and pasta(i).lower() in (pedida, PASTA_DE_COPIAS + pedida)]
+    for item in notas:
+        item.setdefault("origem_perguntada", dia)
+        item["origem_texto"] = "copia"
+    return [i["origem"] for i in notas]
+
+
 def proximas(itens: list[dict], novo: Path) -> dict | None:
     if not (faltam := copias(itens, novo)):
         return None
@@ -200,6 +216,7 @@ def main(argv: list[str] | None = None) -> int:
     comum = argparse.ArgumentParser(add_help=False)
     comum.add_argument("--fila", type=Path, required=True)
     comum.add_argument("--novo", type=Path, required=True, help="pasta content/ do site")
+    comum.add_argument("--area", choices=("teologia", "notas"), help="só as pastas desse agente")
     p = sub.add_parser("perguntar", parents=[comum])
     p.add_argument("--pasta", help='ex.: "Escatologia/7 igrejas" (dentro de teologia/) ou "notas/Python"; a subpasta não vai junto')
     p.add_argument("--dia", default=date.today().isoformat())
@@ -207,6 +224,9 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("aplicar", parents=[comum])
     p.add_argument("--diario", type=Path, required=True)
     sub.add_parser("proximas", parents=[comum])
+    p = sub.add_parser("assumir-copias", parents=[comum])
+    p.add_argument("--pasta", required=True)
+    p.add_argument("--dia", default=date.today().isoformat())
     p = sub.add_parser("sinais")
     p.add_argument("nota", type=Path)
     p = sub.add_parser("comparar")
@@ -223,19 +243,24 @@ def main(argv: list[str] | None = None) -> int:
         return int(bool(iguais))
 
     fila = json.loads(ler(a.fila))
-    itens = fila["itens"]
+    itens = [i for i in fila["itens"] if not a.area or eh_teologia(i) == (a.area == "teologia")]  # os mesmos dicionários da fila
     if a.comando == "proximas":
         lote = proximas(itens, a.novo)
         print(json.dumps(lote, ensure_ascii=False, indent=1))
         return 0 if lote else 1
-    if a.comando == "perguntar":
+    codigo = 0
+    if a.comando == "assumir-copias":
+        notas = assumir_copias(itens, a.novo, a.dia, a.pasta)
+        print(json.dumps({"copias": len(notas), "notas": notas}, ensure_ascii=False, indent=1))
+        codigo = int(not notas)
+    elif a.comando == "perguntar":
         print(perguntar(itens, a.novo, a.dia, a.pasta))
     else:
         print(json.dumps(aplicar(itens, a.novo, a.diario), ensure_ascii=False, indent=1))
-    if a.comando == "aplicar" or not a.dry_run:
+    if a.comando != "perguntar" or not a.dry_run:
         with a.fila.open("w", encoding="utf-8", newline="\n") as f:
             f.write(json.dumps(fila, ensure_ascii=False, indent=1))
-    return 0
+    return codigo
 
 
 if __name__ == "__main__":

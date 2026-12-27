@@ -31,7 +31,7 @@ def colunas(texto):
 class Quadro(unittest.TestCase):
     def test_colunas_com_limite(self):
         self.assertEqual(list(colunas(montar([], [], []))),
-                         ["A fazer", "Revisar projetos (5)", "Revisar notas (5)", "Publicar", "Pronto"])
+                         ["A fazer", "Revisar projetos (5)", "Revisar notas (5)", "Revisar teologia (5)", "Publicar", "Pronto"])
 
     def test_cada_status_na_sua_coluna(self):
         dia = {"lote": "2026-12-23"}
@@ -45,6 +45,13 @@ class Quadro(unittest.TestCase):
         self.assertIn("com-pr", c["Publicar"][0])
         self.assertEqual(len(c["Pronto"]), 2)
         self.assertNotIn("Fora", montar([nota("a/Fora.md", "descartada", **dia)], [], []))
+
+    def test_teologia_tem_coluna_propria_e_nao_entra_no_a_fazer(self):
+        c = colunas(montar([nota("teologia/Deus/Atributos.md", "aguardando-voce", lote="2026-12-26-teologia"),
+                            nota("notas/Python.md", "aguardando-voce", lote="2026-12-26"), nota("22-Teologia/Antiga.md")], [], []))
+        self.assertEqual((len(c["Revisar notas (5)"]), len(c["Revisar teologia (5)"])), (1, 1))
+        self.assertIn("[[curadoria/diario/2026-12-26-teologia|", c["Revisar teologia (5)"][0])
+        self.assertFalse(any("Antiga" in cartao for cartao in c["A fazer"]))
 
     def test_a_fazer_mostra_poucos_e_o_total(self):
         notas = [nota(f"a/N{i}.md") for i in range(9)] + [nota("a/Pedida.md", fase="migrar-nao-publicada", proposta="2026-12-22")]

@@ -262,6 +262,50 @@ class Fluxo(unittest.TestCase):
         self.responder(self.marcar(self.perguntar(), "Curta", "Cópia sem fonte", "Cópia com fonte"))
         self.assertEqual(self.rodar("proximas")[0], 1)
 
+    # área: teologia é do Esdras; o resto, do curador-notas
+
+    def test_cada_area_recebe_so_as_suas_copias(self):
+        self.responder(self.marcar(self.perguntar()))
+        self.responder(self.marcar(self.perguntar("--area", "notas", "--pasta", "notas", dia="2026-12-27")), dia="2026-12-27")
+        self.assertEqual(json.loads(self.rodar("proximas", "--area", "teologia")[1])["pasta"], "teologia/Deus")
+        self.assertEqual(json.loads(self.rodar("proximas", "--area", "notas")[1])["pasta"], "notas")
+
+    def test_pasta_aberta_de_uma_area_nao_trava_a_outra(self):
+        self.perguntar("--area", "teologia", dia="2026-12-26-teologia")
+        self.assertIn("Python", self.perguntar("--area", "notas", "--pasta", "notas"))
+
+    def test_curador_nao_pergunta_teologia_nem_se_pedirem(self):
+        self.assertIn("Nenhuma nota", self.perguntar("--area", "notas"))
+        self.assertIn("Nenhuma nota", self.perguntar("--area", "notas", "--pasta", "teologia/Deus"))
+
+    def test_relatorio_do_esdras_tem_nome_proprio(self):
+        dia = "2026-12-26-teologia"
+        r = self.responder(self.marcar(self.perguntar("--area", "teologia", dia=dia), "Curta"), dia=dia)
+        self.assertEqual((len(r["minhas"]), len(r["copias"])), (1, 2))
+
+    # assumir-copias: teologia não pergunta mais o que é do autor (decisão de 26/12/2026)
+
+    def test_assumir_copias_dispensa_a_pergunta(self):
+        codigo, saida = self.rodar("assumir-copias", "--pasta", "Deus", "--dia", "2026-12-26-teologia")
+        self.assertEqual((codigo, json.loads(saida)["copias"]), (0, 3))
+        self.assertEqual(self.item("teologia/Deus/Limpa.md")["origem_texto"], "copia")
+        self.assertEqual(len(json.loads(self.rodar("proximas", "--area", "teologia")[1])["notas"]), 3)
+
+    def test_assumir_copias_vale_so_para_teologia(self):
+        codigo, saida = self.rodar("assumir-copias", "--pasta", "notas")
+        self.assertEqual((codigo, json.loads(saida)["copias"]), (1, 0))
+        self.assertFalse(any("origem_texto" in i for i in self.itens()))
+
+    def test_assumir_copias_nao_muda_o_que_ja_foi_marcado(self):
+        self.responder(self.marcar(self.perguntar(), "Curta"))
+        self.assertEqual(self.rodar("assumir-copias", "--pasta", "teologia/Deus")[0], 1)
+        self.assertEqual(self.item("teologia/Deus/Limpa.md")["origem_texto"], "minha")
+
+    def test_filtrar_a_area_nao_apaga_os_outros_itens_da_fila(self):
+        antes = len(self.itens())
+        self.perguntar("--area", "teologia")
+        self.assertEqual(len(self.itens()), antes)
+
 
 if __name__ == "__main__":
     unittest.main()
