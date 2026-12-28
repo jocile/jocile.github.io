@@ -24,8 +24,8 @@ title: Engenheiro de Agentes de IA
 
 <progress value="12" max="22" aria-label="Cursos concluídos: 12 de 22"></progress>
 
-> [!tip] Próximo curso
-> **[LangChain 1.0 na prática: agentes e RAG com Python](https://hub.asimov.academy/curso/langchain-1-0-na-pratica/)**, já começado, para criar um agente que responde com base em documentos.
+> [!tip] Em andamento
+> **Criando Agentes com Agno**, o último curso que falta na trilha Aplicações AI com Python. O **[LangChain 1.0 na prática](https://hub.asimov.academy/curso/langchain-1-0-na-pratica/)** foi concluído em 27/12/2026.
 
 | Trilha | Progresso | Cursos |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ title: Engenheiro de Agentes de IA
 > - [ ] Clone do Seu Melhor Atendente (em breve)
 >
 > **Complementar**
-> - [ ] Como Precificar um Software
+> - [x] Como Precificar um Software
 
 > [!summary]- Aplicações inteligentes com IA (10h16)
 > - [x] Comece por aqui - Trilha Aplicações inteligentes com IA
@@ -102,7 +102,7 @@ title: Engenheiro de Agentes de IA
 > - [ ] FastAPI na Prática: Criando APIs Modernas em Python
 >
 > **Frameworks alternativos**
-> - [ ] LangChain 1.0 na prática - Agentes e RAG com Python (em andamento)
+> - [x] LangChain 1.0 na prática - Agentes e RAG com Python
 > - [ ] Sistemas Multi-agentes com CrewAI
 > - [ ] Modelos Alternativos com Hugging Face
 
