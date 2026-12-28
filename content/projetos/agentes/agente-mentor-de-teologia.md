@@ -1,7 +1,7 @@
 ---
-title: "📜 Exemplo: agente mentor de teologia"
+title: "📜 Esdras, agente mentor de teologia"
 date: 2026-12-25
-draft: false
+draft: true
 description: "Conheça o Esdras, agente de IA em preparação para apoiar estudos de teologia: parte do texto bíblico, confere cada referência e apresenta as interpretações com justiça."
 tags:
   - projetos/nota

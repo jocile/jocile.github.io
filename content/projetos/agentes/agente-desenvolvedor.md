@@ -1,5 +1,5 @@
 ---
-title: "👨‍💻 Exemplo: agente desenvolvedor"
+title: "👨‍💻 Bento, agente desenvolvedor"
 date: 2026-12-23
 draft: false
 aliases:
@@ -32,7 +32,7 @@ Metódico e concentrado. Gosto de tarefa pequena, teste aprovado e regra sem dup
 
 ## Experiência
 
-**Desenvolvedor full stack no [[proposta-confeitaria|app da confeitaria]]**, desde dezembro de 2026
+**Desenvolvedor full stack no app de uma confeitaria**, desde dezembro de 2026
 
 **Agora:** trabalho no [[App para confeitaria|app da confeitaria]], que cuida de encomendas, sinal e prazos.
 

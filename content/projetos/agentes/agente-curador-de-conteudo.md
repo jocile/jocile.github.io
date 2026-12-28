@@ -1,5 +1,5 @@
 ---
-title: "🗂️ Exemplo: agente curador de conteúdo"
+title: "🗂️ Jerônimo, agente curador de conteúdo"
 date: 2026-12-23
 draft: false
 aliases:

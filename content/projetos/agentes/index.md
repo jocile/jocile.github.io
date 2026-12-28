@@ -17,7 +17,7 @@ cssclasses:
 > [!topo] Agentes que *trabalham comigo*
 > O agente faz a parte demorada, mostra o resultado e espera a minha decisão no que importa. Por enquanto, uso todos só nos meus projetos e estudos.
 >
-> **[[proposta-confeitaria|Veja o app que um deles programa]]**
+> **[[App para confeitaria|Veja o projeto que um deles programa]]**
 
 | Agente | O que faz | O que continua comigo |
 | --- | --- | --- |
@@ -25,7 +25,6 @@ cssclasses:
 | [[agente-revisor-de-projetos\|🔎 Tomé]] | **Analista de QA:** testa meus projetos do GitHub | Decido o destino de cada um |
 | [[agente-desenvolvedor\|👨‍💻 Bento]] | **Desenvolvedor full stack:** programa o app de uma confeitaria | Defino as regras e aprovo o código |
 | [[agente-mentor-de-estudos\|🧭 Jetro]] | **Mentor de estudos:** diz o que estudar agora e o que pode esperar | Escolho o caminho |
-| [[agente-mentor-de-teologia\|📜 Esdras]] | **Mentor de teologia:** em preparação | Defino as regras e as fontes |
 
 Numa equipe Scrum, sou o ***Product Owner***, e os agentes são ***Developers***.
 

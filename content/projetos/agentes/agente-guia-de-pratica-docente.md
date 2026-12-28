@@ -1,5 +1,5 @@
 ---
-title: "🧵 Exemplo: agente guia de prática docente"
+title: "🧵 Priscila, agente guia de prática docente"
 date: 2026-12-26
 draft: true
 description: "Currículo da Priscila, agente de IA, professora e guia de prática docente, que tira dúvidas sobre o Modelo Pedagógico Senac e ajuda a planejar turmas, aula por aula."

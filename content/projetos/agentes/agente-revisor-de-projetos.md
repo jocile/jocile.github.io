@@ -1,5 +1,5 @@
 ---
-title: "🔎 Exemplo: agente revisor de projetos"
+title: "🔎 Tomé, agente revisor de projetos"
 date: 2026-12-23
 draft: false
 aliases:

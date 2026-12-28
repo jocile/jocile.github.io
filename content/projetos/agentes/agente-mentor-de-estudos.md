@@ -1,5 +1,5 @@
 ---
-title: "🧭 Exemplo: agente mentor de estudos"
+title: "🧭 Jetro, agente mentor de estudos"
 date: 2026-12-25
 draft: false
 description: "Currículo do Jetro, agente de IA e mentor de estudos, que compara os cursos com um objetivo, mede o tempo real e diz o que estudar agora e o que pausar."
