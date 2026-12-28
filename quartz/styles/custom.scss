@@ -1,4 +1,5 @@
 @use "./variables.scss" as *;
+@use "./venda.scss";
 // @use "themes"; // Usado com instalação manual de temas
 // put your custom CSS here!
 
@@ -402,7 +403,8 @@ article progress {
 /* =========== Páginas de entrada: topo e etapas ===========
    Desenho: docs/superpowers/specs/2026-12-24-visual-por-tipo-de-pagina-design.md
    Uso na nota: `cssclasses: [entrada]` e um callout `> [!topo] Título *em itálico*`.
-   O link em negrito dentro do topo vira o botão (um por página). */
+   O link em negrito dentro do topo vira o botão (um por página). Nas páginas de serviço, o botão
+   fica no final, em um `> [!acao]`. */
 @font-face {
   font-family: "Source Serif 4";
   font-style: italic;
@@ -458,7 +460,10 @@ article progress {
       margin: 0.9rem 0 0;
     }
   }
+}
 
+/* Botão: o link em negrito dentro do topo ou da chamada final. */
+.callout:is([data-callout="topo"], [data-callout="acao"]) {
   strong > a.external,
   strong > a.internal {
     display: inline-block;
@@ -478,6 +483,47 @@ article progress {
     svg {
       display: none;
     }
+  }
+}
+
+/* Chamada final das páginas de serviço: `> [!acao] Título *em itálico*`, a última coisa da página. */
+.callout[data-callout="acao"] {
+  --color: var(--dark);
+  margin: 2.5rem 0 1rem;
+  padding: 1.8rem 1.5rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 12px;
+  background: var(--cartao);
+  text-align: center;
+
+  .callout-icon {
+    display: none;
+  }
+
+  .callout-title {
+    justify-content: center;
+    padding: 0;
+  }
+
+  .callout-title-inner {
+    font: 700 clamp(1.5rem, 4vw, 2rem) / 1.15 var(--headerFont);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+    color: var(--dark);
+
+    em {
+      font-family: var(--serifada);
+      font-weight: 500;
+    }
+  }
+
+  .callout-content > p {
+    margin: 0.9rem 0 0;
+  }
+
+  strong > a.external,
+  strong > a.internal {
+    margin-right: 0;
   }
 }
 

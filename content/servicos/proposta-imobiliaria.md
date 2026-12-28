@@ -1,7 +1,7 @@
 ---
 title: "🏠 Exemplo de proposta: imobiliária"
 date: 2026-12-24
-draft: false
+draft: true
 description: "Proposta simulada de app para uma imobiliária de Sobral, com mapa dos imóveis para alugar e comprar, vitrine de fotos, ficha do interessado e painel de contratos."
 tags:
   - servicos
@@ -11,8 +11,6 @@ cssclasses:
 
 > [!topo] Os imóveis de Sobral *no mapa*
 > App para uma imobiliária de Sobral, no Ceará: o cliente acha no mapa o que há para alugar ou comprar, vê as fotos e agenda a visita.
->
-> **[Quero uma proposta assim](mailto:contato@jocile.com?subject=Proposta%20de%20app%3A%20imobili%C3%A1ria&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0ATrabalho%20com%20%28aluguel%2C%20venda%20ou%20os%20dois%29%3A%0D%0AIm%C3%B3veis%20anunciados%3A%0D%0ACorretores%20na%20equipe%3A%0D%0ASistemas%20e%20portais%20que%20j%C3%A1%20uso%3A%0D%0A)**
 
 > [!warning] Proposta simulada
 > O negócio, os nomes, os preços e os números são fictícios. As telas e as fotos são ilustrativas.
@@ -68,4 +66,9 @@ No exemplo, 18 pessoas procuram no Junco, e só há 2 imóveis. É onde captar p
 > Fotos de imóveis diferentes, usadas só para ilustrar, sob a [Licença da Unsplash](https://unsplash.com/license): [fachada](https://unsplash.com/photos/2tAuXG3nYtM), de Alef Morais, [sala](https://unsplash.com/photos/prIf3TI-U54), de Caroline Badran, [cozinha](https://unsplash.com/photos/ik9WP2V8Vas), de Lotus Design N Print, [quarto](https://unsplash.com/photos/_ECObwEDpg0), de Fred Kleber, [piscina](https://unsplash.com/photos/-atd5-2ciHc), de Salvo Media LLC.
 
 > [!success] Investimento
-> **Um valor por mês**, com desenvolvimento, hospedagem, backup, suporte e melhorias. O valor e o período mínimo saem no [[apps-sob-medida#Peça um orçamento|orçamento]].
+> **Projeto sob medida**, com preço fechado antes de começar e pagamento por etapas. Depois da entrega, a manutenção mensal inclui hospedagem, backup, correções e suporte, com mínimo de 3 meses. Os valores saem no [[apps-sob-medida#Peça um orçamento|orçamento]].
+
+> [!acao] Da procura *à visita marcada*
+> Conte quantos imóveis você anuncia e que sistemas já usa. A primeira conversa não tem custo nem compromisso.
+>
+> **[Quero uma proposta assim](mailto:contato@jocile.com?subject=Proposta%20de%20app%3A%20imobili%C3%A1ria&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0ATrabalho%20com%20%28aluguel%2C%20venda%20ou%20os%20dois%29%3A%0D%0AIm%C3%B3veis%20anunciados%3A%0D%0ACorretores%20na%20equipe%3A%0D%0ASistemas%20e%20portais%20que%20j%C3%A1%20uso%3A%0D%0A)**

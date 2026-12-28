@@ -35,7 +35,7 @@ cssclasses:
 | Serviço | O que resolve | Veja |
 | --- | --- | --- |
 | 📱 App personalizado | Vitrine, pedidos e painel de resultados num serviço só | [[servicos/index\|Veja as três partes]] |
-| 📝 Exemplos de proposta | Um por tipo de negócio, com as telas | [[servicos/index#Exemplos de proposta\|Veja os exemplos]] |
+| 🧁 App para confeitaria | A encomenda sai da conversa e vira ficha | [[proposta-confeitaria\|Veja o exemplo]] |
 | 💬 Tem dúvida? | Conte o que mais dá trabalho hoje | [Fale comigo](mailto:contato@jocile.com) |
 
 ## Explore

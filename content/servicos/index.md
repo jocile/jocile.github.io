@@ -1,6 +1,6 @@
 ---
 title: 💼 Serviços
-description: "App personalizado para pequenos negócios gerirem por resultados, com vitrine, registro dos pedidos e painel de indicadores, por assinatura mensal."
+description: "App personalizado para pequenos negócios gerirem por resultados, com vitrine, registro dos pedidos e painel de indicadores."
 tags:
   - servicos
 cssclasses:
@@ -10,9 +10,7 @@ cssclasses:
 ---
 
 > [!topo] Um app personalizado *para gerir por resultados*
-> Venda pela vitrine, registre no app e acompanhe as suas metas no painel. Você paga **um valor por mês**, com hospedagem, backup, suporte e melhorias incluídos.
->
-> **[Solicite um orçamento](mailto:contato@jocile.com?subject=Or%C3%A7amento%20de%20app%20sob%20medida&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AMeu%20neg%C3%B3cio%20%C3%A9%3A%0D%0AO%20que%20mais%20d%C3%A1%20trabalho%20hoje%3A%0D%0AComo%20controlo%20isso%20agora%20%28caderno%2C%20planilha%2C%20WhatsApp%29%3A%0D%0AQuantas%20pessoas%20v%C3%A3o%20usar%3A%0D%0APara%20quando%20preciso%3A%0D%0A)**
+> Venda pela vitrine, registre no app e acompanhe as suas metas no painel. Você paga a **implantação** uma vez e uma **mensalidade** com hospedagem, backup, correções e suporte.
 
 ## Um serviço, três partes
 
@@ -24,16 +22,9 @@ cssclasses:
 
 Você pode começar por uma parte e acrescentar as outras. O painel usa o que é registrado no app.
 
-## Exemplos de proposta
+## Veja um exemplo
 
-| Negócio | O que a proposta resolve | Veja |
-| --- | --- | --- |
-| 🧁 Confeitaria | Encomendas, sinal e prazos | [[proposta-confeitaria\|Proposta e telas]] |
-| 🧵 Ateliê de costura | Medidas, provas e entregas no prazo | [[proposta-atelie\|Proposta e telas]] |
-| 🏠 Imobiliária | Mapa de Sobral, fotos e visitas | [[proposta-imobiliaria\|Proposta e telas]] |
-| 💈 Barbearia | Serviços e horários livres | [[proposta-barbearia\|Proposta e telas]] |
-
-Cada proposta trata de um negócio só. As telas e os números são fictícios.
+🧁 **[[proposta-confeitaria|App para confeitaria]]:** uma conversa de WhatsApp vira ficha, com sinal, prazo e entrega. Os nomes e os números são fictícios.
 
 ## O que o painel responde
 
@@ -45,8 +36,13 @@ Cada proposta trata de um negócio só. As telas e os números são fictícios.
 
 O painel mostra o resultado, e a decisão continua sua.
 
-O seu ramo não está nos exemplos? As regras do app são as do **seu** negócio.
+Seu negócio é outro? As regras do app são as do **seu** negócio.
 
-**Quer ver os detalhes?** [[apps-sob-medida|Como trabalho, planos e segurança]].
+**Quer ver os detalhes?** [[apps-sob-medida|Como trabalho, valores e segurança]].
 
-Prefere escrever direto? [contato@jocile.com](mailto:contato@jocile.com)
+> [!acao] Vamos montar *o seu app?*
+> Conte como você trabalha hoje. A primeira conversa não tem custo nem compromisso.
+>
+> **[Solicite um orçamento](mailto:contato@jocile.com?subject=Or%C3%A7amento%20de%20app%20sob%20medida&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AMeu%20neg%C3%B3cio%20%C3%A9%3A%0D%0AO%20que%20mais%20d%C3%A1%20trabalho%20hoje%3A%0D%0AComo%20controlo%20isso%20agora%20%28caderno%2C%20planilha%2C%20WhatsApp%29%3A%0D%0AQuantas%20pessoas%20v%C3%A3o%20usar%3A%0D%0APara%20quando%20preciso%3A%0D%0A)**
+>
+> Prefere escrever direto? [contato@jocile.com](mailto:contato@jocile.com)

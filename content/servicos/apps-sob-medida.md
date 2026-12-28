@@ -1,8 +1,8 @@
 ---
-title: 📱 Apps profissionais sob medida para pequenos negócios
+title: 📱 App para confeitarias e projetos sob medida
 date: 2026-12-20
 draft: false
-description: "Desenvolvo aplicativos profissionais para o celular, com testes automatizados, segurança e backup, para pequenos negócios que ainda controlam encomendas, clientes e pagamentos pelo WhatsApp e pelo caderno."
+description: "App de encomendas para confeitarias que recebem pedidos pelo WhatsApp, com sinal, prazos e entregas num lugar só. Também desenvolvo projetos sob medida para outros negócios."
 tags:
   - servicos
   - projetos
@@ -10,10 +10,8 @@ cssclasses:
   - entrada
 ---
 
-> [!topo] Tire o seu negócio *do caderno e do WhatsApp*
-> Eu crio **aplicativos para o celular**, feitos em torno de como **você** já trabalha: pedidos, clientes, pagamentos e prazos num lugar só.
->
-> **[Solicite um orçamento](mailto:contato@jocile.com?subject=Or%C3%A7amento%20de%20app%20sob%20medida&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AMeu%20neg%C3%B3cio%20%C3%A9%3A%0D%0AO%20que%20mais%20d%C3%A1%20trabalho%20hoje%3A%0D%0AComo%20controlo%20isso%20agora%20%28caderno%2C%20planilha%2C%20WhatsApp%29%3A%0D%0AQuantas%20pessoas%20v%C3%A3o%20usar%3A%0D%0APara%20quando%20preciso%3A%0D%0A)**
+> [!topo] Cada encomenda anotada, *cada sinal à vista*
+> Para confeitarias que recebem pedidos pelo WhatsApp e têm mais de uma pessoa na produção: encomendas, sinal e entregas num lugar só.
 
 ## O que muda no dia a dia
 
@@ -38,7 +36,7 @@ As regras ficam em configuração, e os dados do seu negócio ficam isolados dos
 >
 > O painel mostra o que está acontecendo. Ele não garante lucro: quem decide o que mudar é você.
 
-Quer ver as telas? Há [[servicos/index#Exemplos de proposta|uma proposta de exemplo por tipo de negócio]].
+Quer ver as telas? Veja [[proposta-confeitaria|o app da confeitaria]]. Seu negócio é outro? Veja [[#Como funciona o valor|como funciona um projeto sob medida]].
 
 ## Como trabalho
 
@@ -54,28 +52,15 @@ Quer ver as telas? Há [[servicos/index#Exemplos de proposta|uma proposta de exe
 > - **O app avisa, mas não manda.** Quem conhece o negócio é você: o app mostra o risco e a decisão continua sua.
 > - **Funciona no navegador do celular** e pode ser instalado na tela inicial, sem baixar nada da loja de aplicativos.
 
-## Peça um orçamento
+## Como funciona o valor
 
-📧 **[Solicite um orçamento](mailto:contato@jocile.com?subject=Or%C3%A7amento%20de%20app%20sob%20medida&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AMeu%20neg%C3%B3cio%20%C3%A9%3A%0D%0AO%20que%20mais%20d%C3%A1%20trabalho%20hoje%3A%0D%0AComo%20controlo%20isso%20agora%20%28caderno%2C%20planilha%2C%20WhatsApp%29%3A%0D%0AQuantas%20pessoas%20v%C3%A3o%20usar%3A%0D%0APara%20quando%20preciso%3A%0D%0A)**
+> [!success] Implantação + mensalidade
+> A **implantação**, paga uma vez, inclui configurar as suas regras, cadastrar os produtos e treinar a equipe. A **mensalidade** inclui hospedagem, backup, correções e suporte. O período mínimo é de 3 meses.
 
-A primeira conversa não tem custo nem compromisso.
+> [!info] Precisa de um app diferente?
+> Ele é orçado como **projeto**, com preço fechado antes de começar. Depois da entrega, a manutenção é mensal, também com mínimo de 3 meses.
 
-> [!success] Um valor por mês, com tudo incluído
-> **Desenvolvimento, hospedagem, backup, suporte e melhorias** entram no plano mensal. O plano tem período mínimo, combinado no orçamento.
-
-> [!example]- Três planos como ponto de partida
-> | | Essencial | Profissional | Completo |
-> | --- | --- | --- | --- |
-> | **Para quem** | Quem trabalha sozinho | Equipe de até 3 pessoas | Equipe maior |
-> | Desenvolvimento e melhorias | ✅ | ✅ | ✅ |
-> | Hospedagem e backup | ✅ | ✅ | ✅ |
-> | Acesso separado por pessoa | — | ✅ | ✅ |
-> | Sua marca (logo, cores e endereço) | — | — | ✅ |
-> | Suporte | E-mail | E-mail e WhatsApp | Prioritário |
->
-> No orçamento, eu sugiro o plano que combina com o seu caso e digo o valor.
-
-> [!info]- O que muda o valor do plano
+> [!info]- O que muda o valor
 > - **Telas e regras:** quantas coisas o app precisa controlar?
 > - **Pessoas:** só você usa, ou cada funcionário tem o próprio acesso?
 > - **Dados que já existem:** há planilha ou cadastro para trazer?
@@ -85,7 +70,7 @@ A primeira conversa não tem custo nem compromisso.
 > [!tip]- O que você recebe no orçamento
 > 1. **As regras do app por escrito**, em linguagem simples, para você aprovar.
 > 2. **As fases**, começando pela que resolve o maior problema.
-> 3. **O valor do plano mensal**, com tudo incluído, e o prazo de cada fase.
+> 3. **Os valores:** implantação e mensalidade, ou o preço do projeto, com o prazo de cada fase.
 
 ## Por que confiar
 
@@ -122,6 +107,11 @@ Cada regra do seu negócio vira um teste automático, e o projeto prevê backup 
 > - **PWA** (aplicativo web progressivo): instala no celular direto do navegador.
 > - **Docker** e **HTTPS automático** na hospedagem, com atualizações de segurança acompanhadas semanalmente.
 
-## Vamos conversar?
+## Peça um orçamento
 
-Só uma dúvida? **[contato@jocile.com](mailto:contato@jocile.com)**.
+> [!acao] Sua próxima encomenda *já no app*
+> Conte como você trabalha hoje. A primeira conversa não tem custo nem compromisso.
+>
+> **[Solicite um orçamento](mailto:contato@jocile.com?subject=Proposta%20de%20app%3A%20confeitaria&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AMinha%20confeitaria%20faz%3A%0D%0AEncomendas%20por%20semana%3A%0D%0AComo%20controlo%20as%20encomendas%20hoje%3A%0D%0AO%20que%20mais%20d%C3%A1%20trabalho%3A%0D%0A)**
+>
+> Outro negócio ou só uma dúvida? [contato@jocile.com](mailto:contato@jocile.com)

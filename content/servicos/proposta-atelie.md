@@ -1,7 +1,7 @@
 ---
 title: "🧵 Exemplo de proposta: ateliê de costura"
 date: 2026-12-24
-draft: false
+draft: true
 description: "Proposta simulada de app para um ateliê de roupa sob medida, ajustes e consertos, com telas de vitrine, medidas e provas, e painel de metas."
 tags:
   - servicos
@@ -11,8 +11,6 @@ cssclasses:
 
 > [!topo] Cada peça no prazo, *da medida à entrega*
 > App para um ateliê de roupa sob medida, ajustes e consertos: medidas, provas e pagamentos num lugar só.
->
-> **[Quero uma proposta assim](mailto:contato@jocile.com?subject=Proposta%20de%20app%3A%20ateli%C3%AA%20de%20costura&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AMeu%20ateli%C3%AA%20faz%3A%0D%0AEncomendas%20por%20m%C3%AAs%3A%0D%0AComo%20anoto%20as%20medidas%20hoje%3A%0D%0AO%20que%20mais%20atrasa%20uma%20entrega%3A%0D%0A)**
 
 > [!warning] Proposta simulada
 > Os nomes, os preços e os números são fictícios. As telas são ilustrativas.
@@ -61,4 +59,9 @@ No exemplo, 15% das peças voltaram para ajuste. É o primeiro ponto a investiga
 > Quando há várias peças em andamento ao mesmo tempo, cada uma com medidas, provas e prazos próprios. Com poucas encomendas por mês, uma agenda e uma planilha bem feita dão conta.
 
 > [!success] Investimento
-> **Um valor por mês**, com desenvolvimento, hospedagem, backup, suporte e melhorias. O valor e o período mínimo saem no [[apps-sob-medida#Peça um orçamento|orçamento]].
+> **Projeto sob medida**, com preço fechado antes de começar e pagamento por etapas. Depois da entrega, a manutenção mensal inclui hospedagem, backup, correções e suporte, com mínimo de 3 meses. Os valores saem no [[apps-sob-medida#Peça um orçamento|orçamento]].
+
+> [!acao] Suas medidas *fora do caderno*
+> Conte como você anota as medidas e as provas hoje. A primeira conversa não tem custo nem compromisso.
+>
+> **[Quero uma proposta assim](mailto:contato@jocile.com?subject=Proposta%20de%20app%3A%20ateli%C3%AA%20de%20costura&body=Ol%C3%A1%2C%20Jocile%21%0D%0A%0D%0AMeu%20ateli%C3%AA%20faz%3A%0D%0AEncomendas%20por%20m%C3%AAs%3A%0D%0AComo%20anoto%20as%20medidas%20hoje%3A%0D%0AO%20que%20mais%20atrasa%20uma%20entrega%3A%0D%0A)**
