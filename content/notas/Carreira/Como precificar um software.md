@@ -1,7 +1,7 @@
 ---
 title: "Como precificar um software"
 date: 2026-12-28
-draft: true
+draft: false
 tags:
   - carreira/freelancer
   - carreira/precos
