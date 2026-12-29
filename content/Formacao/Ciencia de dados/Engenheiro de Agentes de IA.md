@@ -3,7 +3,7 @@ quartz-properties: true
 description: Dominando os frameworks mais avançados para criar agentes de IA com Python.
 status: 🏗️ em progresso
 horas-aula: 43:58
-aulas-feitas: 12
+aulas-feitas: 16
 aulas-total: 22
 habilidades:
   - Inteligência Artificial
@@ -20,18 +20,18 @@ tags:
 title: Engenheiro de Agentes de IA
 ---
 
-## 12 de 22 cursos concluídos
+## 16 de 22 cursos concluídos
 
-<progress value="12" max="22" aria-label="Cursos concluídos: 12 de 22"></progress>
+<progress value="16" max="22" aria-label="Cursos concluídos: 16 de 22"></progress>
 
 > [!tip] Em andamento
-> **Criando Agentes com Agno**, o último curso que falta na trilha Aplicações AI com Python. O **[LangChain 1.0 na prática](https://hub.asimov.academy/curso/langchain-1-0-na-pratica/)** foi concluído em 27/12/2026.
+> **Criando Agentes com Agno**, o último curso que falta na trilha Aplicações AI com Python. O **[LangChain 1.0 na prática](https://hub.asimov.academy/curso/langchain-1-0-na-pratica/)** foi concluído em 27/12/2026, e a trilha **[Agentes de Atendimento Humanizados](https://hub.asimov.academy/trilha/agentes-de-atendimento-humanizados/)**, em 28/12/2026.
 
 | Trilha | Progresso | Cursos |
 | --- | --- | --- |
 | Criando seu Time de Agentes no Claude | <progress value="3" max="3" class="ok" aria-label="Criando seu Time de Agentes no Claude: 3 de 3"></progress> | 3 de 3 ✅ |
 | Agentes pessoais com Hermes Agent | <progress value="1" max="3" aria-label="Agentes pessoais com Hermes Agent: 1 de 3"></progress> | 1 de 3 |
-| Agentes de atendimento humanizados | <progress value="0" max="4" aria-label="Agentes de atendimento humanizados: 0 de 4"></progress> | 0 de 4 |
+| Agentes de atendimento humanizados | <progress value="4" max="4" class="ok" aria-label="Agentes de atendimento humanizados: 4 de 4"></progress> | 4 de 4 ✅ |
 | Aplicações inteligentes com IA | <progress value="3" max="6" aria-label="Aplicações inteligentes com IA: 3 de 6"></progress> | 3 de 6 |
 | Aplicações AI com Python | <progress value="7" max="8" aria-label="Aplicações AI com Python: 7 de 8"></progress> | 7 de 8 |
 
@@ -54,10 +54,10 @@ title: Engenheiro de Agentes de IA
 > - [ ] Hermes Agent
 
 > [!summary]- Agentes de atendimento humanizados (2h58)
-> - [ ] Comece por Aqui - Agentes de Atendimento Humanizado
-> - [ ] Seu Agente no WhatsApp Hoje
-> - [ ] Seu Agente de Atendimento 24h
-> - [ ] Seu Agente Conhece Tudo Sobre Seu Negócio
+> - [x] Comece por Aqui - Agentes de Atendimento Humanizado
+> - [x] Seu Agente no WhatsApp Hoje
+> - [x] Seu Agente de Atendimento 24h
+> - [x] Seu Agente Conhece Tudo Sobre Seu Negócio
 >
 > **Projetos**
 > - [ ] Claude Code 24h na VPS
@@ -65,6 +65,7 @@ title: Engenheiro de Agentes de IA
 > - [ ] Clone do Seu Melhor Atendente (em breve)
 >
 > **Complementar**
+> - [x] Masterclass Claude Code
 > - [x] Como Precificar um Software
 
 > [!summary]- Aplicações inteligentes com IA (10h16)

@@ -101,6 +101,7 @@ Gosto de resolver problemas e ensinar o caminho. [[professor_Jocile|Mais sobre m
 > **Cursos do Senac Sobral** ([código](https://github.com/jocile/cursos-senacce))
 >
 > - Desenvolvi scripts que consultam o site do Senac Ceará e exportam cursos, bolsas e vagas para Markdown e CSV.
+> - A primeira versão usa Selenium; a página atual de cursos e bolsas é gerada por uma [versão nova](https://github.com/jocile/jocile.github.io/tree/v5/scripts/cursos_senac), em Beautiful Soup e com testes automatizados.
 >
 > **Maná das Ruas** ([código](https://github.com/jocile/mana-das-ruas))
 >
@@ -156,7 +157,7 @@ Sou o ***Product Owner***, e os ***Developers*** são agentes de IA que criei: [
 > - [[BootCamp Spring|Bootcamp Spring edição 3.0]], DevSuperior (01/2024)
 > - AWS Academy Cloud Foundations, Amazon Web Services (04/2022)
 >
-> **Em andamento:** [[Engenheiro de Agentes de IA]]. **Pausado:** [[Analista de Dados]] (incluindo Power BI).
+> **Em andamento:** [[Engenheiro de Agentes de IA]].
 >
 > Lista completa em [[Formacao/index|Minhas formações]].
 
