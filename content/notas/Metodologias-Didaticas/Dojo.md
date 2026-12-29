@@ -1,96 +1,133 @@
 ---
-title: Coding Dojo
-description: Metodologia colaborativa de ensino de programação focada na prática e reflexão coletiva.
+title: "Coding Dojo: programar em grupo, uma dupla por vez"
+description: "Como conduzir um Coding Dojo em sala de aula, com roteiro de tempo, papéis, um desafio pronto e os cuidados de mediação."
 date: 2026-10-12
 draft: false
+updated: 2026-12-28
 tags:
   - didatica
   - metodologias-ativas
   - programacao
 source: https://cubus.oitcinterfor.org/dojo/#title-single
 created: 2026-03-14
+Parent: "[[Metodologias ativas]]"
+Friend: "[[Acao-reflexao-segunda-acao]]"
+Challenger: "[[Aula expositiva]]"
+Child: "[[Python e TDD]]"
 ---
 
-O **Dojo** é uma prática educacional colaborativa e *hands-on* fundamentada nos princípios das [[Metodologias ativas|Metodologias Ativas]]. Inspirado nas artes marciais, onde o "Dojo" é o local de treinamento, esta técnica propõe um ambiente seguro para a experimentação de código, onde o foco não é apenas "resolver o problema", mas sim o **processo de aprendizagem coletiva** e a melhoria contínua.
+> [!abstract] Resumo
+> No **Coding Dojo**, a turma resolve um problema de programação em conjunto: uma dupla no teclado, todos acompanhando e uma troca a cada poucos minutos. Aqui está um roteiro de 90 minutos, com desafio pronto para a primeira sessão.
 
----
+O nome vem das artes marciais: o *dojo* é o local de treino. O objetivo não é só terminar o desafio, mas aprender com o **processo**, em um ambiente onde errar é seguro.
 
-## 🧩 Padrões da Metodologia
+## Um desafio pronto
 
-Para que o Dojo funcione como uma ferramenta de aprendizagem ativa, ele deve seguir quatro padrões fundamentais:
+Projete o enunciado e os testes. A turma escreve só a função:
 
-### 1. Padrão Sistêmico: Ciclo Ação-Reflexão-Ação
-O conhecimento não é transmitido passivamente. Ele emerge da prática (codificação), é consolidado pela reflexão (retrospectiva) e aplicado novamente em um novo desafio. O erro é tratado como um dado valioso para a aprendizagem, não como falha.
+> [!todo] O caixa do mini-banco
+> Escrevam `pode_sacar(saldo, valor)`. Ela devolve `True` quando o saque é permitido e `False` quando não é. Os quatro testes precisam passar.
 
-### 2. Padrão Operacional: Randori e Time-boxing
-A dinâmica é regida pelo ritmo. O uso de **time-boxing** (intervalos curtos de 5 a 7 minutos) mantém a energia alta e garante a rotatividade. No formato **Randori**, o desafio é construído coletivamente através da troca constante de papéis.
+```python
+def pode_sacar(saldo, valor):
+    return None  # a turma escreve aqui
 
-### 3. Padrão Social: Ambiente Seguro e Colaborativo
-A regra de ouro é o respeito. A plateia não deve interromper o piloto com críticas, mas sim anotar observações para o momento da retrospectiva. Isso cria segurança psicológica para que alunos de diferentes níveis participem sem medo de julgamento.
 
-### 4. Padrão Pedagógico: Mediação Ativa (O Novo Papel do Docente)
-O professor atua como **facilitador/tutor**. Ele não entrega a solução, mas sim:
-- Propõe desafios instigadores.
-- Faz perguntas que levam à descoberta ("O que acontece se mudarmos este laço?").
-- Conecta a prática aos conceitos teóricos e indicadores de competência (CHAV).
+assert pode_sacar(500, 100) is True
+assert pode_sacar(500, 500) is True
+assert pode_sacar(500, 600) is False
+assert pode_sacar(500, -50) is False
+print("Todos os testes passaram!")
+```
 
----
+Do jeito que está, o primeiro `assert` falha com `AssertionError`. A cada rodada, a dupla faz **mais um teste** passar.
 
-## 👥 Papéis e Dinâmica
+> [!success]- Uma solução possível
+> ```python
+> def pode_sacar(saldo, valor):
+>     return 0 < valor <= saldo
+> ```
+> Mostre só depois da retrospectiva. Uma solução com três `if` também está certa e rende uma boa conversa sobre refatoração.
+
+## Roteiro de 90 minutos
+
+```mermaid
+timeline TD
+    title Uma sessão de Coding Dojo
+    section Preparar
+        10 min : Apresentar o desafio e as regras
+    section Programar
+        25 min : Rodadas de 5 a 7 minutos, com troca de dupla
+        10 min : Pausa para comentar o caminho
+        25 min : Novas rodadas
+    section Refletir
+        20 min : Retrospectiva com a turma toda
+```
+
+## Quem faz o quê
 
 | Papel | Responsabilidade |
-| :--- | :--- |
-| **Piloto** | Responsável por digitar o código e "pensar em voz alta", explicando sua lógica para os demais. |
-| **Co-piloto** | Apoia o piloto, sugere melhorias, ajuda na sintaxe e mantém o foco no objetivo imediato. |
-| **Plateia** | Observa em silêncio, anota dúvidas e *insights*. Participa ativamente apenas no momento da retrospectiva. |
+| --- | --- |
+| **Piloto** | digita e pensa em voz alta, explicando a lógica |
+| **Copiloto** | apoia o piloto, sugere melhorias e mantém o foco |
+| **Plateia** | acompanha, anota dúvidas e ideias, e entra na próxima troca |
+| **Professor** | media com perguntas; não entrega a solução |
 
----
+Quando o alarme toca, o piloto volta para a plateia, o copiloto vira piloto e alguém da plateia vira copiloto.
 
-## 🚀 Procedimento Passo a Passo
+> [!info] Dois formatos
+> - **Randori:** o descrito aqui, com a dupla trocando a cada rodada.
+> - **Kata preparado:** uma pessoa mostra, do zero, uma solução que já treinou, e a turma pergunta. Serve bem para a primeira sessão de uma turma tímida.
 
-1.  **Desafio Provocador:** O mediador apresenta um problema real (ex: "Criar um layout responsivo" ou "Validar um CPF"). Define-se o que deve ser alcançado, não como fazer.
-2.  **Configuração:** Prepara-se um computador (ou ambiente online compartilhado) projetado para todos.
-3.  **Ciclo de Codificação (Sprint):** Inicia-se o cronômetro. Piloto e Co-piloto trabalham por 5-7 minutos.
-4.  **Rotação:** Ao soar o alarme:
-    - O Piloto volta para a plateia.
-    - O Co-piloto assume o posto de Piloto.
-    - Alguém da plateia assume como Co-piloto.
-5.  **Retrospectiva (O Momento da Verdade):** Após o tempo total ou conclusão do desafio, o grupo discute:
-    - O que aprendemos?
-    - Quais foram as maiores dificuldades?
-    - Como a solução poderia ser refatorada?
+## Como mediar
 
----
+- **Se o grupo travar, pergunte:** "O que acontece se mudarmos este laço?"
+- **Use o erro:** uma mensagem de erro na tela é a chance de explicar o conceito por trás dela.
+- **Garanta a vez de todos:** quem sabe menos também pilota, com um copiloto que ajude sem tomar o teclado.
 
-## 🛠️ Requisitos e Implementação
+> [!question]- Perguntas para a retrospectiva
+> - O que aprendemos?
+> - Qual foi a maior dificuldade?
+> - Como a solução poderia ser refatorada?
+> - O que mudamos no próximo dojo?
 
-### Ambiente e Ferramentas
+> [!tip]- O que preparar
+> - **Presencial:** um computador, projetor e cadeiras em semicírculo.
+> - **Online:** videoconferência e um editor compartilhado, como o Live Share do VS Code ou o Replit.
+> - **Tempo:** de 60 a 120 minutos.
 
-- **Presencial:** Projetor, um computador centralizado e cadeiras em semicírculo.
-- **Online:** Ferramentas de videoconferência com salas simultâneas (Zoom, Teams, Meet) e IDEs colaborativas em tempo real (**Replit**, **CodePen**, **Live Share** do VS Code).
-- **Tempo:** Sessões ideais duram entre 60 a 120 minutos.
+> [!tip]- O que observar (CHAV)
+> - **Conhecimento:** sintaxe, lógica de programação e padrões de projeto.
+> - **Habilidade:** escrever código limpo, depurar e usar versionamento.
+> - **Atitude:** colaborar, escutar e persistir diante do erro.
+> - **Valores:** ética, compartilhar o que sabe e respeitar ideias diferentes.
 
-### Dicas para Sucesso (Mediação)
+## Armadilhas
 
-- **Não dê a resposta:** Se o grupo travar, faça perguntas socráticas.
-- **Valorize o erro:** Quando um erro de sintaxe aparecer, use-o para explicar o conceito por trás.
-- **Acessibilidade:** Garanta que todos, independentemente do nível técnico, tenham a chance de pilotar.
+> [!warning] Cuidado
+> - **Plateia passiva.** Com mais de 10 pessoas, poucos chegam ao teclado. Divida em grupos ou dê uma tarefa a quem assiste, como anotar um erro e uma dúvida.
+> - **Silêncio ou palpite?** Aqui, a plateia guarda as críticas para a retrospectiva, para proteger quem está no teclado. O [site do Coding Dojo](https://codingdojo.org/practices/RandoriKata/) aceita sugestões durante a rodada, de preferência quando os testes estão passando. Combine a regra antes.
+> - **Desafio grande demais.** Se nada fica pronto, a turma sai frustrada. Escolha algo que caiba em 50 minutos.
+> - **Nota individual.** O resultado é do grupo. Para avaliar cada aluno, use outra atividade.
 
----
+## Pratique
 
-## 🎯 Impacto e Competências (CHAV)
+- [ ] Resolva o desafio sozinho e marque o tempo.
+- [ ] Escreva dois testes a mais, como o saque de valor zero.
+- [ ] Marque uma sessão de 60 minutos e anote uma coisa para mudar na próxima.
 
-A aplicação do Dojo nas turmas do **Senac 2025/2026** permite atingir indicadores claros de competência:
-- **Conhecimento (C):** Sintaxe de linguagens, lógica de programação, padrões de design.
-- **Habilidade (H):** Escrita de código limpo, depuração (debug), uso de ferramentas de versionamento.
-- **Atitude (A):** Colaboração, escuta ativa, resiliência diante de erros.
-- **Valores (V):** Ética profissional, compartilhamento de conhecimento, respeito à diversidade de ideias.
+## Conexões
 
----
+A ideia no centro da [[Bussola de ideias|bússola]]: **aprende-se mais programando em grupo, com o erro à vista, do que recebendo a solução pronta.**
+
+- ⬆️ **De onde vem:** [[Metodologias ativas]], que põem o aluno para agir e o professor para mediar
+- ⬅️ **Apoia:** [[Acao-reflexao-segunda-acao|Ação-reflexão-ação]], o ciclo que as rodadas e a retrospectiva repetem
+- ➡️ **Contesta:** [[Aula expositiva]], que cobre muito mais conteúdo no mesmo tempo
+- ⬇️ **Leva a:** [[Python e TDD]], porque escrever o teste antes do código é a base das rodadas
 
 ## Referências
 
-- **Coding Dojo** [https://codingdojo.org](https://codingdojo.org/)
-- **Sato, D., Corbucci, H., & Bravo, M.** *Coding Dojo: an environment for learning and sharing agile practices.*
-- **Bossavit, L., & Gaillot, E.** *The Coder’s Dojo – a different way to teach and learn programming.*
-- **Plataforma Cubus.** [Dojo \| Metodologias de Aprendizagem](https://cubus.oitcinterfor.org/dojo/)
+- [O que é um Coding Dojo (em inglês)](https://codingdojo.org/WhatIsCodingDojo)
+- [Dojo na Plataforma Cubus](https://web.archive.org/web/20260616152824/https://cubus.oitcinterfor.org/dojo/), do Senac e da OIT/Cinterfor (cópia arquivada: o site não abriu em 28/12/2026)
+- Sato, D.; Corbucci, H.; Bravo, M. *Coding Dojo: an environment for learning and sharing agile practices.*
+- Bossavit, L.; Gaillot, E. *The Coder's Dojo: a different way to teach and learn programming.*
