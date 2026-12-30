@@ -1,84 +1,106 @@
 ---
 title: Skills
 date: 2026-08-09
+updated: 2026-12-30
 aliases:
   - Skill
   - notas/inteligencia-artificial/skills
-description: "são como playbooks que a IA lê para executar tarefas específicas, tornando-se especialista no seu negócio"
+description: "O que é uma skill, como ela economiza contexto, como criar a primeira e por que ela completa o agente em vez de substituí-lo."
 tags:
   - Inteligencia-artificial/Skill
+Parent: "[[Engenharia de contexto]]"
+Friend: "[[Workflows]]"
+Challenger: "[[Rules]]"
+Child: "[[Repositorios de Skills]]"
 ---
 
-# Skills
+> [!abstract] Resumo
+> Uma **skill** é uma pasta com instruções que o agente de IA lê quando a tarefa pede. Escrevemos o procedimento uma vez, e ele passa a trabalhar do nosso jeito sempre que precisar.
 
-- As skills são como "playbooks" (manuais) que a IA lê para executar tarefas específicas, tornando-se especialista no seu negócio. 
-- Prometem superar os "agentes" tradicionais, pois se adaptam melhor ao seu estilo de trabalho. 
-- São definidas como pacotes de conhecimento especializado que estendem as capacidades dos agentes de IA de forma modular e sob demanda. 
-- Elas atuam como o "cérebro" que direciona as ferramentas, transformando um modelo generalista (como o Gemini 3) em um especialista capaz de seguir padrões rigorosos e executar tarefas complexas
+## Uma skill funcionando
 
-## Skills x agentes
+Um professor corrige projetos em Python e repete as mesmas orientações a cada conversa. No Claude Code, ele cria o arquivo `.claude/skills/corrigir-projeto/SKILL.md`:
 
-- **Agentes vs. Skills** (0:39):
-    - **Agentes:** Operam de forma autônoma e usam um "system prompt" com todas as instruções.
-    - **Skills:** São "playbooks" que a IA lê sob demanda, com um "system prompt" mais enxuto que apenas indica a disponibilidade das skills.
+```markdown
+---
+name: corrigir-projeto
+description: Corrige projetos de alunos em Python. Use quando o professor pedir para corrigir, avaliar ou dar retorno sobre um projeto.
+---
 
-|                   | Agentes                                          | Skills                                                                          |
-| ----------------- | ------------------------------------------------ | ------------------------------------------------------------------------------- |
-| O que é           | IAs que agem de forma autónoma                   | Playbooks que ensinam a IA a agir do seu jeito                                  |
-| Modelo            | ✅                                                | ✅                                                                               |
-| [[System Prompt]] | Todas instruções ficam no System Prompt          | System Prompt leve + skills ([[Prompts]]) carregados [[Workflows\|sob demanda]] |
-| Tools             | Definidas na arquitetura do agente               | Podem estar na skill como scripts                                               |
-| Memória           | Requer arquitetura externa (ex: RAG/ banco etc)  | Skill é a memória procedural (escrita uma vez, lida sempre)                     |
-| Manutenção        | É mais fixo e difícil de evoluir (requer deploy) | Aprende conforme você usa                                                       |
+1. Leia os critérios em `criterios.md`, nesta pasta.
+2. Rode o programa e anote os erros.
+3. Escreva dois pontos fortes e até três melhorias, com o trecho do código.
+4. Não dê a nota. Pergunte ao professor.
+```
 
-As "skills" superam os "agentes" por várias razões, conforme explicado no vídeo:
+**Preveja antes de testar:** o professor escreve "avalie este projeto", sem citar a skill. Ela entra em ação?
 
-- **Conhecimento Personalizado**: As skills resolvem o problema dos agentes que, por mais inteligentes que sejam, não conhecem a sua forma de trabalhar. Elas atuam como manuais que a IA lê antes de operar, tornando-se especialista no seu negócio e melhorando com o uso.
-- **[[System Prompt]] Mais Enxuto e Eficiente**: Enquanto os agentes tradicionais precisam ter todas as instruções no "[[System Prompt]]", as skills permitem que o "[[System Prompt]]" seja mais limpo, apenas indicando a disponibilidade dos "playbooks" externos (as skills). O conteúdo detalhado da skill é carregado apenas quando necessário ([[Workflows]]).
-- **Memória que Melhora com o Tempo (Retroalimentação)**: As skills têm a capacidade de melhorar com o tempo através da retroalimentação. Conforme você interage com o agente que usa uma skill, você pode pedir para ele registrar o que aprendeu, fazendo com que a skill evolua e se torne mais inteligente. Isso não é uma característica padrão dos agentes sem um banco externo.
-- **Manutenção Simplificada** (3:12-3:36): A manutenção e evolução das skills são mais fáceis. Você pode instruir o agente a registrar novas informações na skill durante a conversa, sem a necessidade de fazer "deploy" (publicar uma nova versão) como é exigido na manutenção de agentes tradicionais.
-- **Progressive Disclosure (Preservação da Janela de Contexto)**: As skills utilizam a janela de contexto de forma mais eficiente. Elas são carregadas apenas quando são necessárias, preservando a janela de contexto e tornando a IA mais efetiva. O "[[System Prompt]]" do agente apenas lista os nomes e descrições curtas das skills disponíveis, carregando o conteúdo completo de uma skill apenas se ela for solicitada ou ativada. Isso evita lotar a janela de contexto com informações que não são relevantes para a tarefa atual, o que acontece quando todas as instruções estão diretamente no "[[System Prompt]]" do agente.
+> [!success]- Resposta
+> Deve entrar, porque o pedido combina com a **description**. É por ela que o agente decide. Também dá para chamar direto, com `/corrigir-projeto`.
 
-## Ferramentas
+## Por que ela economiza contexto
 
-- **Ferramentas e Memória**:
-    - Skills podem usar "tools" (ferramentas) como scripts, semelhante aos agentes.
-    - Skills possuem uma memória que melhora com o tempo, permitindo a retroalimentação e aprendizado.
-- **Manutenção Simplificada**:
-    - A manutenção de skills é mais fácil, sem necessidade de deploy, pois o aprendizado ocorre durante a interação.
-- **O que são Skills na Prática**:
-    - Skills são como "pastinhas" com arquivos dentro, como um manual de identidade de marca ou um guia para montar propostas comerciais.
-    - A criadora demonstra uma skill para gerar ideias de vídeos do YouTube, que contém arquivos com instruções, dados de performance e referências de thumbnails.
-    - A vantagem de serem "pastinhas" é a possibilidade de versionamento, permitindo melhorias ao longo do tempo.
-- **Skills e Ferramentas (Scripts)**:
-    - Skills podem chamar scripts como ferramentas, combinando a natureza não-determinística da IA com a determinística do código.
-    - Isso permite que a skill execute ações específicas, como aplicar um branding em uma apresentação de PowerPoint.
-- **Vantagens na Janela de Contexto**:
-    - Skills utilizam a janela de contexto de forma eficiente, carregando apenas o necessário, o que os pesquisadores chamam de "progressive disclosure".
-    - Ao contrário dos agentes que carregam tudo ou nada, as skills carregam apenas uma breve descrição, e só o conteúdo completo quando necessário.
-- **Construindo uma Skill do Zero**:
-    - A criadora demonstra como criar uma skill no Claude, mostrando que o próprio Claude pode auxiliar no processo.
-    - Ela cria uma skill para gerar propostas comerciais, que inclui um roteiro de perguntas, estrutura padrão da proposta e informações sobre a consultoria Donus.
-    - A skill gerada pode criar propostas em formatos como Word, PDF e PowerPoint.
-- **Resultado Final e Conclusão**:
-    - A proposta é gerada em PDF, mostrando que a skill funciona efetivamente.
-    - A criadora ressalta a velocidade e a qualidade do resultado, mas também sugere melhorias futuras, como a integração da identidade visual.
+A skill entra na conversa por partes, e só o necessário ocupa espaço. Isso se chama **progressive disclosure**, ou revelação progressiva:
 
-## Exemplos Práticos e Integrações
+```mermaid
+timeline TD
+    title Como uma skill entra no contexto
+    Ao abrir a conversa : O agente vê só o nome e a descrição
+    Quando a tarefa combina : Ele lê o SKILL.md inteiro
+    Se precisar de mais : Abre os outros arquivos ou roda um script
+```
 
-Habilidades poderosas disponíveis para o ecossistema:
+É a estratégia de **selecionar**, explicada em [[Engenharia de contexto]].
 
-- **Stitch Skills:** Quando integradas ao Google Stitch via MCP ([[Model Context Protocol]]), permitem converter layouts em arquivos **design.md** (fonte da verdade), gerar componentes **React/TypeScript** modulares e criar o **Stitch Loop** (automação para gerar múltiplas páginas em segundo plano).
-- **Desenvolvimento Geral:** Formatadores de mensagens de **Git Commit** seguindo padrões convencionais, adicionadores de cabeçalhos de licença corporativa e conversores de JSON para modelos Pydantic.
-- **Auditorias e Performance:** Skills que realizam varreduras automáticas de **SEO**, verificam a performance web do projeto ou validam esquemas de banco de dados contra políticas de segurança internas
+## Skill ou agente?
 
-## Referências
+Os dois não competem. O **agente** é quem trabalha: um modelo com ferramentas. A **skill** é o manual que ele consulta.
 
-- [Estenda Claude com skills - Claude Code Docs](https://code.claude.com/docs/pt/skills)
-- [Use Agent Skills in VS Code](https://code.visualstudio.com/docs/copilot/customization/agent-skills)
-- [Agente de IA é coisa do passado. Agora eu só uso SKILLS. - YouTube](https://www.youtube.com/watch?v=h_l8wCr7M2Q)
-- [Antigravity Skills: A novidade MAIS INSANA (vai te dar superpoderes) - YouTube](https://www.youtube.com/watch?v=xhlSi0Sc6dc)
-- [Agora a Anthropic revolucionou TUDO de novo! - YouTube](https://www.youtube.com/watch?v=yPoSJbLxbS8)
-- [[Antigravity Awesome Skills]]
-- [[Antigravity Kit]]
-- [[Repositorios de Skills]]
+| | Skill | Agente |
+| --- | --- | --- |
+| **O que é** | instruções em arquivos | um modelo que usa ferramentas |
+| **Trabalha sozinha?** | não, precisa de um agente que a leia | sim |
+| **Ferramentas** | pode trazer scripts, que o agente executa | decide quais usar e quando |
+| **Memória** | não guarda a conversa | depende de como foi montado |
+| **Para mudar** | edite o arquivo | edite a configuração ou o código |
+
+Para decidir o que criar em cada caso, veja [[Nota, skill ou agente]].
+
+> [!warning] Cuidados
+> - **Ela não aprende sozinha.** Só melhora quando alguém, ou o próprio agente a seu pedido, edita o arquivo.
+> - **Descrição vaga não funciona.** Escreva nela os pedidos que você faz de verdade.
+> - **Skill de terceiros pode trazer scripts.** Leia tudo antes de instalar.
+
+> [!quote]- "Agora eu só uso skills": o que essa ideia acerta
+> Um [vídeo](https://www.youtube.com/watch?v=h_l8wCr7M2Q) popular defende trocar os agentes por skills. A crítica vale para quem cria um agente só para **guardar instruções**: nesse caso, uma skill é mais simples de manter. Mas alguém ainda precisa executar a tarefa, e esse alguém é um agente. Um agente separado continua útil quando há muita leitura ou quando ele precisa de limites próprios.
+
+> [!example]- O que mais dá para fazer com skills
+> | Uso | Exemplo |
+> | --- | --- |
+> | Desenvolvimento | mensagem de commit no padrão da equipe |
+> | Documentos | proposta comercial com roteiro de perguntas e modelo |
+> | Revisão | conferir SEO, desempenho ou regras do banco de dados |
+> | Interface | gerar componentes a partir do Google Stitch, ligado por [[Model Context Protocol\|MCP]] |
+>
+> Coleções prontas: [[Repositorios de Skills|Repositórios de skills]], [[Antigravity Awesome Skills]] e [[Antigravity Kit]].
+
+## Pratique
+
+- [ ] Ache uma orientação que você já repetiu três vezes a uma IA
+- [ ] Escreva um `SKILL.md` com a descrição e até cinco passos
+- [ ] Peça a tarefa **sem** citar a skill e veja se ela entra em ação
+
+## Conexões
+
+A ideia no centro da [[Bussola de ideias|bússola]]: **escreva o procedimento uma vez e carregue-o só quando a tarefa pedir.**
+
+- ⬆️ **De onde vem:** [[Engenharia de contexto]], que explica por que não deixar tudo carregado o tempo todo
+- ⬅️ **Parecido:** [[Workflows]], que também guardam um passo a passo, mas esperam você chamar
+- ➡️ **Contesta:** [[Rules|Regras]], porque o que nunca pode falhar não deve depender de o agente decidir carregar
+- ⬇️ **Leva a:** [[Repositorios de Skills|Repositórios de skills]], com exemplos prontos para estudar
+
+> [!note]- Referências
+> - [Skills no Claude Code](https://code.claude.com/docs/pt/skills), na documentação oficial
+> - [Agent Skills](https://agentskills.io/home), o padrão aberto seguido por várias ferramentas
+> - [Agent Skills no VS Code](https://code.visualstudio.com/docs/copilot/customization/agent-skills)
+> - Vídeos: [Antigravity Skills](https://www.youtube.com/watch?v=xhlSi0Sc6dc) e [Agora a Anthropic revolucionou tudo de novo](https://www.youtube.com/watch?v=yPoSJbLxbS8)

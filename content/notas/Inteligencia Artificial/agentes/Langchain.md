@@ -144,7 +144,7 @@ flowchart TD
 | **Peças** | modelo, ferramentas, middleware | Agent, Task, Crew, Flow | Agent, Team, Workflow |
 | **Para ir além** | LangGraph controla cada passo | Flows organizam as equipes | AgentOS publica como API |
 
-Os três fazem agentes com ferramentas e memória. Aprenda bem o ciclo em um deles; nos outros, mudam mais os nomes do que a ideia. Veja também [[Crewia]].
+Os três fazem agentes com ferramentas e memória. Aprenda bem o ciclo em um deles; nos outros, mudam mais os nomes do que a ideia. Veja também [[Agno]], com o mesmo tipo de agente e a comparação com um time, e [[Crewia]].
 
 ## Antes e depois da versão 1.0
 

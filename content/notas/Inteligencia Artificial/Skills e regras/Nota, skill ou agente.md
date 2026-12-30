@@ -1,15 +1,14 @@
 ---
 title: "Nota, skill ou agente: qual criar?"
 date: 2026-12-27
-draft: true
+draft: false
 tags:
   - inteligencia-artificial/skill
   - inteligencia-artificial/agentes
 description: "Como decidir entre escrever uma nota, criar uma skill ou montar um agente no Claude Code, com um exemplo que passa pelos três."
 Parent: "[[Engenharia de contexto]]"
 Friend: "[[Rules]]"
-Challenger: "[[Skills]]"
-Child: "[[Repositorios de Skills]]"
+Child: "[[Skills]]"
 ---
 
 > [!abstract] Resumo
@@ -94,8 +93,7 @@ A ideia no centro da [[Bussola de ideias|bússola]]: **escolha pelo problema, n�
 
 - ⬆️ **De onde vem:** [[Engenharia de contexto]], que separa o que a IA sabe sempre do que ela carrega só na hora
 - ⬅️ **Apoia:** [[Rules|Regras]], que completam o trio com o que vale o tempo todo
-- ➡️ **Contesta:** [[Skills]], que defende trocar os agentes por skills em vez de combinar os dois
-- ⬇️ **Leva a:** [[Repositorios de Skills|Repositórios de skills]], com exemplos prontos para estudar
+- ⬇️ **Leva a:** [[Skills]], para criar a primeira quando o procedimento já se repetiu
 
 ## Referências
 
