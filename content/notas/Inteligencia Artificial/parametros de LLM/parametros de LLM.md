@@ -1,6 +1,7 @@
 ---
 title: "Parâmetros de LLM"
 description: "Diversos parâmetros podem ser ajustados para influenciar as respostas de um modelo de linguagem"
+updated: 2026-12-30
 tags:
   - Inteligencia-artificial/LLM
 ---
@@ -58,9 +59,9 @@ Vamos explorar um exemplo prático de como ajustar as respostas de um modelo de 
 
 1. **Configuração Inicial:**
     
-    - Importação das bibliotecas necessárias do Langchain, incluindo `LLMChain`, `OpenAI`, e `PromptTemplate`.
+    - Importação das bibliotecas necessárias do Langchain, incluindo `ChatOpenAI` e `PromptTemplate`.
     - Definição de uma chave de API para acessar o modelo da OpenAI.
-    - Criação de uma instância do modelo de linguagem (LLM). Neste caso, usaremos um modelo da OpenAI, como o `gpt-3.5-turbo` ou `gpt-4`.
+    - Criação de uma instância do modelo de linguagem (LLM). Neste caso, usaremos um modelo da OpenAI, como o `gpt-4o-mini`.
 2. **Criação de um _Prompt Template_:**
     
     - Definição de um _template_ (modelo) para o prompt que será enviado para a LLM.
@@ -68,7 +69,7 @@ Vamos explorar um exemplo prático de como ajustar as respostas de um modelo de 
     - Este _template_ permite que a LLM receba informações sobre o idioma para o qual traduzir e o texto a ser traduzido.
 3. **Criação de uma _Chain_:**
     
-    - Utilização da classe `LLMChain` do Langchain para criar uma cadeia de processamento.
+    - Uso do operador `|` do LangChain para ligar os passos em uma cadeia de processamento.
     - A _chain_ combina o _prompt template_ definido no passo anterior com o modelo de linguagem (LLM) instanciado.
     - O fluxo de dados é o seguinte: o input do usuário é passado para o _prompt template_, este gera um prompt que é enviado para a LLM, que então gera uma resposta (a tradução).
 4. **Execução da Tradução:**
@@ -83,40 +84,37 @@ Vamos explorar um exemplo prático de como ajustar as respostas de um modelo de 
 
 #### **Exemplo de Código (Simplificado):**
 
-```python
-from langchain.llms import OpenAI
-from langchain.prompts import PromptTemplate
-from langchain.chains import LLMChain
-import os
+Instale com `pip install langchain langchain-openai` e guarde a chave na variável de ambiente `OPENAI_API_KEY`, nunca no código.
 
-# Substitua pela sua chave de API da OpenAI
-os.environ["OPENAI_API_KEY"] = "sua_chave_api"
+```python
+from langchain_core.prompts import PromptTemplate
+from langchain_openai import ChatOpenAI
 
 # Inicialização do modelo de linguagem (LLM)
-llm = OpenAI(model_name="gpt-3.5-turbo", temperature=0.2)  # Ajuste a temperatura
+llm = ChatOpenAI(model="gpt-4o-mini", temperature=0.2)  # Ajuste a temperatura
 
 # Criação do prompt template
 template = "Traduza o texto a seguir para {idioma}: {texto}"
-prompt = PromptTemplate(template=template, input_variables=["idioma", "texto"])
+prompt = PromptTemplate.from_template(template)
 
 # Criação da chain
-chain = LLMChain(llm=llm, prompt=prompt)
+chain = prompt | llm
 
 # Texto a ser traduzido
 texto_original = "Olá, mundo! Como você está?"
 idioma_destino = "francês"
 
 # Execução da tradução
-resultado = chain.run(idioma=idioma_destino, texto=texto_original)
+resultado = chain.invoke({"idioma": idioma_destino, "texto": texto_original})
 
 print(f"Texto original: {texto_original}")
-print(f"Tradução para {idioma_destino}: {resultado}")
+print(f"Tradução para {idioma_destino}: {resultado.content}")
 
 ```
 
 **Explicação do Código:**
 
-- O código demonstra o uso de um modelo `OpenAI` para executar a tradução.
+- O código demonstra o uso de um modelo da OpenAI, com `ChatOpenAI`, para executar a tradução.
 - O _template_ do _prompt_ é criado, definindo como a LLM deve interpretar a entrada.
 - A _chain_ combina a LLM e o _prompt_ para traduzir o texto.
 - A temperatura da LLM é ajustada para 0.2, o que faz com que a resposta seja mais precisa e menos aleatória.

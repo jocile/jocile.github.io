@@ -50,7 +50,7 @@ if __name__ == '__main__':
     unittest.main()
 ```
 
-Use o código com cuidado. Ao executar `python test_calculadora.py`, você verá um erro (`ModuleNotFoundError` ou `ImportError`). O teste falhou com sucesso! Você identificou o primeiro "erro": a ausência do código.
+Ao executar `python test_calculadora.py`, você verá um erro (`ModuleNotFoundError` ou `ImportError`). O teste falhou com sucesso! Você identificou o primeiro "erro": a ausência do código.
 
 ### Passo 2: Escrever o Código Mínimo (Green 🟢)
 
@@ -63,7 +63,7 @@ def calcular_desconto(valor):
     return 0
 ```
 
-Use o código com cuidado. Execute o teste novamente: `python test_calculadora.py`. Agora ele passará com sucesso. O comportamento esperado foi validado.
+Execute o teste novamente: `python test_calculadora.py`. Agora ele passará com sucesso. O comportamento esperado foi validado.
 
 ### Passo 3: Refatorar (Refactor 🔵)
 
@@ -79,8 +79,6 @@ def calcular_desconto(valor):
         return valor * PERCENTUAL_DESCONTO
     return 0
 ```
-
-Use o código com cuidado.
 
 ## 🔍 Como o TDD Ajuda a Identificar e Corrigir Erros (Bugs)
 
@@ -102,7 +100,7 @@ def test_valor_negativo_deve_retornar_erro(self):
         calcular_desconto(-50)
 ```
 
-Use o código com cuidado. Ao rodar, o teste falha porque a função aceita o valor negativo. Agora você corrige a aplicação no `calculadora.py`:
+Ao rodar, o teste falha porque a função aceita o valor negativo. Agora você corrige a aplicação no `calculadora.py`:
 
 ```python
 def calcular_desconto(valor):
@@ -113,16 +111,10 @@ def calcular_desconto(valor):
     return 0
 ```
 
-Use o código com cuidado. Rode os testes. O bug foi corrigido, e você tem certeza de que o resto da aplicação continua funcionando.
+Rode os testes. O bug foi corrigido, e você tem certeza de que o resto da aplicação continua funcionando.
 
 ## 🛠️ Principais Ferramentas e Práticas para Python
 
 - **Pytest**: Embora `unittest` venha nativo no Python, o Pytest é a ferramenta mais utilizada no mercado. Ele torna a escrita de testes muito mais simples, rápida e legível (substitui os `self.assert...` por `assert` puros do Python).
 - **Foque em Testes Unitários**: Teste pequenas partes isoladas (funções, métodos) para que seja fácil descobrir exatamente onde o erro está quando um teste falhar.
 - **Mantenha os testes rápidos**: O ciclo TDD exige que você rode os testes a cada poucos minutos. Se eles demorarem para rodar, você perderá o hábito de usá-los.
-
-Para te ajudar a aplicar isso no seu cenário real, me conte:
-
-- Você já tem uma aplicação existente ou está começando um projeto do zero?
-- Qual é o tipo de aplicação? (Web/API, automação de scripts, análise de dados?)
-- Prefere que eu mostre como configurar o Pytest, que é o padrão de mercado mais moderno?

@@ -3,6 +3,7 @@ title: Introdução Aos Algoritmos
 description: são conjuntos de instruções precisas e ordenadas que definem como realizar
   uma tarefa ou resolver um problema
 date: '2026-09-14'
+updated: 2026-12-30
 draft: false
 aliases:
 - turmas/programador-de-sistema/uc1---programador-de-sistemas/03-introdução-aos-algoritmos
@@ -106,7 +107,7 @@ Para analisar este raciocínio lógico, podemos usar uma **tabela verdade**:
 |Verdadeiro|Verdadeiro|Verdadeiro|
 |Verdadeiro|Falso|Falso|
 |Falso|Verdadeiro|Falso|
-|Falso|Falso|Verdadeiro|
+|Falso|Falso|Falso|
 
 > [!Nota] 
 Como podemos ver, a conclusão só é verdadeira quando ambas as premissas são verdadeiras. Isso significa que, para recuperar a mochila, primeiro devemos abrir a porta e entrar em casa. Se a porta estiver aberta ou se a mochila estiver fora de casa, a conclusão não necessariamente se segue.

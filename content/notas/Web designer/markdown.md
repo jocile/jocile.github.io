@@ -133,5 +133,4 @@ Links organizados no final do arquivo:
 - [[documentacao-com-Markdown]]
 - [Referência da syntaxe markdown na UFRGS](http://www.if.ufrgs.br/fis01069/sintaxemarkdown.html)
 - [Referência da syntaxe markdown no firebal](https://daringfireball.net/projects/markdown/syntax)
-- [Referência da syntaxe markdown no GitHub](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 - <https://digitalinnovation.one/artigos/tutorial-criando-um-readme-bonitao-para-o-seu-github>

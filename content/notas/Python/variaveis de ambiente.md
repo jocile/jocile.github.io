@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-30
 tags:
   - python
 ---
@@ -82,7 +83,7 @@ OPENAI_API_KEY=sua_chave_de_api_aqui
 - Execute o seguinte comando no seu terminal:
 
 ```powershell
-pip install python-dotenv
+pip install python-dotenv langchain-openai
 ```
 
 #### **Passo 3: Código Python:**
@@ -90,7 +91,7 @@ pip install python-dotenv
 ```python
 from dotenv import load_dotenv
 import os
-from langchain.llms import OpenAI
+from langchain_openai import ChatOpenAI
 
 # Carregar as variáveis de ambiente do arquivo .env
 load_dotenv()
@@ -99,13 +100,13 @@ load_dotenv()
 chave_api = os.getenv("OPENAI_API_KEY")
 
 # Inicializar o modelo de linguagem da OpenAI
-llm = OpenAI(api_key=chave_api)
+llm = ChatOpenAI(model="gpt-4o-mini", api_key=chave_api)
 
 # Fazer uma pergunta ao LLM
-resposta = llm("Qual é a capital da França?")
+resposta = llm.invoke("Qual é a capital da França?")
 
 # Imprimir a resposta
-print(resposta)
+print(resposta.content)
 ```
 
 #### **Explicação:**

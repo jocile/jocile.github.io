@@ -2,6 +2,7 @@
 title: Pytest
 description: O pytest é um framework de teste unitário popular e poderoso para Python. Ele fornece uma interface simples e intuitiva para escrever e executar testes, além de oferecer recursos avançados para facilitar o desenvolvimento orientado a testes (TDD).
 date: '2026-09-17'
+updated: 2026-12-30
 draft: false
 tags:
   - tecnico/testing
@@ -51,7 +52,7 @@ def func(x):
  return x + 1
 
 def test_func():
- assert func(3) == 5
+ assert func(3) == 4
 ```
 
 Aqui temos uma função `func` que adiciona 1 ao argumento `x` e um teste `test_func` que verifica se `func(3)` retorna 4.

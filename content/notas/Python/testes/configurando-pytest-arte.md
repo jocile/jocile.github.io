@@ -1,6 +1,7 @@
 ---
 title: Configurando o Pytest e Entendendo Teste Unitário
 date: 2026-11-08
+updated: 2026-12-30
 draft: false
 tags:
   - python
@@ -18,7 +19,7 @@ Pytest é um framework de teste universal que simplifica a escrita de testes no 
 
 ## O Que é Pytest?
 
-Pytest é uma ferramenta de testagem amplamente utilizada no ecossistema Python. Diferente do unittest padrão do Python, pytest oferece um paradigma mais simples e flexível para escrever testes unitários e de integração. A biblioteca utiliza o **pytest-discover**, que automatiza a descoberta de arquivos de teste baseados em convenções de nomenclatura (nomes começam com `test_` e terminam com `_test.py`).
+Pytest é uma ferramenta de testagem amplamente utilizada no ecossistema Python. Diferente do unittest padrão do Python, pytest oferece um paradigma mais simples e flexível para escrever testes unitários e de integração. A biblioteca utiliza o **pytest-discover**, que automatiza a descoberta de arquivos de teste baseados em convenções de nomenclatura (nomes que começam com `test_` ou terminam com `_test.py`).
 
 O framework foi desenvolvido para ser minimalista, mas potente — permitindo testar desde funções simples até integrações complexas, com suporte nativo para parametrização, mocking, fixtures e geração de relatórios detalhados.
 
@@ -34,7 +35,7 @@ O framework foi desenvolvido para ser minimalista, mas potente — permitindo te
 
 Para executar testes automaticamente, é necessário configurar corretamente o ambiente. No caso de projetos modernos, a configuração é feita via `pyproject.toml` usando ferramentas como **Poetry** ou **pip**.
 
-O pytest executa seus testes buscando por arquivos que começam com `test_` e terminam em `_test.py`, além de métodos dentro desses arquivos que começam com `test_`.
+O pytest executa seus testes buscando por arquivos que começam com `test_` ou terminam em `_test.py`, além de funções dentro desses arquivos que começam com `test_`.
 
 ```python
 # pyproject.toml
@@ -48,20 +49,20 @@ Depois de instalar as dependências, execute os testes via terminal:
 pytest
 ```
 
-Se não houver arquivos na pasta `tests`, o pytest retornará uma mensagem como "0 tests in 0 seconds", indicando que não foram encontrados.
+Se não houver arquivos na pasta `tests`, o pytest retornará uma mensagem como "no tests ran in 0.01s", indicando que não foram encontrados.
 
 ## A Convenção de Nomenclatura de Testes
 
 O nome do arquivo deve seguir convenções estritas para ser descoberto pelo pytest:
 
-- Arquivos devem começar com `test_`
-- Devem ter `_test.py` como sufixo (ou terminar em `.py` se não forem arquivos específicos, mas a prática mais comum é incluir o sufixo)
+- Começar com `test_`, como `test_utils.py`
+- **Ou** terminar com `_test.py`, como `utils_test.py`
 
 Exemplos válidos:
 
 - `test_myservice.py`
 - `conftest.py` (arquivo especial para fixtures globais)
-- `test_utils_pytest.py` (caso você inclua `pytest` no nome do arquivo, pois o pytest usa a palavra-chave como parte da busca)
+- `test_utils_pytest.py` (vale pelo começo `test_`; a palavra `pytest` no nome não faz diferença)
 
 Os métodos dentro desses arquivos devem seguir a mesma regra: começar com `test_`. Exemplo:
 
@@ -80,7 +81,7 @@ def eleva_quadrado(x):
     return x ** 2
 ```
 
-Agora, crie o arquivo de teste. O nome do arquivo deve seguir a convenção: começar com `test_` e terminar com `_test.py`. No exemplo, criamos `test_utils_pytest.py`:
+Agora, crie o arquivo de teste. O nome do arquivo deve seguir a convenção: começar com `test_` ou terminar com `_test.py`. No exemplo, criamos `test_utils_pytest.py`:
 
 ```python
 # test_utils_pytest.py
@@ -114,10 +115,10 @@ Se você omitir a palavra `assert`, o Python não realiza essa verificação. Is
 Pytest oferece várias opções de configuração para modificar o comportamento da execução:
 
 - `-q`: Reduz a verbosidade (menos detalhes).
-- `-v`: Aumenta a verbosidade (mostra mais detalhes).
-- `--verbose` ou `-vv`: Mostra informações extras sobre falhas, erros e testes.
-- `--minfail X`: Fica executando até que X testes falhem.
-- `--q` (quiet): Desliga os relatórios padrão do pytest.
+- `-v` ou `--verbose`: Aumenta a verbosidade (mostra mais detalhes).
+- `-vv`: Mostra informações extras sobre falhas, erros e testes.
+- `--maxfail=X`: Para a execução depois de X falhas.
+- `--quiet`: É a forma longa de `-q`.
 
 Ao executar com `pytest -vv`, você verá detalhadamente cada teste:
 
@@ -142,6 +143,8 @@ def test_eleva_quadrado_parametrizado(test_input, expected):
 A chamada de teste seria assim:
 
 ```python
+import pytest
+
 @pytest.mark.parametrize("test_input, expected", [
     (2, 4),
     (10, 100),
@@ -166,7 +169,7 @@ def test_eleva_quadrado_excecao_tipo_error():
         resultado = eleva_quadrado("A")  # "A" é string, não número
         assert False  # Nunca deve chegar aqui
     except TypeError as e:
-        assert isinstance(e.value, TypeError)
+        assert "str" in str(e)
 ```
 
 Pytest oferece também uma maneira mais direta com `pytest.raises`:
@@ -176,7 +179,7 @@ def test_eleva_quadrado_excecao_typo_error():
     with pytest.raises(TypeError) as e:
         eleva_quadrado("A")
     
-    assert "str" in str(e.value), e.excon.text
+    assert "str" in str(e.value)
 ```
 
 A função captura a exceção, permitindo que você compare o conteúdo ou verifique propriedades específicas.
@@ -187,18 +190,15 @@ Para testar diversos cenários de erros, use parametrização junto com `pytest.
 
 ```python
 @pytest.mark.parametrize("test_input", [
-    1,
+    "A",
     None,
 ])
 def test_eleva_quadrado_parametra_excecao(test_input):
-    try:
+    with pytest.raises(TypeError):
         eleva_quadrado(test_input)
-        assert False  # Nunca deve chegar aqui
-    except TypeError as e:
-        assert "str" in str(e.value), e.excon.text
 ```
 
-Esse teste será executado duas vezes: uma com entrada `1` (que é número, mas o método pode não suportá-lo de forma adequada) e outra com entrada `None` (também inválido).
+Esse teste será executado duas vezes: uma com a entrada `"A"` (texto) e outra com `None`. As duas geram `TypeError`, porque nenhuma pode ser elevada ao quadrado.
 
 ## Dicas e Boas Práticas
 
@@ -216,7 +216,7 @@ Esse teste será executado duas vezes: uma com entrada `1` (que é número, mas 
 
 Para continuar aprendendo:
 
-- [Documentação Oficial do Pytest](https://docs.pytest.org/pt/latest/)
+- [Documentação Oficial do Pytest](https://docs.pytest.org/en/stable/)
 - [Guia de Configuração](https://docs.pytest.org/en/latest/reference.html)
 
 ---
