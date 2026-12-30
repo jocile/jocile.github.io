@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from conferir_biblia import achar_livro, citacoes, main, nao_lidas
+from conferir_biblia import LIVROS, achar_livro, citacoes, endereco, main, nao_lidas
 
 CAPITULOS = {"Números/Num 23": 30, "Neemias/Nee 9": 38, "Neemias/Nee 13": 31, "João/Jo 1": 51, "João/Jo 3": 36, "João/Jo 5": 47, "1 João/1 Jo 4": 21,
              "Jó/Jó 23": 17, "Salmos/Sal 22": 31, "Salmos/Sal 139": 24, "Gênesis/Gen 1": 31, "Gênesis/Gen 2": 25, "Judas/Jud 1": 25,
@@ -24,6 +24,22 @@ class Conferir(unittest.TestCase):
 
     def refs(self, texto):
         return [(c["ref"], c["situacao"]) for c in citacoes(texto, self.biblia)]
+
+    def test_endereco_para_comparar_traducoes(self):
+        self.assertEqual(len(LIVROS), 66)
+        for ref, fim in {"Gênesis 1:1": "1/1/1", "1 Samuel 15": "9/15", "Marcos 6": "41/6", "Jeremias 18:7-10": "24/18/7", "Filemon 1:3, 5": "57/1/3",
+                         "Apocalipse 22": "66/22"}.items():
+            self.assertEqual(endereco(ref), f"https://bolls.life/NAA/{fim}/", ref)
+
+    def test_opcao_link_so_para_o_que_existe(self):
+        with contextlib.redirect_stdout(io.StringIO()) as saida:
+            retorno = main(["--ref", "Nm 23:19; Jo 3:99", "--link", "--biblia", str(self.biblia)])
+        self.assertEqual(retorno, 1)
+        self.assertIn("[Números 23:19](https://bolls.life/NAA/4/23/19/)", saida.getvalue())
+        self.assertNotIn("bolls.life/NAA/43", saida.getvalue())
+
+    def test_referencia_dentro_de_link_continua_conferida(self):
+        self.assertEqual(self.refs("([Números 23:19](https://bolls.life/NAA/4/23/19/))"), [("Números 23:19", "ok")])
 
     def test_nomes_abreviacoes_e_numeros(self):
         for escrito, livro in {"Nm": "Números", "Sal": "Salmos", "Salmo": "Salmos", "I Sam": "1 Samuel", "1ª Coríntios": "1 Coríntios", "III João": "3 João",

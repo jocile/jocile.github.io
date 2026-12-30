@@ -6,6 +6,7 @@ mas fala de água para lavar os pés, e não da onipotência.
 Uso:
   conferir_biblia.py NOTA.md [NOTA.md ...] [--so-problemas]    todas as referências das notas (sai com 1 se houver problema)
   conferir_biblia.py --ref "Nm 23:19; Gn 6"                    só o texto dessas passagens; sem versículo, o capítulo inteiro
+  conferir_biblia.py --ref "Nm 23:19; Gn 6" --link             o link em Markdown de cada uma, para comparar traduções no bolls.life
 A pasta da Bíblia vem da chave "biblioteca" de ~/.claude/curador.json (ou de --biblia). Só leitura.
 Situações: ok | grafia (nome do livro escrito errado) | sem-numero ("Pedro 2:19": 1 ou 2?) | nao-existe (capítulo ou versículo) |
 capitulo (sem versículo, o capítulo existe)
@@ -115,6 +116,14 @@ def passagem(biblia: Path, livro: str, cap: int, versos: str | None) -> tuple[bo
     return True, " ".join(f"({v}) {texto[v]}" for v in pedidos[:MAX_VERSOS]) + corte
 
 
+def endereco(ref: str) -> str:
+    """Página do bolls.life, onde se troca e compara a tradução. Lá os livros são numerados na ordem de LIVROS."""
+    livro, resto = ref.rsplit(" ", 1) if ":" not in ref else re.match(r"(.+?) (\d+:.+)", ref).groups()
+    cap, _, versos = resto.partition(":")
+    verso = re.match(r"\s*(\d*)", versos)[1]
+    return f"https://bolls.life/NAA/{list(LIVROS).index(livro) + 1}/{cap}/" + (f"{verso}/" if verso else "")
+
+
 def limpar(linha: str) -> str:
     """Tira endereços e nomes de arquivo, que trazem números que não são referência."""
     linha = re.sub(r"https?://[^\s)>\]]+|\]\([^)]*\)|!\[\[[^\]]*\]\]", " ", linha)
@@ -173,6 +182,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("notas", type=Path, nargs="*")
     ap.add_argument("--ref", help="passagens para ler, separadas por ;")
+    ap.add_argument("--link", action="store_true", help="com --ref: só os links para comparar traduções")
     ap.add_argument("--biblia", type=Path)
     ap.add_argument("--so-problemas", action="store_true")
     a = ap.parse_args(argv)
@@ -186,6 +196,9 @@ def main(argv: list[str] | None = None) -> int:
     if a.ref:
         achadas = citacoes(a.ref, biblia)
         for c in achadas:
+            if a.link and c["situacao"] in ("ok", "grafia", "capitulo"):
+                print(f"[{c['ref']}]({endereco(c['ref'])})")
+                continue
             if c["situacao"] == "capitulo":
                 livro, cap = c["ref"].rsplit(" ", 1)
                 c["texto"] = " ".join(f"({v}) {t}" for v, t in capitulo(biblia, livro, int(cap)).items())
