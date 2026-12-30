@@ -1,140 +1,195 @@
 ---
-title: "Exercício com pytest"
-description: Neste artigo, vamos aplicar a metodologia de Desenvolvimento Orientado
-  a Testes (TDD) utilizando pytest. No TDD, escrevemos os testes primeiro e depois…
+title: "Exercício com pytest: cadastro de clientes"
 date: '2026-09-17'
+updated: 2026-12-30
 draft: false
 tags:
-  - python
+  - python/testes
+  - python/pytest
+  - tdd
+description: "Exercício guiado de TDD com pytest: escrever o teste, ver falhar e só então criar o cadastro de clientes do mini-banco, com validação de CPF e data."
+Parent: "[[Python e TDD]]"
+Challenger: "[[unittest exercicio]]"
+Child: "[[Testes com mock]]"
 ---
 
-## Criando Testes com TDD e `pytest` em Python para um Sistema de Cadastro de Usuários de um Banco
+> [!abstract] Resumo
+> Vamos criar o cadastro de clientes do **mini-banco** começando pelos testes. Em duas rodadas, você escreve o teste, **vê falhar** e só então faz o código passar. A terceira rodada é sua.
 
-### Introdução
+## Prepare a pasta
 
-Neste artigo, vamos aplicar a metodologia de Desenvolvimento Orientado a Testes (TDD) utilizando `pytest`. No TDD, escrevemos os testes primeiro e depois implementamos o código para passar nesses testes. Vamos criar um sistema de cadastro de usuários de um banco, incluindo validações de CPF e data de nascimento.
-
-### 1. Introdução ao TDD
-
-TDD é uma prática de desenvolvimento de software onde os testes são escritos antes do código funcional. Isso garante que cada parte do código é testada desde o início, aumentando a confiança e reduzindo bugs.
-
-### 2. Estrutura do Projeto
-
-Nosso projeto será estruturado da seguinte forma:
-
-```
-projeto_cadastro_banco/
-│
+```text
+mini_banco/
 ├── banco/
 │   ├── __init__.py
-│   └── cadastro_usuarios.py
-├── tests/
-│   ├── __init__.py
-│   └── test_cadastro_usuarios.py
-└── README.md
+│   └── cliente.py
+└── tests/
+    ├── __init__.py
+    └── test_cliente.py
 ```
 
-### 3. Escrevendo os Testes com `pytest`
+Os arquivos `__init__.py` ficam vazios. Deixe `cliente.py` para depois. Instale com `pip install pytest`, de preferência em um [[Praticando ambientes virtuais|ambiente virtual]].
 
-Primeiro, vamos escrever os testes para a nossa classe `Usuario` em `test_cadastro_usuarios.py`.
+> [!info] TDD
+> *Test-Driven Development*, ou desenvolvimento guiado por testes: **vermelho** (o teste falha), **verde** (o código mínimo passa) e **refatorar** (melhorar sem quebrar).
+
+## Rodada 1: o CPF
+
+O banco só aceita CPF no formato `000.000.000-00`. Escreva em `tests/test_cliente.py`:
 
 ```python
 import pytest
-from banco.cadastro_usuarios import Usuario
 
-def test_criacao_usuario():
-    usuario = Usuario("Maria Souza", "123.456.789-00", "15/05/1985")
-    assert usuario.nome == "Maria Souza"
-    assert usuario.cpf == "123.456.789-00"
-    assert usuario.data_nascimento == "15/05/1985"
+from banco.cliente import Cliente
 
-def test_str_usuario():
-    usuario = Usuario("Maria Souza", "123.456.789-00", "15/05/1985")
-    assert str(usuario) == "Usuario(nome=Maria Souza, cpf=123.456.789-00, data_nascimento=15/05/1985)"
 
-def test_validar_cpf():
-    assert Usuario.validar_cpf("123.456.789-00")
-    assert not Usuario.validar_cpf("123.456.789-0A")
-    assert not Usuario.validar_cpf("12345678900")
+def test_cria_cliente():
+    cliente = Cliente("Maria Souza", "123.456.789-09", "15/05/1985")
 
-def test_validar_data_nascimento():
-    assert Usuario.validar_data_nascimento("15/05/1985")
-    assert not Usuario.validar_data_nascimento("15-05-1985")
-    assert not Usuario.validar_data_nascimento("31/02/2020")
-    assert not Usuario.validar_data_nascimento("15/05/2050")
+    assert cliente.nome == "Maria Souza"
+    assert cliente.cpf == "123.456.789-09"
+
+
+@pytest.mark.parametrize("cpf", [
+    "12345678909",      # sem pontos e traço
+    "123.456.789-0A",   # letra no lugar do número
+    "",
+])
+def test_recusa_cpf_fora_do_formato(cpf):
+    with pytest.raises(ValueError):
+        Cliente("Maria Souza", cpf, "15/05/1985")
 ```
 
-### 4. Implementando a Classe `Usuario`
+- **`parametrize`** roda o mesmo teste uma vez para cada CPF da lista.
+- **`pytest.raises`** passa só se o erro acontecer.
 
-Com os testes escritos, agora vamos implementar a classe `Usuario` em `cadastro_usuarios.py` para passar nesses testes.
+> [!question] Preveja antes de rodar
+> Na pasta `mini_banco`, rode `python -m pytest`. Qual erro aparece?
+
+> [!success]- Resposta
+> `ModuleNotFoundError: No module named 'banco.cliente'`. É o **vermelho**: o teste pede algo que ainda não existe.
+
+Agora o código mínimo, em `banco/cliente.py`:
 
 ```python
-# banco/cadastro_usuarios.py
-
 import re
-from datetime import datetime
 
-class Usuario:
-    def __init__(self, nome, cpf, data_nascimento):
+
+class Cliente:
+    def __init__(self, nome, cpf, nascimento):
+        if not re.fullmatch(r"\d{3}\.\d{3}\.\d{3}-\d{2}", cpf):
+            raise ValueError("CPF fora do formato 000.000.000-00")
+
         self.nome = nome
         self.cpf = cpf
-        self.data_nascimento = data_nascimento
-
-    def __str__(self):
-        return f"Usuario(nome={self.nome}, cpf={self.cpf}, data_nascimento={self.data_nascimento})"
-
-    @staticmethod
-    def validar_cpf(cpf):
-        # Simples validação de CPF (apenas formato)
-        return re.match(r'^\d{3}\.\d{3}\.\d{3}-\d{2}$', cpf) is not None
-
-    @staticmethod
-    def validar_data_nascimento(data_nascimento):
-        # Simples validação de data (formato e lógica básica)
-        try:
-            data = datetime.strptime(data_nascimento, "%d/%m/%Y")
-            return data <= datetime.now()
-        except ValueError:
-            return False
+        self.nascimento = nascimento
 ```
 
-### 5. Executando os Testes
+Rode de novo: `4 passed`. **Verde.**
 
-Para executar os testes, basta rodar o comando `pytest` no terminal dentro do diretório do projeto:
+A expressão `\d{3}\.\d{3}\.\d{3}-\d{2}` descreve o formato do CPF:
 
-```bash
-pytest
-```
+| Trecho | Significa |
+| --- | --- |
+| `\d{3}` | três números |
+| `\.` | um ponto de verdade; sem a barra, o ponto vale qualquer caractere |
+| `-\d{2}` | um traço e dois números |
 
-### 6. Explicação dos Testes
+O `re.fullmatch` exige que o texto **inteiro** siga o formato.
 
-- **test_criacao_usuario**: Verifica se o objeto `Usuario` é criado corretamente com todos os atributos fornecidos.
-- **test_str_usuario**: Verifica se a representação em string do objeto `Usuario` está correta.
-- **test_validar_cpf**: Testa a função `validar_cpf` para verificar se ela valida corretamente os CPFs.
-- **test_validar_data_nascimento**: Testa a função `validar_data_nascimento` para verificar se ela valida corretamente as datas de nascimento.
+## Rodada 2: a data de nascimento
 
-### Conclusão
-
-Neste artigo, aplicamos a metodologia TDD para criar um sistema de cadastro de usuários de um banco utilizando `pytest`. Escrevemos os testes primeiro e depois implementamos o código para passar nesses testes. O TDD nos ajuda a garantir que nosso código é confiável e bem testado desde o início.
-
-### Exercício para os Alunos
-
-Como exercício adicional, adicione novos métodos à classe `Usuario`, como a atualização dos dados do usuário, e crie testes para verificar se essas atualizações estão sendo realizadas corretamente.
+Acrescente ao arquivo de testes:
 
 ```python
-# Adicione este método à classe Usuario
-def atualizar_cpf(self, novo_cpf):
-    if self.validar_cpf(novo_cpf):
-        self.cpf = novo_cpf
-        return True
-    return False
-
-# E crie um teste para ele
-def test_atualizar_cpf():
-    usuario = Usuario("Maria Souza", "123.456.789-00", "15/05/1985")
-    assert usuario.atualizar_cpf("987.654.321-00")
-    assert usuario.cpf == "987.654.321-00"
-    assert not usuario.atualizar_cpf("invalid_cpf")
+@pytest.mark.parametrize("nascimento", [
+    "15-05-1985",   # separador errado
+    "31/02/2020",   # dia que não existe
+    "15/05/2999",   # data no futuro
+])
+def test_recusa_nascimento_invalido(nascimento):
+    with pytest.raises(ValueError):
+        Cliente("Maria Souza", "123.456.789-09", nascimento)
 ```
 
-Pratique e explore outras funcionalidades do `pytest` para garantir a qualidade do seu código. Se tiverem dúvidas, sintam-se à vontade para perguntar. Vamos praticar!
+O resultado é `3 failed, 4 passed`. Tente fazer passar antes de abrir a solução.
+
+> [!tip]- Dica
+> `datetime.strptime(texto, "%d/%m/%Y")` já gera `ValueError` quando a data não existe ou está em outro formato. Falta só conferir o futuro.
+
+> [!success]- Solução
+> Importe no topo e acrescente a conferência antes de `self.nome`:
+>
+> ```python
+> from datetime import datetime
+>
+>         data = datetime.strptime(nascimento, "%d/%m/%Y")
+>         if data > datetime.now():
+>             raise ValueError("Data de nascimento no futuro")
+> ```
+>
+> Resultado: `7 passed`.
+
+> [!warning] Armadilhas
+> - **Formato certo não é CPF de verdade.** `111.111.111-99` passa neste teste. Para conferir os dois últimos dígitos, é preciso fazer a conta deles.
+> - **Teste que nunca falhou não prova nada.** Se ele nasceu verde, estrague o código de propósito e veja se ele reclama.
+> - **Não use CPF de pessoas reais** em testes nem no GitHub.
+
+## Rodada 3: sua vez
+
+Maria digitou o CPF errado, e o banco precisa corrigir. Crie `cliente.atualizar_cpf(novo_cpf)`, começando por **dois testes**:
+
+- [ ] um CPF no formato certo substitui o antigo;
+- [ ] um CPF fora do formato gera `ValueError` **e o antigo continua lá**.
+
+> [!success]- Solução
+> Os testes:
+>
+> ```python
+> def test_troca_o_cpf():
+>     cliente = Cliente("Maria Souza", "123.456.789-09", "15/05/1985")
+>
+>     cliente.atualizar_cpf("987.654.321-00")
+>
+>     assert cliente.cpf == "987.654.321-00"
+>
+>
+> def test_cpf_errado_nao_apaga_o_antigo():
+>     cliente = Cliente("Maria Souza", "123.456.789-09", "15/05/1985")
+>
+>     with pytest.raises(ValueError):
+>         cliente.atualizar_cpf("987")
+>
+>     assert cliente.cpf == "123.456.789-09"
+> ```
+>
+> A regra do CPF agora serve a dois lugares, então ela sai do `__init__` e vira uma função. É a etapa de **refatorar**:
+>
+> ```python
+> def conferir_cpf(cpf):
+>     if not re.fullmatch(r"\d{3}\.\d{3}\.\d{3}-\d{2}", cpf):
+>         raise ValueError("CPF fora do formato 000.000.000-00")
+> ```
+>
+> No `__init__`, troque o `if` por `conferir_cpf(cpf)` e crie o método na classe:
+>
+> ```python
+>     def atualizar_cpf(self, novo_cpf):
+>         conferir_cpf(novo_cpf)
+>         self.cpf = novo_cpf
+> ```
+>
+> Resultado: `9 passed`.
+
+## Conexões
+
+A ideia no centro da [[Bussola de ideias|bússola]]: **o teste vem antes do código, porque só vale o teste que você já viu falhar.**
+
+- ⬆️ **De onde vem:** [[Python e TDD]], que mostra o ciclo vermelho, verde e refatorar com o `unittest`
+- ➡️ **Contesta:** [[unittest exercicio|Exercício com unittest]], que faz o caminho contrário: primeiro a classe, depois os testes
+- ⬇️ **Leva a:** [[Testes com mock]], para quando o código depender de internet ou de outra coisa que muda sozinha
+
+## Referências
+
+- [Como parametrizar testes](https://docs.pytest.org/en/stable/how-to/parametrize.html), documentação do pytest, em inglês
+- [Boas práticas de organização](https://docs.pytest.org/en/stable/explanation/goodpractices.html), documentação do pytest, em inglês
