@@ -3,7 +3,7 @@ title: 💻 Ciência de Dados
 description: Python, Scripts de automação, IA (Docling/Ollama), Pandas, Streamlit e ML
 tags:
   - projetos
-quantidade: 19
+quantidade: 20
 ---
 
 ## Projetos com nota

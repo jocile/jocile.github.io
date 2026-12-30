@@ -66,6 +66,24 @@ class QuadroCursosTest(unittest.TestCase):
         self.assertLess(c["Depois (3)"].index("LangChain"), c["Depois (3)"].index("FastAPI"))
         self.assertIn("[English](https://x.y/en)", c["Em paralelo"])
 
+    def test_rotulo_com_complemento_entra_na_coluna(self):
+        self.escrever("content/private/claude/carreira/Plano de carreira.md", PLANO.replace("**Depois 2**", "**Depois, em março**"))
+        self.assertIn("FastAPI", self.colunas()["Depois (3)"])
+
+    def test_linha_com_rotulo_desconhecido_gera_aviso(self):
+        self.escrever("content/private/claude/carreira/Plano de carreira.md", PLANO.replace("**Depois 2**", "**Fevereiro e março**"))
+        erros = io.StringIO()
+        with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(erros):
+            self.assertTrue(quadro_cursos.gravar(self.privado, self.site))
+        self.assertIn("Fevereiro e março", erros.getvalue())
+        self.assertIn("FastAPI", erros.getvalue())
+
+    def test_tabela_certa_nao_gera_aviso(self):
+        erros = io.StringIO()
+        with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(erros):
+            quadro_cursos.gravar(self.privado, self.site)
+        self.assertEqual(erros.getvalue(), "")
+
     def test_curso_com_nota_mostra_o_progresso(self):
         self.assertIn("1 de 9", self.colunas()["Agora (1)"])
 

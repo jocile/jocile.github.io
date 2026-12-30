@@ -7,7 +7,7 @@ tags:
   - senac
   - cursos
   - psg
-coletado_em: 2026-12-25 14:18
+coletado_em: 2026-12-29 08:13
 cssclasses:
   - cards
   - cards-cols-3
@@ -15,7 +15,7 @@ cssclasses:
 
 %% Nota gerada por scripts/cursos_senac/atualizar.py. Não edite à mão. %%
 
-Consultado em **25/12/2026**. Clique no curso para ver requisitos e vagas na página oficial. As aulas são no Senac Sobral, salvo quando o card indicar outro local.
+Consultado em **29/12/2026**. Clique no curso para ver requisitos e vagas na página oficial. As aulas são no Senac Sobral, salvo quando o card indicar outro local.
 
 [[#Cursos gratuitos (PSG)|Gratuitos]] · [[#Cursos pagos|Pagos]] · [[#Trilha em tecnologia|Trilha]]
 

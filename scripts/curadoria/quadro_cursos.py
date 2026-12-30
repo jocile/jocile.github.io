@@ -41,10 +41,20 @@ def fracao(p: dict[str, str]) -> float:
         return 0.0
 
 
-def prioridades(plano: str, cursos: dict[str, dict[str, str]]) -> dict[str, list[str]]:
+def tabela_prioridades(plano: str) -> str:
     secao = re.search(r"^## Prioridades\n(.*?)(?=^## |^> \[!|\Z)", plano, re.M | re.S)
+    return secao[1] if secao else ""
+
+
+def ignoradas(plano: str) -> list[str]:
+    """Linhas da tabela com rótulo fora do combinado: não entram em nenhuma coluna do quadro."""
+    linhas = [linha for linha in tabela_prioridades(plano).splitlines() if linha.startswith("|")][2:]
+    return [linha for linha in linhas if not re.match(r"\| \*\*(Agora|Depois|Em paralelo)[^*]*\*\* \| ", linha)]
+
+
+def prioridades(plano: str, cursos: dict[str, dict[str, str]]) -> dict[str, list[str]]:
     saida: dict[str, list[str]] = {"Agora": [], "Depois": [], "Em paralelo": []}
-    for quando, curso in re.findall(r"^\| \*\*(Agora|Depois|Em paralelo)[^*]*\*\* \| (.*?) (?<!\\)\|", secao[1] if secao else "", re.M):
+    for quando, curso in re.findall(r"^\| \*\*(Agora|Depois|Em paralelo)[^*]*\*\* \| (.*?) (?<!\\)\|", tabela_prioridades(plano), re.M):
         curso = curso.replace("\\|", "|")
         nota = re.search(r"\[\[([^\]|#]+)", curso)
         saida[quando].append(curso + progresso(cursos.get(nota[1].split("/")[-1], {}) if nota else {}))
@@ -85,6 +95,7 @@ def montar(privado: Path, site: Path) -> str:
 def gravar(privado: Path, site: Path) -> bool:
     try:
         texto = montar(privado, site)
+        fora = ignoradas((privado / PLANO).read_text(encoding="utf-8"))
     except (OSError, ValueError) as erro:
         print(f"Quadro dos cursos não atualizado: {erro!r}", file=sys.stderr)
         return False
@@ -92,6 +103,8 @@ def gravar(privado: Path, site: Path) -> bool:
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(texto, encoding="utf-8", newline="\n")
     print(f"Quadro gravado em {destino}")
+    for linha in fora:
+        print(f"Fora do quadro, rótulo desconhecido (use Agora, Depois ou Em paralelo): {linha[:120]}", file=sys.stderr)
     return True
 
 
